@@ -1,0 +1,201 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-chinese-tea-eggs",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=d4sP28XSIsQ",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "black-tea-leaves",
+      "ingredient": "tea-leaves",
+      "amount": {
+        "cn": "10g（或茶包4个）",
+        "en": "10 g (or 4 tea bags)",
+        "fr": "10 g (ou 4 sachets de thé)"
+      },
+      "name": {
+        "cn": "红茶（或茶包）",
+        "en": "Black tea leaves (or tea bags)",
+        "fr": "Thé noir (en feuilles ou sachets)"
+      }
+    },
+    {
+      "id": "soy-sauce",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "brown-sugar",
+      "ingredient": "brown-sugar",
+      "amount": {
+        "cn": "40g",
+        "en": "40 g",
+        "fr": "40 g"
+      }
+    },
+    {
+      "id": "eggs",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "10个",
+        "en": "10 eggs",
+        "fr": "10 œufs"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      }
+    },
+    {
+      "id": "water-steeping",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量（没过鸡蛋）；原视频未标克数",
+        "en": "As needed (to submerge eggs); no weight specified in the video",
+        "fr": "Selon les besoins (pour couvrir les œufs) ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "star-anise",
+      "ingredient": "star-anise",
+      "amount": {
+        "cn": "1个",
+        "en": "1 whole",
+        "fr": "1 pièce"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "cinnamon-bark",
+      "ingredient": "cinnamon-bark",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "fennel-seeds",
+      "ingredient": "fennel-seeds",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "bay-leaf",
+      "ingredient": "bay-leaf",
+      "amount": {
+        "cn": "2片",
+        "en": "2 leaves",
+        "fr": "2 feuilles"
+      }
+    },
+    {
+      "id": "dried-chili-pepper",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "2个",
+        "en": "2 whole",
+        "fr": "2 pièces"
+      },
+      "name": {
+        "cn": "干辣椒",
+        "en": "Dried chili peppers",
+        "fr": "Piments séchés"
+      }
+    },
+    {
+      "id": "cloves",
+      "ingredient": "cloves",
+      "amount": {
+        "cn": "2个",
+        "en": "2 cloves",
+        "fr": "2 clous"
+      }
+    },
+    {
+      "id": "licorice",
+      "ingredient": "licorice",
+      "amount": {
+        "cn": "2片",
+        "en": "2 slices",
+        "fr": "2 tranches"
+      }
+    },
+    {
+      "id": "angelica-dahurica",
+      "ingredient": "angelica-dahurica",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "茶叶蛋",
+      "steps": [
+        "锅中放入洗净的生鸡蛋，加入清水没过鸡蛋。",
+        "放入红茶、全部香料、酱油、红糖和盐，大火煮开后加盖焖5分钟。",
+        "捞出鸡蛋，将蛋壳轻轻敲出均匀裂纹。",
+        "将鸡蛋与汤汁放入高压锅压煮30分钟，随后在保温状态下继续焖3小时即可捞出食用。",
+        "若想口感更佳，可焖至自然变凉后冷藏浸泡一夜，第二天食用。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "高压锅焖煮后可在锅中焖至变凉并冷藏一夜，第二天食用口感与入味效果更佳。"
+      ]
+    },
+    "en": {
+      "title": "Chinese Tea Eggs",
+      "steps": [
+        "Place the washed raw eggs in a pot and add enough water to submerge them.",
+        "Add the black tea, all spices, soy sauce, brown sugar, and salt. Bring to a boil over high heat, cover, and steep for 5 minutes.",
+        "Remove the eggs and gently tap the shells to create even cracks all around.",
+        "Transfer the eggs and tea broth to a pressure cooker, pressure-cook for 30 minutes, then keep on warm mode to steep for 3 hours before serving.",
+        "Optionally, let cool completely in the broth and refrigerate overnight for even better flavor and texture the next day."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "For best texture and flavor, let the eggs cool in the steeping liquid and refrigerate overnight before eating the next day."
+      ]
+    },
+    "fr": {
+      "title": "Œufs marbrés au thé (Chayedan)",
+      "steps": [
+        "Disposez les œufs crus lavés dans une casserole et couvrez-les d'eau.",
+        "Ajoutez le thé noir, toutes les épices, la sauce soja, la cassonade et le sel. Portez à ébullition à feu vif, couvrez et laissez infuser 5 minutes.",
+        "Sortez les œufs et tapotez délicatement les coquilles pour former des craquelures régulières.",
+        "Transférez les œufs et le bouillon dans un autocuiseur, faites cuire sous pression pendant 30 minutes, puis laissez infuser en mode maintien au chaud pendant 3 heures avant de déguster.",
+        "Facultativement, laissez refroidir complètement dans le bouillon et placez au réfrigérateur toute une nuit pour un goût encore meilleur le lendemain."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Pour une texture et une saveur optimales, laissez refroidir les œufs dans le bain d'infusion et réfrigérez-les toute une nuit avant de les déguster le lendemain."
+      ]
+    }
+  }
+}

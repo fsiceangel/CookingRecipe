@@ -1,0 +1,167 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-rose-flower-cake",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=45hCGTtIekM",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "rose-jam-filling",
+      "ingredient": "rose-jam",
+      "amount": {
+        "cn": "200g（过滤掉糖浆）",
+        "en": "200 g (syrup strained off)",
+        "fr": "200 g (sirop égoutté)"
+      }
+    },
+    {
+      "id": "bean-paste-filling",
+      "ingredient": "white-kidney-bean-paste",
+      "amount": {
+        "cn": "100g（或莲蓉馅）",
+        "en": "100 g (or lotus seed paste)",
+        "fr": "100 g (ou pâte de graines de lotus)"
+      },
+      "name": {
+        "cn": "白芸豆馅（或莲蓉馅）",
+        "en": "White kidney bean paste (or lotus seed paste)",
+        "fr": "Pâte de haricots blancs (ou de graines de lotus)"
+      }
+    },
+    {
+      "id": "flour-water-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "110g",
+        "en": "110 g",
+        "fr": "110 g"
+      },
+      "name": {
+        "cn": "中筋面粉（水油皮）",
+        "en": "All-purpose flour (water-oil dough)",
+        "fr": "Farine tout usage (détrempe)"
+      }
+    },
+    {
+      "id": "sugar-water-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "白糖（水油皮）",
+        "en": "White sugar (water-oil dough)",
+        "fr": "Sucre blanc (détrempe)"
+      }
+    },
+    {
+      "id": "lard-water-dough",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "40g",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "猪油（水油皮）",
+        "en": "Lard (water-oil dough)",
+        "fr": "Saindoux (détrempe)"
+      }
+    },
+    {
+      "id": "boiling-water-dough",
+      "ingredient": "water",
+      "amount": {
+        "cn": "45g",
+        "en": "45 g",
+        "fr": "45 g"
+      },
+      "name": {
+        "cn": "沸水（水油皮）",
+        "en": "Boiling water (water-oil dough)",
+        "fr": "Eau bouillante (détrempe)"
+      }
+    },
+    {
+      "id": "cake-flour-oil-pastry",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "90g",
+        "en": "90 g",
+        "fr": "90 g"
+      },
+      "name": {
+        "cn": "低筋面粉（油酥）",
+        "en": "Cake flour (oil pastry)",
+        "fr": "Farine à gâteau (pâte grasse)"
+      }
+    },
+    {
+      "id": "lard-oil-pastry",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "45g",
+        "en": "45 g",
+        "fr": "45 g"
+      },
+      "name": {
+        "cn": "猪油（油酥）",
+        "en": "Lard (oil pastry)",
+        "fr": "Saindoux (pâte grasse)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "玫瑰鲜花饼",
+      "steps": [
+        "【鲜花馅】将过滤掉糖浆的200g玫瑰酱与100g白芸豆馅（或广式低糖莲蓉馅）混合均匀，搓成30g一个的馅料剂子备用。",
+        "【水油皮】盆中加入110g中筋面粉、20g白糖和40g猪油，倒入45g沸水迅速搅拌，和成面团后醒面20分钟，再分成21g一个的剂子揉圆。",
+        "【油酥】将90g低筋面粉与45g猪油和成油酥团，分成13g一个的剂子。",
+        "【开酥】取水油皮剂子包入油酥剂子收口成团，按扁后擀平卷起；竖过来再次擀平并卷起，将两头往中间推按后擀成圆皮。",
+        "包入30g鲜花馅，按压成圆饼状并盖上印章；放入烤箱底层，实际温度180°C烘烤约20分钟。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "视频中实际使用的是广式低糖莲蓉馅；鲜花馅每份搓成30g剂子，水油皮21g/个，油酥13g/个。烤箱底层实际温度180°C烤约20分钟。",
+        "作者附注的“低配口感版”鲜花馅配方：过滤掉糖浆的玫瑰酱250g、熟面粉25g、熟粘米粉25g、猪油（或玉米油）25g。"
+      ]
+    },
+    "en": {
+      "title": "Chinese Rose Flower Cake",
+      "steps": [
+        "Filling: Mix 200 g strained rose petal jam with 100 g white kidney bean paste (or Cantonese low-sugar lotus seed paste) and roll into 30 g portions.",
+        "Water-oil dough: Combine 110 g all-purpose flour, 20 g sugar, and 40 g lard in a bowl, pour in 45 g boiling water and stir quickly, then knead into a dough. Rest for 20 minutes and divide into 21 g balls.",
+        "Oil pastry: Mix 90 g cake flour with 45 g lard into a smooth dough and divide into 13 g portions.",
+        "Lamination: Wrap each oil pastry ball in a water-oil dough ball and seal. Flatten, roll out flat, and roll up; turn vertically, roll out flat again, and roll up a second time. Push both ends toward the center and roll out into a wrapper.",
+        "Wrap a 30 g filling ball in each pastry wrapper, flatten into a disc, and stamp the top. Bake on the bottom rack at an actual oven temperature of 180°C for about 20 minutes."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "In the video, Cantonese low-sugar lotus seed paste was used for the filling. Portion weights: 30 g filling, 21 g water-oil dough, and 13 g oil pastry per cake. Bake on the bottom rack at an actual oven temperature of 180°C for about 20 minutes.",
+        "Budget filling alternative noted by the author: 250 g strained rose jam, 25 g toasted/cooked wheat flour, 25 g cooked rice flour, and 25 g lard (or corn oil)."
+      ]
+    },
+    "fr": {
+      "title": "Gâteau chinois à la rose (Xianhuabing)",
+      "steps": [
+        "Farce à la rose : mélangez 200 g de confiture de pétales de rose égouttée avec 100 g de pâte de haricots blancs (ou pâte de graines de lotus peu sucrée) et formez des boules de 30 g.",
+        "Détrempe (pâte eau-huile) : dans un bol, mettez 110 g de farine tout usage, 20 g de sucre et 40 g de saindoux, versez 45 g d'eau bouillante en mélangeant rapidement et formez une pâte. Laissez reposer 20 minutes puis divisez en boules de 21 g.",
+        "Pâte grasse : mélangez 90 g de farine à gâteau avec 45 g de saindoux pour former une pâte et divisez en portions de 13 g.",
+        "Feuilletage : enfermez chaque portion de pâte grasse dans une boule de détrempe, aplatissez, abaissez et roulez en boudin ; tournez à la verticale, abaissez de nouveau et roulez une seconde fois. Rabattez les deux extrémités vers le centre et abaissez en disque.",
+        "Garnissez chaque disque avec 30 g de farce, aplatissez en galette et tamponnez le dessus. Enfournez sur la grille du bas à 180 °C (température réelle) pendant environ 20 minutes."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Dans la vidéo, de la pâte de graines de lotus cantonaise peu sucrée est utilisée. Poids des portions : 30 g de farce, 21 g de détrempe et 13 g de pâte grasse. Cuisson sur la grille du bas à 180 °C (température réelle) pendant environ 20 minutes.",
+        "Variante économique mentionnée par l'auteure pour la farce : 250 g de confiture de rose égouttée, 25 g de farine de blé cuite, 25 g de farine de riz cuite et 25 g de saindoux (ou huile de maïs)."
+      ]
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-fleur-de-sel-chocolate-pound-cake",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=wqQjbNbmfd8",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "dark-chocolate-chunks",
+      "ingredient": "dark-chocolate",
+      "amount": {
+        "cn": "80克",
+        "en": "80 g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "黑巧克力（夹心块用）",
+        "en": "Dark chocolate (for salted chocolate chunks)",
+        "fr": "Chocolat noir (pour les pépites salées)"
+      }
+    },
+    {
+      "id": "fleur-de-sel-chunks",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "1克",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "盐之花（夹心块用）",
+        "en": "Fleur de sel (for salted chocolate chunks)",
+        "fr": "Fleur de sel (pour les pépites de chocolat)"
+      }
+    },
+    {
+      "id": "cake-flour-batter",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "80克",
+        "en": "80 g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "低筋面粉",
+        "en": "Cake flour",
+        "fr": "Farine à gâteau (faible teneur en gluten)"
+      }
+    },
+    {
+      "id": "cocoa-powder-batter",
+      "ingredient": "cocoa-powder",
+      "amount": {
+        "cn": "20克",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "可可粉",
+        "en": "Cocoa powder",
+        "fr": "Cacao en poudre"
+      }
+    },
+    {
+      "id": "baking-powder-batter",
+      "ingredient": "baking-powder",
+      "amount": {
+        "cn": "2克",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "泡打粉",
+        "en": "Baking powder",
+        "fr": "Levure chimique"
+      }
+    },
+    {
+      "id": "butter-batter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "黄油",
+        "en": "Butter",
+        "fr": "Beurre"
+      }
+    },
+    {
+      "id": "fine-sugar-batter",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine granulated sugar",
+        "fr": "Sucre semoule"
+      }
+    },
+    {
+      "id": "egg-batter",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "鸡蛋（蛋液）",
+        "en": "Egg (beaten)",
+        "fr": "Œufs battus"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "盐之花巧克力磅蛋糕",
+      "steps": [
+        "制作盐之花巧克力夹心：将80克黑巧克力隔水融化，冷冻3–5分钟后撒上1克盐之花，再冷冻10分钟，切块后冷藏备用。",
+        "准备粉类与打发黄油：将80克低筋面粉、20克可可粉和2克泡打粉过筛混合；100克黄油室温软化后加入100克细砂糖打发至颜色变浅。",
+        "混合面糊：分三次加入100克蛋液，每次都充分打发融合后再加下一次；筛入混合粉类，拌匀至无干粉且面糊出现光泽。",
+        "入模烘烤：加入冷藏的盐之花巧克力块拌匀，倒入模具，用刮刀将面糊整成两边高、中间低；放入烤箱中下层，以实际温度170℃烘烤约50分钟（牙签插入若粘连面糊可适当延长时间）。",
+        "脱模回油：出炉后轻震模具，脱模冷却；完全放凉后用保鲜膜包裹严实，放入冰箱冷藏回油至第三天食用口感更佳。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "视频中使用的磅蛋糕模具尺寸：长20厘米、上口宽10厘米、底宽9厘米、高7厘米。",
+        "盐之花是海盐的一种，咸度低于普通食盐。"
+      ]
+    },
+    "en": {
+      "title": "Fleur de Sel Chocolate Pound Cake",
+      "steps": [
+        "Make the salted chocolate chunks: melt 80 g dark chocolate over a water bath, freeze for 3–5 minutes, sprinkle with 1 g fleur de sel, freeze another 10 minutes, cut into chunks, and refrigerate until needed.",
+        "Sift dry ingredients and cream butter: sift together 80 g cake flour, 20 g cocoa powder, and 2 g baking powder. Beat 100 g room-temperature softened butter with 100 g fine granulated sugar until pale.",
+        "Mix the batter: add 100 g beaten egg in three additions, beating each addition until fully emulsified before adding the next. Sift in the dry mixture and fold until no dry flour remains and the batter becomes glossy.",
+        "Bake: fold in the chilled chocolate chunks, transfer to the loaf pan, and shape the batter with a spatula so the sides are higher than the center. Bake on the lower-middle rack at a true oven temperature of 170°C for about 50 minutes (test with a toothpick and extend baking if wet batter clings).",
+        "Cool and mature: tap the pan lightly once out of the oven, unmold, and cool completely. Wrap tightly in plastic wrap and refrigerate to mature; enjoy on the third day."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Loaf pan dimensions used in the video: 20 cm long, 10 cm top width, 9 cm bottom width, 7 cm high.",
+        "Fleur de sel is a finishing sea salt and is less salty than regular table salt."
+      ]
+    },
+    "fr": {
+      "title": "Cake au chocolat et à la fleur de sel",
+      "steps": [
+        "Préparer les pépites de chocolat à la fleur de sel : faites fondre 80 g de chocolat noir au bain-marie, placez au congélateur 3 à 5 minutes, parsemez de 1 g de fleur de sel, congelez encore 10 minutes, détaillez en morceaux et réservez au réfrigérateur.",
+        "Tamiser les poudres et crémer le beurre : tamisez ensemble 80 g de farine à gâteau, 20 g de cacao en poudre et 2 g de levure chimique. Battez 100 g de beurre ramolli à température ambiante avec 100 g de sucre semoule jusqu'à ce que le mélange blanchisse.",
+        "Réaliser l'appareil : incorporez 100 g d'œufs battus en trois fois, en fouettant bien jusqu'à émulsion complète entre chaque ajout. Tamisez les poudres par-dessus et mélangez jusqu'à disparition des traces de farine et obtention d'une pâte brillante.",
+        "Cuire : incorporez les morceaux de chocolat refroidis, versez dans le moule et creusez légèrement le centre à la spatule en laissant les bords plus hauts. Enfournez dans le tiers inférieur du four à 170 °C réels pendant environ 50 minutes (prolongez si de la pâte adhère à un cure-dent).",
+        "Démouler et laisser maturer : tapotez légèrement le moule à la sortie du four, démoulez et laissez refroidir complètement. Enveloppez hermétiquement dans du film alimentaire et laissez maturer au réfrigérateur jusqu'au troisième jour avant dégustation."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Dimensions du moule à cake utilisé dans la vidéo : 20 cm de long, 10 cm de large en haut, 9 cm en bas, 7 cm de haut.",
+        "La fleur de sel est un sel marin moins salé que le sel de table ordinaire."
+      ]
+    }
+  }
+}

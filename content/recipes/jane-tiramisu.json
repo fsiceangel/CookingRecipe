@@ -1,0 +1,183 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-tiramisu",
+  "tags": [
+    "dessert"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=OzANXjWRqmo",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "egg-yolk-sabayon",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "64g",
+        "en": "64g",
+        "fr": "64 g"
+      }
+    },
+    {
+      "id": "sugar-sabayon",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "44g",
+        "en": "44g",
+        "fr": "44 g"
+      }
+    },
+    {
+      "id": "instant-coffee-sabayon",
+      "ingredient": "instant-coffee",
+      "amount": {
+        "cn": "1.6g（加24g开水冲成24g意式浓缩咖啡）",
+        "en": "1.6g (dissolved in 24g boiling water for 24g espresso)",
+        "fr": "1,6 g (dissous dans 24 g d'eau bouillante pour 24 g d'expresso)"
+      },
+      "name": {
+        "cn": "速溶咖啡（意式浓缩，蛋黄糊用）",
+        "en": "Instant coffee (for espresso in yolk base)",
+        "fr": "Café soluble (pour expresso dans l'appareil)"
+      }
+    },
+    {
+      "id": "water-espresso",
+      "ingredient": "water",
+      "amount": {
+        "cn": "24g",
+        "en": "24g",
+        "fr": "24 g"
+      },
+      "name": {
+        "cn": "开水（冲意式浓缩用）",
+        "en": "Boiling water (for espresso)",
+        "fr": "Eau bouillante (pour l'expresso)"
+      }
+    },
+    {
+      "id": "heavy-cream-tiramisu",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      }
+    },
+    {
+      "id": "mascarpone-tiramisu",
+      "ingredient": "mascarpone",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      }
+    },
+    {
+      "id": "instant-coffee-syrup",
+      "ingredient": "instant-coffee",
+      "amount": {
+        "cn": "9g",
+        "en": "9g",
+        "fr": "9 g"
+      },
+      "name": {
+        "cn": "速溶咖啡（咖啡酒用）",
+        "en": "Instant coffee (for coffee liqueur syrup)",
+        "fr": "Café soluble (pour le sirop au café)"
+      }
+    },
+    {
+      "id": "water-coffee-syrup",
+      "ingredient": "water",
+      "amount": {
+        "cn": "90g",
+        "en": "90g",
+        "fr": "90 g"
+      },
+      "name": {
+        "cn": "开水（咖啡酒用）",
+        "en": "Boiling water (for coffee liqueur syrup)",
+        "fr": "Eau bouillante (pour le sirop au café)"
+      }
+    },
+    {
+      "id": "marsala-wine-syrup",
+      "ingredient": "marsala-wine",
+      "amount": {
+        "cn": "18g",
+        "en": "18g",
+        "fr": "18 g"
+      },
+      "name": {
+        "cn": "马萨拉白葡萄酒（咖啡酒用）",
+        "en": "Marsala white wine (for coffee liqueur syrup)",
+        "fr": "Vin blanc Marsala (pour le sirop au café)"
+      }
+    },
+    {
+      "id": "ladyfingers-assembly",
+      "ingredient": "ladyfingers",
+      "amount": {
+        "cn": "19–20根（6寸加高方模三层每层约6.3个，或8寸方模两层每层10个）",
+        "en": "19–20 pieces (3 layers of ~6.3 in a tall 6-inch square pan, or 2 layers of 10 in an 8-inch square pan)",
+        "fr": "19–20 biscuits (3 couches d'env. 6,3 dans un moule carré haut de 6 po, ou 2 couches de 10 dans un moule de 8 po)"
+      }
+    },
+    {
+      "id": "cocoa-powder-dusting",
+      "ingredient": "cocoa-powder",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "提拉米苏（熟蛋版）",
+      "steps": [
+        "制作咖啡酒：用90g开水化开9g速溶咖啡，放凉后加入18g马萨拉白葡萄酒拌匀。另用1.6g速溶咖啡加24g开水冲出24g意式浓缩咖啡备用。",
+        "熬煮蛋黄糊：64g蛋黄中加入24g意式浓缩咖啡搅匀，再加入44g砂糖搅匀，隔水加热搅拌至出现明显纹路，温度约75°C左右。",
+        "拌合马斯卡彭糊：蛋黄糊隔冰水降温，放凉后加入200g马斯卡彭奶酪搅打至顺滑；200g淡奶油打至硬发，与蛋黄奶酪糊翻拌或混合均匀。",
+        "刷酒与组装：市售手指饼干刮去表面糖皮，用刷子刷上咖啡酒。按模具规格分层组合：6寸加高慕斯方模铺三层（每层约6.3个饼干、168g奶酪糊），或8寸慕斯方模铺两层（每层10个饼干、252g奶酪糊）。",
+        "冷藏与装饰：入冰箱冷藏过夜，食用前表面筛上可可粉即可。可冷藏保存三天。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "熟蛋黄版配方，适用于6寸加高慕斯方模（三层，每层约6.3个手指饼干、168g奶酪糊）或8寸慕斯方模（两层，每层10个手指饼干、252g奶酪糊）。",
+        "冷藏过夜风味最佳，可冷藏保存三天；食用前再筛可可粉。"
+      ]
+    },
+    "en": {
+      "title": "Tiramisu (Cooked-Yolk Version)",
+      "steps": [
+        "Make the coffee syrup: Dissolve 9g instant coffee in 90g boiling water, let cool, and stir in 18g Marsala wine. Separately dissolve 1.6g instant coffee in 24g boiling water to prepare 24g espresso.",
+        "Cook the yolk base: Whisk 24g espresso into 64g egg yolks, add 44g sugar, and whisk over a hot water bath until thick ribbons form at about 75°C.",
+        "Fold in mascarpone and cream: Cool the yolk mixture over an ice bath; once cool, beat in 200g mascarpone until smooth. Whip 200g heavy cream to stiff peaks and combine with the mascarpone yolk mixture.",
+        "Brush and assemble: Scrape the sugar crust off the store-bought ladyfingers and brush them with the coffee liqueur syrup. Layer in either a tall 6-inch square mousse pan (3 layers of ~6.3 ladyfingers and 168g cream each) or an 8-inch square mousse pan (2 layers of 10 ladyfingers and 252g cream each).",
+        "Chill and serve: Refrigerate overnight, and dust with cocoa powder just before serving. Keeps in the refrigerator for up to 3 days."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Cooked-yolk version sized for a tall 6-inch square mousse mold (3 layers: ~6.3 ladyfingers and 168g cream per layer) or an 8-inch square mousse mold (2 layers: 10 ladyfingers and 252g cream per layer).",
+        "Chill overnight before dusting with cocoa powder; keeps refrigerated for up to 3 days."
+      ]
+    },
+    "fr": {
+      "title": "Tiramisu (version aux jaunes cuits)",
+      "steps": [
+        "Préparer le sirop au café : dissoudre 9 g de café soluble dans 90 g d'eau bouillante, laisser refroidir et ajouter 18 g de vin blanc Marsala. Dissoudre à part 1,6 g de café soluble dans 24 g d'eau bouillante pour obtenir 24 g d'expresso.",
+        "Cuire l'appareil aux jaunes : mélanger 24 g d'expresso avec 64 g de jaunes d'œufs, ajouter 44 g de sucre et fouetter au bain-marie jusqu'à ce que le mélange fasse le ruban vers 75 °C.",
+        "Incorporer le mascarpone et la crème : refroidir l'appareil sur un bain de glace, puis fouetter avec 200 g de mascarpone jusqu'à consistance lisse. Monter 200 g de crème liquide entière en chantilly ferme et l'incorporer à l'appareil au mascarpone.",
+        "Imbiber et monter : gratter la croûte de sucre des biscuits à la cuillère et les badigeonner au pinceau de sirop au café. Monter en couches dans un moule carré haut de 6 pouces (3 couches d'env. 6,3 biscuits et 168 g de crème chacune) ou un moule carré de 8 pouces (2 couches de 10 biscuits et 252 g de crème chacune).",
+        "Réfrigérer et servir : placer au réfrigérateur toute une nuit et saupoudrer de cacao en poudre juste avant de déguster. Se conserve 3 jours au réfrigérateur."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Version aux jaunes cuits adaptée à un moule carré haut de 6 pouces (3 couches d'env. 6,3 biscuits et 168 g de crème) ou un moule carré de 8 pouces (2 couches de 10 biscuits et 252 g de crème).",
+        "Réfrigérer toute une nuit et saupoudrer de cacao juste avant de servir ; se conserve 3 jours au frais."
+      ]
+    }
+  }
+}

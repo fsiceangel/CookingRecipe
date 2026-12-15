@@ -1,0 +1,143 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-braised-shrimp",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=ctbHycNFeiU",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "prawns",
+      "ingredient": "prawns",
+      "amount": {
+        "cn": "500g",
+        "en": "500g",
+        "fr": "500 g"
+      }
+    },
+    {
+      "id": "oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "植物油",
+        "en": "Vegetable oil",
+        "fr": "Huile végétale"
+      }
+    },
+    {
+      "id": "cooking-wine",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "soy-sauce",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "scallion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "葱段",
+        "en": "Scallion sections",
+        "fr": "Tronçons de cébette"
+      }
+    },
+    {
+      "id": "ginger",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "姜片",
+        "en": "Ginger slices",
+        "fr": "Tranches de gingembre"
+      }
+    },
+    {
+      "id": "garlic",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "油焖大虾",
+      "steps": [
+        "大虾洗净，剪去虾枪、沙包、虾须和虾脚，开背并挑去虾线。",
+        "起锅烧油，下入葱段、姜片和大蒜煎至微黄后捞出，再将大虾均匀铺入锅中。",
+        "小火煎制，待一面煎黄后翻面煎另一面。",
+        "煎至虾油泡沫冒出时转大火，沿锅边淋入料酒翻炒均匀。",
+        "沿锅边淋入酱油翻炒均匀，再加入砂糖翻炒均匀。",
+        "盖上锅盖，转小火焖3–5分钟即可出锅。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。"
+      ]
+    },
+    "en": {
+      "title": "Oil-Braised Prawns (Youmen Daxia)",
+      "steps": [
+        "Wash the prawns; trim off the head spikes, sand sacs, whiskers, and legs, then butterfly the backs and devein.",
+        "Heat the vegetable oil in a pan, fry the scallion sections, ginger slices, and garlic until lightly golden, then remove them and arrange the prawns in an even layer in the pan.",
+        "Pan-fry over low heat until golden on one side, then flip and sear the other side.",
+        "Once foamy shrimp oil appears, turn to high heat, drizzle cooking wine around the rim of the pan, and toss evenly.",
+        "Drizzle soy sauce around the rim and stir-fry evenly, then add the sugar and toss to coat.",
+        "Cover with a lid, reduce to low heat, and braise for 3–5 minutes before serving."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen."
+      ]
+    },
+    "fr": {
+      "title": "Gambas braisées à l'huile (Youmen Daxia)",
+      "steps": [
+        "Lavez les gambas ; coupez le rostre, la poche sableuse, les moustaches et les pattes, puis incisez le dos et retirez le boyau.",
+        "Faites chauffer l'huile végétale dans une poêle, faites dorer légèrement la cébette, le gingembre et l'ail puis retirez-les. Disposez les gambas à plat dans la poêle.",
+        "Faites cuire à feu doux jusqu'à ce qu'un côté soit doré, puis retournez pour dorer l'autre face.",
+        "Dès que l'huile de crevette mousse, passez à feu vif, versez le vin de cuisine sur le bord de la poêle et mélangez.",
+        "Versez la sauce soja sur le bord et mélangez, puis ajoutez le sucre et faites sauter uniformément.",
+        "Couvrez, baissez à feu doux et laissez braiser 3 à 5 minutes avant de servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen."
+      ]
+    }
+  }
+}

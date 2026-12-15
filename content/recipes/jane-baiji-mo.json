@@ -1,0 +1,131 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-baiji-mo",
+  "tags": [
+    "bakery"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=tZ0rnKMoKdY",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "all-purpose-flour",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "500g",
+        "en": "500g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "中筋面粉",
+        "en": "All-purpose flour",
+        "fr": "Farine tout usage"
+      }
+    },
+    {
+      "id": "dry-yeast",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "2.5g",
+        "en": "2.5g",
+        "fr": "2,5 g"
+      },
+      "name": {
+        "cn": "干酵母",
+        "en": "Dry yeast",
+        "fr": "Levure sèche"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "2.5g",
+        "en": "2.5g",
+        "fr": "2,5 g"
+      },
+      "name": {
+        "cn": "砂糖",
+        "en": "Granulated sugar",
+        "fr": "Sucre en poudre"
+      }
+    },
+    {
+      "id": "baking-powder",
+      "ingredient": "baking-powder",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      }
+    },
+    {
+      "id": "lard",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      }
+    },
+    {
+      "id": "warm-water",
+      "ingredient": "warm-water",
+      "amount": {
+        "cn": "230g（约35℃）",
+        "en": "230g (~35°C)",
+        "fr": "230 g (environ 35 °C)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "白吉馍",
+      "steps": [
+        "将干酵母和砂糖放入约35℃的温水中化开。",
+        "中筋面粉中加入泡打粉，分次倒入酵母水搅打成面絮，再加入猪油揉成面团。",
+        "醒面10分钟后揉至表面光滑，再醒面30分钟，然后分成100g一个的面剂子。",
+        "将面剂子搓成一头大、一头小的长条，从大头一端开始卷起，擀成直径约10–11cm的碗状饼坯。",
+        "锅温升至250℃，放入饼坯烙约20秒后翻面压平，继续烙约20秒。",
+        "放入220℃热风烤箱烤约5分钟，翻面再烤约3分钟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "500g中筋面粉可分出约7–8个100g面剂子；先以250℃平底锅烙制，再转220℃热风烤箱烤制。",
+        "如需更详细肉夹馍做法，作者提示可参考其专门的“肉夹馍”视频。"
+      ]
+    },
+    "en": {
+      "title": "Baiji Mo (Shaanxi Baked Flatbread)",
+      "steps": [
+        "Dissolve the dry yeast and granulated sugar in warm water at around 35°C.",
+        "Mix the baking powder into the all-purpose flour. Gradually stir in the yeast water to form shaggy dough flakes, then add the lard and knead into a dough.",
+        "Rest the dough for 10 minutes, knead until smooth, and rest another 30 minutes. Divide into 100g portions.",
+        "Roll each portion into a tapered rope (thicker at one end, thinner at the other), coil up starting from the thicker end, and roll into a shallow bowl-shaped disc about 10–11cm in diameter.",
+        "Preheat a pan to 250°C, sear the dough disc for about 20 seconds, flip and press flat, then sear for another 20 seconds.",
+        "Transfer to a 220°C convection oven and bake for about 5 minutes, then flip and bake for another 3 minutes."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Each dough portion is 100g; seared first in a 250°C skillet and finished in a 220°C convection oven.",
+        "The author also references a dedicated Roujiamo video for further details."
+      ]
+    },
+    "fr": {
+      "title": "Baiji Mo (Pain plat du Shaanxi)",
+      "steps": [
+        "Dissoudre la levure sèche et le sucre dans l'eau tiède à environ 35 °C.",
+        "Mélanger la levure chimique à la farine tout usage. Incorporer progressivement l'eau à la levure jusqu'à former des flocons de pâte, puis ajouter le saindoux et pétrir en boule.",
+        "Laisser reposer 10 minutes, pétrir jusqu'à obtenir une pâte lisse, laisser reposer encore 30 minutes, puis diviser en pâtons de 100 g.",
+        "Rouler chaque pâton en boudin effilé (plus épais d'un côté), l'enrouler en commençant par le côté le plus large, puis l'abaisser en disque légèrement creusé d'environ 10 à 11 cm de diamètre.",
+        "Chauffer la poêle à 250 °C, déposer le pain, cuire environ 20 secondes, retourner en aplatissant et cuire encore 20 secondes.",
+        "Enfourner à 220 °C en chaleur tournante pendant environ 5 minutes, puis retourner et cuire encore 3 minutes."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Chaque pâton pèse 100 g ; saisi d'abord à la poêle à 250 °C puis cuit au four à chaleur tournante à 220 °C.",
+        "L'autrice renvoie également à sa vidéo dédiée au Roujiamo pour plus de détails."
+      ]
+    }
+  }
+}

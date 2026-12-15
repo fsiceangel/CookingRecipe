@@ -1,0 +1,195 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-rose-nuts-rice-cake",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=ykoOcon0ueI",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "rice-flour",
+      "ingredient": "rice-flour",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "粘米粉（三象）",
+        "en": "Rice flour (Erawan)",
+        "fr": "Farine de riz (Erawan)"
+      }
+    },
+    {
+      "id": "glutinous-rice-flour",
+      "ingredient": "glutinous-rice-flour",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "糯米粉（三象）",
+        "en": "Glutinous rice flour (Erawan)",
+        "fr": "Farine de riz gluant (Erawan)"
+      }
+    },
+    {
+      "id": "icing-sugar",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "糖粉（糕体用）",
+        "en": "Icing sugar (for cake base)",
+        "fr": "Sucre glace (pour la base)"
+      }
+    },
+    {
+      "id": "water",
+      "ingredient": "water",
+      "amount": {
+        "cn": "150g",
+        "en": "150g",
+        "fr": "150 g"
+      }
+    },
+    {
+      "id": "pork-leaf-lard",
+      "ingredient": "pork-leaf-lard",
+      "amount": {
+        "cn": "50g（制150g糖渍板油丁）",
+        "en": "50g (yields 150g candied lard cubes)",
+        "fr": "50 g (pour 150 g de dés confits)"
+      }
+    },
+    {
+      "id": "sugar-candied-lard",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "100g（制150g糖渍板油丁）",
+        "en": "100g (yields 150g candied lard cubes)",
+        "fr": "100 g (pour 150 g de dés confits)"
+      },
+      "name": {
+        "cn": "绵白糖（或细砂糖，腌制板油用）",
+        "en": "Soft white sugar (or caster sugar, for candying lard)",
+        "fr": "Sucre blanc fin (pour confire la panne)"
+      }
+    },
+    {
+      "id": "pine-nuts",
+      "ingredient": "pine-nuts",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "melon-seeds",
+      "ingredient": "melon-seeds",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "raisin",
+      "ingredient": "raisin",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "rose-jam-filling",
+      "ingredient": "rose-jam",
+      "amount": {
+        "cn": "50g（馅料用）",
+        "en": "50g (for filling)",
+        "fr": "50 g (pour la garniture)"
+      },
+      "name": {
+        "cn": "玫瑰酱（或食用玫瑰，馅料用）",
+        "en": "Rose petal jam (or edible rose, for filling)",
+        "fr": "Confiture de rose (pour la garniture)"
+      }
+    },
+    {
+      "id": "rose-jam-topping",
+      "ingredient": "rose-jam",
+      "amount": {
+        "cn": "适量；原视频未标克数（表面点缀用）",
+        "en": "As needed; no weight specified in the video (for topping)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (pour le dessus)"
+      },
+      "name": {
+        "cn": "玫瑰酱（表面点缀用）",
+        "en": "Rose petal jam (for topping)",
+        "fr": "Confiture de rose (pour napper)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "玫瑰百果糕",
+      "steps": [
+        "提前准备糖渍板油丁：猪板油用温水洗净，切成1cm小丁，加入绵白糖（或细砂糖）拌匀，放入冰箱冷藏腌制7天备用。",
+        "准备玫瑰百果馅：将腌好的糖渍板油丁150g与松子仁、瓜子仁、葡萄干和玫瑰（玫瑰酱）混合均匀。",
+        "制作糕体粉类：将粘米粉、糯米粉和糖粉混合，加水搓匀，用16目筛子过筛。",
+        "模具中先倒入一半米粉压平，铺入玫瑰百果馅，再倒入剩余米粉压平并切九宫格。若馅料较黏且铺满夹层，仅切上层米粉，不要切到馅料和底层。",
+        "水开上汽后蒸15–20分钟，取出在表面点缀玫瑰酱，再蒸1–2分钟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "糖渍板油丁需提前7天腌制；多余的糖渍板油丁可冷冻保存。",
+        "若没有松子仁和瓜子仁，可替换为核桃仁或花生仁。",
+        "如改用自制大米粉与糯米粉：粳米300g与圆粒糯米100g分别泡水过夜、控水5分钟磨粉并用16目筛过筛，按4:1混合并加16%糖粉，直接过筛入模具不压实，其余蒸制流程相同。",
+        "成品可冷冻保存1周，建议尽快食用。"
+      ]
+    },
+    "en": {
+      "title": "Steamed Rose and Assorted Nuts Rice Cake",
+      "steps": [
+        "Prepare candied lard cubes in advance: wash pork leaf lard in warm water, cut into 1 cm cubes, mix with soft white sugar (or caster sugar), and refrigerate for 7 days.",
+        "Make the rose nuts filling by combining 150g candied lard cubes with pine nuts, melon seed kernels, raisins, and rose jam.",
+        "Mix rice flour, glutinous rice flour, and icing sugar, add water and rub evenly, then sift through a 16-mesh sieve.",
+        "Pour half the sifted flour into the mold and press flat, layer in the rose nuts filling, cover with the remaining flour, press flat, and score a 3x3 grid. If the filling is sticky and covers the layer, score only the top flour layer without cutting into the filling or bottom.",
+        "Steam over boiling water for 15–20 minutes, top with rose jam, and steam for 1–2 minutes more."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Candied pork leaf lard cubes require 7 days of curing in the refrigerator; any leftover cured cubes can be frozen.",
+        "Pine nuts and melon seed kernels can be replaced with walnuts or peanuts if unavailable.",
+        "Homemade flour option: soak 300g japonica rice and 100g round glutinous rice separately overnight, drain 5 minutes, grind and sift through 16-mesh; mix at 4:1 with 16% icing sugar and sift directly into the mold without pressing.",
+        "Can be frozen for up to 1 week; best eaten soon."
+      ]
+    },
+    "fr": {
+      "title": "Gâteau de riz vapeur à la rose et aux graines",
+      "steps": [
+        "Préparez les dés de panne confits à l'avance : lavez la panne de porc à l'eau tiède, coupez-la en dés de 1 cm, mélangez avec le sucre blanc fin et réfrigérez 7 jours.",
+        "Préparez la garniture rose et fruits secs en mélangeant 150 g de dés de panne confits, les pignons de pin, les graines de melon, les raisins secs et la confiture de rose.",
+        "Mélangez la farine de riz, la farine de riz gluant et le sucre glace, ajoutez l'eau en frottant uniformément, puis tamisez au tamis 16 mesh.",
+        "Versez la moitié de la poudre dans le moule et tassez, étalez la garniture, recouvrez du reste de poudre, tassez et incisez en grille 3x3. Si la garniture est collante et couvre toute la couche, n'incisez que la poudre du dessus sans atteindre la garniture ni le fond.",
+        "Faites cuire à la vapeur au-dessus d'une eau bouillante pendant 15 à 20 minutes, déposez de la confiture de rose sur le dessus, puis cuisez encore 1 à 2 minutes."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Les dés de panne de porc confits doivent mariner 7 jours au réfrigérateur ; le surplus peut être congelé.",
+        "Les pignons de pin et les graines de melon peuvent être remplacés par des noix ou des cacahuètes.",
+        "Option farine maison : faites tremper 300 g de riz japonica et 100 g de riz gluant rond une nuit, égouttez 5 minutes, moulez et tamisez (16 mesh) ; mélangez au ratio 4:1 avec 16 % de sucre glace et tamisez dans le moule sans tasser.",
+        "Se conserve jusqu'à 1 semaine au congélateur ; à consommer rapidement."
+      ]
+    }
+  }
+}

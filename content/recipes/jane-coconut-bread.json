@@ -1,0 +1,240 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-coconut-bread",
+  "tags": [
+    "bakery"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=TSzIOX8RUwU",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "bread-flour",
+      "ingredient": "bread-flour",
+      "amount": {
+        "cn": "250g",
+        "en": "250g",
+        "fr": "250 g"
+      }
+    },
+    {
+      "id": "sugar-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "砂糖（面团用）",
+        "en": "Granulated sugar (for dough)",
+        "fr": "Sucre en poudre (pâte)"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      }
+    },
+    {
+      "id": "yeast",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "干酵母",
+        "en": "Instant dry yeast",
+        "fr": "Levure sèche"
+      }
+    },
+    {
+      "id": "egg-dough",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "170g",
+        "en": "170g",
+        "fr": "170 g"
+      },
+      "name": {
+        "cn": "全蛋液（面团用）",
+        "en": "Beaten whole egg (for dough)",
+        "fr": "Œuf entier battu (pâte)"
+      }
+    },
+    {
+      "id": "butter-dough",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "软化黄油（面团用）",
+        "en": "Softened butter (for dough)",
+        "fr": "Beurre ramolli (pâte)"
+      }
+    },
+    {
+      "id": "butter-filling",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "软化黄油（椰蓉馅用）",
+        "en": "Softened butter (for coconut filling)",
+        "fr": "Beurre ramolli (garniture coco)"
+      }
+    },
+    {
+      "id": "sugar-filling",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "砂糖（椰蓉馅用）",
+        "en": "Granulated sugar (for coconut filling)",
+        "fr": "Sucre en poudre (garniture coco)"
+      }
+    },
+    {
+      "id": "egg-yolk-filling",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "蛋黄（椰蓉馅用）",
+        "en": "Egg yolk (for coconut filling)",
+        "fr": "Jaune d'œuf (garniture coco)"
+      }
+    },
+    {
+      "id": "egg-white-filling",
+      "ingredient": "egg-white",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "蛋清（椰蓉馅用）",
+        "en": "Egg white (for coconut filling)",
+        "fr": "Blanc d'œuf (garniture coco)"
+      }
+    },
+    {
+      "id": "milk-powder",
+      "ingredient": "milk-powder",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "奶粉（椰蓉馅用）",
+        "en": "Milk powder (for coconut filling)",
+        "fr": "Lait en poudre (garniture coco)"
+      }
+    },
+    {
+      "id": "desiccated-coconut",
+      "ingredient": "desiccated-coconut",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "椰蓉（椰蓉馅用）",
+        "en": "Desiccated coconut (for coconut filling)",
+        "fr": "Noix de coco râpée (garniture coco)"
+      }
+    },
+    {
+      "id": "raisin",
+      "ingredient": "raisin",
+      "amount": {
+        "cn": "适量；原视频未标克数（按喜好添加）",
+        "en": "As needed (to taste); no weight specified in the video",
+        "fr": "Selon les besoins (au goût) ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "egg-wash",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蛋液（刷表面用）",
+        "en": "Beaten egg (for egg wash)",
+        "fr": "Œuf battu (dorure)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "椰蓉面包",
+      "steps": [
+        "制作面团：将250g高筋粉、40g砂糖、3g盐、3g干酵母和170g全蛋液放入厨师机，2档搅拌至无干粉，4档搅拌3分钟揉成面团，再转5档搅拌8分钟揉出厚膜。",
+        "加入50g软化黄油，3档搅拌3分钟揉匀，再转5档搅拌8分钟揉出手套膜；蒙上保鲜膜，于28°C醒发至两倍大。",
+        "制作椰蓉馅：50g软化黄油加30g砂糖打至发白，加入30g蛋黄打匀，分两次加入30g蛋清打匀，再加入10g奶粉和50g椰蓉拌匀，可按喜好加入葡萄干拌匀。",
+        "取出醒发好的面团擀成方形，在下面2/3的面积铺上椰蓉馅，把上面1/3面团折下来后再继续折叠包好，捏紧边缘，擀成40×20 cm的长方形。",
+        "将面片分成6等份，每份从中间竖切一刀、顶端不切断，像编辫子一样将两条扭在一起整形，摆入烤盘，35°C发酵1小时。",
+        "表面刷上蛋液，放入预热好的烤箱180°C烤15分钟。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "一发温度为28°C至两倍大，二发温度为35°C发酵1小时；烘烤180°C约15分钟。"
+      ]
+    },
+    "en": {
+      "title": "Twisted Coconut Buns",
+      "steps": [
+        "Make the dough: combine 250g bread flour, 40g sugar, 3g salt, 3g dry yeast, and 170g beaten whole egg in a stand mixer. Mix on speed 2 until no dry flour remains, knead on speed 4 for 3 minutes to form a dough, then knead on speed 5 for 8 minutes until a thick membrane develops.",
+        "Add 50g softened butter, mix on speed 3 for 3 minutes until incorporated, then knead on speed 5 for 8 minutes until a thin windowpane membrane forms. Cover with plastic wrap and proof at 28°C until doubled in size.",
+        "Make the coconut filling: beat 50g softened butter with 30g sugar until pale, beat in 30g egg yolk, then beat in 30g egg white in two additions. Fold in 10g milk powder and 50g desiccated coconut until smooth, plus raisins to taste if desired.",
+        "Roll the proofed dough into a rectangle, spread the coconut filling over the bottom two-thirds, fold the top third down and continue folding over to enclose the filling, pinch the edges tight, and roll out into a 40×20 cm rectangle.",
+        "Divide into 6 equal strips. Slit each strip down the center leaving the top end intact, twist the two strands together like a braid, place on a baking tray, and proof at 35°C for 1 hour.",
+        "Brush with beaten egg and bake at 180°C for 15 minutes."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "First proof at 28°C until doubled; second proof at 35°C for 1 hour; bake at 180°C for 15 minutes."
+      ]
+    },
+    "fr": {
+      "title": "Brioches torsadées à la noix de coco",
+      "steps": [
+        "Préparer la pâte : réunir 250 g de farine forte, 40 g de sucre, 3 g de sel, 3 g de levure sèche et 170 g d'œuf battu dans le bol du robot. Mélanger en vitesse 2 jusqu'à absorption de la farine, pétrir en vitesse 4 pendant 3 minutes, puis en vitesse 5 pendant 8 minutes jusqu'à obtenir une membrane épaisse.",
+        "Ajouter 50 g de beurre ramolli, pétrir en vitesse 3 pendant 3 minutes pour l'incorporer, puis en vitesse 5 pendant 8 minutes jusqu'à obtenir le voile de gluten. Couvrir de film alimentaire et laisser pousser à 28 °C jusqu'à ce que la pâte double de volume.",
+        "Préparer la garniture coco : fouetter 50 g de beurre ramolli avec 30 g de sucre jusqu'à blanchiment, incorporer 30 g de jaune d'œuf, puis 30 g de blanc d'œuf en deux fois. Ajouter 10 g de lait en poudre et 50 g de noix de coco râpée, puis des raisins secs selon le goût.",
+        "Étaler la pâte levée en rectangle, répartir la garniture coco sur les deux tiers inférieurs, rabattre le tiers supérieur puis plier de nouveau pour enfermer la garniture, souder les bords et étaler en un rectangle de 40×20 cm.",
+        "Découper en 6 bandes égales. Fendre chaque bande au centre sans couper le haut, torsader les deux brins ensemble, déposer sur une plaque et laisser pousser 1 heure à 35 °C.",
+        "Dorer à l'œuf battu et enfourner à 180 °C pendant 15 minutes."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Première pousse à 28 °C jusqu'à doubler de volume ; seconde pousse à 35 °C pendant 1 heure ; cuisson à 180 °C pendant 15 minutes."
+      ]
+    }
+  }
+}

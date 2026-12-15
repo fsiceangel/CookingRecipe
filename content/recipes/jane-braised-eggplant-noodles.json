@@ -1,0 +1,373 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-braised-eggplant-noodles",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=ZIB7IhOJkYw",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "noodles-main",
+      "ingredient": "noodles",
+      "amount": {
+        "cn": "400克",
+        "en": "400g",
+        "fr": "400 g"
+      },
+      "name": {
+        "cn": "手工面",
+        "en": "Handmade noodles",
+        "fr": "Nouilles artisanales"
+      }
+    },
+    {
+      "id": "pork-belly-main",
+      "ingredient": "pork-belly",
+      "amount": {
+        "cn": "200克",
+        "en": "200g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "去皮五花肉（较肥）",
+        "en": "Skinless fatty pork belly",
+        "fr": "Poitrine de porc grasse sans couenne"
+      }
+    },
+    {
+      "id": "eggplant-main",
+      "ingredient": "eggplant",
+      "amount": {
+        "cn": "500克",
+        "en": "500g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "圆茄子",
+        "en": "Round eggplant",
+        "fr": "Aubergine ronde"
+      }
+    },
+    {
+      "id": "tomato-aux",
+      "ingredient": "tomato",
+      "amount": {
+        "cn": "1个",
+        "en": "1",
+        "fr": "1"
+      },
+      "name": {
+        "cn": "西红柿",
+        "en": "Tomato",
+        "fr": "Tomate"
+      }
+    },
+    {
+      "id": "chili-pepper-aux",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "螺丝椒",
+        "en": "Spiral green chili pepper",
+        "fr": "Piment vert spiralé"
+      }
+    },
+    {
+      "id": "scallion-segments",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "大葱（切段，炒制用）",
+        "en": "Scallion (cut into segments, for stir-frying)",
+        "fr": "Ciboule (coupée en tronçons, pour faire revenir)"
+      }
+    },
+    {
+      "id": "ginger-shredded",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "生姜（切丝）",
+        "en": "Ginger (shredded)",
+        "fr": "Gingembre (en julienne)"
+      }
+    },
+    {
+      "id": "garlic-stir-fry",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蒜末（炒制用）",
+        "en": "Minced garlic (for stir-frying)",
+        "fr": "Ail haché (pour faire revenir)"
+      }
+    },
+    {
+      "id": "garlic-finishing",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蒜末（出锅拌匀用）",
+        "en": "Minced garlic (for finishing)",
+        "fr": "Ail haché (pour la finition)"
+      }
+    },
+    {
+      "id": "scallion-chopped",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱花（出锅拌匀用）",
+        "en": "Chopped scallions (for finishing)",
+        "fr": "Ciboule ciselée (pour la finition)"
+      }
+    },
+    {
+      "id": "cilantro-finishing",
+      "ingredient": "cilantro",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "香菜末（出锅拌匀用）",
+        "en": "Chopped cilantro (for finishing)",
+        "fr": "Coriandre hachée (pour la finition)"
+      }
+    },
+    {
+      "id": "oil-stir-fry",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油",
+        "en": "Cooking oil",
+        "fr": "Huile de cuisson"
+      }
+    },
+    {
+      "id": "sesame-oil-finishing",
+      "ingredient": "sesame-oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "香油（出锅拌匀用）",
+        "en": "Sesame oil (for finishing)",
+        "fr": "Huile de sésame (pour la finition)"
+      }
+    },
+    {
+      "id": "salt-eggplant-marinade",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（腌制茄子用）",
+        "en": "Salt (for salting eggplant)",
+        "fr": "Sel (pour faire dégorger les aubergines)"
+      }
+    },
+    {
+      "id": "salt-braise",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（炖煮调味用）",
+        "en": "Salt (for braising)",
+        "fr": "Sel (pour le braisage)"
+      }
+    },
+    {
+      "id": "water-braise",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量（没过食材）；原视频未标克数",
+        "en": "As needed (enough to cover ingredients); no weight specified in the video",
+        "fr": "Selon les besoins (de quoi couvrir les ingrédients) ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水",
+        "en": "Water",
+        "fr": "Eau"
+      }
+    },
+    {
+      "id": "cooking-wine-sauce",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "10克",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "料酒（料汁用）",
+        "en": "Cooking wine (for sauce)",
+        "fr": "Vin de cuisine (pour la sauce)"
+      }
+    },
+    {
+      "id": "light-soy-sauce-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "15克",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "生抽（料汁用）",
+        "en": "Light soy sauce (for sauce)",
+        "fr": "Sauce soja claire (pour la sauce)"
+      }
+    },
+    {
+      "id": "dark-soy-sauce-sauce",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "5克",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "老抽（料汁用）",
+        "en": "Dark soy sauce (for sauce)",
+        "fr": "Sauce soja foncée (pour la sauce)"
+      }
+    },
+    {
+      "id": "oyster-sauce-sauce",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "10克",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "蚝油（料汁用）",
+        "en": "Oyster sauce (for sauce)",
+        "fr": "Sauce huître (pour la sauce)"
+      }
+    },
+    {
+      "id": "sugar-sauce",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "3克",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "糖（料汁用）",
+        "en": "Sugar (for sauce)",
+        "fr": "Sucre (pour la sauce)"
+      }
+    },
+    {
+      "id": "white-pepper-sauce",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "1克",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "白胡椒粉（料汁用）",
+        "en": "White pepper powder (for sauce)",
+        "fr": "Poivre blanc moulu (pour la sauce)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "茄子焖面",
+      "steps": [
+        "备料：将200克去皮五花肉切成厚片；500克圆茄子切条后加盐腌制10-20分钟，再捏干水分。",
+        "将西红柿去皮切滚刀块，螺丝椒切圈，大葱切小段，生姜切丝，大蒜切末，葱花和香菜切末备用。",
+        "调料汁：碗中加入10克料酒、15克生抽、5克老抽、10克蚝油、3克糖和1克白胡椒粉，搅拌均匀备用。",
+        "起锅烧油，加入葱段、姜丝、部分蒜末和五花肉片，用中火煸炒约2-3分钟。",
+        "倒入挤干水分的茄子条，煸炒约2-3分钟至茄子吐油；接着加入西红柿和螺丝椒翻炒几下，倒入调好的料汁翻炒均匀。",
+        "倒入没过食材的清水，加适量盐大火煮开，再转小火煮10分钟。",
+        "在表面铺上400克手工面，盖上锅盖转小火焖10分钟。",
+        "开盖搅拌均匀，加入剩余蒜末、葱花、香菜末和香油拌匀即可出锅。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "茄子焖面比扁豆焖面的水分要多一点。"
+      ]
+    },
+    "en": {
+      "title": "Braised Eggplant Noodles",
+      "steps": [
+        "Prep the pork and eggplant: slice 200g skinless pork belly into thick slices; cut 500g round eggplant into strips, toss with salt, marinate for 10-20 minutes, then squeeze dry.",
+        "Peel the tomato and cut into irregular chunks, slice the spiral green chili pepper into rings, cut the scallion into small segments, shred the ginger, mince the garlic, and finely chop the scallion greens and cilantro.",
+        "Mix the sauce in a bowl: combine 10g cooking wine, 15g light soy sauce, 5g dark soy sauce, 10g oyster sauce, 3g sugar, and 1g white pepper powder until uniform.",
+        "Heat oil in a wok or pot, add the scallion segments, shredded ginger, part of the minced garlic, and pork belly slices, and stir-fry over medium heat for about 2-3 minutes.",
+        "Add the eggplant strips and stir-fry for about 2-3 minutes until the eggplant releases oil; add the tomato and chili rings, toss briefly, then pour in the sauce and stir evenly.",
+        "Pour in enough water to submerge the ingredients, season with salt to taste, bring to a boil over high heat, then reduce to low heat and simmer for 10 minutes.",
+        "Spread 400g handmade noodles evenly on top, cover with a lid, and braise over low heat for 10 minutes.",
+        "Uncover and toss everything together, then stir in the remaining minced garlic, chopped scallions, chopped cilantro, and sesame oil before serving."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Braised eggplant noodles require slightly more water than braised green bean noodles."
+      ]
+    },
+    "fr": {
+      "title": "Nouilles mijotées aux aubergines",
+      "steps": [
+        "Préparez la viande et les aubergines : coupez 200 g de poitrine de porc sans couenne en tranches épaisses ; coupez 500 g d'aubergine ronde en bâtonnets, salez-les, laissez dégorger 10 à 20 minutes puis pressez pour retirer l'eau.",
+        "Pelez la tomate et coupez-la en morceaux irréguliers, émincez le piment vert en rondelles, coupez la ciboule en tronçons, taillez le gingembre en julienne, hachez l'ail, et ciselez la ciboule et la coriandre.",
+        "Préparez la sauce dans un bol : mélangez 10 g de vin de cuisine, 15 g de sauce soja claire, 5 g de sauce soja foncée, 10 g de sauce huître, 3 g de sucre et 1 g de poivre blanc moulu.",
+        "Chauffez de l'huile dans un wok ou une marmite, ajoutez les tronçons de ciboule, la julienne de gingembre, une partie de l'ail haché et les tranches de poitrine de porc, puis faites revenir à feu moyen pendant 2 à 3 minutes.",
+        "Ajoutez les aubergines et faites revenir environ 2 à 3 minutes jusqu'à ce qu'elles rendent l'huile ; ajoutez la tomate et le piment, faites sauter brièvement, puis versez la sauce et mélangez uniformément.",
+        "Versez de l'eau jusqu'à couvrir les ingrédients, salez selon votre goût, portez à ébullition à feu vif, puis baissez à feu doux et laissez mijoter 10 minutes.",
+        "Répartissez 400 g de nouilles artisanales sur le dessus, couvrez et laissez mijoter à feu doux pendant 10 minutes.",
+        "Découvrez, mélangez bien, puis incorporez le reste de l'ail haché, la ciboule ciselée, la coriandre hachée et l'huile de sésame avant de servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Les nouilles mijotées aux aubergines nécessitent un peu plus d'eau que celles aux haricots verts."
+      ]
+    }
+  }
+}

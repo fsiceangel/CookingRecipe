@@ -1,0 +1,254 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-letao-double-fromage-cheesecake",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=qu17ba8lVoQ",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "sponge-cake-base",
+      "ingredient": "sponge-cake",
+      "amount": {
+        "cn": "适量（1片，做法参考原视频链接）；原视频未标克数",
+        "en": "As needed (1 layer; see linked sponge cake tutorial); no weight specified in the video",
+        "fr": "Selon les besoins (1 disque ; voir le tutoriel lié de génoise) ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "海绵蛋糕（底层蛋糕胚）",
+        "en": "Sponge cake (base layer)",
+        "fr": "Génoise (couche de base)"
+      }
+    },
+    {
+      "id": "cream-cheese-baked",
+      "ingredient": "cream-cheese",
+      "amount": {
+        "cn": "210g",
+        "en": "210 g",
+        "fr": "210 g"
+      },
+      "name": {
+        "cn": "奶油奶酪（巴斯克芝士层）",
+        "en": "Cream cheese (baked cheesecake layer)",
+        "fr": "Fromage frais (couche cuite)"
+      }
+    },
+    {
+      "id": "sugar-baked",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "40g",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "细砂糖（巴斯克芝士层）",
+        "en": "Fine sugar (baked cheesecake layer)",
+        "fr": "Sucre fin (couche cuite)"
+      }
+    },
+    {
+      "id": "heavy-cream-baked",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "45g",
+        "en": "45 g",
+        "fr": "45 g"
+      },
+      "name": {
+        "cn": "淡奶油（巴斯克芝士层）",
+        "en": "Heavy cream (baked cheesecake layer)",
+        "fr": "Crème liquide entière (couche cuite)"
+      }
+    },
+    {
+      "id": "egg-baked",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "75g",
+        "en": "75 g",
+        "fr": "75 g"
+      },
+      "name": {
+        "cn": "全蛋液（巴斯克芝士层）",
+        "en": "Beaten whole egg (baked cheesecake layer)",
+        "fr": "Œuf entier battu (couche cuite)"
+      }
+    },
+    {
+      "id": "cake-flour-baked",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "6g",
+        "en": "6 g",
+        "fr": "6 g"
+      },
+      "name": {
+        "cn": "低筋面粉（巴斯克芝士层）",
+        "en": "Cake flour (baked cheesecake layer)",
+        "fr": "Farine à gâteau (couche cuite)"
+      }
+    },
+    {
+      "id": "egg-yolk-mousse",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "26g",
+        "en": "26 g",
+        "fr": "26 g"
+      },
+      "name": {
+        "cn": "蛋黄（冻芝士层）",
+        "en": "Egg yolk (no-bake cheesecake layer)",
+        "fr": "Jaune d'œuf (couche sans cuisson)"
+      }
+    },
+    {
+      "id": "sugar-mousse",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "36g",
+        "en": "36 g",
+        "fr": "36 g"
+      },
+      "name": {
+        "cn": "细砂糖（冻芝士层）",
+        "en": "Fine sugar (no-bake cheesecake layer)",
+        "fr": "Sucre fin (couche sans cuisson)"
+      }
+    },
+    {
+      "id": "milk-mousse",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "33g",
+        "en": "33 g",
+        "fr": "33 g"
+      },
+      "name": {
+        "cn": "牛奶（冻芝士层）",
+        "en": "Milk (no-bake cheesecake layer)",
+        "fr": "Lait (couche sans cuisson)"
+      }
+    },
+    {
+      "id": "gelatin-mousse",
+      "ingredient": "gelatin",
+      "amount": {
+        "cn": "4g",
+        "en": "4 g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "吉利丁（冻芝士层）",
+        "en": "Gelatin (no-bake cheesecake layer)",
+        "fr": "Gélatine (couche sans cuisson)"
+      }
+    },
+    {
+      "id": "mascarpone-mousse",
+      "ingredient": "mascarpone",
+      "amount": {
+        "cn": "80g",
+        "en": "80 g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "马斯卡彭芝士（冻芝士层）",
+        "en": "Mascarpone (no-bake cheesecake layer)",
+        "fr": "Mascarpone (couche sans cuisson)"
+      }
+    },
+    {
+      "id": "heavy-cream-mousse",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "186g",
+        "en": "186 g",
+        "fr": "186 g"
+      },
+      "name": {
+        "cn": "淡奶油（冻芝士层）",
+        "en": "Heavy cream (no-bake cheesecake layer)",
+        "fr": "Crème liquide entière (couche sans cuisson)"
+      }
+    },
+    {
+      "id": "sponge-cake-crumbs",
+      "ingredient": "sponge-cake",
+      "amount": {
+        "cn": "适量（冻硬后打碎用于表面及侧面）；原视频未标克数",
+        "en": "As needed (frozen and blended into crumbs for coating); no weight specified in the video",
+        "fr": "Selon les besoins (congelée et mixée en miettes pour l'enrobage) ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "海绵蛋糕（表面蛋糕碎）",
+        "en": "Sponge cake (for crumb coating)",
+        "fr": "Génoise (pour miettes d'enrobage)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "复刻Letao双层芝士蛋糕",
+      "steps": [
+        "准备第一层海绵蛋糕片，铺在蛋糕模具底部。",
+        "制作第二层巴斯克芝士：将210g奶油奶酪加入40g细砂糖，隔热水搅拌并用打蛋器打至顺滑；加入45g淡奶油拌匀，分两次加入75g全蛋液搅匀至顺滑，筛入6g低筋面粉拌匀后整体过筛一遍。",
+        "将巴斯克芝士糊倒在海绵蛋糕片上，模具外包一层锡纸，放入150°C烤箱烘烤25-30分钟（25分钟流心、30分钟不流心）；出炉后盖保鲜膜，放入冰箱冷冻2小时。",
+        "制作第三层冻芝士：将26g蛋黄和36g细砂糖搅打至浓稠变白，加入33g牛奶搅匀，隔水加热并不断搅拌至80°C左右离火。",
+        "将4g吉利丁用冷水浸泡约3分钟至软后捞出，加入温热的蛋黄液中搅拌融化。",
+        "加入80g马斯卡彭芝士搅匀并过筛一遍；将186g淡奶油打发至6分发（呈酸奶状），与芝士液混合打匀至细腻光滑。",
+        "取出50g芝士糊备用，将剩余芝士糊倒在冻好的蛋糕胚上抹平，放入冰箱冷藏一夜。",
+        "将预留的50g芝士糊隔水加热化开；另取海绵蛋糕放入冰箱冻硬后用料理机打成蛋糕碎。",
+        "用喷枪或吹风机稍微吹热模具外侧脱模，将化开的芝士糊均匀涂抹在蛋糕顶部和侧面，铺上并刮匀海绵蛋糕碎，冷藏1小时即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "第一层海绵蛋糕做法及表面蛋糕碎用的海绵蛋糕，需参考作者先前的海绵蛋糕视频（https://youtu.be/eynPDjEX_cE）。",
+        "巴斯克芝士层烤制时间：150°C烤25分钟呈流心效果，烤30分钟不流心；宁可烤嫩一些也不要烤过头，以免影响口感。"
+      ]
+    },
+    "en": {
+      "title": "Copycat LeTAO Double Fromage Cheesecake",
+      "steps": [
+        "Line the bottom of the cake pan with a slice of sponge cake for the first layer.",
+        "For the baked cheesecake layer, place 210 g cream cheese and 40 g fine sugar over a hot water bath and beat with a mixer until smooth. Mix in 45 g heavy cream, add 75 g beaten whole egg in two additions until smooth, sift in 6 g cake flour to combine, then strain the batter through a sieve.",
+        "Pour the batter over the sponge cake, wrap the outside of the pan in foil, and bake at 150°C for 25–30 minutes (25 minutes for a molten center, 30 minutes for a set center). Cover with plastic wrap once out of the oven and freeze for 2 hours.",
+        "For the no-bake layer, whisk 26 g egg yolk and 36 g fine sugar until pale and thick, stir in 33 g milk, and heat over a water bath while stirring until it reaches about 80°C, then remove from heat.",
+        "Soak 4 g gelatin in cold water for about 3 minutes until softened, lift out, and stir into the warm yolk mixture until dissolved.",
+        "Stir in 80 g mascarpone until smooth and strain once. Whip 186 g heavy cream to 60% soft peaks (yogurt-like consistency), then fold and mix into the cheese base until fine and smooth.",
+        "Reserve 50 g of the cheese mousse mixture. Spread the remaining mousse over the frozen cheesecake base, smooth the top, and refrigerate overnight.",
+        "Gently melt the reserved 50 g cheese mixture over a warm water bath. Freeze the extra sponge cake until firm, then blend into fine crumbs in a food processor.",
+        "Warm the outside of the pan briefly with a torch or hairdryer to unmold. Spread the melted cheese mixture evenly over the top and sides, coat evenly with sponge cake crumbs, and chill for 1 hour before serving."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "For the base sponge cake and sponge cake crumbs, refer to the author's linked sponge cake video (https://youtu.be/eynPDjEX_cE).",
+        "Baked layer timing at 150°C: 25 minutes yields a molten center while 30 minutes sets fully; avoid overbaking so the texture stays tender."
+      ]
+    },
+    "fr": {
+      "title": "Cheesecake Double Fromage façon LeTAO",
+      "steps": [
+        "Placez un disque de génoise au fond du moule pour former la première couche.",
+        "Pour la couche cuite, travaillez 210 g de fromage frais et 40 g de sucre fin au bain-marie au batteur jusqu'à obtenir une texture lisse. Incorporez 45 g de crème liquide entière, puis 75 g d'œuf entier battu en deux fois, tamisez 6 g de farine à gâteau par-dessus, mélangez et filtrez l'appareil au chinois.",
+        "Versez l'appareil sur la génoise, enveloppez l'extérieur du moule de papier aluminium et enfournez à 150 °C pendant 25 à 30 minutes (25 minutes pour un cœur coulant, 30 minutes pour une texture prise). Filmez à la sortie du four et congelez 2 heures.",
+        "Pour la mousse sans cuisson, fouettez 26 g de jaune d'œuf et 36 g de sucre fin jusqu'à ce que le mélange blanchisse et épaississe, ajoutez 33 g de lait et chauffez au bain-marie en remuant jusqu'à environ 80 °C hors du feu.",
+        "Réhydratez 4 g de gélatine dans de l'eau froide pendant environ 3 minutes, essorez-la et incorporez-la à la crème aux œufs chaude jusqu'à dissolution.",
+        "Ajoutez 80 g de mascarpone, lissez et passez au tamis. Montez 186 g de crème liquide entière à 60 % (texture de yaourt) et incorporez-la délicatement jusqu'à obtenir une mousse lisse et homogène.",
+        "Réservez 50 g de mousse au fromage. Versez le reste sur la base congelée, lissez la surface et réfrigérez toute une nuit.",
+        "Faites tiédir les 50 g de mousse réservés au bain-marie pour les liquéfier. Congelez le reste de génoise jusqu'à ce qu'elle soit dure, puis mixez-la en miettes fines.",
+        "Chauffez légèrement le pourtour du moule au chalumeau ou au sèche-cheveux pour démouler. Nappez le dessus et les côtés avec la mousse fondue, recouvrez uniformément de miettes de génoise et réfrigérez 1 heure avant de servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Pour la génoise de base et les miettes de génoise, reportez-vous au tutoriel vidéo lié par l'auteure (https://youtu.be/eynPDjEX_cE).",
+        "Cuisson de la couche cuite à 150 °C : 25 minutes donnent un cœur coulant et 30 minutes une texture prise ; évitez de trop cuire pour préserver le fondant."
+      ]
+    }
+  }
+}

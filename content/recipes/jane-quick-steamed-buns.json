@@ -1,0 +1,126 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-quick-steamed-buns",
+  "tags": [
+    "bakery"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=b6SAcpDTeCM",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "flour-main",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "500g",
+        "en": "500 g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "中筋面粉",
+        "en": "All-purpose flour",
+        "fr": "Farine tout usage"
+      }
+    },
+    {
+      "id": "yeast-main",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "干酵母",
+        "en": "Dry yeast",
+        "fr": "Levure sèche"
+      }
+    },
+    {
+      "id": "sugar-main",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine sugar",
+        "fr": "Sucre fin"
+      }
+    },
+    {
+      "id": "water-main",
+      "ingredient": "water",
+      "amount": {
+        "cn": "250g",
+        "en": "250 g",
+        "fr": "250 g"
+      },
+      "name": {
+        "cn": "清水",
+        "en": "Water",
+        "fr": "Eau"
+      }
+    },
+    {
+      "id": "lard-main",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "20g（或植物油）",
+        "en": "20 g (or vegetable oil)",
+        "fr": "20 g (ou huile végétale)"
+      },
+      "name": {
+        "cn": "猪油（或植物油）",
+        "en": "Lard (or vegetable oil)",
+        "fr": "Saindoux (ou huile végétale)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "馒头（快手版）",
+      "steps": [
+        "手揉做法：中筋面粉中加入干酵母、细砂糖和清水搅拌成面絮，再加入猪油揉成团，盖好醒面10分钟。",
+        "将醒好的面团大致揉光滑，发酵至2倍大（约1小时），取出后再充分揉至表面光滑。（如用厨师机，可将全部材料直接4档搅拌5分钟，发酵至2倍大后再4档搅拌10分钟揉光滑。）",
+        "将面团分成10个剂子并逐个揉圆，放入笼屉中，醒发至约1.5倍大（约20分钟）。",
+        "凉水上锅，大火烧至上汽后转小火蒸15分钟，关火后不开盖焖5分钟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "成品数量：10个馒头。",
+        "厨师机做法：将中筋面粉、干酵母、细砂糖、猪油和清水一同放入厨师机，4档搅拌5分钟成团，发酵至2倍大（约1小时）后再用4档搅拌10分钟揉光滑，后续分割、醒发和蒸制步骤与手揉版相同。"
+      ]
+    },
+    "en": {
+      "title": "Quick Steamed Buns (Mantou)",
+      "steps": [
+        "By hand: mix all-purpose flour, dry yeast, fine sugar, and water into shaggy dough flakes, add lard, knead into a ball, and rest for 10 minutes.",
+        "Knead briefly until roughly smooth, ferment until doubled in size (about 1 hour), then knead again until smooth. (Alternatively, mix all ingredients in a stand mixer on speed 4 for 5 minutes, proof until doubled, then knead on speed 4 for 10 minutes until smooth.)",
+        "Divide into 10 equal portions, shape into smooth rounds, place in a steamer basket, and proof until 1.5 times in size (about 20 minutes).",
+        "Place over cold water, bring to steam, then reduce to low heat and steam for 15 minutes. Turn off the heat and let rest covered for 5 minutes before uncovering."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Yield: 10 steamed buns.",
+        "Stand mixer option: combine all-purpose flour, dry yeast, fine sugar, lard, and water in the mixer bowl, knead on speed 4 for 5 minutes, proof until doubled (about 1 hour), then knead on speed 4 for 10 minutes until smooth before shaping and steaming."
+      ]
+    },
+    "fr": {
+      "title": "Pains vapeur rapides (Mantou)",
+      "steps": [
+        "À la main : mélanger la farine tout usage, la levure sèche, le sucre fin et l'eau en flocons de pâte, ajouter le saindoux, pétrir en boule et laisser reposer 10 minutes.",
+        "Pétrir brièvement pour lisser, laisser fermenter jusqu'à doubler de volume (environ 1 heure), puis pétrir à nouveau jusqu'à obtenir une pâte bien lisse. (Au robot : pétrir tous les ingrédients 5 minutes à vitesse 4, laisser doubler de volume, puis pétrir 10 minutes à vitesse 4.)",
+        "Diviser la pâte en 10 pâtons, bouler, disposer dans le panier vapeur et laisser lever à 1,5 fois leur volume (environ 20 minutes).",
+        "Démarrer la cuisson à l'eau froide ; dès l'apparition de la vapeur, baisser à feu doux et cuire 15 minutes. Couper le feu et laisser reposer 5 minutes à couvert avant d'ouvrir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Rendement : 10 petits pains vapeur.",
+        "Version robot pâtissier : mettre farine, levure sèche, sucre fin, saindoux et eau dans la cuve, pétrir à vitesse 4 pendant 5 minutes, laisser lever jusqu'à doubler de volume (environ 1 heure), puis pétrir à vitesse 4 pendant 10 minutes jusqu'à obtenir une pâte lisse avant le façonnage."
+      ]
+    }
+  }
+}

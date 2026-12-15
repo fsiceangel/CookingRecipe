@@ -1,0 +1,147 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-banana-pound-cake",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=9tgTqGbYkNs",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "cultured-butter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "80g",
+        "en": "80g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "发酵黄油",
+        "en": "Cultured butter",
+        "fr": "Beurre fermenté"
+      }
+    },
+    {
+      "id": "fine-sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "45g",
+        "en": "45g",
+        "fr": "45 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine granulated sugar",
+        "fr": "Sucre fin"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      }
+    },
+    {
+      "id": "whole-egg",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "全蛋液",
+        "en": "Beaten whole egg",
+        "fr": "Œuf entier battu"
+      }
+    },
+    {
+      "id": "cake-flour",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      }
+    },
+    {
+      "id": "baking-powder",
+      "ingredient": "baking-powder",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "banana",
+      "ingredient": "banana",
+      "amount": {
+        "cn": "200g（约2根熟透香蕉）",
+        "en": "200g (about 2 ripe bananas)",
+        "fr": "200 g (environ 2 bananes bien mûres)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "香蕉磅蛋糕",
+      "steps": [
+        "将两根熟透的香蕉切成片状备用。",
+        "低筋面粉过筛，加入泡打粉混合均匀。",
+        "发酵黄油室温软化后加入细砂糖和盐，打发至颜色变浅、呈羽毛状。",
+        "分3次加入常温全蛋液，每次均充分打发融合后再加入下一次。",
+        "加入过筛粉类，拌至无干粉。",
+        "加入香蕉片拌匀，使香蕉呈颗粒状分布在面糊中，倒入模具后将表面刮成中间低、两边高的形状。",
+        "送入实际温度170℃的烤箱中下层，烘烤约45分钟。",
+        "出炉后在距离工作台约10cm高度轻震一下，取出脱模。",
+        "完全放凉后裹上保鲜膜，放入冰箱冷藏至第二天食用更佳。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "使用实际炉温170℃于烤箱中下层烘烤约45分钟；放凉后包保鲜膜冷藏至第二天口感更佳。"
+      ]
+    },
+    "en": {
+      "title": "Banana Pound Cake",
+      "steps": [
+        "Slice two ripe bananas and set aside.",
+        "Sift the cake flour and mix evenly with the baking powder.",
+        "Cream the room-temperature softened cultured butter with the fine granulated sugar and salt until pale and fluffy (feathery).",
+        "Add the room-temperature beaten whole egg in 3 additions, beating thoroughly after each addition until fully emulsified.",
+        "Fold in the sifted dry ingredients just until no dry flour remains.",
+        "Stir in the sliced bananas until broken into small chunks and evenly distributed. Pour into a loaf pan and smooth the batter so the center is lower than the edges.",
+        "Bake on the lower-middle rack at an actual oven temperature of 170°C for about 45 minutes.",
+        "Drop the pan lightly from about 10cm onto the workbench right out of the oven, then unmold.",
+        "Once cooled, wrap tightly in plastic wrap and refrigerate until the next day before serving for best results."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Bake at a true oven temperature of 170°C on the lower-middle rack for about 45 minutes; chilling wrapped overnight improves texture and flavor."
+      ]
+    },
+    "fr": {
+      "title": "Cake à la banane (Banana Pound Cake)",
+      "steps": [
+        "Couper deux bananes bien mûres en rondelles et réserver.",
+        "Tamiser la farine à gâteau et la mélanger avec la levure chimique.",
+        "Travailler le beurre fermenté ramolli à température ambiante avec le sucre fin et le sel jusqu'à ce que le mélange blanchisse et devienne mousseux.",
+        "Incorporer l'œuf battu à température ambiante en 3 fois, en fouettant bien après chaque ajout jusqu'à complète émulsion.",
+        "Incorporer les poudres tamisées jusqu'à disparition de toute farine sèche.",
+        "Ajouter les rondelles de banane et mélanger en gardant des morceaux. Verser dans le moule et creuser légèrement le centre par rapport aux bords.",
+        "Enfourner dans le tiers inférieur du four à 170 °C (température réelle) pendant environ 45 minutes.",
+        "À la sortie du four, lâcher le moule d'environ 10 cm sur le plan de travail pour chasser l'air, puis démouler.",
+        "Laisser refroidir, envelopper dans du film alimentaire et réfrigérer jusqu'au lendemain avant de déguster."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Cuire à une température réelle de 170 °C dans le bas du four pendant environ 45 minutes ; filmer après refroidissement et laisser reposer au réfrigérateur jusqu'au lendemain pour une meilleure texture."
+      ]
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-japanese-croquette",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=UH9dVnZZ2Sk",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "potato-mash",
+      "ingredient": "potato",
+      "amount": {
+        "cn": "300克",
+        "en": "300 g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "土豆",
+        "en": "Potatoes",
+        "fr": "Pommes de terre"
+      }
+    },
+    {
+      "id": "butter-filling",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "10克",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "黄油（炒馅用）",
+        "en": "Butter (for sautéing filling)",
+        "fr": "Beurre (pour la garniture)"
+      }
+    },
+    {
+      "id": "onion-filling",
+      "ingredient": "onion",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "洋葱（炒馅用）",
+        "en": "Onion (for filling)",
+        "fr": "Oignon (pour la garniture)"
+      }
+    },
+    {
+      "id": "minced-meat-filling",
+      "ingredient": "minced-meat",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "肉末（炒馅用）",
+        "en": "Ground meat (for filling)",
+        "fr": "Viande hachée (pour la garniture)"
+      }
+    },
+    {
+      "id": "salt-filling",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2克",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "盐（炒馅用）",
+        "en": "Salt (for filling)",
+        "fr": "Sel (pour la garniture)"
+      }
+    },
+    {
+      "id": "sugar-filling",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "2克",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "糖（炒馅用）",
+        "en": "Sugar (for filling)",
+        "fr": "Sucre (pour la garniture)"
+      }
+    },
+    {
+      "id": "black-pepper-filling",
+      "ingredient": "black-pepper",
+      "amount": {
+        "cn": "1克",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "黑胡椒（炒馅用）",
+        "en": "Black pepper (for filling)",
+        "fr": "Poivre noir (pour la garniture)"
+      }
+    },
+    {
+      "id": "heavy-cream-filling",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "20克",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "淡奶油（炒馅用）",
+        "en": "Heavy cream (for filling)",
+        "fr": "Crème liquide entière (pour la garniture)"
+      }
+    },
+    {
+      "id": "flour-breading",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "面粉（裹粉用）",
+        "en": "Flour (for breading)",
+        "fr": "Farine (pour la panure)"
+      }
+    },
+    {
+      "id": "egg-breading",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蛋液（裹粉用）",
+        "en": "Beaten egg (for breading)",
+        "fr": "Œuf battu (pour la panure)"
+      }
+    },
+    {
+      "id": "panko-breading",
+      "ingredient": "panko",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "面包糠（裹粉用）",
+        "en": "Panko breadcrumbs (for breading)",
+        "fr": "Chapelure panko (pour la panure)"
+      }
+    },
+    {
+      "id": "oil-frying",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（油炸用）",
+        "en": "Cooking oil (for deep-frying)",
+        "fr": "Huile de friture"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "日式可乐饼",
+      "steps": [
+        "水开后放入300克土豆煮30分钟，捞出趁热去皮并捣成土豆泥。",
+        "锅中加入10克黄油，放入100克洋葱翻炒，再加入100克肉末炒香，随后加入2克盐、2克糖、1克黑胡椒和20克淡奶油翻炒均匀。",
+        "将炒好的馅料倒入土豆泥中充分拌匀，分成5份并整形成饼坯。",
+        "依次为饼坯裹粉：先裹一层薄面粉，再蘸裹蛋液，最后均匀裹上面包糠。",
+        "油锅加热至150°C后转小火，下入可乐饼坯炸2分钟定型，随后升高油温炸至表面金黄酥脆即可捞出控油。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "成品可分成5个可乐饼饼坯。",
+        "先以150°C油温下锅小火炸2分钟定型，再升高油温炸至表面金黄酥脆即可捞出。"
+      ]
+    },
+    "en": {
+      "title": "Japanese Croquettes (Korokke)",
+      "steps": [
+        "Bring water to a boil and cook 300 g potatoes for 30 minutes, then drain, peel, and mash until smooth.",
+        "Melt 10 g butter in a pan, sauté 100 g onion, add 100 g ground meat and stir-fry until fragrant, then stir in 2 g salt, 2 g sugar, 1 g black pepper, and 20 g heavy cream.",
+        "Fold the sautéed meat and onion mixture evenly into the mashed potatoes, divide into 5 portions, and shape into patties.",
+        "Bread each patty in order: coat first in flour, dip in beaten egg, and finally coat evenly in panko breadcrumbs.",
+        "Heat oil to 150°C, turn to low heat, and fry the croquettes for 2 minutes, then raise the oil temperature and fry until golden brown before draining."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Yields 5 croquettes.",
+        "Start frying over low heat at 150°C for 2 minutes to set the crust, then increase the oil temperature to fry until golden brown."
+      ]
+    },
+    "fr": {
+      "title": "Croquettes japonaises (Korokke)",
+      "steps": [
+        "Plonger 300 g de pommes de terre dans l'eau bouillante et cuire 30 minutes, puis égoutter, peler et écraser en purée.",
+        "Dans une poêle, faire fondre 10 g de beurre, faire revenir 100 g d'oignon, ajouter 100 g de viande hachée et faire sauter jusqu'à ce qu'elle soit parfumée, puis incorporer 2 g de sel, 2 g de sucre, 1 g de poivre noir et 20 g de crème liquide entière.",
+        "Mélanger uniformément cette garniture à la purée de pommes de terre, diviser en 5 parts et façonner des palets.",
+        "Paner chaque croquette dans l'ordre : passer d'abord dans la farine, puis dans l'œuf battu, et enfin dans la chapelure panko.",
+        "Chauffer l'huile à 150 °C, baisser à feu doux et frire les croquettes 2 minutes, puis augmenter la température de l'huile et poursuivre la friture jusqu'à ce qu'elles soient bien dorées avant d'égoutter."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Donne 5 croquettes.",
+        "Commencer la friture à feu doux dans une huile à 150 °C pendant 2 minutes, puis augmenter la température pour bien dorer l'extérieur."
+      ]
+    }
+  }
+}

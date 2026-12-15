@@ -1,0 +1,288 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-shepherds-purse-pork-wonton",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=Av_g2mAH0ok",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "minced-meat",
+      "ingredient": "minced-meat",
+      "amount": {
+        "cn": "400g",
+        "en": "400g",
+        "fr": "400 g"
+      },
+      "name": {
+        "cn": "猪肉（3肥7瘦）",
+        "en": "Ground pork (30% fat, 70% lean)",
+        "fr": "Porc haché (30 % gras, 70 % maigre)"
+      }
+    },
+    {
+      "id": "scallion-ginger-water",
+      "ingredient": "scallion-ginger-water",
+      "amount": {
+        "cn": "100g（由大葱30g、生姜20g、清水120g搅打过滤制得）",
+        "en": "100g (blended and strained from 30g scallion, 20g ginger, 120g water)",
+        "fr": "100 g (mixés et filtrés à partir de 30 g de ciboule, 20 g de gingembre et 120 g d'eau)"
+      }
+    },
+    {
+      "id": "shepherds-purse",
+      "ingredient": "shepherds-purse",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      }
+    },
+    {
+      "id": "scallion-filling",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "葱花（馅料用）",
+        "en": "Chopped scallions (for filling)",
+        "fr": "Ciboule ciselée (pour la farce)"
+      }
+    },
+    {
+      "id": "salt-filling",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "4g",
+        "en": "4g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "盐（肉馅用）",
+        "en": "Salt (for filling)",
+        "fr": "Sel (pour la farce)"
+      }
+    },
+    {
+      "id": "sugar-filling",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "4g",
+        "en": "4g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "糖（肉馅用）",
+        "en": "Sugar (for filling)",
+        "fr": "Sucre (pour la farce)"
+      }
+    },
+    {
+      "id": "white-pepper",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "白胡椒粉",
+        "en": "White pepper powder",
+        "fr": "Poivre blanc moulu"
+      }
+    },
+    {
+      "id": "light-soy-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "生抽",
+        "en": "Light soy sauce",
+        "fr": "Sauce soja claire"
+      }
+    },
+    {
+      "id": "oyster-sauce",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      }
+    },
+    {
+      "id": "egg",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "1个",
+        "en": "1",
+        "fr": "1"
+      }
+    },
+    {
+      "id": "spiced-oil",
+      "ingredient": "spiced-oil",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      }
+    },
+    {
+      "id": "century-egg",
+      "ingredient": "century-egg",
+      "amount": {
+        "cn": "适量；原视频未标克数（皮蛋馄饨版本用，可选）",
+        "en": "As needed; no weight specified in the video (optional, for century egg wontons)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (en option, pour la version œuf de cent ans)"
+      }
+    },
+    {
+      "id": "wonton-wrappers",
+      "ingredient": "wonton-wrappers",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "laver-seaweed",
+      "ingredient": "laver-seaweed",
+      "amount": {
+        "cn": "适量；原视频未标克数（汤底用）",
+        "en": "As needed; no weight specified in the video (for soup base)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (pour le bouillon)"
+      }
+    },
+    {
+      "id": "dried-shrimp",
+      "ingredient": "dried-shrimp",
+      "amount": {
+        "cn": "适量；原视频未标克数（汤底用）",
+        "en": "As needed; no weight specified in the video (for soup base)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (pour le bouillon)"
+      },
+      "name": {
+        "cn": "虾（虾皮或海米，汤底用）",
+        "en": "Shrimp / dried shrimp (for soup base)",
+        "fr": "Crevettes / crevettes séchées (pour le bouillon)"
+      }
+    },
+    {
+      "id": "cilantro-soup",
+      "ingredient": "cilantro",
+      "amount": {
+        "cn": "适量；原视频未标克数（汤底用）",
+        "en": "As needed; no weight specified in the video (for soup base)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (pour le bouillon)"
+      },
+      "name": {
+        "cn": "香菜（汤底用）",
+        "en": "Cilantro (for soup base)",
+        "fr": "Coriandre (pour le bouillon)"
+      }
+    },
+    {
+      "id": "pickled-mustard-tuber-soup",
+      "ingredient": "pickled-mustard-tuber",
+      "amount": {
+        "cn": "适量；原视频未标克数（汤底用）",
+        "en": "As needed; no weight specified in the video (for soup base)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (pour le bouillon)"
+      },
+      "name": {
+        "cn": "榨菜（汤底用）",
+        "en": "Pickled mustard tuber (for soup base)",
+        "fr": "Tige de moutarde marinée (pour le bouillon)"
+      }
+    },
+    {
+      "id": "salt-soup",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数（汤底用）",
+        "en": "As needed; no weight specified in the video (for soup base)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (pour le bouillon)"
+      },
+      "name": {
+        "cn": "盐（汤底用）",
+        "en": "Salt (for soup base)",
+        "fr": "Sel (pour le bouillon)"
+      }
+    },
+    {
+      "id": "sesame-oil-soup",
+      "ingredient": "sesame-oil",
+      "amount": {
+        "cn": "适量；原视频未标克数（汤底用）",
+        "en": "As needed; no weight specified in the video (for soup base)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (pour le bouillon)"
+      },
+      "name": {
+        "cn": "香油（汤底用）",
+        "en": "Sesame oil (for soup base)",
+        "fr": "Huile de sésame (pour le bouillon)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "荠菜鲜肉馄饨（含皮蛋馄饨做法）",
+      "steps": [
+        "处理荠菜：将荠菜摘洗干净，开水下锅焯水，捞出过凉水，挤干水分后切碎备用。",
+        "制作葱姜水：大葱30g、生姜20g和清水120g用料理机搅打并过滤，取100g葱姜水。",
+        "猪肉末分次加入葱姜水，搅打至水分吸收。",
+        "加入盐、糖、白胡椒粉、生抽、蚝油和鸡蛋拌匀，再加入香料油拌匀，放入冰箱冷藏30分钟。",
+        "包制前加入处理好的荠菜和葱花拌匀；若做皮蛋馄饨，可将皮蛋与肉馅一同包入馄饨皮中。",
+        "准备汤底：碗中放入紫菜、虾、香菜、榨菜和盐，冲入热汤（或煮馄饨的热汤），放入煮熟的馄饨，最后淋上香油即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "葱姜水做法：大葱30g、生姜20g加清水120g，用料理机搅打后过滤取100g使用。",
+        "包皮蛋馄饨时，可将皮蛋切丁后与调制好的肉馅一同包入馄饨皮中。"
+      ]
+    },
+    "en": {
+      "title": "Shepherd's Purse Pork and Century Egg Wontons",
+      "steps": [
+        "Prep the shepherd's purse: pick and wash clean, blanch in boiling water, transfer to cold water, squeeze dry, and chop finely.",
+        "Blend 30g scallion, 20g ginger, and 120g water, then strain to yield 100g scallion-ginger water.",
+        "Gradually beat the scallion-ginger water into the ground pork in batches until fully absorbed.",
+        "Mix in salt, sugar, white pepper powder, light soy sauce, oyster sauce, and egg until smooth, then stir in the spiced oil and refrigerate for 30 minutes.",
+        "Right before wrapping, fold in the chopped shepherd's purse and scallions; for century egg wontons, wrap century egg together with the meat filling in wonton wrappers.",
+        "Assemble the soup base: place dried laver, shrimp, cilantro, pickled mustard tuber, and salt in a bowl, pour in hot broth/water, add the cooked wontons, and finish with a drizzle of sesame oil."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "To make 100g scallion-ginger water: blend 30g scallion, 20g ginger, and 120g water, then strain.",
+        "For century egg wontons, wrap diced century egg together with the seasoned pork filling inside each wonton wrapper."
+      ]
+    },
+    "fr": {
+      "title": "Wontons au porc et bourse-à-pasteur (et variante œuf de cent ans)",
+      "steps": [
+        "Préparez la bourse-à-pasteur : triez et lavez-la, blanchissez-la à l'eau bouillante, plongez-la dans l'eau froide, essorez-la bien et hachez-la finement.",
+        "Mixez 30 g de ciboule, 20 g de gingembre et 120 g d'eau, puis filtrez pour recueillir 100 g d'eau parfumée.",
+        "Incorporez progressivement l'eau de ciboule et gingembre au porc haché en battant jusqu'à absorption complète.",
+        "Ajoutez le sel, le sucre, le poivre blanc moulu, la sauce soja claire, la sauce d'huître et l'œuf, mélangez bien, puis incorporez l'huile parfumée aux épices et réfrigérez 30 minutes.",
+        "Juste avant le pliage, incorporez la bourse-à-pasteur hachée et la ciboule ciselée ; pour les wontons à l'œuf de cent ans, garnissez chaque feuille de pâte à wonton avec la farce et de l'œuf de cent ans.",
+        "Montez le bouillon : placez l'algue nori, les crevettes, la coriandre, la tige de moutarde marinée et le sel dans un bol, versez le bouillon chaud, ajoutez les wontons cuits et arrosez d'huile de sésame."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Pour obtenir 100 g d'eau de ciboule et gingembre : mixez 30 g de ciboule, 20 g de gingembre et 120 g d'eau, puis filtrez.",
+        "Pour les wontons à l'œuf de cent ans, enveloppez des dés d'œuf de cent ans avec la farce de porc assaisonnée dans chaque feuille de pâte à wonton."
+      ]
+    }
+  }
+}

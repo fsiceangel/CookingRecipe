@@ -1,0 +1,379 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-crispy-hawthorn-char-siu-buns",
+  "tags": [
+    "bakery"
+  ],
+  "difficulty": 4,
+  "videoLink": "https://www.youtube.com/watch?v=EGfkmP9QDZc",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "hawthorn-jam",
+      "ingredient": "hawthorn",
+      "amount": {
+        "cn": "500克（去核后取320克）",
+        "en": "500 g whole (320 g pitted)",
+        "fr": "500 g entières (320 g dénoyautées)"
+      },
+      "name": {
+        "cn": "山楂（山楂酱用）",
+        "en": "Hawthorn berries (for jam)",
+        "fr": "Baies d'aubépine (pour la confiture)"
+      }
+    },
+    {
+      "id": "lemon-juice-jam",
+      "ingredient": "lemon-juice",
+      "amount": {
+        "cn": "适量（挤一点）；原视频未标克数",
+        "en": "A small squeeze; no weight specified in the video",
+        "fr": "Un petit filet ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "柠檬汁（煮山楂用）",
+        "en": "Lemon juice (for boiling hawthorn)",
+        "fr": "Jus de citron (cuisson de l'aubépine)"
+      }
+    },
+    {
+      "id": "water-jam",
+      "ingredient": "water",
+      "amount": {
+        "cn": "320克（打泥用；另备沸水焯煮）",
+        "en": "320 g for blending (plus boiling water for blanching)",
+        "fr": "320 g pour mixer (plus eau bouillante pour blanchir)"
+      },
+      "name": {
+        "cn": "水（山楂酱用）",
+        "en": "Water (for hawthorn jam)",
+        "fr": "Eau (pour la confiture d'aubépine)"
+      }
+    },
+    {
+      "id": "sugar-jam",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "160克",
+        "en": "160 g",
+        "fr": "160 g"
+      },
+      "name": {
+        "cn": "糖（山楂酱用）",
+        "en": "Sugar (for hawthorn jam)",
+        "fr": "Sucre (pour la confiture d'aubépine)"
+      }
+    },
+    {
+      "id": "salt-jam",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "1克",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "盐（山楂酱用）",
+        "en": "Salt (for hawthorn jam)",
+        "fr": "Sel (pour la confiture d'aubépine)"
+      }
+    },
+    {
+      "id": "char-siu-filling",
+      "ingredient": "char-siu",
+      "amount": {
+        "cn": "200克",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "叉烧（馅料用）",
+        "en": "Char siu (for filling)",
+        "fr": "Char siu (pour la farce)"
+      }
+    },
+    {
+      "id": "salt-filling",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2克",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "盐（馅料用）",
+        "en": "Salt (for filling)",
+        "fr": "Sel (pour la farce)"
+      }
+    },
+    {
+      "id": "flour-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "面粉（面包体用）",
+        "en": "Flour (bread dough)",
+        "fr": "Farine (pâte à pain)"
+      }
+    },
+    {
+      "id": "milk-powder-dough",
+      "ingredient": "milk-powder",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "奶粉（面包体用）",
+        "en": "Milk powder (bread dough)",
+        "fr": "Lait en poudre (pâte à pain)"
+      }
+    },
+    {
+      "id": "yeast-dough",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "酵母（面包体用）",
+        "en": "Yeast (bread dough)",
+        "fr": "Levure (pâte à pain)"
+      }
+    },
+    {
+      "id": "salt-dough",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（面包体用）",
+        "en": "Salt (bread dough)",
+        "fr": "Sel (pâte à pain)"
+      }
+    },
+    {
+      "id": "sugar-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "砂糖（面包体用）",
+        "en": "Granulated sugar (bread dough)",
+        "fr": "Sucre en poudre (pâte à pain)"
+      }
+    },
+    {
+      "id": "condensed-milk-dough",
+      "ingredient": "condensed-milk",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "炼乳（面包体用）",
+        "en": "Condensed milk (bread dough)",
+        "fr": "Lait concentré sucré (pâte à pain)"
+      }
+    },
+    {
+      "id": "egg-dough",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "鸡蛋（面包体用）",
+        "en": "Egg (bread dough)",
+        "fr": "Œuf (pâte à pain)"
+      }
+    },
+    {
+      "id": "milk-dough",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "牛奶（面包体用）",
+        "en": "Milk (bread dough)",
+        "fr": "Lait (pâte à pain)"
+      }
+    },
+    {
+      "id": "butter-dough",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "黄油（面包体用）",
+        "en": "Butter (bread dough)",
+        "fr": "Beurre (pâte à pain)"
+      }
+    },
+    {
+      "id": "butter-topping",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "黄油（酥皮浆用）",
+        "en": "Butter (crispy topping)",
+        "fr": "Beurre (croûte croustillante)"
+      }
+    },
+    {
+      "id": "icing-sugar-topping",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "糖粉（酥皮浆用）",
+        "en": "Icing sugar (crispy topping)",
+        "fr": "Sucre glace (croûte croustillante)"
+      }
+    },
+    {
+      "id": "egg-white-topping",
+      "ingredient": "egg-white",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蛋白（酥皮浆用）",
+        "en": "Egg white (crispy topping)",
+        "fr": "Blanc d'œuf (croûte croustillante)"
+      }
+    },
+    {
+      "id": "cake-flour-topping",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "低筋面粉（酥皮浆用）",
+        "en": "Cake flour (crispy topping)",
+        "fr": "Farine à gâteau (croûte croustillante)"
+      }
+    },
+    {
+      "id": "baking-soda-topping",
+      "ingredient": "baking-soda",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "小苏打（酥皮浆用）",
+        "en": "Baking soda (crispy topping)",
+        "fr": "Bicarbonate de soude (croûte croustillante)"
+      }
+    },
+    {
+      "id": "baking-powder-topping",
+      "ingredient": "baking-powder",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "泡打粉（酥皮浆用）",
+        "en": "Baking powder (crispy topping)",
+        "fr": "Levure chimique (croûte croustillante)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "酥皮山楂叉烧包",
+      "steps": [
+        "煮山楂去核：500克山楂洗净，水烧开后下锅煮3分钟，挤一点柠檬汁，捞出去核，取320克纯山楂果肉和320克水备用。",
+        "打泥过筛：将山楂与320克水用破壁机打碎成山楂泥，并过筛。",
+        "熬山楂酱：山楂泥倒入不粘锅，加160克糖和1克盐，炒至粘稠即成山楂酱。",
+        "调制馅料：取200克熬好的山楂酱，与200克叉烧、2克盐混合拌匀备用。",
+        "揉制面包面团：将面粉、奶粉、酵母、盐、砂糖、炼乳、鸡蛋、牛奶放入厨师机，二档搅拌2分钟、四档3分钟、五档8分钟至揉出厚膜；加入黄油后三档搅拌3分钟，再用五档搅拌6分钟。",
+        "一次发酵：将面团整理好放入盆中，发酵至两倍大。",
+        "整形与二次发酵：面团排气后分成10个剂子，擀成包子皮包入山楂叉烧馅，二次发酵40分钟。",
+        "制作酥皮浆：黄油加糖粉打发后分次加入蛋白融合；另取小碗将低筋面粉、小苏打和泡打粉混匀，加入黄油糊中拌匀后装入裱花袋。",
+        "烘烤：将酥皮浆挤在发酵好的面包坯表面，放入180℃烤箱烤15-20分钟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "本配方可做10个酥皮山楂叉烧包；面包体与酥皮浆克数在原视频文字简介中未标明，需对照视频画面确认。",
+        "步骤1-3为自制山楂酱做法，步骤4取其中200克与叉烧拌匀作馅。"
+      ]
+    },
+    "en": {
+      "title": "Crispy Hawthorn Char Siu Buns",
+      "steps": [
+        "Blanch and pit the hawthorn berries: wash 500 g hawthorn berries, boil for 3 minutes with a small squeeze of lemon juice, drain and pit, then weigh out 320 g pitted hawthorn flesh and 320 g water.",
+        "Blend and strain: blend the hawthorn flesh with 320 g water in a high-speed blender until smooth, then pass through a sieve.",
+        "Cook the jam: pour the hawthorn purée into a non-stick pan with 160 g sugar and 1 g salt, and cook while stirring until thick.",
+        "Mix the filling: combine 200 g of the hawthorn jam with 200 g char siu and 2 g salt.",
+        "Knead the bread dough: combine flour, milk powder, yeast, salt, sugar, condensed milk, egg, and milk in a stand mixer; knead on speed 2 for 2 minutes, speed 4 for 3 minutes, and speed 5 for 8 minutes until a thick membrane forms. Add butter and knead on speed 3 for 3 minutes, then speed 5 for 6 minutes.",
+        "First proof: shape the dough neatly into a ball, place in a bowl, and ferment until doubled in size.",
+        "Shape and second proof: degas the dough, divide into 10 portions, roll into wrappers, pleat around the filling like steamed buns, and proof for 40 minutes.",
+        "Make the crispy topping: whip butter with icing sugar, then beat in egg white until combined. In another bowl, whisk together cake flour, baking soda, and baking powder, fold into the butter mixture, and transfer to a piping bag.",
+        "Bake: pipe the crispy topping over the proofed buns and bake at 180°C for 15–20 minutes."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Yields 10 buns; exact gram weights for the bread dough and crispy topping are omitted from the author's written description and require video review.",
+        "Steps 1–3 make the homemade hawthorn jam; Step 4 uses 200 g of the jam mixed with char siu for the filling."
+      ]
+    },
+    "fr": {
+      "title": "Brioches Croustillantes au Char Siu et à l'Aubépine",
+      "steps": [
+        "Blanchissez et dénoyautez l'aubépine : lavez 500 g de baies d'aubépine, faites-les bouillir 3 minutes avec un filet de jus de citron, égouttez et dénoyautez, puis prélevez 320 g de pulpe pure et 320 g d'eau.",
+        "Mixez et filtrez : mixez l'aubépine avec les 320 g d'eau au blender jusqu'à obtenir une purée lisse, puis passez au tamis.",
+        "Cuisez la confiture : versez la purée dans une poêle antiadhésive avec 160 g de sucre et 1 g de sel, et faites réduire en remuant jusqu'à consistance épaisse.",
+        "Préparez la farce : mélangez 200 g de confiture d'aubépine avec 200 g de char siu et 2 g de sel.",
+        "Pétrissez la pâte à pain : mettez la farine, le lait en poudre, la levure, le sel, le sucre, le lait concentré, l'œuf et le lait dans un robot pétrisseur ; pétrissez à vitesse 2 pendant 2 minutes, vitesse 4 pendant 3 minutes, puis vitesse 5 pendant 8 minutes jusqu'à obtenir un voile épais. Ajoutez le beurre et pétrissez à vitesse 3 pendant 3 minutes, puis à vitesse 5 pendant 6 minutes.",
+        "Première pousse : façonnez la pâte en boule, placez-la dans un saladier et laissez lever jusqu'à ce qu'elle double de volume.",
+        "Façonnage et deuxième pousse : dégazez la pâte, divisez-la en 10 pâtons, étalez-les en disques, enfermez la farce comme des brioches baozi et laissez pousser 40 minutes.",
+        "Préparez la pâte croustillante : fouettez le beurre avec le sucre glace puis incorporez le blanc d'œuf. Dans un autre bol, mélangez la farine à gâteau, le bicarbonate de soude et la levure chimique, incorporez au mélange au beurre et mettez en poche à douille.",
+        "Cuisson : pochez la pâte croustillante sur les brioches levées et enfournez à 180 °C pendant 15 à 20 minutes."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Donne 10 brioches ; les grammages de la pâte à pain et de la croûte croustillante ne figurent pas dans la description écrite et nécessitent une vérification sur la vidéo.",
+        "Les étapes 1 à 3 préparent la confiture d'aubépine maison ; l'étape 4 en utilise 200 g mélangés au char siu pour la farce."
+      ]
+    }
+  }
+}

@@ -1,0 +1,412 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-taiwanese-braised-pork-rice",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=qv1vhz4PAn0",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "pork-belly",
+      "ingredient": "pork-belly",
+      "amount": {
+        "cn": "500g",
+        "en": "500 g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "五花肉（切细条）",
+        "en": "Pork belly (cut into thin strips)",
+        "fr": "Poitrine de porc (coupée en fines lamelles)"
+      }
+    },
+    {
+      "id": "onion",
+      "ingredient": "onion",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "洋葱（切末）",
+        "en": "Onion (minced)",
+        "fr": "Oignon (haché)"
+      }
+    },
+    {
+      "id": "scallion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "小葱（切末）",
+        "en": "Scallion (minced)",
+        "fr": "Ciboule (hachée)"
+      }
+    },
+    {
+      "id": "garlic-minced",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "蒜末（炒香用）",
+        "en": "Minced garlic (for sautéing)",
+        "fr": "Ail haché (pour faire revenir)"
+      }
+    },
+    {
+      "id": "ginger",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "姜末",
+        "en": "Minced ginger",
+        "fr": "Gingembre haché"
+      }
+    },
+    {
+      "id": "star-anise",
+      "ingredient": "star-anise",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "八角",
+        "en": "Star anise",
+        "fr": "Badiane (anis étoilé)"
+      }
+    },
+    {
+      "id": "cinnamon-bark",
+      "ingredient": "cinnamon-bark",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "桂皮",
+        "en": "Cinnamon bark",
+        "fr": "Écorce de cannelle"
+      }
+    },
+    {
+      "id": "fennel-seeds",
+      "ingredient": "fennel-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "小茴香",
+        "en": "Fennel seeds",
+        "fr": "Graines de fenouil"
+      }
+    },
+    {
+      "id": "bay-leaf",
+      "ingredient": "bay-leaf",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "香叶",
+        "en": "Bay leaf",
+        "fr": "Feuille de laurier"
+      }
+    },
+    {
+      "id": "chili-pepper",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "干辣椒",
+        "en": "Dried chili pepper",
+        "fr": "Piment séché"
+      }
+    },
+    {
+      "id": "white-pepper",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白胡椒粉",
+        "en": "White pepper powder",
+        "fr": "Poivre blanc moulu"
+      }
+    },
+    {
+      "id": "shallot",
+      "ingredient": "shallot",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "红葱头（切片）",
+        "en": "Shallot (sliced)",
+        "fr": "Échalote (émincée)"
+      }
+    },
+    {
+      "id": "oil-frying",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（炸红葱头和大蒜用）",
+        "en": "Oil (for frying shallots and garlic)",
+        "fr": "Huile (pour frire les échalotes et l'ail)"
+      }
+    },
+    {
+      "id": "garlic-fried",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "大蒜（油炸用）",
+        "en": "Garlic (for frying)",
+        "fr": "Ail (pour frire)"
+      }
+    },
+    {
+      "id": "oil-braising",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "植物油（炖肉炒香用）",
+        "en": "Vegetable oil (for braising)",
+        "fr": "Huile végétale (pour le braisage)"
+      }
+    },
+    {
+      "id": "cooking-wine",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "米酒",
+        "en": "Rice wine",
+        "fr": "Vin de riz"
+      }
+    },
+    {
+      "id": "soy-sauce",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "酱油",
+        "en": "Soy sauce",
+        "fr": "Sauce soja"
+      }
+    },
+    {
+      "id": "water-hot",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "热水",
+        "en": "Hot water",
+        "fr": "Eau chaude"
+      }
+    },
+    {
+      "id": "fermented-bean-curd",
+      "ingredient": "fermented-bean-curd",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "豆腐乳",
+        "en": "Fermented bean curd",
+        "fr": "Tofu fermenté"
+      }
+    },
+    {
+      "id": "rock-sugar",
+      "ingredient": "rock-sugar",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "冰糖",
+        "en": "Rock sugar",
+        "fr": "Sucre candi"
+      }
+    },
+    {
+      "id": "mixed-spices-sachet",
+      "ingredient": "mixed-spices",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "料理包",
+        "en": "Braising spice packet",
+        "fr": "Sachet d'épices pour braisage"
+      }
+    },
+    {
+      "id": "dark-soy-sauce",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "老抽",
+        "en": "Dark soy sauce",
+        "fr": "Sauce soja noire"
+      }
+    },
+    {
+      "id": "pork-skin-jelly",
+      "ingredient": "pork-skin-jelly",
+      "amount": {
+        "cn": "500g",
+        "en": "500 g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "皮冻",
+        "en": "Pork skin jelly",
+        "fr": "Gelée de couenne de porc"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐",
+        "en": "Salt",
+        "fr": "Sel"
+      }
+    },
+    {
+      "id": "cooked-rice",
+      "ingredient": "cooked-rice",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "米饭",
+        "en": "Cooked rice",
+        "fr": "Riz cuit"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "台湾卤肉饭",
+      "steps": [
+        "将500g五花肉切细条；准备50g洋葱末、20g小葱末、15g蒜末、10g姜末，以及八角、桂皮、小茴香、香叶、干辣椒和白胡椒粉等香料。",
+        "将100g红葱头切片，油温升至120°C时下锅小火炸约10分钟至浅黄色捞出（红葱酥），注意不要炸过头；再用剩下的油以同样方式炸好100g大蒜。",
+        "炖肉阶段：锅中倒入30g植物油，放入洋葱末、葱末、姜末和蒜末炒香，下入五花肉翻炒约1分钟。",
+        "加入米酒、酱油和热水，煮开后撇去浮沫，再加入豆腐乳、白胡椒、冰糖、料理包和老抽。",
+        "加入500g皮冻，炖煮30分钟。",
+        "最后加入盐和炸好的红葱酥，再煮5分钟，浇在米饭上即可完成。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "原视频文字简介提及“准备屏幕上的调料”，部分调味料、香料及料理包的具体克数未在文字简介中列出。",
+        "炸红葱头和炸大蒜时注意油温控制在120°C小火慢炸至浅黄色即可，避免炸过头发苦。"
+      ]
+    },
+    "en": {
+      "title": "Taiwanese Braised Pork Rice (Lu Rou Fan)",
+      "steps": [
+        "Cut 500 g pork belly into thin strips. Prepare 50 g minced onion, 20 g minced scallion, 15 g minced garlic, 10 g minced ginger, and the aromatics (star anise, cinnamon bark, fennel seeds, bay leaf, dried chili, and white pepper).",
+        "Slice 100 g shallots and fry gently over low heat at 120°C for about 10 minutes until light golden without over-browning. Fry 100 g garlic in the remaining oil using the same method.",
+        "For braising, heat 30 g vegetable oil in a pot, sauté the minced onion, scallion, ginger, and garlic until fragrant, then add the pork belly and stir-fry for about 1 minute.",
+        "Add rice wine, soy sauce, and hot water. Bring to a boil and skim off any scum, then add fermented bean curd, white pepper, rock sugar, the braising spice packet, and dark soy sauce.",
+        "Add 500 g pork skin jelly and simmer for 30 minutes.",
+        "Add salt and the crispy fried shallots, cook for 5 minutes more, and spoon over cooked rice to serve."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "The video description refers to seasonings shown on screen without listing exact weights for the spices, liquids, fermented bean curd, rock sugar, spice packet, or salt.",
+        "Fry the sliced shallots and garlic slowly over low heat at 120°C only until pale golden so they do not burn or turn bitter."
+      ]
+    },
+    "fr": {
+      "title": "Riz au porc braisé à la taïwanaise (Lu Rou Fan)",
+      "steps": [
+        "Coupez 500 g de poitrine de porc en fines lamelles. Préparez 50 g d'oignon haché, 20 g de ciboule hachée, 15 g d'ail haché, 10 g de gingembre haché, ainsi que les épices (badiane, cannelle, fenouil, laurier, piment séché et poivre blanc).",
+        "Émincez 100 g d'échalotes et faites-les frire à feu doux à 120 °C pendant environ 10 minutes jusqu'à ce qu'elles soient légèrement dorées sans les brûler. Faites frire 100 g d'ail dans l'huile restante de la même façon.",
+        "Pour le braisage, chauffez 30 g d'huile végétale, faites revenir l'oignon, la ciboule, le gingembre et l'ail hachés jusqu'à ce qu'ils soient parfumés, puis ajoutez la poitrine de porc et faites sauter environ 1 minute.",
+        "Ajoutez le vin de riz, la sauce soja et l'eau chaude. Portez à ébullition et écumez, puis incorporez le tofu fermenté, le poivre blanc, le sucre candi, le sachet d'épices et la sauce soja noire.",
+        "Ajoutez 500 g de gelée de couenne de porc et laissez mijoter 30 minutes.",
+        "Assaisonnez de sel, ajoutez les échalotes frites, poursuivez la cuisson 5 minutes et servez sur du riz cuit."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La description mentionne des assaisonnements affichés à l'écran sans préciser les poids exacts des épices, liquides, tofu fermenté, sucre candi, sachet d'épices et sel.",
+        "Faites frire les échalotes et l'ail à feu doux à 120 °C juste jusqu'à coloration dorée claire pour éviter toute amertume."
+      ]
+    }
+  }
+}

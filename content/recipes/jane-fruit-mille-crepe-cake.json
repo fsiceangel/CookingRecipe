@@ -1,0 +1,262 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-fruit-mille-crepe-cake",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=SlxHfohqULg",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "egg",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "80g",
+        "en": "80g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "鸡蛋液",
+        "en": "Beaten egg",
+        "fr": "Œuf battu"
+      }
+    },
+    {
+      "id": "milk",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "121g",
+        "en": "121g",
+        "fr": "121 g"
+      },
+      "name": {
+        "cn": "牛奶",
+        "en": "Milk",
+        "fr": "Lait"
+      }
+    },
+    {
+      "id": "butter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "7g",
+        "en": "7g",
+        "fr": "7 g"
+      },
+      "name": {
+        "cn": "黄油",
+        "en": "Butter",
+        "fr": "Beurre"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "19g",
+        "en": "19g",
+        "fr": "19 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine sugar",
+        "fr": "Sucre fin"
+      }
+    },
+    {
+      "id": "cake-flour",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "38g",
+        "en": "38g",
+        "fr": "38 g"
+      },
+      "name": {
+        "cn": "低筋面粉",
+        "en": "Cake flour",
+        "fr": "Farine à gâteau (T45)"
+      }
+    },
+    {
+      "id": "melon",
+      "ingredient": "melon",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "哈密瓜",
+        "en": "Hami melon",
+        "fr": "Melon Hami"
+      }
+    },
+    {
+      "id": "banana",
+      "ingredient": "banana",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "香蕉",
+        "en": "Banana",
+        "fr": "Banane"
+      }
+    },
+    {
+      "id": "kiwi",
+      "ingredient": "kiwi",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "猕猴桃",
+        "en": "Kiwi",
+        "fr": "Kiwi"
+      }
+    },
+    {
+      "id": "strawberry",
+      "ingredient": "strawberry",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "草莓",
+        "en": "Strawberry",
+        "fr": "Fraise"
+      }
+    },
+    {
+      "id": "pomelo",
+      "ingredient": "pomelo",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "柚子粒",
+        "en": "Pomelo segments",
+        "fr": "Suprêmes de pomelo"
+      }
+    },
+    {
+      "id": "heavy-cream",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "350g",
+        "en": "350g",
+        "fr": "350 g"
+      },
+      "name": {
+        "cn": "淡奶油（原视频用蓝风车）",
+        "en": "Heavy cream",
+        "fr": "Crème liquide entière (35 %+ MG)"
+      }
+    },
+    {
+      "id": "icing-sugar",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "24g",
+        "en": "24g",
+        "fr": "24 g"
+      },
+      "name": {
+        "cn": "糖粉",
+        "en": "Icing sugar",
+        "fr": "Sucre glace"
+      }
+    },
+    {
+      "id": "sponge-cake-base",
+      "ingredient": "sponge-cake",
+      "amount": {
+        "cn": "1片；原视频未标克数",
+        "en": "1 slice; no weight specified in the video",
+        "fr": "1 tranche ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "海绵蛋糕胚（铺底用）",
+        "en": "Sponge cake layer (for base)",
+        "fr": "Génoise (pour la base)"
+      }
+    },
+    {
+      "id": "sponge-cake-crumbs",
+      "ingredient": "sponge-cake",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "海绵蛋糕碎（装饰用）",
+        "en": "Sponge cake crumbs (for garnish)",
+        "fr": "Miettes de génoise (pour la décoration)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "水果千层蛋糕（复刻HARBS）",
+      "steps": [
+        "制作饼皮：在80g蛋液中加入121g牛奶、7g黄油和19g细砂糖搅拌均匀，筛入38g低筋面粉搅匀，过筛两遍备用。",
+        "将平底锅烧热，倒入一勺面糊转两圈铺匀，倒出多余面糊，小火煎至表面起泡后揭下，重复煎完所有饼皮。",
+        "准备水果：哈密瓜、草莓、猕猴桃切片，香蕉从中间横着剖开后切片，再剥出适量柚子粒。",
+        "打发奶油：350g淡奶油中加入24g糖粉，打发至硬性发泡。",
+        "组装蛋糕：盘底抹少许奶油固定，放上一片海绵蛋糕胚，刷一层奶油并撒上柚子粒，再盖上一层饼皮。",
+        "依次铺上哈密瓜、香蕉、草莓、猕猴桃等水果，按一层水果、一层奶油、一层饼皮的顺序叠放。",
+        "最后抹平奶油，盖上一层饼皮铺平，将剩余奶油挤在顶部，撒上海绵蛋糕碎并用奶油封边即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "原视频使用6寸平底锅，边缘直径18cm、底部直径15cm。",
+        "各类水果与海绵蛋糕胚的克数未在原视频简介中标明，水果可自行搭配。"
+      ]
+    },
+    "en": {
+      "title": "HARBS-Style Fruit Mille Crepe Cake",
+      "steps": [
+        "Make the crepe batter: combine 80g beaten egg, 121g milk, 7g butter, and 19g fine sugar until smooth; sift in 38g cake flour, mix well, and strain twice.",
+        "Heat a skillet, pour in a ladle of batter, swirl twice to coat, and pour out the excess. Cook over low heat until bubbles form, then peel off the crepe; repeat with remaining batter.",
+        "Prepare the fruit: slice the Hami melon, strawberries, and kiwi; halve the banana lengthwise and slice; prepare pomelo pulp segments.",
+        "Whip the cream: beat 350g heavy cream with 24g icing sugar to stiff peaks.",
+        "Begin assembly: spread a dab of cream on the serving plate, place a sponge cake slice on top, spread a layer of cream, scatter pomelo segments, and cover with a crepe.",
+        "Layer the melon, banana, strawberry, and kiwi in repeating layers of fruit, whipped cream, and crepe.",
+        "Finish with a smooth layer of cream, top with a final crepe, pipe the remaining cream on top, sprinkle with sponge cake crumbs, and seal the edges with cream."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "The author used a 6-inch skillet (18 cm rim diameter, 15 cm base diameter).",
+        "Weights for the assorted fruits and sponge cake are not specified in the description; fruits can be customized."
+      ]
+    },
+    "fr": {
+      "title": "Gâteau mille-crêpes aux fruits (façon HARBS)",
+      "steps": [
+        "Préparer la pâte à crêpes : mélanger 80 g d'œuf battu, 121 g de lait, 7 g de beurre et 19 g de sucre fin ; tamiser 38 g de farine à gâteau, mélanger puis passer la pâte deux fois au tamis.",
+        "Chauffer une poêle, verser une louche de pâte, incliner deux fois pour répartir et reverser l'excédent. Cuire à feu doux jusqu'à apparition de bulles, décoller la crêpe et répéter jusqu'à épuisement de la pâte.",
+        "Préparer les fruits : trancher le melon Hami, les fraises et le kiwi ; couper la banane en deux dans la longueur puis en tranches, et préparer des suprêmes de pomelo.",
+        "Monter la crème : fouetter 350 g de crème liquide entière avec 24 g de sucre glace jusqu'à consistance ferme.",
+        "Commencer le montage : étaler un peu de crème au fond du plat, poser une tranche de génoise, napper de crème, parsemer de pomelo puis couvrir d'une crêpe.",
+        "Disposer successivement le melon, la banane, la fraise et le kiwi en alternant une couche de fruits, une couche de crème et une crêpe.",
+        "Terminer par une couche lisse de crème, poser une dernière crêpe bien à plat, pocher le reste de crème sur le dessus, parsemer de miettes de génoise et lisser les bords à la crème."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "L'auteure utilise une poêle de 6 pouces (18 cm de diamètre au bord, 15 cm au fond).",
+        "Les poids des fruits et de la génoise ne sont pas indiqués dans la description ; l'assortiment de fruits peut être adapté."
+      ]
+    }
+  }
+}

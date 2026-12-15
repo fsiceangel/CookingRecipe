@@ -1,0 +1,363 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-fraisier-cake",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 4,
+  "videoLink": "https://www.youtube.com/watch?v=d_7jvFdLq4g",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "egg-sponge",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "65g",
+        "en": "65g",
+        "fr": "65 g"
+      },
+      "name": {
+        "cn": "全蛋（杏仁海绵）",
+        "en": "Whole egg (almond sponge)",
+        "fr": "Œuf entier (biscuit Joconde)"
+      }
+    },
+    {
+      "id": "almond-flour-sponge",
+      "ingredient": "almond-flour",
+      "amount": {
+        "cn": "46g",
+        "en": "46g",
+        "fr": "46 g"
+      },
+      "name": {
+        "cn": "杏仁粉（杏仁海绵）",
+        "en": "Almond flour (almond sponge)",
+        "fr": "Poudre d'amandes (biscuit Joconde)"
+      }
+    },
+    {
+      "id": "icing-sugar-sponge",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "36g",
+        "en": "36g",
+        "fr": "36 g"
+      },
+      "name": {
+        "cn": "糖粉（杏仁海绵）",
+        "en": "Icing sugar (almond sponge)",
+        "fr": "Sucre glace (biscuit Joconde)"
+      }
+    },
+    {
+      "id": "cake-flour-sponge",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "13g",
+        "en": "13g",
+        "fr": "13 g"
+      },
+      "name": {
+        "cn": "低筋面粉（杏仁海绵）",
+        "en": "Cake flour (almond sponge)",
+        "fr": "Farine à gâteau (biscuit Joconde)"
+      }
+    },
+    {
+      "id": "egg-white-sponge",
+      "ingredient": "egg-white",
+      "amount": {
+        "cn": "46g",
+        "en": "46g",
+        "fr": "46 g"
+      },
+      "name": {
+        "cn": "蛋清（杏仁海绵）",
+        "en": "Egg white (almond sponge)",
+        "fr": "Blanc d'œuf (biscuit Joconde)"
+      }
+    },
+    {
+      "id": "sugar-sponge",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "细砂糖（杏仁海绵蛋白霜）",
+        "en": "Caster sugar (for meringue)",
+        "fr": "Sucre fin (meringue)"
+      }
+    },
+    {
+      "id": "butter-sponge",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "黄油（杏仁海绵）",
+        "en": "Butter (almond sponge)",
+        "fr": "Beurre (biscuit Joconde)"
+      }
+    },
+    {
+      "id": "egg-yolk-custard",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "3个",
+        "en": "3",
+        "fr": "3"
+      },
+      "name": {
+        "cn": "蛋黄（卡仕达酱）",
+        "en": "Egg yolks (pastry cream)",
+        "fr": "Jaunes d'œufs (crème pâtissière)"
+      }
+    },
+    {
+      "id": "sugar-custard",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "45g",
+        "en": "45g",
+        "fr": "45 g"
+      },
+      "name": {
+        "cn": "细砂糖（卡仕达酱）",
+        "en": "Caster sugar (pastry cream)",
+        "fr": "Sucre fin (crème pâtissière)"
+      }
+    },
+    {
+      "id": "milk-custard",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "262g",
+        "en": "262g",
+        "fr": "262 g"
+      },
+      "name": {
+        "cn": "牛奶（卡仕达酱）",
+        "en": "Milk (pastry cream)",
+        "fr": "Lait (crème pâtissière)"
+      }
+    },
+    {
+      "id": "cornstarch-custard",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "玉米淀粉（卡仕达酱）",
+        "en": "Cornstarch (pastry cream)",
+        "fr": "Fécule de maïs (crème pâtissière)"
+      }
+    },
+    {
+      "id": "butter-custard",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "26g",
+        "en": "26g",
+        "fr": "26 g"
+      },
+      "name": {
+        "cn": "黄油（卡仕达酱）",
+        "en": "Butter (pastry cream)",
+        "fr": "Beurre (crème pâtissière)"
+      }
+    },
+    {
+      "id": "vanilla-bean-custard",
+      "ingredient": "vanilla-bean",
+      "amount": {
+        "cn": "半根",
+        "en": "1/2 pod",
+        "fr": "1/2 gousse"
+      },
+      "name": {
+        "cn": "香草荚（卡仕达酱）",
+        "en": "Vanilla bean (pastry cream)",
+        "fr": "Gousse de vanille (crème pâtissière)"
+      }
+    },
+    {
+      "id": "butter-mousseline",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "116g",
+        "en": "116g",
+        "fr": "116 g"
+      },
+      "name": {
+        "cn": "黄油（穆斯林奶油）",
+        "en": "Butter (mousseline cream)",
+        "fr": "Beurre (crème mousseline)"
+      }
+    },
+    {
+      "id": "rum-mousseline",
+      "ingredient": "rum",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "朗姆酒（穆斯林奶油）",
+        "en": "Rum (mousseline cream)",
+        "fr": "Rhum (crème mousseline)"
+      }
+    },
+    {
+      "id": "raspberry-jam-glaze",
+      "ingredient": "raspberry-jam",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "树莓酱（镜面）",
+        "en": "Raspberry jam (mirror glaze)",
+        "fr": "Confiture de framboises (glaçage)"
+      }
+    },
+    {
+      "id": "water-glaze",
+      "ingredient": "water",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "开水（镜面）",
+        "en": "Boiling water (mirror glaze)",
+        "fr": "Eau bouillante (glaçage)"
+      }
+    },
+    {
+      "id": "gelatin-glaze",
+      "ingredient": "gelatin",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "吉利丁片（镜面）",
+        "en": "Gelatin sheets (mirror glaze)",
+        "fr": "Feuilles de gélatine (glaçage)"
+      }
+    },
+    {
+      "id": "strawberry-assembly",
+      "ingredient": "strawberry",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "草莓（夹馅与装饰）",
+        "en": "Strawberries (filling & garnish)",
+        "fr": "Fraises (garniture et décor)"
+      }
+    },
+    {
+      "id": "water-syrup",
+      "ingredient": "water",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "凉开水（糖酒液，可选）",
+        "en": "Cooled boiled water (optional syrup)",
+        "fr": "Eau bouillie refroidie (sirop optionnel)"
+      }
+    },
+    {
+      "id": "kirsch-syrup",
+      "ingredient": "kirsch",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "洛奇樱桃酒（糖酒液，可选）",
+        "en": "Kirsch cherry liqueur (optional syrup)",
+        "fr": "Kirsch (sirop optionnel)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "法式经典草莓蛋糕",
+      "steps": [
+        "制作乔孔达杏仁海绵：将全蛋、糖粉和杏仁粉混合搅打约2分钟，至蛋糊滴落约3–4秒后恢复平整；筛入低筋面粉以海绵蛋糕翻拌法拌匀，再将隔水融化的10g黄油拌入全蛋糊。",
+        "制作蛋白霜并烘烤：细砂糖分3次加入蛋清打发至小尖角，将全蛋糊倒入蛋白霜中以戚风翻拌法拌匀；倒入28×28cm烤盘抹平，180°C烘烤约15分钟。",
+        "制作卡仕达酱：在厚底锅中将牛奶、45g细砂糖、蛋黄、玉米淀粉与香草荚籽拌匀，中小火加热至微稠后转小火煮至浓稠冒泡，再继续小火煮约1分钟。",
+        "离火后加入26g黄油拌匀至融化，过筛后隔冰水降温，或倒入浅盘表面贴盖保鲜膜冷却。",
+        "制作穆斯林奶油：将116g黄油室温软化并搅打顺滑；取350g冷却至与黄油温度接近的卡仕达酱，加入朗姆酒搅打顺滑，再将黄油加入卡仕达酱中搅打顺滑后装入裱花袋。",
+        "制作树莓镜面：吉利丁片用凉水泡软捞出，与树莓酱、开水混合，隔水加热至约50°C使吉利丁融化，晾至约25°C后倒入慕斯模具表面。",
+        "组装与冷藏：按“杏仁蛋糕胚（可刷糖酒液）→穆斯林奶油→草莓→穆斯林奶油→杏仁蛋糕胚→树莓镜面→水果装饰”的顺序组装，冷藏2小时后食用。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "乔孔达杏仁海绵胚使用28×28cm烤盘，180°C烘烤约15分钟。",
+        "穆斯林奶油使用350g卡仕达酱配116g黄油（约1:0.3）及10g朗姆酒。",
+        "如需刷糖酒液，可将50g凉开水与20g洛奇樱桃酒混合后刷在杏仁蛋糕胚上。"
+      ]
+    },
+    "en": {
+      "title": "Classic French Fraisier Cake",
+      "steps": [
+        "Make the Joconde almond sponge: beat the whole egg, icing sugar, and almond flour for about 2 minutes until the batter forms a ribbon that levels out in 3–4 seconds. Fold in sifted cake flour gently, then fold in the 10g melted butter (melted over a water bath).",
+        "Whip the egg whites with 20g caster sugar added in 3 stages to soft-medium peaks. Gently fold the yolk-almond batter into the meringue, spread evenly in a 28×28cm baking pan, and bake at 180°C for about 15 minutes.",
+        "Make the pastry cream: whisk milk, 45g caster sugar, egg yolks, cornstarch, and vanilla bean seeds in a heavy-bottomed saucepan. Cook over medium-low heat until slightly thickened, then over low heat until thick and bubbling; continue cooking on low for about 1 minute.",
+        "Remove from heat, stir in 26g butter until melted, strain, and chill over an ice bath or transfer to a shallow tray covered directly with plastic wrap.",
+        "Make the mousseline cream: beat 116g room-temperature butter until smooth. Beat 350g pastry cream (brought close to the butter's temperature) with the rum until smooth, then beat the butter into the pastry cream until silky and transfer to a piping bag.",
+        "Make the raspberry mirror glaze: soften gelatin sheets in cold water and drain, then warm with raspberry jam and 50g boiling water over a water bath to about 50°C until dissolved. Cool to about 25°C before pouring into the mousse ring.",
+        "Assemble and chill: layer almond sponge (brushed with optional kirsch syrup), mousseline cream, strawberries, mousseline cream, almond sponge, mirror glaze, and fresh fruit garnish; refrigerate for 2 hours before serving."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Bake the Joconde almond sponge in a 28×28cm pan at 180°C for about 15 minutes.",
+        "The mousseline cream uses 350g pastry cream with 116g butter (approx. 1:0.3 ratio) and 10g rum.",
+        "If desired, mix 50g cooled boiled water with 20g kirsch to brush onto the almond sponge layers."
+      ]
+    },
+    "fr": {
+      "title": "Fraisier classique",
+      "steps": [
+        "Préparez le biscuit Joconde : fouettez l'œuf entier, le sucre glace et la poudre d'amandes environ 2 minutes jusqu'à ce que le ruban retombe et s'efface en 3 à 4 secondes. Incorporez la farine tamisée, puis les 10 g de beurre fondu au bain-marie.",
+        "Montez les blancs d'œufs en ajoutant les 20 g de sucre fin en 3 fois jusqu'à obtenir des pics souples. Incorporez délicatement l'appareil aux amandes, étalez sur une plaque de 28 × 28 cm et enfournez à 180 °C pendant environ 15 minutes.",
+        "Préparez la crème pâtissière : mélangez le lait, les 45 g de sucre fin, les jaunes d'œufs, la fécule de maïs et les graines de vanille dans une casserole à fond épais. Faites chauffer à feu moyen-doux puis à feu doux jusqu'à épaississement et ébullition, et poursuivez la cuisson 1 minute à feu doux.",
+        "Hors du feu, incorporez les 26 g de beurre jusqu'à fonte complète, passez au tamis et refroidissez sur bain de glace ou dans un plat peu profond filmé au contact.",
+        "Préparez la crème mousseline : travaillez les 116 g de beurre pommade jusqu'à ce qu'il soit lisse. Fouettez 350 g de crème pâtissière tempérée avec le rhum, puis incorporez le beurre en fouettant jusqu'à obtenir une crème lisse et mettez en poche.",
+        "Préparez le glaçage miroir : ramollissez la gélatine dans l'eau froide, essorez-la et faites-la fondre au bain-marie à environ 50 °C avec la confiture de framboises et l'eau bouillante. Laissez tiédir à environ 25 °C avant de verser sur le montage.",
+        "Montez et réfrigérez : superposez biscuit (imbibé de sirop au kirsch si désiré), crème mousseline, fraises, crème mousseline, biscuit, glaçage miroir et fruits décoratifs, puis réfrigérez 2 heures avant de servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Le biscuit Joconde aux amandes est cuit dans un moule de 28 × 28 cm à 180 °C pendant environ 15 minutes.",
+        "La crème mousseline associe 350 g de crème pâtissière, 116 g de beurre (ratio env. 1:0,3) et 10 g de rhum.",
+        "Si souhaité, mélangez 50 g d'eau bouillie refroidie avec 20 g de kirsch pour imbiber le biscuit."
+      ]
+    }
+  }
+}

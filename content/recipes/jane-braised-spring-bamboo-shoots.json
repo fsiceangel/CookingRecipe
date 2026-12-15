@@ -1,0 +1,182 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-braised-spring-bamboo-shoots",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=vEawpH6oBhw",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "bamboo-shoot-main",
+      "ingredient": "bamboo-shoot",
+      "amount": {
+        "cn": "300g（嫩春笋/临安雷笋）",
+        "en": "300 g (tender spring bamboo shoots)",
+        "fr": "300 g (jeunes pousses de bambou de printemps)"
+      },
+      "name": {
+        "cn": "嫩春笋（临安雷笋）",
+        "en": "Tender spring bamboo shoots",
+        "fr": "Jeunes pousses de bambou de printemps"
+      }
+    },
+    {
+      "id": "lard-cooking",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "30g（或植物油）",
+        "en": "30 g (or vegetable oil)",
+        "fr": "30 g (ou huile végétale)"
+      },
+      "name": {
+        "cn": "猪油（或植物油）",
+        "en": "Lard (or vegetable oil)",
+        "fr": "Saindoux (ou huile végétale)"
+      }
+    },
+    {
+      "id": "cooking-wine-huadiao",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "30g（或黄酒）",
+        "en": "30 g (or Chinese yellow rice wine)",
+        "fr": "30 g (ou vin jaune chinois)"
+      },
+      "name": {
+        "cn": "花雕酒（或黄酒）",
+        "en": "Huadiao wine (or yellow rice wine)",
+        "fr": "Vin de Shaoxing Huadiao (ou vin jaune)"
+      }
+    },
+    {
+      "id": "soy-sauce-seasoning",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "酱油",
+        "en": "Soy sauce",
+        "fr": "Sauce soja"
+      }
+    },
+    {
+      "id": "sugar-seasoning",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "白糖",
+        "en": "White sugar",
+        "fr": "Sucre blanc"
+      }
+    },
+    {
+      "id": "aged-vinegar-finishing",
+      "ingredient": "aged-vinegar",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "陈醋",
+        "en": "Aged vinegar",
+        "fr": "Vinaigre noir vieilli"
+      }
+    },
+    {
+      "id": "water-braising",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（焖煮用）",
+        "en": "Water (for braising)",
+        "fr": "Eau (pour braiser)"
+      }
+    },
+    {
+      "id": "scallion-garnish",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱花",
+        "en": "Chopped scallion",
+        "fr": "Ciboule ciselée"
+      }
+    },
+    {
+      "id": "sesame-oil-finishing",
+      "ingredient": "sesame-oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "香油",
+        "en": "Sesame oil",
+        "fr": "Huile de sésame"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "油焖春笋",
+      "steps": [
+        "春笋剥皮洗净，对半剖开后用刀拍松，切成约5厘米长的段。",
+        "起锅烧热30克猪油，下春笋中火煎至边缘焦黄。",
+        "烹入30克花雕酒翻炒均匀，再烹入15克酱油翻炒均匀。",
+        "加入10克白糖翻炒均匀，倒入少量清水，转小火加盖焖5分钟。",
+        "待汤汁收浓后开大火，沿锅边淋入5克陈醋，撒葱花、淋香油拌匀即可出锅。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "春笋先用刀拍松再切段，更易入味。"
+      ]
+    },
+    "en": {
+      "title": "Braised Spring Bamboo Shoots",
+      "steps": [
+        "Peel and wash the spring bamboo shoots, halve lengthwise, lightly smash with the flat of a knife, and cut into roughly 5 cm lengths.",
+        "Heat 30 g lard in a wok or pan, add the bamboo shoots, and pan-fry over medium heat until the edges are browned.",
+        "Splash in 30 g Huadiao wine and stir-fry evenly, then splash in 15 g soy sauce and stir-fry evenly.",
+        "Add 10 g white sugar and stir-fry evenly, pour in a small amount of water, reduce to low heat, cover, and braise for 5 minutes.",
+        "Once the sauce has thickened, turn to high heat, drizzle 5 g aged vinegar around the rim of the pan, sprinkle with chopped scallions, drizzle with sesame oil, toss well, and serve."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Lightly crushing the bamboo shoots with the flat of a knife helps them absorb flavor."
+      ]
+    },
+    "fr": {
+      "title": "Pousses de bambou braisées à l'huile",
+      "steps": [
+        "Éplucher et laver les pousses de bambou, les fendre en deux dans la longueur, les écraser légèrement au plat du couteau puis les couper en tronçons d'environ 5 cm.",
+        "Chauffer 30 g de saindoux dans un wok, ajouter les pousses de bambou et faire revenir à feu moyen jusqu'à ce que les bords dorent.",
+        "Déglacer avec 30 g de vin Huadiao et faire sauter, puis verser 15 g de sauce soja et mélanger.",
+        "Ajouter 10 g de sucre blanc et mélanger, verser un peu d'eau, baisser à feu doux, couvrir et laisser braiser 5 minutes.",
+        "Lorsque la sauce est réduite, passer à feu vif, verser 5 g de vinaigre noir vieilli sur le bord du wok, parsemer de ciboule ciselée, arroser d'huile de sésame, mélanger et servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Écraser légèrement les pousses de bambou au plat du couteau facilite l'absorption des saveurs."
+      ]
+    }
+  }
+}

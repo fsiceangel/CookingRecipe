@@ -1,0 +1,185 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-japanese-tonkatsu",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=JYCjzXUOq80",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "pork-cutlet-meat",
+      "ingredient": "pork-loin",
+      "amount": {
+        "cn": "200-300克（切1-2厘米厚）",
+        "en": "200-300 g (sliced 1-2 cm thick)",
+        "fr": "200-300 g (tranché à 1-2 cm d'épaisseur)"
+      },
+      "name": {
+        "cn": "通脊肉或梅花肉",
+        "en": "Pork loin or pork shoulder",
+        "fr": "Longe ou échine de porc"
+      }
+    },
+    {
+      "id": "black-pepper-marinade",
+      "ingredient": "black-pepper",
+      "amount": {
+        "cn": "1克",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "黑胡椒（腌制用）",
+        "en": "Black pepper (for marinade)",
+        "fr": "Poivre noir (pour la marinade)"
+      }
+    },
+    {
+      "id": "salt-marinade",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "1克",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "盐（腌制用）",
+        "en": "Salt (for marinade)",
+        "fr": "Sel (pour la marinade)"
+      }
+    },
+    {
+      "id": "flour-breading",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "面粉（裹粉用）",
+        "en": "Flour (for breading)",
+        "fr": "Farine (pour paner)"
+      }
+    },
+    {
+      "id": "egg-breading",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蛋液（裹粉用）",
+        "en": "Beaten egg (for breading)",
+        "fr": "Œuf battu (pour paner)"
+      }
+    },
+    {
+      "id": "panko-breading",
+      "ingredient": "panko",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "面包糠（裹粉用）",
+        "en": "Panko breadcrumbs (for breading)",
+        "fr": "Chapelure panko (pour paner)"
+      }
+    },
+    {
+      "id": "oil-frying",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（油炸用）",
+        "en": "Cooking oil (for deep-frying)",
+        "fr": "Huile de cuisson (pour frire)"
+      }
+    },
+    {
+      "id": "worcestershire-sauce-dip",
+      "ingredient": "worcestershire-sauce",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "伍斯特酱油（猪排酱用）",
+        "en": "Worcestershire sauce (for tonkatsu sauce)",
+        "fr": "Sauce Worcestershire (pour la sauce tonkatsu)"
+      }
+    },
+    {
+      "id": "cornstarch-slurry-sauce",
+      "ingredient": "cornstarch-slurry",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "水淀粉（猪排酱勾芡用）",
+        "en": "Cornstarch slurry (for tonkatsu sauce)",
+        "fr": "Délayé de fécule de maïs (pour la sauce tonkatsu)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "日式炸猪排",
+      "steps": [
+        "将通脊肉或梅花肉切至 1–2 厘米厚，在瘦肉与肥肉交界处切几刀切断肉筋，再用肉锤或刀背捶扁以松弛肌理。",
+        "将 1 克黑胡椒和 1 克盐均匀涂抹在猪排表面，腌制 20 分钟。",
+        "腌好的猪排依次蘸裹一层面粉、一层蛋液和一层面包糠，静置 10 分钟。",
+        "锅中倒油烧至 120°C，放入猪排小火炸 10 分钟后捞出静置 3 分钟；将油温升至 150°C 后转小火，放入猪排复炸 3 分钟至金黄捞出，再静置 3 分钟。",
+        "将 100 克伍斯特酱油倒入锅中，加入水淀粉熬煮至浓稠成猪排酱，搭配炸猪排食用。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "日式炸猪排切 1–2 厘米厚，采用 120°C 低温慢炸与 150°C 复炸，并在两次炸制后分别静置 3 分钟以锁住肉汁。",
+        "伍斯特酱油加水淀粉熬稠即成配套猪排酱。"
+      ]
+    },
+    "en": {
+      "title": "Japanese Tonkatsu (Deep-Fried Pork Cutlet)",
+      "steps": [
+        "Slice the pork loin or pork shoulder 1–2 cm thick, score the seam between lean meat and fat to sever sinew, and pound flat to relax the muscle fibers.",
+        "Rub 1 g black pepper and 1 g salt evenly over the pork and marinate for 20 minutes.",
+        "Coat the marinated cutlets sequentially in flour, beaten egg, and panko breadcrumbs, then let rest for 10 minutes.",
+        "Heat oil to 120°C, add the pork cutlets, and fry over low heat for 10 minutes; remove and rest for 3 minutes. Raise the oil temperature to 150°C, switch to low heat, and double-fry for 3 minutes until golden brown, then drain and rest another 3 minutes.",
+        "In a saucepan, simmer 100 g Worcestershire sauce with cornstarch slurry until thickened for the dipping sauce, and serve alongside the tonkatsu."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Cut the pork 1–2 cm thick for Japanese tonkatsu; low-temperature frying at 120°C followed by a second fry at 150°C and 3-minute rests keeps the thick cut juicy.",
+        "Simmer Worcestershire sauce with cornstarch slurry until thickened to make the accompanying tonkatsu sauce."
+      ]
+    },
+    "fr": {
+      "title": "Tonkatsu japonais (escalope de porc panée)",
+      "steps": [
+        "Tranchez la longe ou l'échine de porc à 1–2 cm d'épaisseur, incisez la jonction entre le gras et le maigre pour couper les nerfs, puis aplatissez légèrement pour détendre les fibres.",
+        "Frottez uniformément la viande avec 1 g de poivre noir et 1 g de sel, puis laissez mariner 20 minutes.",
+        "Enrobez successivement les escalopes de farine, d'œuf battu et de chapelure panko, puis laissez reposer 10 minutes.",
+        "Chauffez l'huile à 120 °C et faites frire les escalopes à feu doux pendant 10 minutes ; sortez-les et laissez reposer 3 minutes. Montez l'huile à 150 °C, passez à feu doux et faites frire à nouveau 3 minutes jusqu'à coloration dorée, puis égouttez et laissez reposer 3 minutes.",
+        "Faites chauffer 100 g de sauce Worcestershire avec du délayé de fécule de maïs jusqu'à épaississement, puis servez avec le tonkatsu."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Coupez le porc à 1–2 cm d'épaisseur pour le tonkatsu ; la double friture à 120 °C puis 150 °C avec des temps de repos de 3 minutes garde la viande juteuse.",
+        "Faites épaissir la sauce Worcestershire avec le délayé de fécule pour préparer la sauce tonkatsu."
+      ]
+    }
+  }
+}

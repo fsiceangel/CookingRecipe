@@ -1,0 +1,213 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-spiced-tofu-radish-dumplings",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=q9HPm9UraTU",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "radish-salted",
+      "ingredient": "radish",
+      "amount": {
+        "cn": "400g（处理后；按每500g生青萝卜丝加5g盐腌制挤干）",
+        "en": "400g prepared (salted & squeezed dry at a ratio of 5g salt per 500g raw shredded green radish)",
+        "fr": "400 g préparé (à raison de 5 g de sel pour 500 g de radis vert râpé, salé et essoré)"
+      },
+      "name": {
+        "cn": "青萝卜（去皮擦丝腌制挤干剁碎）",
+        "en": "Green radish (peeled, shredded, salted, squeezed dry, finely chopped)",
+        "fr": "Radis vert (épluché, râpé, salé, essoré, haché)"
+      }
+    },
+    {
+      "id": "salt-radish-cure",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "5g（每500g生青萝卜丝腌制用）",
+        "en": "5g (per 500g raw shredded green radish for curing)",
+        "fr": "5 g (pour saler 500 g de radis vert râpé)"
+      },
+      "name": {
+        "cn": "盐（腌萝卜用）",
+        "en": "Salt (for curing radish)",
+        "fr": "Sel (pour dégorger le radis)"
+      }
+    },
+    {
+      "id": "tofu-filling",
+      "ingredient": "tofu",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "老豆腐（捏碎）",
+        "en": "Firm tofu (crumbled)",
+        "fr": "Tofu ferme (émietté)"
+      }
+    },
+    {
+      "id": "salt-filling",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "盐（素馅调味用）",
+        "en": "Salt (for seasoning filling)",
+        "fr": "Sel (pour assaisonner la farce)"
+      }
+    },
+    {
+      "id": "sugar-filling",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "糖（素馅调味用）",
+        "en": "Sugar (for seasoning filling)",
+        "fr": "Sucre (pour assaisonner la farce)"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-filling",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "花椒粉",
+        "en": "Ground Sichuan peppercorn",
+        "fr": "Poivre du Sichuan moulu"
+      }
+    },
+    {
+      "id": "soy-sauce-filling",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "酱油",
+        "en": "Soy sauce",
+        "fr": "Sauce soja"
+      }
+    },
+    {
+      "id": "oyster-sauce-filling",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "蚝油",
+        "en": "Oyster sauce",
+        "fr": "Sauce huître"
+      }
+    },
+    {
+      "id": "scallion-filling",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "葱花",
+        "en": "Chopped scallion",
+        "fr": "Ciboule ciselée"
+      }
+    },
+    {
+      "id": "oil-hot",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "热油",
+        "en": "Hot oil",
+        "fr": "Huile chaude"
+      }
+    },
+    {
+      "id": "sesame-oil-filling",
+      "ingredient": "sesame-oil",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "香油",
+        "en": "Sesame oil",
+        "fr": "Huile de sésame"
+      }
+    },
+    {
+      "id": "dumpling-wrappers",
+      "ingredient": "dumpling-wrappers",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "青萝卜素水饺（1号酱香豆腐馅）",
+      "steps": [
+        "处理萝卜：青萝卜去皮擦丝，按每500g萝卜丝配5g盐的比例腌制10至20分钟，挤干水分后剁碎，准备400g处理好的萝卜。",
+        "调制1号素馅：将200g老豆腐捏碎，加入400g准备好的萝卜碎、3g盐、3g糖、1g花椒粉、15g酱油、15g蚝油和50g葱花，最后泼入30g热油并加入10g香油搅拌均匀。",
+        "包制煮熟：用饺子皮将馅料包成水饺，下锅煮熟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "对应原视频“素馅馅料1号”；因青萝卜腌制挤干后会失水减重，准备400g处理好的萝卜可能需要按比例多准备一些生青萝卜。"
+      ]
+    },
+    "en": {
+      "title": "Vegetarian Green Radish Dumplings (Savory Spiced Tofu Filling)",
+      "steps": [
+        "Prepare the radish: peel and shred green radish, salt at a ratio of 5g salt per 500g shredded radish for 10–20 minutes, squeeze dry, finely chop, and measure out 400g prepared radish.",
+        "Mix Vegetarian Filling #1: crumble 200g firm tofu and combine with 400g prepared radish, 3g salt, 3g sugar, 1g ground Sichuan peppercorn, 15g soy sauce, 15g oyster sauce, and 50g chopped scallion. Pour 30g hot oil over the mixture, add 10g sesame oil, and mix thoroughly.",
+        "Wrap and cook: fill dumpling wrappers with the mixture and boil until cooked through."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "This corresponds to Vegetarian Filling #1 in the video description; because salting and squeezing reduces radish weight, more than 500g raw radish may be needed to yield 400g prepared radish."
+      ]
+    },
+    "fr": {
+      "title": "Raviolis végétariens au radis vert et tofu épicé (recette 1)",
+      "steps": [
+        "Préparer le radis : éplucher et râper le radis vert, saler à raison de 5 g de sel pour 500 g de radis râpé pendant 10 à 20 minutes, bien essorer, hacher finement et peser 400 g de radis préparé.",
+        "Préparer la farce végétarienne n° 1 : émietter 200 g de tofu ferme avec les 400 g de radis préparé, 3 g de sel, 3 g de sucre, 1 g de poivre du Sichuan moulu, 15 g de sauce soja, 15 g de sauce huître et 50 g de ciboule ciselée. Verser 30 g d'huile chaude par-dessus, ajouter 10 g d'huile de sésame et bien mélanger.",
+        "Façonner et cuire : garnir les pâtes à raviolis avec la farce et pocher à l'eau bouillante jusqu'à cuisson complète."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Correspond à la farce végétarienne n° 1 de la vidéo ; le dégorgeage réduisant le poids du radis, plus de 500 g de radis cru peuvent être nécessaires pour obtenir 400 g de radis préparé."
+      ]
+    }
+  }
+}

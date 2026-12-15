@@ -1,0 +1,143 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-old-starter-steamed-buns",
+  "tags": [
+    "bakery"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=b6SAcpDTeCM",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "flour-starter",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "350g（老面）",
+        "en": "350 g (for old starter)",
+        "fr": "350 g (pour le levain vieux)"
+      },
+      "name": {
+        "cn": "中筋面粉（老面用）",
+        "en": "All-purpose flour (for old starter)",
+        "fr": "Farine tout usage (pour le levain vieux)"
+      }
+    },
+    {
+      "id": "water-starter",
+      "ingredient": "water",
+      "amount": {
+        "cn": "240g（老面）",
+        "en": "240 g (for old starter)",
+        "fr": "240 g (pour le levain vieux)"
+      },
+      "name": {
+        "cn": "清水（老面用）",
+        "en": "Water (for old starter)",
+        "fr": "Eau (pour le levain vieux)"
+      }
+    },
+    {
+      "id": "yeast-starter",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "5g（老面）",
+        "en": "5 g (for old starter)",
+        "fr": "5 g (pour le levain vieux)"
+      },
+      "name": {
+        "cn": "干酵母（老面用）",
+        "en": "Dry yeast (for old starter)",
+        "fr": "Levure sèche (pour le levain vieux)"
+      }
+    },
+    {
+      "id": "flour-main",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "150g（主面团）",
+        "en": "150 g (for main dough)",
+        "fr": "150 g (pour la pâte finale)"
+      },
+      "name": {
+        "cn": "中筋面粉（主面团用）",
+        "en": "All-purpose flour (for main dough)",
+        "fr": "Farine tout usage (pour la pâte finale)"
+      }
+    },
+    {
+      "id": "edible-alkali-main",
+      "ingredient": "edible-alkali",
+      "amount": {
+        "cn": "0.6g（主面团）",
+        "en": "0.6 g (for main dough)",
+        "fr": "0.6 g (pour la pâte finale)"
+      },
+      "name": {
+        "cn": "食用碱",
+        "en": "Edible alkali (sodium carbonate)",
+        "fr": "Alcali alimentaire"
+      }
+    },
+    {
+      "id": "water-alkali",
+      "ingredient": "water",
+      "amount": {
+        "cn": "10g（化碱用）",
+        "en": "10 g (to dissolve alkali)",
+        "fr": "10 g (pour dissoudre l'alcali)"
+      },
+      "name": {
+        "cn": "清水（化碱用）",
+        "en": "Water (to dissolve alkali)",
+        "fr": "Eau (pour dissoudre l'alcali)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "馒头（老面版）",
+      "steps": [
+        "制作老面：盆中加入350克中筋面粉、5克干酵母和240克清水揉成团，在30°C、湿度70%条件下醒发1小时，随后放入冰箱冷藏一夜。",
+        "第二天制作主面团：将0.6克食用碱用10克清水溶解，加入老面中揉匀。",
+        "加入150克中筋面粉揉成团，揉至表面光滑（或用厨师机4档搅拌10分钟揉光滑）。",
+        "分成10个剂子并揉圆，放入笼屉，醒发至约1.5倍大（约20分钟）。",
+        "凉水上锅，上汽后转小火蒸15分钟，关火后焖5分钟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "成品数量：10个馒头。",
+        "老面发酵条件：30°C、70%湿度先醒发1小时，再冰箱冷藏一夜。"
+      ]
+    },
+    "en": {
+      "title": "Old-Starter Steamed Buns (Mantou)",
+      "steps": [
+        "Make the old starter: combine 350 g all-purpose flour, 5 g dry yeast, and 240 g water into a dough, ferment at 30°C and 70% humidity for 1 hour, then refrigerate overnight.",
+        "The next day, dissolve 0.6 g edible alkali in 10 g water and knead evenly into the old starter.",
+        "Add 150 g all-purpose flour and knead until smooth (or knead in a stand mixer on speed 4 for 10 minutes).",
+        "Divide into 10 portions, shape into smooth rounds, place in a steamer basket, and proof until 1.5 times in size (about 20 minutes).",
+        "Place over cold water, bring to steam, then reduce to low heat and steam for 15 minutes. Turn off the heat and let rest covered for 5 minutes."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Yield: 10 steamed buns.",
+        "Old starter fermentation: 1 hour at 30°C and 70% humidity, followed by overnight refrigeration."
+      ]
+    },
+    "fr": {
+      "title": "Pains vapeur au levain vieux (Mantou)",
+      "steps": [
+        "Préparer le levain vieux : pétrir 350 g de farine tout usage, 5 g de levure sèche et 240 g d'eau en boule, laisser lever 1 heure à 30 °C et 70 % d'humidité, puis réfrigérer toute une nuit.",
+        "Le lendemain, dissoudre 0,6 g d'alcali alimentaire dans 10 g d'eau et pétrir uniformément avec le levain vieux.",
+        "Ajouter 150 g de farine tout usage et pétrir jusqu'à obtenir une pâte lisse (ou 10 minutes au robot à vitesse 4).",
+        "Diviser en 10 pâtons, bouler, déposer dans le panier vapeur et laisser lever à 1,5 fois leur volume (environ 20 minutes).",
+        "Démarrer à l'eau froide ; dès l'apparition de la vapeur, baisser à feu doux et cuire 15 minutes. Couper le feu et laisser reposer 5 minutes à couvert."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Rendement : 10 petits pains vapeur.",
+        "Fermentation du levain vieux : 1 heure à 30 °C et 70 % d'humidité, puis une nuit au réfrigérateur."
+      ]
+    }
+  }
+}

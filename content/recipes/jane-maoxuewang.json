@@ -1,0 +1,461 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-maoxuewang",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=kL-qbxjNZl4",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "beef-tripe",
+      "ingredient": "beef-tripe",
+      "amount": {
+        "cn": "150g",
+        "en": "150g",
+        "fr": "150 g"
+      }
+    },
+    {
+      "id": "beef-omasum",
+      "ingredient": "beef-omasum",
+      "amount": {
+        "cn": "150g",
+        "en": "150g",
+        "fr": "150 g"
+      }
+    },
+    {
+      "id": "aorta",
+      "ingredient": "aorta",
+      "amount": {
+        "cn": "150g",
+        "en": "150g",
+        "fr": "150 g"
+      }
+    },
+    {
+      "id": "duck-blood",
+      "ingredient": "duck-blood",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "eel",
+      "ingredient": "eel",
+      "amount": {
+        "cn": "2条",
+        "en": "2 whole",
+        "fr": "2 pièces"
+      }
+    },
+    {
+      "id": "pork-intestine",
+      "ingredient": "pork-intestine",
+      "amount": {
+        "cn": "150g",
+        "en": "150g",
+        "fr": "150 g"
+      },
+      "name": {
+        "cn": "卤肥肠",
+        "en": "Braised pork intestines",
+        "fr": "Intestins de porc braisés"
+      }
+    },
+    {
+      "id": "luncheon-meat",
+      "ingredient": "luncheon-meat",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      }
+    },
+    {
+      "id": "bean-sprouts",
+      "ingredient": "bean-sprouts",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "黄豆芽",
+        "en": "Soybean sprouts",
+        "fr": "Pousses de soja"
+      }
+    },
+    {
+      "id": "green-garlic",
+      "ingredient": "green-garlic",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "青蒜苗",
+        "en": "Green garlic shoots",
+        "fr": "Jeunes pousses d'ail vert"
+      }
+    },
+    {
+      "id": "celery",
+      "ingredient": "celery",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      }
+    },
+    {
+      "id": "scallion-base",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "葱花（炝锅用）",
+        "en": "Chopped scallions (for stir-frying)",
+        "fr": "Cébette hachée (pour la base)"
+      }
+    },
+    {
+      "id": "ginger-base",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "姜末（炝锅用）",
+        "en": "Minced ginger (for stir-frying)",
+        "fr": "Gingembre haché (pour la base)"
+      }
+    },
+    {
+      "id": "garlic-base",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "蒜末（炝锅用）",
+        "en": "Minced garlic (for stir-frying)",
+        "fr": "Ail haché (pour la base)"
+      }
+    },
+    {
+      "id": "scallion-topping",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "葱花（泼油用）",
+        "en": "Chopped scallions (for oil pour)",
+        "fr": "Cébette hachée (pour l'huile chaude)"
+      }
+    },
+    {
+      "id": "garlic-topping",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "蒜末（泼油用）",
+        "en": "Minced garlic (for oil pour)",
+        "fr": "Ail haché (pour l'huile chaude)"
+      }
+    },
+    {
+      "id": "cilantro-topping",
+      "ingredient": "cilantro",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "香菜（泼油用）",
+        "en": "Cilantro (for oil pour)",
+        "fr": "Coriandre (pour l'huile chaude)"
+      }
+    },
+    {
+      "id": "dried-chili-topping",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "干辣椒段（泼油用）",
+        "en": "Dried chili segments (for oil pour)",
+        "fr": "Piments séchés coupés (pour l'huile chaude)"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-topping",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "花椒（泼油用）",
+        "en": "Sichuan peppercorns (for oil pour)",
+        "fr": "Poivre du Sichuan rouge (pour l'huile chaude)"
+      }
+    },
+    {
+      "id": "green-sichuan-peppercorn-topping",
+      "ingredient": "green-sichuan-peppercorn",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "麻椒（泼油用）",
+        "en": "Green Sichuan peppercorns (for oil pour)",
+        "fr": "Poivre du Sichuan vert (pour l'huile chaude)"
+      }
+    },
+    {
+      "id": "doubanjiang",
+      "ingredient": "doubanjiang",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "hotpot-base",
+      "ingredient": "hotpot-base",
+      "amount": {
+        "cn": "1块（约90g）",
+        "en": "1 block (~90g)",
+        "fr": "1 bloc (env. 90 g)"
+      }
+    },
+    {
+      "id": "daokou-chili-base",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "刀口辣椒（或干辣椒段20g、花椒5g、麻椒5g）",
+        "en": "Daokou chopped chili (or 20g dried chili, 5g red & 5g green Sichuan peppercorns)",
+        "fr": "Piment haché à la façon du Sichuan (ou 20 g piment séché, 5 g poivre rouge et 5 g vert)"
+      }
+    },
+    {
+      "id": "cooking-wine",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      }
+    },
+    {
+      "id": "light-soy-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "生抽",
+        "en": "Light soy sauce",
+        "fr": "Sauce soja claire"
+      }
+    },
+    {
+      "id": "oyster-sauce",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      }
+    },
+    {
+      "id": "white-pepper",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      }
+    },
+    {
+      "id": "msg",
+      "ingredient": "msg",
+      "amount": {
+        "cn": "4g",
+        "en": "4g",
+        "fr": "4 g"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "water",
+      "ingredient": "water",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      }
+    },
+    {
+      "id": "beef-bone-broth",
+      "ingredient": "beef-bone-broth",
+      "amount": {
+        "cn": "600g",
+        "en": "600g",
+        "fr": "600 g"
+      },
+      "name": {
+        "cn": "牛骨汤（或鸡汤、猪骨汤等）",
+        "en": "Beef bone broth (or chicken/pork bone broth)",
+        "fr": "Bouillon d'os de bœuf (ou bouillon de poulet/porc)"
+      }
+    },
+    {
+      "id": "oil-veggies",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（炒素菜用）",
+        "en": "Oil (for stir-frying vegetables)",
+        "fr": "Huile (pour sauter les légumes)"
+      }
+    },
+    {
+      "id": "oil-base",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "菜籽油（炒底料用）",
+        "en": "Rapeseed oil (for frying base)",
+        "fr": "Huile de colza (pour la base)"
+      }
+    },
+    {
+      "id": "oil-pour",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "菜籽油（泼油用）",
+        "en": "Rapeseed oil (for hot oil pour)",
+        "fr": "Huile de colza (pour l'huile chaude)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "毛血旺",
+      "steps": [
+        "分批焯水：毛肚、百叶和黄喉焯水10秒捞出；卤肥肠和午餐肉焯水1分钟捞出；鸭血焯水30秒捞出；鳝鱼焯水30秒捞出。",
+        "起锅烧油，油热后下入黄豆芽、青蒜苗和芹菜，加盐大火煸炒至断生，盛出铺在盆底。",
+        "锅中加入100g菜籽油，烧至120°C，下入炝锅用的葱花、姜末、蒜末、豆瓣酱、刀口辣椒和火锅底料，炒出红油约2–3分钟。",
+        "加入适量清水或高汤，调入料酒、生抽、蚝油、白胡椒粉、糖、味精和盐，大火煮开后转小火煮5分钟，滤出料渣并将红油倒回锅中。",
+        "下入焯好水的鸭血、鳝鱼、卤肥肠和午餐肉煮5分钟；出锅前加入毛肚、百叶和黄喉再煮30秒。",
+        "连汤带料倒入铺有素菜的盆中，表面撒上泼油用的葱花、蒜末和香菜。",
+        "另起锅倒入200g菜籽油烧至180°C后关火，下入干辣椒段、花椒和麻椒炸香，迅速泼在葱花、蒜末和香菜上即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "炒底料油温控制在120°C，泼油油温为180°C。",
+        "高汤可用牛骨汤、鸡汤或猪骨汤替代。"
+      ]
+    },
+    "en": {
+      "title": "Maoxuewang (Spicy Sichuan Blood & Offal Hot Pot)",
+      "steps": [
+        "Blanch the meats in batches: beef tripe, omasum, and aorta for 10 seconds; braised pork intestines and luncheon meat for 1 minute; duck blood curd for 30 seconds; and eel for 30 seconds. Drain and set aside.",
+        "Heat a little oil in a wok until hot, add the soybean sprouts, green garlic shoots, and celery with a pinch of salt, stir-fry over high heat until just tender-crisp, and spread at the bottom of a large serving bowl.",
+        "Heat 100g rapeseed oil to 120°C, add the base scallions, ginger, garlic, doubanjiang, daokou chili, and hotpot base, and stir-fry for 2–3 minutes until fragrant red oil separates.",
+        "Pour in water and broth, season with cooking wine, light soy sauce, oyster sauce, white pepper, sugar, MSG, and salt, bring to a boil over high heat, then simmer on low for 5 minutes. Strain out the solids and return the red oil and broth to the wok.",
+        "Add the blanched duck blood, eel, braised pork intestines, and luncheon meat and simmer for 5 minutes; add the beef tripe, omasum, and aorta and cook for 30 seconds just before turning off the heat.",
+        "Pour everything over the vegetables in the serving bowl and top with the finishing chopped scallions, minced garlic, and cilantro.",
+        "Heat 200g rapeseed oil in a clean pan to 180°C, turn off the heat, add the dried chili segments, red Sichuan peppercorns, and green Sichuan peppercorns to bloom briefly, and immediately pour over the aromatics on top."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Fry the spicy base at 120°C and heat the finishing oil to 180°C before pouring.",
+        "Beef bone broth may be substituted with chicken broth or pork bone broth."
+      ]
+    },
+    "fr": {
+      "title": "Maoxuewang (marmite épicée du Sichuan au sang de canard et abats)",
+      "steps": [
+        "Blanchissez les viandes et abats par lots : les tripes, le feuillet et l'aorte 10 secondes ; les intestins braisés et la viande en boîte 1 minute ; le sang de canard coagulé 30 secondes ; l'anguille 30 secondes. Égouttez.",
+        "Chauffez un peu d'huile dans un wok, faites sauter les pousses de soja, l'ail vert et le céleri à feu vif avec du sel jusqu'à ce qu'ils soient juste tendres, puis disposez-les au fond d'un grand plat.",
+        "Chauffez 100 g d'huile de colza à 120 °C, ajoutez la cébette, le gingembre et l'ail de la base, le doubanjiang, le piment haché et la base de fondue, et faites revenir 2 à 3 minutes jusqu'à obtenir une huile rouge parfumée.",
+        "Versez l'eau et le bouillon, ajoutez le vin de cuisine, la sauce soja claire, la sauce huître, le poivre blanc, le sucre, le glutamate et le sel. Portez à ébullition, puis laissez mijoter 5 minutes à feu doux. Filtrez les résidus et reversez l'huile et le bouillon dans le wok.",
+        "Ajoutez le sang de canard, l'anguille, les intestins braisés et la viande en boîte, et laissez cuire 5 minutes ; ajoutez les tripes, le feuillet et l'aorte 30 secondes avant de retirer du feu.",
+        "Versez le tout sur les légumes dans le plat et parsemez de cébette hachée, d'ail haché et de coriandre de finition.",
+        "Chauffez 200 g d'huile de colza à 180 °C, coupez le feu, ajoutez les piments séchés et les poivres du Sichuan rouge et vert pour les parfumer, puis versez immédiatement sur la garniture aromatique."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Faites revenir la base épicée à 120 °C et chauffez l'huile de finition à 180 °C avant de la verser.",
+        "Le bouillon d'os de bœuf peut être remplacé par du bouillon de poulet ou d'os de porc."
+      ]
+    }
+  }
+}

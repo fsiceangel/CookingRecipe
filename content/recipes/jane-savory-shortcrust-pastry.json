@@ -1,0 +1,140 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-savory-shortcrust-pastry",
+  "tags": [
+    "bakery"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=ImxOS7XDffU",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "egg-yolk-savory-pastry",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "4克",
+        "en": "4 g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "蛋黄",
+        "en": "Egg yolk",
+        "fr": "Jaune d'œuf"
+      }
+    },
+    {
+      "id": "water-savory-pastry",
+      "ingredient": "water",
+      "amount": {
+        "cn": "18克",
+        "en": "18 g",
+        "fr": "18 g"
+      },
+      "name": {
+        "cn": "清水",
+        "en": "Water",
+        "fr": "Eau"
+      }
+    },
+    {
+      "id": "sugar-savory-pastry",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "2克",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "糖",
+        "en": "Sugar",
+        "fr": "Sucre"
+      }
+    },
+    {
+      "id": "salt-savory-pastry",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "1克",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "盐",
+        "en": "Salt",
+        "fr": "Sel"
+      }
+    },
+    {
+      "id": "cake-flour-savory-pastry",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "105克",
+        "en": "105 g",
+        "fr": "105 g"
+      },
+      "name": {
+        "cn": "低筋面粉",
+        "en": "Cake flour",
+        "fr": "Farine à gâteau"
+      }
+    },
+    {
+      "id": "butter-savory-pastry",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "70克",
+        "en": "70 g",
+        "fr": "70 g"
+      },
+      "name": {
+        "cn": "黄油",
+        "en": "Butter",
+        "fr": "Beurre"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "咸酥皮（咸塔皮）",
+      "steps": [
+        "将4克蛋黄、18克清水、2克糖和1克盐搅拌均匀，放入冰箱冷藏备用。",
+        "将105克低筋面粉与70克黄油放入料理机打碎。",
+        "倒入冷藏好的蛋黄混合液拌匀，捏整理成团（不要过度揉面），放入冰箱冷藏1小时。",
+        "取出冷藏醒好的面团擀成饼状，铺入派盘或塔盘压平，表面扎孔后再冷藏定型，随后即可填入馅料并按200°C烘烤30分钟（中途可加盖锡纸）。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "原视频说明“其余操作同上”，即整理成团后同样冷藏1小时，再擀开入模、扎孔冷藏，并可按200°C烤约30分钟（中途视情况加盖锡纸）。",
+        "适合用作各类咸派或咸塔的饼底。"
+      ]
+    },
+    "en": {
+      "title": "Savory Shortcrust Pastry (Savory Tart Crust)",
+      "steps": [
+        "Whisk 4 g egg yolk, 18 g water, 2 g sugar, and 1 g salt until combined, then refrigerate until chilled.",
+        "Pulse 105 g cake flour and 70 g butter in a food processor until crumbly.",
+        "Pour in the chilled egg-yolk mixture, mix until combined, and press into a dough ball without over-kneading. Refrigerate for 1 hour.",
+        "Roll out the chilled dough, fit evenly into a pie or tart pan, prick holes in the base, and refrigerate before filling and baking at 200°C for 30 minutes (cover with foil partway through if needed)."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "The description specifies following the same handling as the sweet pastry after forming the dough ball: chill for 1 hour, roll out, line the pan, prick holes, chill, and bake at 200°C for 30 minutes (covering with foil partway if needed).",
+        "Suitable as a crust base for savory pies, quiches, or savory tarts."
+      ]
+    },
+    "fr": {
+      "title": "Pâte brisée salée (fond de tarte salé)",
+      "steps": [
+        "Mélanger 4 g de jaune d'œuf, 18 g d'eau, 2 g de sucre et 1 g de sel jusqu'à dissolution, puis placer au réfrigérateur.",
+        "Mixer 105 g de farine à gâteau et 70 g de beurre au robot jusqu'à obtenir une texture sableuse.",
+        "Incorporer le mélange liquide bien froid, amalgamer et former une boule sans trop pétrir, puis réfrigérer pendant 1 heure.",
+        "Étaler la pâte reposée, foncer un moule à tarte ou à tourte, piquer le fond et réfrigérer avant de garnir et d'enfourner à 200 °C pour 30 minutes (couvrir de papier aluminium en cours de cuisson si besoin)."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La description indique de suivre ensuite les mêmes étapes que la pâte sucrée : réfrigérer 1 heure, étaler, foncer le moule, piquer, réfrigérer puis cuire à 200 °C pendant 30 minutes (couvrir d'aluminium si nécessaire).",
+        "Convient comme fond de tarte salée ou de tourte salée."
+      ]
+    }
+  }
+}

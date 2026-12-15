@@ -1,0 +1,127 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-french-buttercream-yolk",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=L9w08yZ98Sg",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "egg-yolk",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "60g",
+        "en": "60g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "蛋黄",
+        "en": "Egg yolks",
+        "fr": "Jaunes d'œufs"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine sugar",
+        "fr": "Sucre fin"
+      }
+    },
+    {
+      "id": "water",
+      "ingredient": "water",
+      "amount": {
+        "cn": "24g",
+        "en": "24g",
+        "fr": "24 g"
+      },
+      "name": {
+        "cn": "水",
+        "en": "Water",
+        "fr": "Eau"
+      }
+    },
+    {
+      "id": "butter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "黄油（室温软化）",
+        "en": "Butter (room-temperature softened)",
+        "fr": "Beurre (ramolli à température ambiante)"
+      }
+    },
+    {
+      "id": "rum",
+      "ingredient": "rum",
+      "amount": {
+        "cn": "10g（可选）",
+        "en": "10g (optional)",
+        "fr": "10 g (facultatif)"
+      },
+      "name": {
+        "cn": "朗姆酒",
+        "en": "Rum",
+        "fr": "Rhum"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "法式白脱奶油（蛋黄版）",
+      "steps": [
+        "将蛋黄用打蛋器最高档打发（也可隔热水打发）至颜色泛白、体积膨胀至约原来的三倍。",
+        "小锅中加入细砂糖与清水，中火加热至115–117°C。",
+        "将糖水呈细流线型倒入蛋黄中，同时高速搅打至浓稠且能堆叠出缎带状的炸蛋面糊（法式蛋黄糖水糊）。",
+        "将室温软化的黄油打发，分次加入炸蛋面糊并打发均匀。",
+        "加入朗姆酒（可选），继续打发均匀即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "风味最为浓郁；打发蛋黄时也可隔热水辅助。可根据需要加入坚果酱、果泥、咖啡或巧克力等调味。"
+      ]
+    },
+    "en": {
+      "title": "French Buttercream (Egg Yolk Base)",
+      "steps": [
+        "Whip the egg yolks on the highest speed (optionally over a warm water bath) until pale and tripled in volume.",
+        "Combine the fine sugar and water in a small saucepan and heat over medium heat to 115–117°C.",
+        "Pour the hot syrup into the yolks in a thin stream while whipping continuously until thick and falling in stacked ribbons (pâte à bombe).",
+        "Whip the room-temperature softened butter, then gradually add the pâte à bombe in batches and beat until smooth.",
+        "Add the rum (optional) and whip until evenly combined."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Richest version; yolks can optionally be whipped over a warm water bath. Can be flavored with nut pastes, fruit purées, coffee, or chocolate."
+      ]
+    },
+    "fr": {
+      "title": "Crème au beurre française (aux jaunes d'œufs)",
+      "steps": [
+        "Fouetter les jaunes d'œufs à vitesse maximale (éventuellement au bain-marie chaud) jusqu'à ce qu'ils blanchissent et triplent de volume.",
+        "Chauffer le sucre fin et l'eau à feu moyen jusqu'à 115–117 °C dans une petite casserole.",
+        "Verser le sirop en mince filet sur les jaunes tout en fouettant jusqu'à obtenir une pâte à bombe épaisse formant un ruban.",
+        "Fouetter le beurre ramolli à température ambiante, puis incorporer la pâte à bombe en plusieurs fois jusqu'à consistance lisse.",
+        "Ajouter le rhum (facultatif) et fouetter jusqu'à homogénéité."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Version la plus riche ; les jaunes peuvent aussi être fouettés au bain-marie chaud. Peut être aromatisée avec du praliné, des purées de fruits, du café ou du chocolat."
+      ]
+    }
+  }
+}

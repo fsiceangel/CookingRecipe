@@ -1,0 +1,339 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-bazi-rou",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=SJPsiNE6i6c",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "pork-belly-skin-on",
+      "ingredient": "pork-belly",
+      "amount": {
+        "cn": "500g",
+        "en": "500g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "带皮五花肉",
+        "en": "Skin-on pork belly",
+        "fr": "Poitrine de porc avec couenne"
+      }
+    },
+    {
+      "id": "cooking-wine",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "料酒",
+        "en": "Cooking wine",
+        "fr": "Vin de cuisine"
+      }
+    },
+    {
+      "id": "light-soy-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "酱油（生抽）",
+        "en": "Light soy sauce",
+        "fr": "Sauce soja claire"
+      }
+    },
+    {
+      "id": "sweet-bean-sauce",
+      "ingredient": "sweet-bean-sauce",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "甜面酱",
+        "en": "Sweet bean sauce",
+        "fr": "Sauce aux haricots sucrée"
+      }
+    },
+    {
+      "id": "dark-soy-sauce",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "老抽",
+        "en": "Dark soy sauce",
+        "fr": "Sauce soja noire"
+      }
+    },
+    {
+      "id": "rock-sugar",
+      "ingredient": "rock-sugar",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "冰糖",
+        "en": "Rock sugar",
+        "fr": "Sucre candi"
+      }
+    },
+    {
+      "id": "scallion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "大葱",
+        "en": "Scallion",
+        "fr": "Ciboule"
+      }
+    },
+    {
+      "id": "ginger",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "生姜",
+        "en": "Ginger",
+        "fr": "Gingembre"
+      }
+    },
+    {
+      "id": "garlic",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "大蒜",
+        "en": "Garlic",
+        "fr": "Ail"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐",
+        "en": "Salt",
+        "fr": "Sel"
+      }
+    },
+    {
+      "id": "egg",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "4个",
+        "en": "4",
+        "fr": "4"
+      },
+      "name": {
+        "cn": "鸡蛋",
+        "en": "Eggs",
+        "fr": "Œufs"
+      }
+    },
+    {
+      "id": "green-pepper",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "4个",
+        "en": "4",
+        "fr": "4"
+      },
+      "name": {
+        "cn": "青椒",
+        "en": "Green peppers",
+        "fr": "Piments verts"
+      }
+    },
+    {
+      "id": "star-anise",
+      "ingredient": "star-anise",
+      "amount": {
+        "cn": "1个",
+        "en": "1 star",
+        "fr": "1 étoile"
+      },
+      "name": {
+        "cn": "八角",
+        "en": "Star anise",
+        "fr": "Anis étoilé"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "花椒",
+        "en": "Sichuan peppercorns",
+        "fr": "Poivre du Sichuan"
+      }
+    },
+    {
+      "id": "cinnamon-bark",
+      "ingredient": "cinnamon-bark",
+      "amount": {
+        "cn": "2（原视频仅标“2”，未标单位）",
+        "en": "2 (unit not specified in the video)",
+        "fr": "2 (unité non précisée dans la vidéo)"
+      },
+      "name": {
+        "cn": "桂皮",
+        "en": "Cinnamon bark",
+        "fr": "Écorce de cannelle"
+      }
+    },
+    {
+      "id": "fennel-seeds",
+      "ingredient": "fennel-seeds",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "小茴香",
+        "en": "Fennel seeds",
+        "fr": "Graines de fenouil"
+      }
+    },
+    {
+      "id": "bay-leaf",
+      "ingredient": "bay-leaf",
+      "amount": {
+        "cn": "2片",
+        "en": "2 leaves",
+        "fr": "2 feuilles"
+      },
+      "name": {
+        "cn": "香叶",
+        "en": "Bay leaves",
+        "fr": "Feuilles de laurier"
+      }
+    },
+    {
+      "id": "dried-chili",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "1–2个",
+        "en": "1–2",
+        "fr": "1 à 2"
+      },
+      "name": {
+        "cn": "干辣椒",
+        "en": "Dried chili peppers",
+        "fr": "Piments séchés"
+      }
+    },
+    {
+      "id": "oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（煸炒及炸虎皮用）",
+        "en": "Oil (for sautéing and optional frying)",
+        "fr": "Huile (pour revenir et friture optionnelle)"
+      }
+    },
+    {
+      "id": "boiling-water",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量（没过肉片）；原视频未标克数",
+        "en": "As needed (to submerge the pork); no weight specified in the video",
+        "fr": "Selon les besoins (pour couvrir la viande) ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "开水（另备冷水过蛋）",
+        "en": "Boiling water (plus cold water for cooling eggs)",
+        "fr": "Eau bouillante (et eau froide pour les œufs)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "把子肉",
+      "steps": [
+        "带皮五花肉提前冷冻至稍硬，切成大片。",
+        "锅中加少许油，放入大葱、生姜、大蒜煸炒至微黄，再加入八角、花椒、桂皮、小茴香、香叶和干辣椒煸炒出香味。",
+        "下入五花肉片翻炒均匀，煎至表面微微上色后，沿着锅边依次烹入料酒和生抽（酱油）。",
+        "倒入适量开水没过肉片，加入甜面酱、老抽和冰糖，大火煮开后撇去浮沫。",
+        "转小火加盖炖40分钟；随后放入剥好的鸡蛋（可选提前炸出虎皮）炖10分钟，再放入青椒（可选提前炸出虎皮）继续炖10分钟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "如配料需加鸡蛋和青椒，可先将鸡蛋冷水下锅，水开后煮7分钟捞出过凉水剥壳；再于180°C热油大火下锅（或油煎）至青椒与鸡蛋表面起虎皮后捞出，按步骤炖煮。",
+        "配料表中的“桂皮2”原文未标注克数或片数单位；盐适量在步骤中未单独标明下锅时机，可于调味炖煮时酌情加入。"
+      ]
+    },
+    "en": {
+      "title": "Shandong Braised Pork Belly (Bazi Rou)",
+      "steps": [
+        "Chill the skin-on pork belly in the freezer until firm enough to slice neatly, then cut into large thick slices.",
+        "Heat a little oil in a pot, sauté the scallion, ginger, and garlic until lightly golden, then add the star anise, Sichuan peppercorns, cinnamon bark, fennel seeds, bay leaves, and dried chilies and stir-fry until fragrant.",
+        "Add the pork belly slices, toss evenly, and sear until lightly browned; splash the cooking wine and light soy sauce around the edge of the pot.",
+        "Pour in enough boiling water to cover the pork, add the sweet bean sauce, dark soy sauce, and rock sugar, bring to a boil over high heat, and skim off any scum.",
+        "Reduce to low heat, cover, and braise for 40 minutes. Add the eggs and braise for 10 minutes, then add the green peppers and braise for a final 10 minutes."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Optional prep for eggs and green peppers: place eggs in cold water, boil for 7 minutes after reaching a boil, chill in cold water, and peel. Deep-fry over high heat at 180°C (or pan-fry) until the peppers and eggs develop blistered \"tiger skin\", then drain before braising.",
+        "The description lists cinnamon bark as \"2\" without specifying a unit, and lists salt without specifying when to add it in the steps (season during braising as needed)."
+      ]
+    },
+    "fr": {
+      "title": "Poitrine de porc braisée du Shandong (Bazi Rou)",
+      "steps": [
+        "Placez la poitrine de porc avec couenne au congélateur jusqu'à ce qu'elle soit ferme, puis coupez-la en grandes tranches.",
+        "Chauffez un peu d'huile dans une marmite, faites revenir la ciboule, le gingembre et l'ail jusqu'à légère coloration, puis ajoutez l'anis étoilé, le poivre du Sichuan, la cannelle, le fenouil, le laurier et les piments séchés et faites revenir jusqu'à ce qu'ils soient parfumés.",
+        "Ajoutez les tranches de porc, mélangez bien et faites dorer légèrement ; versez le vin de cuisine puis la sauce soja claire le long du bord de la marmite.",
+        "Couvrez d'eau bouillante, ajoutez la sauce aux haricots sucrée, la sauce soja noire et le sucre candi, portez à ébullition à feu vif et écumez.",
+        "Baissez à feu doux, couvrez et braisez 40 minutes. Ajoutez les œufs et braisez 10 minutes, puis ajoutez les piments verts et poursuivez le braisage 10 minutes."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Préparation optionnelle des œufs et des piments verts : plongez les œufs dans l'eau froide, faites bouillir 7 minutes à partir de l'ébullition, refroidissez dans l'eau froide et écalez. Faites frire à feu vif à 180 °C (ou poêler) jusqu'à obtenir une peau cloquée « tigre », puis égouttez avant de braiser.",
+        "La description indique « 2 » pour l'écorce de cannelle sans préciser d'unité, et mentionne le sel dans les ingrédients sans moment d'ajout explicite dans les étapes."
+      ]
+    }
+  }
+}

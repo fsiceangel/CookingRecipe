@@ -1,0 +1,209 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-caramel-hazelnut-cream-cake",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=9CM5_OZbBkQ",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "sponge-cake-base",
+      "ingredient": "sponge-cake",
+      "amount": {
+        "cn": "1个（6寸日式海绵蛋糕，切3片，每片高1.5厘米）",
+        "en": "1 (6-inch Japanese sponge cake, sliced into 3 layers, 1.5 cm thick each)",
+        "fr": "1 (génoise japonaise de 15 cm, coupée en 3 disques de 1,5 cm d'épaisseur)"
+      },
+      "name": {
+        "cn": "6寸日式海绵蛋糕胚",
+        "en": "6-inch Japanese sponge cake",
+        "fr": "Génoise japonaise (15 cm)"
+      }
+    },
+    {
+      "id": "heavy-cream-frosting",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "450g（朗姆奶油）",
+        "en": "450 g (for rum cream)",
+        "fr": "450 g (pour la crème au rhum)"
+      },
+      "name": {
+        "cn": "高脂淡奶油（蓝风车）",
+        "en": "Heavy whipping cream",
+        "fr": "Crème liquide entière (35 % MG)"
+      }
+    },
+    {
+      "id": "rum-cream",
+      "ingredient": "rum",
+      "amount": {
+        "cn": "18g（朗姆奶油）",
+        "en": "18 g (for rum cream)",
+        "fr": "18 g (pour la crème au rhum)"
+      },
+      "name": {
+        "cn": "朗姆酒（奶油用）",
+        "en": "Rum (for cream)",
+        "fr": "Rhum (pour la crème)"
+      }
+    },
+    {
+      "id": "water-syrup",
+      "ingredient": "water",
+      "amount": {
+        "cn": "50g（糖酒液）",
+        "en": "50 g (for syrup)",
+        "fr": "50 g (pour le sirop)"
+      },
+      "name": {
+        "cn": "凉开水（糖酒液用）",
+        "en": "Cooled boiled water (for syrup)",
+        "fr": "Eau bouillie refroidie (pour le sirop)"
+      }
+    },
+    {
+      "id": "rum-syrup",
+      "ingredient": "rum",
+      "amount": {
+        "cn": "20g（糖酒液）",
+        "en": "20 g (for syrup)",
+        "fr": "20 g (pour le sirop)"
+      },
+      "name": {
+        "cn": "朗姆酒（糖酒液用）",
+        "en": "Rum (for syrup)",
+        "fr": "Rhum (pour le sirop)"
+      }
+    },
+    {
+      "id": "hazelnut-paste-filling",
+      "ingredient": "hazelnut-paste",
+      "amount": {
+        "cn": "60g（每层夹心30g）",
+        "en": "60 g (30 g per filling layer)",
+        "fr": "60 g (30 g par couche de garniture)"
+      },
+      "name": {
+        "cn": "法芙娜榛子酱",
+        "en": "Valrhona hazelnut paste",
+        "fr": "Pâte de noisette Valrhona"
+      }
+    },
+    {
+      "id": "hazelnuts-caramel",
+      "ingredient": "hazelnuts",
+      "amount": {
+        "cn": "100g（熟，或生榛子仁烤熟）",
+        "en": "100 g (roasted, or raw hazelnuts roasted before caramelizing)",
+        "fr": "100 g (torréfiées, ou crues à torréfier)"
+      },
+      "name": {
+        "cn": "榛子仁（焦糖榛子用）",
+        "en": "Hazelnuts (for caramelized hazelnuts)",
+        "fr": "Noisettes (pour les noisettes caramélisées)"
+      }
+    },
+    {
+      "id": "sugar-caramel",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "25g（焦糖榛子）",
+        "en": "25 g (for caramelized hazelnuts)",
+        "fr": "25 g (pour les noisettes caramélisées)"
+      },
+      "name": {
+        "cn": "细砂糖（焦糖榛子用）",
+        "en": "Fine sugar (for caramelized hazelnuts)",
+        "fr": "Sucre fin (pour les noisettes caramélisées)"
+      }
+    },
+    {
+      "id": "water-caramel",
+      "ingredient": "water",
+      "amount": {
+        "cn": "10g（焦糖榛子）",
+        "en": "10 g (for caramelized hazelnuts)",
+        "fr": "10 g (pour les noisettes caramélisées)"
+      },
+      "name": {
+        "cn": "清水（焦糖榛子用）",
+        "en": "Water (for caramelized hazelnuts)",
+        "fr": "Eau (pour les noisettes caramélisées)"
+      }
+    },
+    {
+      "id": "butter-caramel",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "5g（焦糖榛子）",
+        "en": "5 g (for caramelized hazelnuts)",
+        "fr": "5 g (pour les noisettes caramélisées)"
+      },
+      "name": {
+        "cn": "黄油（焦糖榛子用）",
+        "en": "Butter (for caramelized hazelnuts)",
+        "fr": "Beurre (pour les noisettes caramélisées)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "焦糖榛果奶油蛋糕",
+      "steps": [
+        "制作焦糖榛子：若使用生榛子仁，先放入160°C烤箱烘烤约10分钟至熟（也可直接使用熟榛子仁）。",
+        "锅中加入25克细砂糖和10克清水，中火加热至呈焦糖色。",
+        "倒入烘烤好的榛子仁拌匀，转小火继续加热至深焦糖色后关火，加入5克黄油拌匀，趁热将榛子仁一颗颗分离开；取部分切碎备用，另留6颗整颗作装饰。",
+        "调制糖酒液：将50克凉开水与20克朗姆酒混合均匀。",
+        "打发朗姆奶油：在450克高脂淡奶油中加入18克朗姆酒，打发至硬性发泡。",
+        "组合蛋糕：底层蛋糕胚刷约20克糖酒液，依次铺上30克法芙娜榛子酱、10克焦糖榛子碎和100克朗姆奶油；盖上第二片蛋糕胚，重复刷糖酒液、加榛子酱、焦糖榛子碎和朗姆奶油。",
+        "盖上第三片蛋糕胚，用剩余朗姆奶油抹面并裱花，最后放上6颗整颗焦糖榛子并撒上5克焦糖榛子碎装饰。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "蛋糕胚采用6寸不刷糖酒液版本日式海绵蛋糕，切3片，每片厚1.5厘米；糖酒液每层用量约20克。",
+        "夹心每层使用30克法芙娜榛子酱、10克焦糖榛子碎与100克朗姆奶油；表面装饰使用6颗整颗焦糖榛子和5克焦糖榛子碎。",
+        "裱花嘴型号：圣安娜大号686。"
+      ]
+    },
+    "en": {
+      "title": "Caramel Hazelnut Cream Cake",
+      "steps": [
+        "Make the caramelized hazelnuts: if using raw hazelnuts, roast at 160°C for about 10 minutes (or use pre-roasted hazelnuts).",
+        "Combine 25 g fine sugar and 10 g water in a pan and heat over medium heat until amber caramel forms.",
+        "Add the roasted hazelnuts and stir to coat, then cook over low heat until deep caramel color. Turn off the heat, stir in 5 g butter, and separate the hazelnuts while hot; chop the portion needed for filling and garnish, reserving 6 whole hazelnuts for topping.",
+        "Mix 50 g cooled boiled water and 20 g rum to make the soaking syrup.",
+        "Add 18 g rum to 450 g heavy whipping cream and whip to stiff peaks.",
+        "Assemble: brush the bottom sponge layer with 20 g syrup, then layer with 30 g Valrhona hazelnut paste, 10 g chopped caramelized hazelnuts, and 100 g rum cream. Place the second sponge layer on top and repeat with 20 g syrup, 30 g hazelnut paste, 10 g chopped caramelized hazelnuts, and 100 g rum cream.",
+        "Top with the third sponge layer, frost and pipe with the remaining rum cream, and garnish with 6 whole caramelized hazelnuts and 5 g chopped caramelized hazelnuts."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Uses a 6-inch Japanese sponge cake (non-syrup-brushed recipe), sliced into 3 layers of 1.5 cm height; about 20 g syrup is brushed per layer.",
+        "Each filling layer uses 30 g Valrhona hazelnut paste, 10 g chopped caramelized hazelnuts, and 100 g rum cream; top decoration uses 6 whole caramelized hazelnuts and 5 g chopped caramelized hazelnuts.",
+        "Piping tip used: large Saint-Honoré #686."
+      ]
+    },
+    "fr": {
+      "title": "Gâteau à la crème et aux noisettes caramélisées",
+      "steps": [
+        "Préparer les noisettes caramélisées : si vous utilisez des noisettes crues, torréfiez-les au four à 160 °C pendant environ 10 minutes (ou utilisez des noisettes déjà torréfiées).",
+        "Mettre 25 g de sucre fin et 10 g d'eau dans une casserole et chauffer à feu moyen jusqu'à obtenir une couleur caramel.",
+        "Ajouter les noisettes torréfiées, mélanger et poursuivre à feu doux jusqu'à un caramel foncé. Couper le feu, incorporer 5 g de beurre et séparer les noisettes encore chaudes ; en concasser une partie et en réserver 6 entières pour le décor.",
+        "Mélanger 50 g d'eau bouillie refroidie et 20 g de rhum pour préparer le sirop d'imbibage.",
+        "Ajouter 18 g de rhum à 450 g de crème liquide entière et fouetter jusqu'à obtenir une chantilly ferme.",
+        "Monter le gâteau : imbiber le premier disque de génoise avec 20 g de sirop, puis étaler 30 g de pâte de noisette Valrhona, 10 g de noisettes caramélisées concassées et 100 g de crème au rhum. Poser le deuxième disque et répéter l'opération.",
+        "Poser le troisième disque, lisser et pocher le reste de crème au rhum, puis décorer avec les 6 noisettes caramélisées entières et 5 g de noisettes caramélisées concassées."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Utilise une génoise japonaise de 15 cm (version sans sirop de base), tranchée en 3 disques de 1,5 cm d'épaisseur ; environ 20 g de sirop par couche.",
+        "Chaque couche de garniture comprend 30 g de pâte de noisette Valrhona, 10 g de noisettes caramélisées concassées et 100 g de crème au rhum ; la décoration utilise 6 noisettes caramélisées entières et 5 g concassées.",
+        "Douille utilisée : grande douille Saint-Honoré 686."
+      ]
+    }
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-meatball-braised-casserole",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=tj5kFjN_zjw",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "tofu",
+      "ingredient": "tofu",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      }
+    },
+    {
+      "id": "water-tofu-soak",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（煮泡豆腐用）",
+        "en": "Water (for simmering and soaking tofu)",
+        "fr": "Eau (pour blanchir et tremper le tofu)"
+      }
+    },
+    {
+      "id": "salt-tofu-soak",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（煮泡豆腐用）",
+        "en": "Salt (for simmering and soaking tofu)",
+        "fr": "Sel (pour blanchir et tremper le tofu)"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-tofu-soak",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "花椒面（煮泡豆腐用）",
+        "en": "Ground Sichuan peppercorn (for simmering and soaking tofu)",
+        "fr": "Poivre du Sichuan moulu (pour blanchir et tremper le tofu)"
+      }
+    },
+    {
+      "id": "glass-noodles",
+      "ingredient": "glass-noodles",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "干粉条",
+        "en": "Dried glass noodles",
+        "fr": "Vermicelles secs"
+      }
+    },
+    {
+      "id": "napa-cabbage",
+      "ingredient": "napa-cabbage",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      }
+    },
+    {
+      "id": "wood-ear-mushroom",
+      "ingredient": "wood-ear-mushroom",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "泡发木耳",
+        "en": "Rehydrated wood ear mushrooms",
+        "fr": "Champignons noirs réhydratés"
+      }
+    },
+    {
+      "id": "mushroom",
+      "ingredient": "mushroom",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "carrot",
+      "ingredient": "carrot",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "leafy-greens",
+      "ingredient": "leafy-greens",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "pork-meatballs",
+      "ingredient": "pork-meatballs",
+      "amount": {
+        "cn": "10个",
+        "en": "10 pieces",
+        "fr": "10 pièces"
+      },
+      "name": {
+        "cn": "丸子（干炸丸子）",
+        "en": "Fried pork meatballs",
+        "fr": "Boulettes de porc frites"
+      }
+    },
+    {
+      "id": "oil-stirfry",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "植物油",
+        "en": "Vegetable oil",
+        "fr": "Huile végétale"
+      }
+    },
+    {
+      "id": "scallion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "大葱",
+        "en": "Scallion",
+        "fr": "Ciboule"
+      }
+    },
+    {
+      "id": "ginger",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "生姜",
+        "en": "Ginger",
+        "fr": "Gingembre"
+      }
+    },
+    {
+      "id": "garlic-slices",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "蒜片",
+        "en": "Sliced garlic",
+        "fr": "Ail en lamelles"
+      }
+    },
+    {
+      "id": "chili-powder",
+      "ingredient": "chili-powder",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "细辣椒粉",
+        "en": "Fine chili powder",
+        "fr": "Poudre de piment fine"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-stirfry",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "花椒粉（炒香用）",
+        "en": "Sichuan peppercorn powder (for frying)",
+        "fr": "Poivre du Sichuan moulu (pour la cuisson)"
+      }
+    },
+    {
+      "id": "water-broth",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（炖煮用）",
+        "en": "Water (for braising)",
+        "fr": "Eau (pour le braisage)"
+      }
+    },
+    {
+      "id": "light-soy-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "生抽",
+        "en": "Light soy sauce",
+        "fr": "Sauce soja claire"
+      }
+    },
+    {
+      "id": "oyster-sauce",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "salt-seasoning",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（调味用）",
+        "en": "Salt (for seasoning)",
+        "fr": "Sel (pour l'assaisonnement)"
+      }
+    },
+    {
+      "id": "cilantro",
+      "ingredient": "cilantro",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "garlic-minced",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蒜末（出锅前撒入）",
+        "en": "Minced garlic (for finishing)",
+        "fr": "Ail haché (pour finir)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "丸子烩菜",
+      "steps": [
+        "豆腐切片；锅中加水、适量盐和花椒面煮开，放入豆腐煮开后连同花椒水一起盛出，浸泡10分钟（此步可省略，加上风味更佳）。",
+        "锅中倒入植物油开大火，加入20g大葱、10g生姜、20g蒜片爆香约1分钟，关火后加入10g细辣椒粉和2g花椒粉炒香。",
+        "加入清水大火煮开，放入豆腐、100g白菜、50g蘑菇、适量胡萝卜、50g泡发木耳和50g干粉条。",
+        "加入10g生抽、10g蚝油、适量盐和2g糖调味，转小火加盖煮15分钟。",
+        "放入10个丸子再煮5分钟，最后下入适量青菜煮1分钟。",
+        "出锅前撒上适量香菜和蒜末即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "步骤1用花椒盐水煮泡豆腐可省略，但加上风味更佳。",
+        "胡萝卜、青菜、香菜和出锅蒜末出现在制作步骤中，原文字说明未标具体克数。"
+      ]
+    },
+    "en": {
+      "title": "Braised Meatball and Vegetable Casserole",
+      "steps": [
+        "Slice the tofu. Bring water, salt, and ground Sichuan peppercorn to a boil, add the tofu and bring back to a boil, then transfer tofu and peppercorn water together to a bowl and soak for 10 minutes (optional, for better flavor).",
+        "Heat vegetable oil in a wok over high heat, add 20g scallion, 10g ginger, and 20g sliced garlic, and stir-fry for about 1 minute until fragrant. Turn off the heat, then stir in 10g fine chili powder and 2g Sichuan peppercorn powder until aromatic.",
+        "Add water and bring to a boil over high heat, then add the tofu, 100g napa cabbage, 50g mushrooms, carrot, 50g rehydrated wood ear mushrooms, and 50g dried glass noodles.",
+        "Season with 10g light soy sauce, 10g oyster sauce, salt, and 2g sugar; reduce to low heat, cover, and simmer for 15 minutes.",
+        "Add 10 fried meatballs and simmer for 5 minutes, then add leafy greens and cook for 1 minute.",
+        "Sprinkle with cilantro and minced garlic before serving."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Simmering and soaking the tofu in salted Sichuan peppercorn water (step 1) is optional, but enhances flavor.",
+        "Carrot, leafy greens, cilantro, and finishing minced garlic appear in the method without stated weights in the source description."
+      ]
+    },
+    "fr": {
+      "title": "Ragoût de boulettes de porc et légumes",
+      "steps": [
+        "Couper le tofu en tranches. Porter à ébullition de l'eau avec du sel et du poivre du Sichuan moulu, ajouter le tofu, reporter à ébullition puis retirer le tofu avec son eau parfumée et laisser tremper 10 minutes (facultatif mais recommandé).",
+        "Faire chauffer de l'huile végétale dans un wok à feu vif, faire revenir 20 g de ciboule, 10 g de gingembre et 20 g d'ail en lamelles environ 1 minute jusqu'à ce qu'ils soient parfumés. Couper le feu et ajouter 10 g de poudre de piment fine et 2 g de poivre du Sichuan moulu pour les torréfier brièvement.",
+        "Verser de l'eau et porter à ébullition à feu vif, puis ajouter le tofu, 100 g de chou chinois, 50 g de champignons, des carottes, 50 g de champignons noirs réhydratés et 50 g de vermicelles secs.",
+        "Assaisonner avec 10 g de sauce soja claire, 10 g de sauce huître, du sel et 2 g de sucre ; baisser à feu doux, couvrir et laisser mijoter 15 minutes.",
+        "Ajouter 10 boulettes frites et laisser mijoter 5 minutes, puis ajouter les légumes verts et cuire 1 minute.",
+        "Parsemer de coriandre et d'ail haché juste avant de servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "L'étape 1 (blanchiment et trempage du tofu dans l'eau salée au poivre du Sichuan) est facultative mais améliore la saveur.",
+        "Les carottes, légumes verts, coriandre et l'ail haché final apparaissent dans les étapes sans poids précisé dans la description d'origine."
+      ]
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-matcha-pound-cake",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=2XHXKywv9cc",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "cake-flour-batter",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "90g",
+        "en": "90 g",
+        "fr": "90 g"
+      },
+      "name": {
+        "cn": "低筋面粉（蛋糕面糊）",
+        "en": "Cake flour (cake batter)",
+        "fr": "Farine à gâteau (appareil)"
+      }
+    },
+    {
+      "id": "matcha-batter",
+      "ingredient": "matcha",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "抹茶粉（蛋糕面糊）",
+        "en": "Matcha powder (cake batter)",
+        "fr": "Poudre de matcha (appareil)"
+      }
+    },
+    {
+      "id": "baking-powder-batter",
+      "ingredient": "baking-powder",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "泡打粉（蛋糕面糊）",
+        "en": "Baking powder (cake batter)",
+        "fr": "Levure chimique (appareil)"
+      }
+    },
+    {
+      "id": "butter-batter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "黄油（蛋糕面糊，室温软化）",
+        "en": "Butter (cake batter, softened at room temp)",
+        "fr": "Beurre (appareil, ramolli à température ambiante)"
+      }
+    },
+    {
+      "id": "sugar-batter",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "细砂糖（蛋糕面糊）",
+        "en": "Granulated sugar (cake batter)",
+        "fr": "Sucre fin (appareil)"
+      }
+    },
+    {
+      "id": "egg-batter",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "鸡蛋液（蛋糕面糊）",
+        "en": "Beaten egg (cake batter)",
+        "fr": "Œuf battu (appareil)"
+      }
+    },
+    {
+      "id": "matcha-sauce",
+      "ingredient": "matcha",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "抹茶粉（抹茶奶酱，可选）",
+        "en": "Matcha powder (optional matcha milk sauce)",
+        "fr": "Poudre de matcha (sauce lactée au matcha, facultatif)"
+      }
+    },
+    {
+      "id": "white-chocolate-sauce",
+      "ingredient": "white-chocolate",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "白巧克力（抹茶奶酱，可选）",
+        "en": "White chocolate (optional matcha milk sauce)",
+        "fr": "Chocolat blanc (sauce lactée au matcha, facultatif)"
+      }
+    },
+    {
+      "id": "heavy-cream-sauce",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "淡奶油（抹茶奶酱，可选）",
+        "en": "Heavy cream (optional matcha milk sauce)",
+        "fr": "Crème liquide entière (sauce lactée au matcha, facultatif)"
+      }
+    },
+    {
+      "id": "butter-sauce",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "黄油（抹茶奶酱，可选）",
+        "en": "Butter (optional matcha milk sauce)",
+        "fr": "Beurre (sauce lactée au matcha, facultatif)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "抹茶磅蛋糕（含可选抹茶奶酱）",
+      "steps": [
+        "将90克低筋面粉、10克抹茶粉和2克泡打粉过筛混合搅匀。",
+        "100克黄油室温软化，加入100克细砂糖打发至颜色变浅；分三次加入100克鸡蛋液，每次都打发融合后再加下一次，打发至细腻状态。",
+        "将过筛粉类加入黄油蛋糊中，搅拌均匀至无干粉。",
+        "将面糊刮入模具（长20厘米、上口宽10厘米、底宽9厘米、高7厘米），表面抹成两边高、中间低。",
+        "送入烤箱中下层，170°C烤45分钟。若制作可选抹茶奶酱：将5克黄油与25克白巧克力隔水加热并同时搅拌（搭配奶酱用5克抹茶粉与50克淡奶油）装入裱花袋，在烘烤至25分钟时取出模具，在蛋糕表面划开一刀挤入奶酱后继续烤完。",
+        "从烤箱中取出后震一震，脱模放在烤网上静置冷却。",
+        "完全冷却后裹上保鲜膜放入冰箱冷藏，第三天即可切片食用。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "模具尺寸：长20厘米、上口宽10厘米、底宽9厘米、高7厘米。",
+        "烤好冷却后裹保鲜膜冷藏回油，第三天切片食用风味更佳；抹茶奶酱为可选夹心做法，原文字简介中奶酱步骤仅提及黄油与白巧克力隔水加热搅拌，抹茶粉5克与淡奶油50克的加入时机未在文字步骤中单独展开。"
+      ]
+    },
+    "en": {
+      "title": "Matcha Pound Cake (with Optional Matcha Milk Sauce)",
+      "steps": [
+        "Sift together 90 g cake flour, 10 g matcha powder, and 2 g baking powder until evenly combined.",
+        "Beat 100 g softened room-temperature butter with 100 g granulated sugar until pale. Add 100 g beaten egg in three additions, whipping thoroughly until smooth and emulsified after each addition.",
+        "Fold the sifted dry ingredients into the creamed butter mixture until no dry flour remains.",
+        "Scrape the batter into the loaf pan (20 cm × 10 cm top × 9 cm bottom × 7 cm high) and smooth the top so the sides are higher than the center.",
+        "Bake on the lower-middle rack at 170°C for 45 minutes. If adding the optional matcha milk sauce, heat and stir 5 g butter and 25 g white chocolate over a water bath (alongside the sauce's 5 g matcha powder and 50 g heavy cream) and transfer to a piping bag; at the 25-minute mark, take out the cake, score a slit along the top, pipe in the sauce, and return to finish baking.",
+        "Remove from the oven, tap the pan gently, unmold onto a wire rack, and let cool completely.",
+        "Wrap tightly in plastic wrap, refrigerate, and slice on the third day to serve."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Loaf pan dimensions: 20 cm long, 10 cm top width, 9 cm bottom width, 7 cm high.",
+        "Wrap in plastic wrap and refrigerate after cooling, then slice on the third day. For the optional matcha milk sauce, the ingredient list specifies 5 g matcha powder and 50 g heavy cream in addition to butter and white chocolate, though the written text only explicitly describes melting butter and white chocolate over hot water."
+      ]
+    },
+    "fr": {
+      "title": "Cake au matcha (avec sauce lactée au matcha facultative)",
+      "steps": [
+        "Tamiser ensemble 90 g de farine à gâteau, 10 g de poudre de matcha et 2 g de levure chimique pour bien les mélanger.",
+        "Travailler 100 g de beurre ramolli à température ambiante avec 100 g de sucre fin jusqu'à ce que le mélange blanchisse. Incorporer 100 g d'œuf battu en trois fois, en fouettant bien après chaque ajout jusqu'à obtenir une texture fine et homogène.",
+        "Incorporer les poudres tamisées au mélange beurre-œufs jusqu'à disparition complète de la farine sèche.",
+        "Verser la pâte dans le moule (20 cm de long, 10 cm en haut, 9 cm en bas, 7 cm de haut) et lisser la surface en formant un creux au centre et des bords plus hauts.",
+        "Enfourner sur la grille inférieure-centrale à 170 °C pendant 45 minutes. Pour la sauce lactée au matcha facultative, faire chauffer et remuer au bain-marie 5 g de beurre et 25 g de chocolat blanc (avec les 5 g de matcha et 50 g de crème liquide entière prévus pour la sauce) et mettre en poche à douille ; après 25 minutes de cuisson, sortir le moule, inciser le dessus du cake, pocher la sauce et poursuivre la cuisson.",
+        "À la sortie du four, taper légèrement le moule, démouler sur une grille et laisser refroidir.",
+        "Filmer et réfrigérer ; trancher et déguster le troisième jour."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Dimensions du moule à cake : 20 cm de long, 10 cm de large en haut, 9 cm en bas, 7 cm de haut.",
+        "Envelopper de film alimentaire après refroidissement et réfrigérer jusqu'au troisième jour avant de trancher. Pour la sauce lactée au matcha facultative, la liste indique 5 g de matcha et 50 g de crème liquide entière en plus du beurre et du chocolat blanc, bien que la description écrite ne détaille que la fonte du beurre et du chocolat blanc au bain-marie."
+      ]
+    }
+  }
+}

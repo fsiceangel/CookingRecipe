@@ -1,0 +1,271 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-borscht",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=UMFHWIubdDg",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "beef-brisket",
+      "ingredient": "beef-brisket",
+      "amount": {
+        "cn": "500g",
+        "en": "500g",
+        "fr": "500 g"
+      }
+    },
+    {
+      "id": "water-broth",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "凉水（炖煮用）",
+        "en": "Cold water (for blanching and simmering)",
+        "fr": "Eau froide (pour blanchir et mijoter)"
+      }
+    },
+    {
+      "id": "scallion-broth",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "葱（炖牛肉用）",
+        "en": "Scallion (for beef broth)",
+        "fr": "Ciboule (pour le bouillon de bœuf)"
+      }
+    },
+    {
+      "id": "ginger-broth",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "姜（炖牛肉用）",
+        "en": "Ginger (for beef broth)",
+        "fr": "Gingembre (pour le bouillon de bœuf)"
+      }
+    },
+    {
+      "id": "cooking-wine",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      }
+    },
+    {
+      "id": "butter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "onion",
+      "ingredient": "onion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "garlic",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "carrot",
+      "ingredient": "carrot",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "potato",
+      "ingredient": "potato",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "celery",
+      "ingredient": "celery",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "round-cabbage",
+      "ingredient": "round-cabbage",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "莲花白（圆白菜）",
+        "en": "Cabbage",
+        "fr": "Chou blanc"
+      }
+    },
+    {
+      "id": "ham",
+      "ingredient": "ham",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "tomato",
+      "ingredient": "tomato",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "tomato-paste",
+      "ingredient": "tomato-paste",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "番茄酱（浓缩番茄酱）",
+        "en": "Tomato paste",
+        "fr": "Concentré de tomates"
+      }
+    },
+    {
+      "id": "ketchup",
+      "ingredient": "ketchup",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "番茄沙司",
+        "en": "Tomato ketchup",
+        "fr": "Ketchup"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "5-10g",
+        "en": "5-10g",
+        "fr": "5-10 g"
+      }
+    },
+    {
+      "id": "rock-sugar",
+      "ingredient": "rock-sugar",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "black-pepper",
+      "ingredient": "black-pepper",
+      "amount": {
+        "cn": "4g",
+        "en": "4g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "黑胡椒粉",
+        "en": "Ground black pepper",
+        "fr": "Poivre noir moulu"
+      }
+    },
+    {
+      "id": "sausage",
+      "ingredient": "sausage",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "罗宋汤",
+      "steps": [
+        "500g牛腩切块，凉水下锅煮开后撇去浮沫，捞出牛肉并用网筛滤除汤中残渣；将牛肉放回汤中，加入20g葱、15g姜和15g料酒，大火煮开后转小火炖煮1小时。",
+        "准备配菜：洋葱切丝，大蒜切片，胡萝卜、土豆、芹菜、莲花白切块，火腿切片，西红柿去皮切块备用。",
+        "另起锅小火融化50g黄油，加入洋葱和大蒜大火炒出香味，依次加入胡萝卜、芹菜、土豆、西红柿煸炒成熟（也可按备菜一并炒制莲花白），最后加入番茄酱和番茄沙司炒匀。",
+        "从炖牛肉锅中捞出葱姜，倒入炒好的蔬菜一起炖煮，加入5-10g盐、20g冰糖和4g黑胡椒粉，小火炖煮50分钟；最后加入香肠，小火再炖10分钟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "配菜（洋葱、大蒜、胡萝卜、土豆、芹菜、莲花白、火腿、西红柿、香肠、番茄酱与番茄沙司）原文字说明未标克数。",
+        "原说明第2步准备了莲花白与火腿切片，第3步原文重复写了两次“芹菜”且未再单列莲花白与火腿的入锅时机，实际制作时可与蔬菜一并炒制或炖煮。"
+      ]
+    },
+    "en": {
+      "title": "Borscht (Russian-Style Beef & Tomato Soup)",
+      "steps": [
+        "Cut 500g beef brisket into chunks and place in cold water. Bring to a boil, skim off the scum, lift out the beef, and strain any residue from the broth with a fine mesh sieve. Return the beef to the broth with 20g scallion, 15g ginger, and 15g cooking wine; bring to a boil over high heat, then simmer on low for 1 hour.",
+        "Prep the garnishes: julienne onion, slice garlic, dice carrot, potato, celery, and cabbage, slice ham, and peel and dice tomatoes.",
+        "In another pot, melt 50g butter over low heat, add the onion and garlic, and sauté over high heat until fragrant. Sequentially add and stir-fry the carrot, celery, potato, and tomato (along with cabbage as prepared) until cooked through, then stir in tomato paste and ketchup.",
+        "Remove the scallion and ginger from the beef pot, add the sautéed vegetables, and season with 5–10g salt, 20g rock sugar, and 4g ground black pepper. Simmer on low for 50 minutes, then add sausage and simmer for 10 more minutes."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Weights for the vegetables, ham, sausage, tomato paste, and ketchup are not specified in the author's description.",
+        "The source description preps cabbage and sliced ham in step 2, then repeats celery twice in step 3 without explicitly naming when cabbage and ham enter the pot."
+      ]
+    },
+    "fr": {
+      "title": "Bortsch (soupe au bœuf et à la tomate)",
+      "steps": [
+        "Couper 500 g de poitrine de bœuf en morceaux et les plonger dans de l'eau froide. Porter à ébullition, écumer, retirer la viande et filtrer les résidus du bouillon au tamis fin. Remettre le bœuf dans le bouillon avec 20 g de ciboule, 15 g de gingembre et 15 g de vin de cuisine ; porter à ébullition à feu vif puis laisser mijoter 1 heure à feu doux.",
+        "Préparer la garniture : émincer l'oignon, trancher l'ail, couper en morceaux carotte, pomme de terre, céleri et chou blanc, trancher le jambon, et peler puis couper les tomates en dés.",
+        "Dans une autre casserole, faire fondre 50 g de beurre à feu doux, faire revenir l'oignon et l'ail à feu vif jusqu'à ce qu'ils soient parfumés, puis ajouter successivement carotte, céleri, pomme de terre et tomate (ainsi que le chou préparé) et faire revenir jusqu'à cuisson, avant d'incorporer le concentré de tomates et le ketchup.",
+        "Retirer la ciboule et le gingembre du bouillon de bœuf, ajouter les légumes revenus et assaisonner avec 5 à 10 g de sel, 20 g de sucre candi et 4 g de poivre noir moulu. Laisser mijoter 50 minutes à feu doux, puis ajouter les saucisses et poursuivre la cuisson 10 minutes à feu doux."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Les poids des légumes, du jambon, des saucisses, du concentré de tomates et du ketchup ne sont pas précisés dans la description d'origine.",
+        "La description prépare le chou et le jambon tranché à l'étape 2, puis mentionne deux fois le céleri à l'étape 3 sans préciser le moment exact d'ajout du chou et du jambon."
+      ]
+    }
+  }
+}

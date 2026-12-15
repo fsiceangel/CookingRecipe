@@ -1,0 +1,453 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-soy-braised-lamb-spine-hot-pot",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=sFfqeJmNcAU",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "lamb-spine-main",
+      "ingredient": "lamb-spine",
+      "amount": {
+        "cn": "1000g",
+        "en": "1000g",
+        "fr": "1000 g"
+      }
+    },
+    {
+      "id": "rock-sugar-braise",
+      "ingredient": "rock-sugar",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "white-radish-braise",
+      "ingredient": "white-radish",
+      "amount": {
+        "cn": "250g",
+        "en": "250g",
+        "fr": "250 g"
+      }
+    },
+    {
+      "id": "oil-braise",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "植物油",
+        "en": "Vegetable oil",
+        "fr": "Huile végétale"
+      }
+    },
+    {
+      "id": "cilantro-garnish",
+      "ingredient": "cilantro",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "yellow-bean-paste-sauce",
+      "ingredient": "yellow-bean-paste",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "黄豆酱（羊蝎子酱）",
+        "en": "Yellow soybean paste (braising sauce)",
+        "fr": "Pâte de soja jaune (sauce)"
+      }
+    },
+    {
+      "id": "fermented-bean-curd-sauce",
+      "ingredient": "fermented-bean-curd",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "豆腐乳（羊蝎子酱）",
+        "en": "Fermented bean curd (braising sauce)",
+        "fr": "Tofu fermenté (sauce)"
+      }
+    },
+    {
+      "id": "oyster-sauce-sauce",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "蚝油（羊蝎子酱）",
+        "en": "Oyster sauce (braising sauce)",
+        "fr": "Sauce huître (sauce)"
+      }
+    },
+    {
+      "id": "cooking-wine-sauce",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "料酒（羊蝎子酱）",
+        "en": "Cooking wine (braising sauce)",
+        "fr": "Vin de cuisine (sauce)"
+      }
+    },
+    {
+      "id": "soy-sauce-sauce",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "酱油（羊蝎子酱）",
+        "en": "Soy sauce (braising sauce)",
+        "fr": "Sauce soja (sauce)"
+      }
+    },
+    {
+      "id": "thirteen-spice-sauce",
+      "ingredient": "thirteen-spice",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "十三香（羊蝎子酱）",
+        "en": "Thirteen-spice powder (braising sauce)",
+        "fr": "Poudre aux treize épices (sauce)"
+      }
+    },
+    {
+      "id": "white-pepper-powder-sauce",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "白胡椒粉（羊蝎子酱）",
+        "en": "Ground white pepper (braising sauce)",
+        "fr": "Poivre blanc moulu (sauce)"
+      }
+    },
+    {
+      "id": "star-anise-spices",
+      "ingredient": "star-anise",
+      "amount": {
+        "cn": "1个",
+        "en": "1 whole",
+        "fr": "1 entière"
+      },
+      "name": {
+        "cn": "八角（干香料）",
+        "en": "Star anise (dry spices)",
+        "fr": "Badiane (épices sèches)"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-spices",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "花椒（干香料）",
+        "en": "Sichuan peppercorns (dry spices)",
+        "fr": "Poivre du Sichuan (épices sèches)"
+      }
+    },
+    {
+      "id": "cinnamon-bark-spices",
+      "ingredient": "cinnamon-bark",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "桂皮（干香料）",
+        "en": "Cinnamon bark (dry spices)",
+        "fr": "Écorce de cannelle (épices sèches)"
+      }
+    },
+    {
+      "id": "chili-pepper-spices",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "4个",
+        "en": "4 whole",
+        "fr": "4 entiers"
+      },
+      "name": {
+        "cn": "干辣椒（干香料）",
+        "en": "Dried chili peppers (dry spices)",
+        "fr": "Piments séchés (épices sèches)"
+      }
+    },
+    {
+      "id": "fennel-seeds-spices",
+      "ingredient": "fennel-seeds",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "小茴香（干香料）",
+        "en": "Fennel seeds (dry spices)",
+        "fr": "Graines de fenouil (épices sèches)"
+      }
+    },
+    {
+      "id": "bay-leaf-spices",
+      "ingredient": "bay-leaf",
+      "amount": {
+        "cn": "2片",
+        "en": "2 leaves",
+        "fr": "2 feuilles"
+      },
+      "name": {
+        "cn": "香叶（干香料）",
+        "en": "Bay leaves (dry spices)",
+        "fr": "Feuilles de laurier (épices sèches)"
+      }
+    },
+    {
+      "id": "tsaoko-spices",
+      "ingredient": "tsaoko",
+      "amount": {
+        "cn": "1个",
+        "en": "1 whole",
+        "fr": "1 entière"
+      },
+      "name": {
+        "cn": "草果（干香料）",
+        "en": "Tsaoko cardamom (dry spices)",
+        "fr": "Cardamome noire tsaoko (épices sèches)"
+      }
+    },
+    {
+      "id": "cumin-spices",
+      "ingredient": "cumin",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "孜然（干香料）",
+        "en": "Cumin seeds (dry spices)",
+        "fr": "Graines de cumin (épices sèches)"
+      }
+    },
+    {
+      "id": "galangal-spices",
+      "ingredient": "galangal",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "良姜（干香料）",
+        "en": "Galangal (dry spices)",
+        "fr": "Galanga (épices sèches)"
+      }
+    },
+    {
+      "id": "white-pepper-spices",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "白胡椒粒（干香料）",
+        "en": "Whole white peppercorns (dry spices)",
+        "fr": "Poivre blanc en grains (épices sèches)"
+      }
+    },
+    {
+      "id": "angelica-dahurica-spices",
+      "ingredient": "angelica-dahurica",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "白芷（干香料）",
+        "en": "Angelica dahurica root (dry spices)",
+        "fr": "Racine d'angélique dahurica (épices sèches)"
+      }
+    },
+    {
+      "id": "cloves-spices",
+      "ingredient": "cloves",
+      "amount": {
+        "cn": "4个",
+        "en": "4 whole",
+        "fr": "4 entiers"
+      },
+      "name": {
+        "cn": "丁香（干香料）",
+        "en": "Cloves (dry spices)",
+        "fr": "Clous de girofle (épices sèches)"
+      }
+    },
+    {
+      "id": "scallion-aromatics",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "葱（蔬菜香料）",
+        "en": "Scallion (aromatic vegetables)",
+        "fr": "Ciboule (aromates)"
+      }
+    },
+    {
+      "id": "ginger-aromatics",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "姜（蔬菜香料）",
+        "en": "Ginger (aromatic vegetables)",
+        "fr": "Gingembre (aromates)"
+      }
+    },
+    {
+      "id": "garlic-aromatics",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "蒜（蔬菜香料）",
+        "en": "Garlic (aromatic vegetables)",
+        "fr": "Ail (aromates)"
+      }
+    },
+    {
+      "id": "onion-aromatics",
+      "ingredient": "onion",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "洋葱（蔬菜香料）",
+        "en": "Onion (aromatic vegetables)",
+        "fr": "Oignon (aromates)"
+      }
+    },
+    {
+      "id": "water-broth",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "水/开水（浸泡、焯水及补汤）",
+        "en": "Water / boiling water (for soaking, blanching, and topping up)",
+        "fr": "Eau / eau bouillante (trempage, blanchiment et appoint)"
+      }
+    },
+    {
+      "id": "salt-seasoning",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（按需调味）",
+        "en": "Salt (to taste)",
+        "fr": "Sel (selon le goût)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "酱汤羊蝎子火锅",
+      "steps": [
+        "浸泡与焯水：羊蝎子提前泡水1–2小时；干香料提前泡水10分钟后沥干。羊蝎子冷水下锅煮开，撇去浮沫至变白后捞出，肉汤静置沉淀备用。",
+        "炒香底料与熬汤：起锅烧50g植物油，下葱、姜、蒜、洋葱小火煸至微黄，再下沥干的干香料煸香；倒入调好的羊蝎子酱煸炒约1分钟，冲入沉淀好的备用骨汤（如有冰糖一并下入），大火煮开后转小火加盖煮30分钟。",
+        "炖煮羊蝎子：捞除锅中料渣，放入羊蝎子，若汤汁不够可补加适量开水没过羊蝎子；大火煮开后加盖转小火煮30分钟，再按口味加盐调味。",
+        "收尾与上桌：继续小火炖煮30分钟，出锅前10分钟加入250g白萝卜片煮熟。盛出后表面点缀香菜，可置于电磁炉或火锅灶上边吃边涮菜。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "原文字说明中冰糖20g未在文字步骤里单独写出下锅时机（通常随酱料或炖汤同煮）；吃时可配电磁炉边加热边涮蔬菜。"
+      ]
+    },
+    "en": {
+      "title": "Soy-Braised Lamb Spine Hot Pot",
+      "steps": [
+        "Soak and blanch: Soak 1000g lamb spine in water for 1–2 hours; soak the dry spices for 10 minutes and drain. Place the lamb spine in cold water, bring to a boil, skim off the foam until the meat turns white, remove the meat, and let the broth settle for later use.",
+        "Fry aromatics and simmer spice broth: Heat 50g vegetable oil in a pot, sauté the scallion, ginger, garlic, and onion over low heat until lightly golden, then add the drained dry spices and stir-fry until fragrant. Add the lamb spine sauce mixture and stir-fry for about 1 minute, pour in the reserved settled broth (adding rock sugar if using at this stage), bring to a boil over high heat, then cover and simmer over low heat for 30 minutes.",
+        "Braise the lamb spine: Strain out the spent aromatics and spices, add the blanched lamb spine, and top up with boiling water if needed to submerge. Bring to a boil over high heat, cover, simmer on low for 30 minutes, then season with salt to taste.",
+        "Finish and serve: Continue simmering over low heat for 30 minutes, adding 250g sliced white radish 10 minutes before finishing. Garnish with cilantro and serve as a hot pot with vegetables for simmering at the table."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "The ingredient list includes 20g rock sugar without specifying the exact step it is added in the text (typically simmered with the sauce/broth); serve over a tabletop burner for hot-pot dipping."
+      ]
+    },
+    "fr": {
+      "title": "Fondue d'échine d'agneau braisée à la sauce soja",
+      "steps": [
+        "Tremper et blanchir : faire tremper 1000 g d'échine d'agneau 1 à 2 heures dans l'eau ; faire tremper les épices sèches 10 minutes et égoutter. Mettre l'échine dans de l'eau froide, porter à ébullition, écumer jusqu'à ce que la viande blanchisse, la retirer et laisser décanter le bouillon.",
+        "Faire revenir les aromates et infuser le bouillon : chauffer 50 g d'huile végétale, faire revenir ciboule, gingembre, ail et oignon à feu doux jusqu'à légère coloration dorée, puis ajouter les épices égouttées. Ajouter la sauce pour agneau, faire revenir 1 minute, verser le bouillon décanté (avec le sucre candi), porter à ébullition puis couvrir et mijoter 30 minutes à feu doux.",
+        "Mijoter l'échine : filtrer et retirer les résidus d'épices, ajouter l'échine d'agneau et compléter d'eau bouillante si nécessaire pour couvrir. Porter à ébullition, couvrir, mijoter 30 minutes à feu doux puis saler selon le goût.",
+        "Finir et servir : poursuivre la cuisson à feu doux pendant 30 minutes en ajoutant 250 g de radis blanc en tranches 10 minutes avant la fin. Parsemer de coriandre et servir façon fondue chinoise pour y cuire des légumes à table."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La liste d'ingrédients mentionne 20 g de sucre candi sans préciser à quelle étape l'ajouter (généralement avec la sauce ou le bouillon) ; servir sur réchaud pour y pocher des légumes."
+      ]
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-hokkaido-milk-toast",
+  "tags": [
+    "bakery"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=JmJb-HtkzD8",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "bread-flour-sponge",
+      "ingredient": "bread-flour",
+      "amount": {
+        "cn": "250g",
+        "en": "250g",
+        "fr": "250 g"
+      },
+      "name": {
+        "cn": "山茶花高筋粉（中种）",
+        "en": "Camellia bread flour (sponge)",
+        "fr": "Farine de force Camélia (levain-pâte)"
+      }
+    },
+    {
+      "id": "sugar-sponge",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "糖（中种）",
+        "en": "Sugar (sponge)",
+        "fr": "Sucre (levain-pâte)"
+      }
+    },
+    {
+      "id": "yeast-sponge",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "干酵母（中种）",
+        "en": "Dry yeast (sponge)",
+        "fr": "Levure sèche (levain-pâte)"
+      }
+    },
+    {
+      "id": "egg-white-sponge",
+      "ingredient": "egg-white",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "蛋白（中种）",
+        "en": "Egg white (sponge)",
+        "fr": "Blanc d'œuf (levain-pâte)"
+      }
+    },
+    {
+      "id": "milk-sponge",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "80g",
+        "en": "80g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "冰牛奶（中种）",
+        "en": "Cold milk (sponge)",
+        "fr": "Lait froid (levain-pâte)"
+      }
+    },
+    {
+      "id": "cream-sponge",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "80g",
+        "en": "80g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "淡奶油（中种）",
+        "en": "Heavy cream (sponge)",
+        "fr": "Crème liquide entière (levain-pâte)"
+      }
+    },
+    {
+      "id": "butter-sponge",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "黄油（中种）",
+        "en": "Butter (sponge)",
+        "fr": "Beurre (levain-pâte)"
+      }
+    },
+    {
+      "id": "egg-white-main",
+      "ingredient": "egg-white",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "蛋白（主面团）",
+        "en": "Egg white (main dough)",
+        "fr": "Blanc d'œuf (pâte principale)"
+      }
+    },
+    {
+      "id": "sugar-main",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "35g",
+        "en": "35g",
+        "fr": "35 g"
+      },
+      "name": {
+        "cn": "糖（主面团）",
+        "en": "Sugar (main dough)",
+        "fr": "Sucre (pâte principale)"
+      }
+    },
+    {
+      "id": "salt-main",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "盐（主面团）",
+        "en": "Salt (main dough)",
+        "fr": "Sel (pâte principale)"
+      }
+    },
+    {
+      "id": "yeast-main",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "干酵母（主面团）",
+        "en": "Dry yeast (main dough)",
+        "fr": "Levure sèche (pâte principale)"
+      }
+    },
+    {
+      "id": "milk-powder-main",
+      "ingredient": "milk-powder",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "奶粉（主面团）",
+        "en": "Milk powder (main dough)",
+        "fr": "Lait en poudre (pâte principale)"
+      }
+    },
+    {
+      "id": "butter-main",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "黄油（主面团）",
+        "en": "Butter (main dough)",
+        "fr": "Beurre (pâte principale)"
+      }
+    },
+    {
+      "id": "egg-wash",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "全蛋液（表面刷液用）",
+        "en": "Beaten egg (for brushing)",
+        "fr": "Œuf battu (pour la dorure)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "北海道牛奶面包（中种法）",
+      "steps": [
+        "制作中种：先将高筋粉、糖和干酵母拌匀，另将淡奶油、冰牛奶与蛋白拌匀；把液体倒入干料中揉匀，再加入5g黄油揉匀。",
+        "中种发酵：室温发酵2–4小时至体积膨胀2–3倍、内部呈蜂窝状（作者室温26°C发酵3小时）；或室温发酵1小时后转5°C冰箱冷藏发酵12–18小时。",
+        "将发酵好的中种撕成小块，与除黄油外的主面团材料混合均匀，揉至厚膜（扩展）状态。",
+        "加入15g黄油，继续揉出手套膜（薄膜较薄、面温控制在26–28°C）。",
+        "进行中间发酵：在28–30°C、湿度75%条件下发酵30分钟（或室温发酵30分钟）。",
+        "排气后均分为3个面剂，揉圆，室温松弛20分钟。",
+        "按视频方式整形后放入450g普通吐司盒中（具体整形手法文字未详述）。",
+        "末发：在38°C、湿度75%条件下发酵约40分钟至1小时，至模具8–9分满（距顶部1–2cm）。",
+        "表面刷蛋液，不加盖放入烤箱下层，上火160°C、下火180°C烘烤35–40分钟，中途上色后加盖锡纸。",
+        "出炉后连同模具从高处轻摔震出热气，立即脱模晾凉。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "适用模具：450g普通吐司盒。注意步骤7的整形手法原文字说明标注为“整形见视频”。",
+        "厨师机揉面参考：除黄油外所有主面团材料与中种先2档搅拌2分钟至无干粉，转4档搅拌3分钟成团，再5档搅拌8分钟揉出厚膜（破洞锯齿状）；加黄油后3档搅拌2分钟揉匀，再5档搅拌6分钟揉出手套膜（面温26°C）。",
+        "直接法配方替换：山茶花高筋粉250g、奶粉15g、糖45g、盐3g、干酵母3g、蛋40g、牛奶80g、淡奶油80g、黄油20g；除黄油外一起厨师机5档揉10分钟出厚膜，加黄油揉出手套膜后于28–30°C、湿度75%发酵1–1.5小时（作者烤箱加一碗热水发了1.5小时），其余步骤同中种法。",
+        "梦力B配方（直接法）：梦力B高筋粉250g、奶粉15g、糖45g、盐3g、干酵母3g、蛋白40g、牛奶95g、淡奶油95g、黄油20g；厨师机5档搅拌12分钟揉出厚膜，其余同直接法。"
+      ]
+    },
+    "en": {
+      "title": "Hokkaido Milk Toast (Sponge Method)",
+      "steps": [
+        "Make the sponge: combine the bread flour, sugar, and yeast; separately whisk the cream, cold milk, and egg white. Pour the liquids into the dry mix and knead until smooth, then knead in the 5g butter.",
+        "Ferment the sponge at room temperature for 2–4 hours until 2–3× in volume with a honeycomb interior (author fermented 3 hours at 26°C), or ferment 1 hour at room temperature followed by 12–18 hours at 5°C.",
+        "Tear the fermented sponge into small pieces and mix with all main-dough ingredients except the 15g butter until a thick membrane forms.",
+        "Add the 15g butter and knead until a thin windowpane membrane forms, keeping dough temperature at 26–28°C.",
+        "Ferment at 28–30°C and 75% humidity (or at room temperature) for 30 minutes.",
+        "Degass the dough, divide equally into 3 portions, round into balls, and rest at room temperature for 20 minutes.",
+        "Shape as demonstrated in the video and place into an unlidded 450g loaf pan.",
+        "Final proof at 38°C and 75% humidity for 40–60 minutes until the dough reaches 80–90% of the pan height (1–2 cm below the rim).",
+        "Brush the top with beaten egg and bake uncovered on the lower rack at 160°C top heat / 180°C bottom heat for 35–40 minutes, tenting with foil partway once browned.",
+        "Remove from the oven, drop the pan gently from a height to release steam, and unmold immediately."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Yields one 450g loaf pan. Note that shaping details are deferred to the video (\"see video for shaping\") in the written description.",
+        "Stand-mixer timings (main dough): mix everything except butter on speed 2 for 2 min until no dry flour remains, speed 4 for 3 min to form a dough, speed 5 for 8 min to reach a thick membrane (windowpane with jagged tear); add butter, mix on speed 3 for 2 min, then speed 5 for 6 min to reach full windowpane (dough temp 26°C).",
+        "Direct-method variation: 250g Camellia bread flour, 15g milk powder, 45g sugar, 3g salt, 3g dry yeast, 40g egg, 80g milk, 80g heavy cream, 20g butter. Mix all except butter on speed 5 for 10 min to thick membrane, knead in butter, bulk ferment at 28–30°C / 75% humidity for 1–1.5 hours, then follow the same remaining steps.",
+        "Mengli B (Yumechikara B) direct-method variation: 250g Mengli B flour, 15g milk powder, 45g sugar, 3g salt, 3g dry yeast, 40g egg white, 95g milk, 95g heavy cream, 20g butter; mix on speed 5 for 12 min to thick membrane, otherwise identical to the direct method."
+      ]
+    },
+    "fr": {
+      "title": "Pain au lait d'Hokkaido (méthode levain-pâte)",
+      "steps": [
+        "Préparez le levain-pâte : mélangez la farine, le sucre et la levure ; fouettez séparément la crème, le lait froid et le blanc d'œuf. Versez les liquides sur les ingrédients secs, pétrissez, puis incorporez les 5 g de beurre.",
+        "Laissez fermenter à température ambiante 2 à 4 h jusqu'à tripler de volume avec une mie alvéolée (3 h à 26 °C pour l'autrice), ou 1 h à température ambiante puis 12 à 18 h au réfrigérateur à 5 °C.",
+        "Déchirez le levain-pâte en morceaux et mélangez-le avec les ingrédients de la pâte principale (sauf les 15 g de beurre) jusqu'à obtenir une membrane épaisse.",
+        "Ajoutez les 15 g de beurre et pétrissez jusqu'au test du voile fin, avec une pâte à 26–28 °C.",
+        "Laissez pousser 30 minutes à 28–30 °C et 75 % d'humidité (ou à température ambiante).",
+        "Dégazez, divisez en 3 pâtons égaux, boulez et laissez détendre 20 minutes à température ambiante.",
+        "Façonnez selon la vidéo et disposez dans un moule à pain de mie de 450 g sans couvercle.",
+        "Effectuez l'apprêt à 38 °C et 75 % d'humidité pendant 40 minutes à 1 heure, jusqu'à 80–90 % du moule (1 à 2 cm sous le bord).",
+        "Dorez à l'œuf battu et enfournez sans couvercle dans le bas du four (160 °C voûte / 180 °C sole) pendant 35 à 40 minutes, en couvrant de papier aluminium dès coloration.",
+        "À la sortie du four, laissez tomber le moule d'une petite hauteur pour chasser la vapeur et démoulez aussitôt."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Pour un moule à pain de mie de 450 g. Le façonnage détaillé renvoie à la vidéo dans la description écrite.",
+        "Repères au robot pétrisseur (pâte principale) : vitesse 2 pendant 2 min jusqu'à absorption de la farine, vitesse 4 pendant 3 min, vitesse 5 pendant 8 min jusqu'au stade de membrane épaisse ; incorporez le beurre à vitesse 3 pendant 2 min puis pétrissez à vitesse 5 pendant 6 min jusqu'au voile fin (température de pâte 26 °C).",
+        "Variante méthode directe : 250 g de farine Camélia, 15 g de lait en poudre, 45 g de sucre, 3 g de sel, 3 g de levure sèche, 40 g d'œuf, 80 g de lait, 80 g de crème liquide entière, 20 g de beurre ; pétrir 10 min à vitesse 5 jusqu'à membrane épaisse, puis fermenter 1 h à 1 h 30 à 28–30 °C (75 % d'humidité).",
+        "Variante farine Mengli B (méthode directe) : 250 g de farine Mengli B, 15 g de lait en poudre, 45 g de sucre, 3 g de sel, 3 g de levure sèche, 40 g de blanc d'œuf, 95 g de lait, 95 g de crème liquide entière, 20 g de beurre ; pétrir 12 min à vitesse 5 jusqu'à membrane épaisse, le reste identique à la méthode directe."
+      ]
+    }
+  }
+}

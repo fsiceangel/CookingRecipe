@@ -1,0 +1,482 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-sichuan-poached-beef",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=t9O-2AMfzr0",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "dried-chili-knife-cut",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "60克",
+        "en": "60 g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "干辣椒（做刀口辣椒用）",
+        "en": "Dried chili peppers (for toasted chili-peppercorn flakes)",
+        "fr": "Piments séchés (pour le mélange piment-poivre torréfié)"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-knife-cut",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "15克",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "花椒（做刀口辣椒用）",
+        "en": "Sichuan peppercorns (for toasted chili-peppercorn flakes)",
+        "fr": "Poivre du Sichuan rouge (pour le mélange torréfié)"
+      }
+    },
+    {
+      "id": "green-sichuan-peppercorn-knife-cut",
+      "ingredient": "green-sichuan-peppercorn",
+      "amount": {
+        "cn": "15克",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "麻椒（做刀口辣椒用）",
+        "en": "Green Sichuan peppercorns (for toasted chili-peppercorn flakes)",
+        "fr": "Poivre du Sichuan vert (pour le mélange torréfié)"
+      }
+    },
+    {
+      "id": "oil-knife-cut-chili",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "少量；原视频未标克数",
+        "en": "A small amount; no weight specified in the video",
+        "fr": "Une petite quantité ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（炒刀口辣椒用）",
+        "en": "Oil (for toasting chili and peppercorns)",
+        "fr": "Huile (pour torréfier piments et poivres)"
+      }
+    },
+    {
+      "id": "beef-tenderloin",
+      "ingredient": "beef",
+      "amount": {
+        "cn": "200克",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "牛里脊",
+        "en": "Beef tenderloin",
+        "fr": "Filet de bœuf"
+      }
+    },
+    {
+      "id": "scallion-ginger-water-marinade",
+      "ingredient": "scallion-ginger-water",
+      "amount": {
+        "cn": "40克",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "葱姜水（腌牛肉用）",
+        "en": "Scallion-ginger water (for beef marinade)",
+        "fr": "Eau d'oignon vert et gingembre (pour la marinade)"
+      }
+    },
+    {
+      "id": "baking-soda-marinade",
+      "ingredient": "baking-soda",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "小苏打（腌牛肉用）",
+        "en": "Baking soda (for beef marinade)",
+        "fr": "Bicarbonate de soude (pour la marinade)"
+      }
+    },
+    {
+      "id": "sugar-marinade",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "糖（腌牛肉用）",
+        "en": "Sugar (for beef marinade)",
+        "fr": "Sucre (pour la marinade)"
+      }
+    },
+    {
+      "id": "cooking-wine-marinade",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "料酒（腌牛肉用）",
+        "en": "Cooking wine (for beef marinade)",
+        "fr": "Vin de cuisine (pour la marinade)"
+      }
+    },
+    {
+      "id": "light-soy-sauce-marinade",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "生抽（腌牛肉用）",
+        "en": "Light soy sauce (for beef marinade)",
+        "fr": "Sauce soja claire (pour la marinade)"
+      }
+    },
+    {
+      "id": "cornstarch-marinade",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "生粉（腌牛肉用）",
+        "en": "Cornstarch (for beef marinade)",
+        "fr": "Fécule de maïs (pour la marinade)"
+      }
+    },
+    {
+      "id": "oil-marinade",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "植物油（腌牛肉用）",
+        "en": "Vegetable oil (for beef marinade)",
+        "fr": "Huile végétale (pour la marinade)"
+      }
+    },
+    {
+      "id": "green-garlic-veg",
+      "ingredient": "green-garlic",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "蒜苗（配菜）",
+        "en": "Green garlic / garlic sprouts (vegetables)",
+        "fr": "Ail vert (légumes d'accompagnement)"
+      }
+    },
+    {
+      "id": "celery-veg",
+      "ingredient": "celery",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "芹菜（配菜）",
+        "en": "Celery (vegetables)",
+        "fr": "Céleri (légumes d'accompagnement)"
+      }
+    },
+    {
+      "id": "celtuce-tops-veg",
+      "ingredient": "celtuce",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "莴笋尖（配菜）",
+        "en": "Celtuce tops (vegetables)",
+        "fr": "Cœurs et feuilles de celtuce (légumes d'accompagnement)"
+      }
+    },
+    {
+      "id": "oil-stir-fry-veg",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（炒配菜用）",
+        "en": "Oil (for stir-frying vegetables)",
+        "fr": "Huile (pour sauter les légumes)"
+      }
+    },
+    {
+      "id": "oil-broth-base",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（炒汤底用）",
+        "en": "Oil (for broth base)",
+        "fr": "Huile (pour la base du bouillon)"
+      }
+    },
+    {
+      "id": "doubanjiang-broth",
+      "ingredient": "doubanjiang",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "豆瓣酱（汤底用）",
+        "en": "Doubanjiang (for broth base)",
+        "fr": "Doubanjiang (pour la base du bouillon)"
+      }
+    },
+    {
+      "id": "scallion-broth",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱花（炒汤底用）",
+        "en": "Chopped scallions (for broth base)",
+        "fr": "Cébette ciselée (pour la base du bouillon)"
+      }
+    },
+    {
+      "id": "ginger-broth",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "姜末（炒汤底用）",
+        "en": "Minced ginger (for broth base)",
+        "fr": "Gingembre haché (pour la base du bouillon)"
+      }
+    },
+    {
+      "id": "cooking-wine-broth",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "料酒（汤底用）",
+        "en": "Cooking wine (for broth)",
+        "fr": "Vin de cuisine (pour le bouillon)"
+      }
+    },
+    {
+      "id": "light-soy-sauce-broth",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "生抽（汤底用）",
+        "en": "Light soy sauce (for broth)",
+        "fr": "Sauce soja claire (pour le bouillon)"
+      }
+    },
+    {
+      "id": "sugar-broth",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白糖（汤底用）",
+        "en": "White sugar (for broth)",
+        "fr": "Sucre blanc (pour le bouillon)"
+      }
+    },
+    {
+      "id": "white-pepper-broth",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白胡椒粉（汤底用）",
+        "en": "White pepper powder (for broth)",
+        "fr": "Poivre blanc moulu (pour le bouillon)"
+      }
+    },
+    {
+      "id": "water-broth",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "水（汤底用）",
+        "en": "Water (for broth)",
+        "fr": "Eau (pour le bouillon)"
+      }
+    },
+    {
+      "id": "cornstarch-slurry-broth",
+      "ingredient": "cornstarch-slurry",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "水淀粉（勾芡用）",
+        "en": "Cornstarch slurry (for thickening)",
+        "fr": "Liaison à la fécule de maïs (pour épaissir)"
+      }
+    },
+    {
+      "id": "scallion-topping",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱花（表面淋油用）",
+        "en": "Chopped scallions (for topping)",
+        "fr": "Cébette ciselée (pour la garniture finale)"
+      }
+    },
+    {
+      "id": "garlic-topping",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蒜末（表面淋油用）",
+        "en": "Minced garlic (for topping)",
+        "fr": "Ail haché (pour la garniture finale)"
+      }
+    },
+    {
+      "id": "white-sesame-topping",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白芝麻（表面淋油用）",
+        "en": "White sesame seeds (for topping)",
+        "fr": "Graines de sésame blanc (pour la garniture finale)"
+      }
+    },
+    {
+      "id": "oil-hot-pour",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "热油（最后泼香用）",
+        "en": "Hot oil (for sizzling finish)",
+        "fr": "Huile chaude (pour arroser à la fin)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "水煮牛肉",
+      "steps": [
+        "制作刀口辣椒：将60克干辣椒切段去籽洗净，配15克花椒和15克麻椒。锅中放少许油，下入干辣椒煸香1分钟后放入花椒和麻椒，炒至差不多时关火，利用余温使其变脆，再用料理机打碎成刀口辣椒。",
+        "腌制牛肉：将200克牛里脊切片，加入40克葱姜水抓揉至吸收，再依次加入适量小苏打、糖、料酒和生抽抓匀至吸收，接着加入适量生粉抓匀，最后淋入植物油封油，腌制30分钟。",
+        "炒制配菜：另起锅烧油，下入100克蒜苗、100克芹菜和100克莴笋尖，炒至断生后捞出垫在碗底。",
+        "炒汤底与煮牛肉：锅中另烧油，下豆瓣酱、葱花和姜末炒香，加入20克做好的刀口辣椒炒香；烹入料酒、生抽，加入白糖、白胡椒粉和清水，烧开后煮5分钟捞出料渣，转小火下入腌好的牛肉片。",
+        "勾芡泼油：待牛肉变色后淋入水淀粉勾芡，煮开后连汤带肉浇在配菜上；表面放上适量刀口辣椒、葱花、蒜末和白芝麻，最后泼上热油激香即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "刀口辣椒选椒可因地制宜（如七星椒、二荆条、子弹头等），能吃辣可多放小米辣；炒至深红色即可（若后期需打成细辣椒粉则炒成紫红色）。",
+        "牛肉推荐选牛里脊或牛上脑等偏瘦少筋部位；葱姜水为葱姜加水打碎过滤所得，牛肉吸水量可灵活调整，腌制时间不建议少于30分钟。",
+        "水煮牛肉汤汁不宜过多；炒豆瓣酱时加少许猪油会更香，不建议加火锅底料以免抢味；配菜炒熟比直接在汤中煮更香。"
+      ]
+    },
+    "en": {
+      "title": "Sichuan Poached Beef (Shui Zhu Niu Rou)",
+      "steps": [
+        "Make the toasted chili-peppercorn flakes (daokou lajiao): cut 60 g dried chilies into segments, deseed, and rinse, then pair with 15 g Sichuan peppercorns and 15 g green Sichuan peppercorns. Add a little oil to a pan, stir-fry the chilies for 1 minute until fragrant, add both peppercorns, and turn off the heat once nearly done so residual heat crisps them; pulse in a food processor into coarse flakes.",
+        "Marinate the beef: slice 200 g beef tenderloin, mix in 40 g scallion-ginger water until absorbed, then knead in baking soda, sugar, cooking wine, and light soy sauce until absorbed. Coat evenly with cornstarch, finish with vegetable oil, and marinate for 30 minutes.",
+        "Cook the vegetables: heat oil in a wok, stir-fry 100 g green garlic, 100 g celery, and 100 g celtuce tops until just tender-crisp, then transfer to a serving bowl.",
+        "Build the broth and poach the beef: heat fresh oil in the wok and sauté doubanjiang, chopped scallions, and minced ginger until fragrant. Stir in 20 g of the toasted chili-peppercorn flakes, add cooking wine, light soy sauce, sugar, white pepper, and water, bring to a boil and simmer for 5 minutes. Skim out the solids, reduce to low heat, and slide in the marinated beef.",
+        "Thicken and finish with hot oil: once the beef changes color, stir in cornstarch slurry to thicken lightly, bring back to a boil, and pour over the vegetables. Top with additional toasted chili-peppercorn flakes, chopped scallions, minced garlic, and white sesame seeds, then pour sizzling hot oil over the top to release the aroma."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Choose dried chilies to taste (such as Qixing, Erjingtiao, or Bullet chilies, adding bird's eye chilies for extra heat); toast to deep red for sizzling-oil dishes (or purplish-red if grinding into fine powder).",
+        "Use lean, tender cuts with minimal sinew such as beef tenderloin or chuck eye; scallion-ginger water is made by blending scallions and ginger with water and straining. Adjust water absorption as needed and marinate for at least 30 minutes.",
+        "Avoid excess broth; adding a little lard while frying doubanjiang boosts aroma, and hotpot base is not recommended as it overpowers the dish. Stir-frying the vegetables makes them more fragrant than simmering them in the broth."
+      ]
+    },
+    "fr": {
+      "title": "Bœuf poché du Sichuan (Shui Zhu Niu Rou)",
+      "steps": [
+        "Préparez le mélange piment-poivre torréfié : coupez 60 g de piments séchés en tronçons, épépinez-les et rincez-les, puis associez-les à 15 g de poivre du Sichuan rouge et 15 g de poivre du Sichuan vert. Dans un wok avec un peu d'huile, faites revenir les piments 1 minute, ajoutez les poivres, coupez le feu dès qu'ils sont presque prêts pour qu'ils deviennent croustillants à la chaleur résiduelle, puis broyez-les grossièrement au mixeur.",
+        "Faites mariner le bœuf : émincez 200 g de filet de bœuf, incorporez 40 g d'eau d'oignon vert et gingembre jusqu'à absorption, puis massez avec le bicarbonate de soude, le sucre, le vin de cuisine et la sauce soja claire. Enrobez de fécule de maïs, terminez par de l'huile végétale et laissez mariner 30 minutes.",
+        "Faites sauter les légumes : chauffez de l'huile dans un wok, faites sauter 100 g d'ail vert, 100 g de céleri et 100 g de feuilles et cœurs de celtuce juste jusqu'à ce qu'ils soient tendres-croquants, puis disposez-les au fond d'un grand bol.",
+        "Préparez le bouillon et pochez le bœuf : chauffez de l'huile propre et faites revenir le doubanjiang, la cébette et le gingembre haché. Ajoutez 20 g du mélange piment-poivre torréfié, puis le vin de cuisine, la sauce soja claire, le sucre, le poivre blanc et l'eau ; portez à ébullition, laissez mijoter 5 minutes puis retirez les résidus solides. Baissez à feu doux et ajoutez le bœuf mariné.",
+        "Liez et arrosez d'huile chaude : dès que le bœuf change de couleur, versez la liaison à la fécule de maïs, portez de nouveau à ébullition et versez sur les légumes. Garnissez avec le mélange piment-poivre torréfié, la cébette, l'ail haché et les graines de sésame blanc, puis arrosez d'huile très chaude pour libérer les arômes."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Choisissez les piments séchés selon votre goût (Qixing, Erjingtiao, Bullet, ou piments oiseau pour plus de piquant) ; torréfiez jusqu'à obtenir une couleur rouge foncé pour les plats arrosés d'huile chaude (ou rouge violacé pour moudre en poudre fine).",
+        "Privilégiez un morceau tendre et maigre sans nerfs comme le filet de bœuf ou le haut de côte ; l'eau d'oignon vert et gingembre s'obtient en mixant oignons verts, gingembre et eau puis en filtrant. Laissez mariner au moins 30 minutes.",
+        "Évitez d'avoir trop de bouillon ; un peu de saindoux lors de la cuisson du doubanjiang renforce le parfum, et la base de fondue chinoise est déconseillée car elle masque les arômes. Faire sauter les légumes les rend plus parfumés que de les pocher dans le bouillon."
+      ]
+    }
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-clear-stewed-lamb-ribs",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=9NNJcBj-joY",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "lamb-ribs",
+      "ingredient": "lamb-ribs",
+      "amount": {
+        "cn": "1000克",
+        "en": "1000 g",
+        "fr": "1000 g"
+      }
+    },
+    {
+      "id": "salt-soak",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（泡水用）",
+        "en": "Salt (for soaking)",
+        "fr": "Sel (pour le trempage)"
+      }
+    },
+    {
+      "id": "water-soak-and-simmer",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（浸泡及炖煮用）",
+        "en": "Water (for soaking and simmering)",
+        "fr": "Eau (pour le trempage et la cuisson)"
+      }
+    },
+    {
+      "id": "ginger",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "15克",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "生姜",
+        "en": "Fresh ginger",
+        "fr": "Gingembre frais"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "1克",
+        "en": "1 g",
+        "fr": "1 g"
+      }
+    },
+    {
+      "id": "fennel-seeds",
+      "ingredient": "fennel-seeds",
+      "amount": {
+        "cn": "1克",
+        "en": "1 g",
+        "fr": "1 g"
+      }
+    },
+    {
+      "id": "white-radish",
+      "ingredient": "white-radish",
+      "amount": {
+        "cn": "500克",
+        "en": "500 g",
+        "fr": "500 g"
+      }
+    },
+    {
+      "id": "bird-eye-chili-sauce",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "小米辣（蘸料用）",
+        "en": "Bird's eye chili (for dipping sauce)",
+        "fr": "Piment oiseau (pour la sauce)"
+      }
+    },
+    {
+      "id": "scallion-hot-oil",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "小葱（蘸料泼油用）",
+        "en": "Scallion (for hot-oil infusion in dipping sauce)",
+        "fr": "Ciboule (pour l'aromatisation à l'huile chaude)"
+      }
+    },
+    {
+      "id": "cilantro-sauce",
+      "ingredient": "cilantro",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "香菜（蘸料用）",
+        "en": "Cilantro (for dipping sauce)",
+        "fr": "Coriandre fraîche (pour la sauce)"
+      }
+    },
+    {
+      "id": "white-sesame-sauce",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白芝麻（蘸料用）",
+        "en": "White sesame seeds (for dipping sauce)",
+        "fr": "Graines de sésame blanc (pour la sauce)"
+      }
+    },
+    {
+      "id": "hot-oil-sauce",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "热油（蘸料用）",
+        "en": "Hot cooking oil (for dipping sauce)",
+        "fr": "Huile de cuisson chaude (pour la sauce)"
+      }
+    },
+    {
+      "id": "scallion-garnish",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱花（泼油后拌蘸料用）",
+        "en": "Chopped scallion (added after hot oil)",
+        "fr": "Ciboule ciselée (ajoutée après l'huile chaude)"
+      }
+    },
+    {
+      "id": "sugar-sauce",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白糖（蘸料用）",
+        "en": "White sugar (for dipping sauce)",
+        "fr": "Sucre blanc (pour la sauce)"
+      }
+    },
+    {
+      "id": "aged-vinegar-sauce",
+      "ingredient": "aged-vinegar",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "陈醋（蘸料用）",
+        "en": "Aged vinegar (for dipping sauce)",
+        "fr": "Vinaigre vieilli (pour la sauce)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "清炖羊排",
+      "steps": [
+        "将1000克羊排放入清水中，加适量盐浸泡1小时去腥血。",
+        "准备15克生姜、1克花椒和1克小茴香备用。",
+        "羊排冷水下锅煮开，撇除并捞出表面浮沫。",
+        "捞出羊排，将锅中的羊汤过滤一遍；把羊排倒回锅中，倒入过滤后的羊汤，大火烧开后加入500克白萝卜以及准备好的生姜、花椒和小茴香。",
+        "盖上锅盖，转小火慢炖1小时。",
+        "制作蘸料：将小米辣、小葱、香菜和白芝麻放入碗中，泼上热油激出香味，再加入葱花、白糖和陈醋拌匀，搭配炖好的羊排食用。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "浸泡盐、浸泡与炖煮用水及蘸料所有用料在原视频简介中均未标注具体克数。"
+      ]
+    },
+    "en": {
+      "title": "Clear-Stewed Lamb Ribs with White Radish",
+      "steps": [
+        "Soak 1000 g of lamb ribs in water with salt for 1 hour.",
+        "Prepare 15 g fresh ginger, 1 g Sichuan peppercorns, and 1 g fennel seeds.",
+        "Place the lamb ribs into a pot of cold water, bring to a boil, and skim off the scum.",
+        "Remove the lamb ribs and strain the broth. Return the lamb ribs and strained broth to the pot, bring to a boil over high heat, and add 500 g white radish along with the ginger, Sichuan peppercorns, and fennel seeds.",
+        "Cover the pot and simmer over low heat for 1 hour.",
+        "Make the dipping sauce: place bird's eye chili, scallion, cilantro, and white sesame seeds in a bowl, pour hot oil over them to release the aroma, then stir in chopped scallion, white sugar, and aged vinegar to serve alongside the lamb ribs."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "The amounts for soaking salt, soaking/simmering water, and all dipping sauce ingredients are not specified in the original description."
+      ]
+    },
+    "fr": {
+      "title": "Côtes d'agneau mijotées au bouillon clair et radis blanc",
+      "steps": [
+        "Faire tremper 1000 g de côtes d'agneau dans de l'eau salée pendant 1 heure.",
+        "Préparer 15 g de gingembre frais, 1 g de poivre du Sichuan et 1 g de graines de fenouil.",
+        "Mettre les côtes d'agneau dans une marmite d'eau froide, porter à ébullition et écumer la mousse à la surface.",
+        "Retirer les côtes d'agneau et filtrer le bouillon. Remettre la viande et le bouillon filtré dans la marmite, porter à ébullition à feu vif, puis ajouter 500 g de radis blanc et les aromates (gingembre, poivre du Sichuan et graines de fenouil).",
+        "Couvrir et laisser mijoter à feu doux pendant 1 heure.",
+        "Préparer la sauce d'accompagnement : mettre du piment oiseau, de la ciboule, de la coriandre et des graines de sésame blanc dans un bol, verser de l'huile chaude par-dessus, puis incorporer de la ciboule ciselée, du sucre blanc et du vinaigre vieilli."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Les quantités de sel et d'eau pour le trempage/mijotage ainsi que celles de tous les ingrédients de la sauce ne sont pas précisées dans la description d'origine."
+      ]
+    }
+  }
+}

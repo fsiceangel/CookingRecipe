@@ -1,0 +1,296 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-sweet-and-sour-pumpkin",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=9aBOQsuvxjQ",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "pumpkin-main",
+      "ingredient": "pumpkin",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "老南瓜",
+        "en": "Mature pumpkin",
+        "fr": "Citrouille mûre / potiron"
+      }
+    },
+    {
+      "id": "salt-marinade",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（腌制南瓜用）",
+        "en": "Salt (for salting pumpkin)",
+        "fr": "Sel (pour saler la citrouille)"
+      }
+    },
+    {
+      "id": "cornstarch-dusting",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "玉米淀粉（裹粉用）",
+        "en": "Cornstarch (for dusting)",
+        "fr": "Fécule de maïs (pour enrober)"
+      }
+    },
+    {
+      "id": "bread-flour-batter",
+      "ingredient": "bread-flour",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "高筋面粉（调炸糊用）",
+        "en": "Bread flour (for batter)",
+        "fr": "Farine riche en gluten (pour la pâte à frire)"
+      }
+    },
+    {
+      "id": "wheat-starch-batter",
+      "ingredient": "wheat-starch",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "小麦淀粉（调炸糊用）",
+        "en": "Wheat starch (for batter)",
+        "fr": "Amidon de blé (pour la pâte à frire)"
+      }
+    },
+    {
+      "id": "yeast-batter",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "酵母（调炸糊用）",
+        "en": "Yeast (for batter)",
+        "fr": "Levure (pour la pâte à frire)"
+      }
+    },
+    {
+      "id": "water-batter",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（调炸糊用）",
+        "en": "Water (for batter)",
+        "fr": "Eau (pour la pâte à frire)"
+      }
+    },
+    {
+      "id": "oil-batter",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "植物油（调炸糊用）",
+        "en": "Vegetable oil (for batter)",
+        "fr": "Huile végétale (pour la pâte à frire)"
+      }
+    },
+    {
+      "id": "cooking-wine-sauce",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "10克",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "料酒（糖醋汁用）",
+        "en": "Cooking wine (for sweet and sour sauce)",
+        "fr": "Vin de cuisine (pour la sauce aigre-douce)"
+      }
+    },
+    {
+      "id": "soy-sauce-sweet-sour",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "20克",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "酱油（糖醋汁用）",
+        "en": "Soy sauce (for sweet and sour sauce)",
+        "fr": "Sauce soja (pour la sauce aigre-douce)"
+      }
+    },
+    {
+      "id": "sugar-sauce",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "50克",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "白糖（糖醋汁用）",
+        "en": "White sugar (for sweet and sour sauce)",
+        "fr": "Sucre blanc (pour la sauce aigre-douce)"
+      }
+    },
+    {
+      "id": "aged-vinegar-sauce",
+      "ingredient": "aged-vinegar",
+      "amount": {
+        "cn": "40克",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "陈醋（糖醋汁用）",
+        "en": "Aged vinegar (for sweet and sour sauce)",
+        "fr": "Vinaigre vieilli (pour la sauce aigre-douce)"
+      }
+    },
+    {
+      "id": "oil-frying",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（油炸及炒香用）",
+        "en": "Cooking oil (for deep-frying and stir-frying)",
+        "fr": "Huile de cuisson (pour frire et faire revenir)"
+      }
+    },
+    {
+      "id": "scallion-aromatics",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "ginger-aromatics",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "garlic-aromatics",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "cornstarch-slurry-sauce",
+      "ingredient": "cornstarch-slurry",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "水淀粉（糖醋汁勾芡用）",
+        "en": "Cornstarch slurry (for thickening sauce)",
+        "fr": "Délayé de fécule de maïs (pour lier la sauce)"
+      }
+    },
+    {
+      "id": "sesame-seeds-garnish",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白芝麻",
+        "en": "White sesame seeds",
+        "fr": "Graines de sésame blanc"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "糖醋南瓜",
+      "steps": [
+        "老南瓜去皮去籽，切成筷子粗细的长条，撒盐腌制 10 分钟。",
+        "往南瓜条上撒玉米淀粉抓拌均匀；另取一盆放入高筋面粉、小麦淀粉、酵母、清水和植物油搅拌成面糊，静置醒发 20 分钟。",
+        "碗中放入料酒 10 克、酱油 20 克、白糖 50 克和陈醋 40 克，拌匀调成糖醋汁。",
+        "将南瓜条倒入醒发好的面糊中拌匀。起锅烧油至 150°C 转小火下入南瓜炸约 5 分钟捞出；再将油温升至 210°C，复炸约 30 秒捞出。",
+        "锅留底油，倒入葱、姜、蒜炒香，倒入糖醋汁并加入水淀粉熬至浓稠；关火后倒入炸好的南瓜条翻拌均匀，撒上白芝麻即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "面糊由高筋面粉、小麦淀粉、酵母、清水与植物油调制并醒发 20 分钟，口感更酥脆。",
+        "两次油炸温度分别为 150°C 初炸约 5 分钟、210°C 复炸约 30 秒。"
+      ]
+    },
+    "en": {
+      "title": "Sweet and Sour Pumpkin",
+      "steps": [
+        "Peel and seed the mature pumpkin, cut into chopstick-thick strips, and toss with salt to marinate for 10 minutes.",
+        "Dust the pumpkin strips evenly with cornstarch. In a bowl, mix bread flour, wheat starch, yeast, water, and vegetable oil into a smooth batter and let rest/proof for 20 minutes.",
+        "In a separate bowl, combine 10 g cooking wine, 20 g soy sauce, 50 g white sugar, and 40 g aged vinegar to make the sweet-and-sour sauce.",
+        "Coat the pumpkin strips in the rested batter. Heat oil to 150°C, switch to low heat, and fry the pumpkin for about 5 minutes before draining; raise the oil to 210°C and double-fry for about 30 seconds, then drain.",
+        "Leave a little oil in the pan and stir-fry scallion, ginger, and garlic until fragrant. Pour in the sweet-and-sour sauce and thicken with cornstarch slurry; turn off the heat, toss the fried pumpkin strips evenly in the glaze, and sprinkle with white sesame seeds."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "The yeast-leavened batter (bread flour, wheat starch, yeast, water, and vegetable oil rested for 20 minutes) gives the fried pumpkin a crisp shell.",
+        "First fry at 150°C for ~5 minutes, then double-fry at 210°C for ~30 seconds."
+      ]
+    },
+    "fr": {
+      "title": "Citrouille à l'aigre-douce",
+      "steps": [
+        "Épluchez et épépinez la citrouille mûre, coupez-la en bâtonnets de l'épaisseur de baguettes, puis salez et laissez mariner 10 minutes.",
+        "Enrobez uniformément les bâtonnets de fécule de maïs. Dans un saladier, mélangez la farine riche en gluten, l'amidon de blé, la levure, l'eau et l'huile végétale pour obtenir une pâte, puis laissez reposer 20 minutes.",
+        "Dans un bol, mélangez 10 g de vin de cuisine, 20 g de sauce soja, 50 g de sucre blanc et 40 g de vinaigre vieilli pour préparer la sauce aigre-douce.",
+        "Enrobez les bâtonnets de citrouille dans la pâte reposée. Chauffez l'huile à 150 °C, passez à feu doux et faites frire environ 5 minutes avant d'égoutter ; montez l'huile à 210 °C et faites frire une seconde fois environ 30 secondes, puis égouttez.",
+        "Gardez un fond d'huile dans le wok et faites revenir la ciboule, le gingembre et l'ail jusqu'à ce qu'ils soient parfumés. Versez la sauce aigre-douce et épaississez avec le délayé de fécule de maïs ; coupez le feu, enrobez les bâtonnets frits et parsemez de graines de sésame blanc."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La pâte à frire levée (farine riche en gluten, amidon de blé, levure, eau et huile végétale reposée 20 minutes) offre une croûte bien croustillante.",
+        "Première friture à 150 °C pendant environ 5 minutes, puis seconde friture à 210 °C pendant environ 30 secondes."
+      ]
+    }
+  }
+}

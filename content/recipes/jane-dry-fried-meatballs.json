@@ -1,0 +1,173 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-dry-fried-meatballs",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=tj5kFjN_zjw",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "pork",
+      "ingredient": "pork",
+      "amount": {
+        "cn": "500g",
+        "en": "500g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "猪肉（三肥七瘦）",
+        "en": "Pork (30% fat, 70% lean)",
+        "fr": "Porc (30 % gras, 70 % maigre)"
+      }
+    },
+    {
+      "id": "sweet-potato-starch",
+      "ingredient": "sweet-potato-starch",
+      "amount": {
+        "cn": "80g",
+        "en": "80g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "红薯淀粉",
+        "en": "Sweet potato starch",
+        "fr": "Fécule de patate douce"
+      }
+    },
+    {
+      "id": "scallion-infused-water",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "大葱（制葱姜水用）",
+        "en": "Scallion (for scallion-ginger water)",
+        "fr": "Ciboule (pour l'eau ciboule-gingembre)"
+      }
+    },
+    {
+      "id": "ginger-infused-water",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "生姜（制葱姜水用）",
+        "en": "Ginger (for scallion-ginger water)",
+        "fr": "Gingembre (pour l'eau ciboule-gingembre)"
+      }
+    },
+    {
+      "id": "water-infused-water",
+      "ingredient": "water",
+      "amount": {
+        "cn": "80g",
+        "en": "80g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "清水（制葱姜水用，过滤取50g）",
+        "en": "Water (for scallion-ginger water; strain 50g)",
+        "fr": "Eau (pour l'eau ciboule-gingembre ; filtrer 50 g)"
+      }
+    },
+    {
+      "id": "yellow-bean-paste",
+      "ingredient": "yellow-bean-paste",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      }
+    },
+    {
+      "id": "msg",
+      "ingredient": "msg",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      }
+    },
+    {
+      "id": "oil-frying",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（炸制用）",
+        "en": "Cooking oil (for deep-frying)",
+        "fr": "Huile de cuisson (pour la friture)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "干炸丸子",
+      "steps": [
+        "制作葱姜水：将30g大葱、20g生姜与80g清水放入料理机搅打，过滤出50g葱姜水备用。",
+        "将500g三肥七瘦的猪肉切块，搅打至颗粒状。",
+        "加入50g葱姜水、3g盐、5g味精和30g黄豆酱，搅打至比较细腻。",
+        "加入80g红薯淀粉搅打均匀，挤成丸子备用。",
+        "初炸定型：油温升至150°C转中火（或180°C转小火），下入丸子炸约3分钟至定型微黄后捞出。",
+        "复炸酥脆：油温升至210°C开大火，下入丸子复炸约30秒至金红色即可捞出。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "葱姜水做法：30g大葱、20g生姜加80g清水用料理机搅打后，过滤取50g使用。",
+        "初炸可选两种油温控制：150°C中火炸约3分钟，或180°C小火炸约3分钟。"
+      ]
+    },
+    "en": {
+      "title": "Dry-Fried Pork Meatballs",
+      "steps": [
+        "Prepare the scallion-ginger water by blending 30g scallion, 20g ginger, and 80g water, then straining out 50g of liquid.",
+        "Cut 500g pork (30% fat, 70% lean) into chunks and pulse until coarsely minced.",
+        "Add 50g scallion-ginger water, 3g salt, 5g MSG, and 30g yellow bean paste, then mix until relatively smooth.",
+        "Add 80g sweet potato starch, mix until evenly combined, and squeeze into meatballs.",
+        "First fry: heat oil to 150°C over medium heat (or 180°C over low heat), add the meatballs, and fry for about 3 minutes until set and lightly golden; remove.",
+        "Second fry: heat oil to 210°C over high heat, return the meatballs to the oil, and fry for about 30 seconds until golden-red; drain and serve."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "For the scallion-ginger water, blend 30g scallion, 20g ginger, and 80g water, then strain 50g of liquid.",
+        "For the first fry, use either 150°C over medium heat or 180°C over low heat for about 3 minutes."
+      ]
+    },
+    "fr": {
+      "title": "Boulettes de porc frites croustillantes",
+      "steps": [
+        "Préparer l'eau ciboule-gingembre en mixant 30 g de ciboule, 20 g de gingembre et 80 g d'eau, puis filtrer 50 g de liquide.",
+        "Couper 500 g de porc (30 % gras, 70 % maigre) en morceaux et mixer jusqu'à obtenir une texture granuleuse.",
+        "Ajouter 50 g d'eau ciboule-gingembre, 3 g de sel, 5 g de glutamate monosodique et 30 g de pâte de soja jaune, puis mixer jusqu'à obtenir une farce assez lisse.",
+        "Incorporer 80 g de fécule de patate douce jusqu'à ce que le mélange soit homogène, puis former des boulettes.",
+        "Première friture : chauffer l'huile à 150 °C à feu moyen (ou 180 °C à feu doux), plonger les boulettes et frire environ 3 minutes jusqu'à ce qu'elles soient prises et légèrement dorées, puis égoutter.",
+        "Seconde friture : chauffer l'huile à 210 °C à feu vif, replonger les boulettes et frire environ 30 secondes jusqu'à ce qu'elles soient rouge doré, puis égoutter."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Eau ciboule-gingembre : mixer 30 g de ciboule, 20 g de gingembre et 80 g d'eau, puis filtrer pour obtenir 50 g de liquide.",
+        "Pour la première friture, utiliser au choix 150 °C à feu moyen ou 180 °C à feu doux pendant environ 3 minutes."
+      ]
+    }
+  }
+}

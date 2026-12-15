@@ -1,0 +1,252 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-leavened-scallion-pancake",
+  "tags": [
+    "bakery"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=ixfNkSHJr4M",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "flour-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "500克",
+        "en": "500 g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "中筋面粉（面团用）",
+        "en": "All-purpose flour (for dough)",
+        "fr": "Farine tout usage (pour la pâte)"
+      }
+    },
+    {
+      "id": "yeast-dough",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "5克",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "酵母（面团用）",
+        "en": "Yeast (for dough)",
+        "fr": "Levure boulangère (pour la pâte)"
+      }
+    },
+    {
+      "id": "sugar-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "5克",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "糖（面团用）",
+        "en": "Sugar (for dough)",
+        "fr": "Sucre (pour la pâte)"
+      }
+    },
+    {
+      "id": "water-dough",
+      "ingredient": "water",
+      "amount": {
+        "cn": "300克",
+        "en": "300 g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "清水（面团用）",
+        "en": "Water (for dough)",
+        "fr": "Eau (pour la pâte)"
+      }
+    },
+    {
+      "id": "flour-oil-pastry",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "60克",
+        "en": "60 g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "中筋面粉（油酥用）",
+        "en": "All-purpose flour (for oil pastry)",
+        "fr": "Farine tout usage (pour la pâte à l'huile)"
+      }
+    },
+    {
+      "id": "five-spice-powder-oil-pastry",
+      "ingredient": "five-spice-powder",
+      "amount": {
+        "cn": "1克",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "五香粉（油酥用）",
+        "en": "Five-spice powder (for oil pastry)",
+        "fr": "Cinq-épices (pour la pâte à l'huile)"
+      }
+    },
+    {
+      "id": "salt-oil-pastry",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "5克",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "盐（油酥用）",
+        "en": "Salt (for oil pastry)",
+        "fr": "Sel (pour la pâte à l'huile)"
+      }
+    },
+    {
+      "id": "scallion-oil-infusion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "50克",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "小葱（炸葱油用）",
+        "en": "Scallions (for infused scallion oil)",
+        "fr": "Cébette (pour l'huile parfumée)"
+      }
+    },
+    {
+      "id": "oil-pastry",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（炸葱油泼油酥用）",
+        "en": "Oil (for scallion oil and pastry paste)",
+        "fr": "Huile (pour l'huile à la cébette et la pâte à l'huile)"
+      }
+    },
+    {
+      "id": "scallion-filling",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "50克",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "葱花（撒馅用）",
+        "en": "Chopped scallions (for filling)",
+        "fr": "Cébette ciselée (pour la garniture)"
+      }
+    },
+    {
+      "id": "baking-soda-filling",
+      "ingredient": "baking-soda",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "小苏打（拌葱花用）",
+        "en": "Baking soda (for scallions)",
+        "fr": "Bicarbonate de soude (pour la cébette)"
+      }
+    },
+    {
+      "id": "water-surface",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "水（表面洒水用）",
+        "en": "Water (for sprinkling surface)",
+        "fr": "Eau (pour humidifier la surface)"
+      }
+    },
+    {
+      "id": "sesame-seeds-topping",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "芝麻（表面装饰用）",
+        "en": "Sesame seeds (for topping)",
+        "fr": "Graines de sésame (pour la garniture)"
+      }
+    },
+    {
+      "id": "oil-griddle",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（烙饼刷锅用）",
+        "en": "Oil (for griddling)",
+        "fr": "Huile (pour la cuisson à la poêle)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "发面葱花饼",
+      "steps": [
+        "和面发酵：将500克中筋面粉、5克酵母和5克糖拌匀，分次加入300克清水揉成面团；静置醒10分钟后再揉至表面光滑，密封发酵至两倍大。",
+        "制作葱油油酥：取50克小葱用油小火炸至金黄后捞出，再将油加热至200℃，趁热泼在拌匀的60克中筋面粉、1克五香粉和5克盐上，调成油酥。",
+        "擀片抹酥撒葱花：取出醒发好的面团揉光，压扁并擀成大片，均匀抹上油酥；从中心点向外拉一刀分出1/4的位置，将50克葱花加适量小苏打拌匀后，撒在其余3/4的面片上。",
+        "卷起成形与二次醒发：沿着切口卷起成锥形并捏紧收口，从上往下压扁；表面洒少许水并撒上芝麻，醒5分钟后擀成与锅具相当的大小，再醒发20分钟。",
+        "烙制切块：电饼铛预热后刷油，放入面饼，在饼表面再刷一层油锁住水分；烙2分钟后翻面，烙至两面金黄后取出切块即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "葱花拌少许小苏打有助于保持翠绿；电饼铛表面刷油可以锁住水分。"
+      ]
+    },
+    "en": {
+      "title": "Leavened Scallion Pancake",
+      "steps": [
+        "Mix and proof the dough: combine 500 g all-purpose flour, 5 g yeast, and 5 g sugar, then gradually add 300 g water and knead into a dough. Rest for 10 minutes, knead again until smooth, cover tightly, and proof until doubled in size.",
+        "Make the scallion oil pastry: fry 50 g scallions in oil over low heat until golden brown and remove the solids. Heat the infused oil to 200°C and pour it over a mixture of 60 g all-purpose flour, 1 g five-spice powder, and 5 g salt to form the oil pastry.",
+        "Roll, fill, and shape: knead the proofed dough until smooth, flatten, roll out into a large sheet, and spread evenly with the oil pastry. Cut a radial slit from the center to mark off a 1/4 section; mix 50 g chopped scallions with baking soda and scatter over the remaining 3/4 of the sheet.",
+        "Fold and second proof: roll up from the cut edge into a cone, pinch all seams tight, and press straight down from the top to flatten. Sprinkle lightly with water, scatter sesame seeds on top, rest 5 minutes, roll out to match your pan size, and proof for another 20 minutes.",
+        "Griddle until golden: preheat an electric griddle and brush with oil. Place the pancake in, brush the top with oil to seal in moisture, cook for 2 minutes, flip, and continue griddling until golden brown on both sides. Slice into wedges and serve."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Tossing the chopped scallions with baking soda helps preserve their bright green color; brushing the top of the pancake with oil during griddling locks in moisture."
+      ]
+    },
+    "fr": {
+      "title": "Galette feuilletée levée à la cébette",
+      "steps": [
+        "Pétrir et faire lever la pâte : mélangez 500 g de farine tout usage, 5 g de levure et 5 g de sucre, puis incorporez progressivement 300 g d'eau pour former une pâte. Laissez reposer 10 minutes, pétrissez de nouveau jusqu'à obtenir une pâte lisse, couvrez hermétiquement et laissez lever jusqu'à ce qu'elle double de volume.",
+        "Préparer la pâte à l'huile parfumée : faites frire 50 g de cébette à feu doux jusqu'à coloration dorée puis retirez-la. Chauffez l'huile parfumée à 200 °C et versez-la sur le mélange de 60 g de farine tout usage, 1 g de cinq-épices et 5 g de sel pour obtenir la pâte à l'huile.",
+        "Étaler et garnir : dégazez et pétrissez la pâte levée pour la lisser, abaissez-la en un grand disque et étalez la pâte à l'huile dessus. Faites une entaille du centre vers le bord en délimitant 1/4 du disque ; mélangez 50 g de cébette ciselée avec du bicarbonate de soude et répartissez-les sur les 3/4 restants.",
+        "Façonner et laisser pousser : enroulez la pâte à partir de l'entaille en cône, pincez bien les soudures et aplatissez en pressant du sommet vers le bas. Humidifiez légèrement la surface, parsemez de graines de sésame, laissez reposer 5 minutes, étalez au diamètre de votre poêle, puis laissez pousser 20 minutes.",
+        "Cuire : préchauffez une crêpière électrique (ou poêle) et huilez-la. Déposez la galette, badigeonnez le dessus d'huile pour garder le moelleux, cuisez 2 minutes avant de retourner, puis poursuivez la cuisson jusqu'à ce que les deux faces soient dorées. Coupez en parts et servez."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Mélanger la cébette ciselée avec un peu de bicarbonate de soude aide à conserver sa couleur verte ; badigeonner le dessus d'huile à la cuisson permet de retenir l'humidité."
+      ]
+    }
+  }
+}

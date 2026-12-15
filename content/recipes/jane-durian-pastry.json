@@ -1,0 +1,383 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-durian-pastry",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 4.5,
+  "videoLink": "https://www.youtube.com/watch?v=PSKm3q_xRFM",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "cake-flour-water-dough",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "125g",
+        "en": "125 g",
+        "fr": "125 g"
+      },
+      "name": {
+        "cn": "低筋面粉（水油皮）",
+        "en": "Cake flour (water-oil dough)",
+        "fr": "Farine à gâteau (pâte eau-huile)"
+      }
+    },
+    {
+      "id": "egg-water-dough",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "蛋液（水油皮）",
+        "en": "Beaten egg (water-oil dough)",
+        "fr": "Œuf battu (pâte eau-huile)"
+      }
+    },
+    {
+      "id": "sugar-water-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "细砂糖（水油皮）",
+        "en": "Sugar (water-oil dough)",
+        "fr": "Sucre fin (pâte eau-huile)"
+      }
+    },
+    {
+      "id": "lard-water-dough",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "猪油（水油皮）",
+        "en": "Lard (water-oil dough)",
+        "fr": "Saindoux (pâte eau-huile)"
+      }
+    },
+    {
+      "id": "water-water-dough",
+      "ingredient": "water",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "清水（水油皮）",
+        "en": "Water (water-oil dough)",
+        "fr": "Eau (pâte eau-huile)"
+      }
+    },
+    {
+      "id": "cake-flour-oil-dough",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "120g",
+        "en": "120 g",
+        "fr": "120 g"
+      },
+      "name": {
+        "cn": "低筋面粉（油酥）",
+        "en": "Cake flour (oil dough)",
+        "fr": "Farine à gâteau (pâte grasse)"
+      }
+    },
+    {
+      "id": "lard-oil-dough",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "90g",
+        "en": "90 g",
+        "fr": "90 g"
+      },
+      "name": {
+        "cn": "猪油（油酥）",
+        "en": "Lard (oil dough)",
+        "fr": "Saindoux (pâte grasse)"
+      }
+    },
+    {
+      "id": "butter-oil-dough",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "90g",
+        "en": "90 g",
+        "fr": "90 g"
+      },
+      "name": {
+        "cn": "黄油（油酥）",
+        "en": "Butter (oil dough)",
+        "fr": "Beurre (pâte grasse)"
+      }
+    },
+    {
+      "id": "durian-filling",
+      "ingredient": "durian",
+      "amount": {
+        "cn": "300g",
+        "en": "300 g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "榴莲肉（馅料）",
+        "en": "Durian flesh (filling)",
+        "fr": "Chair de durian (garniture)"
+      }
+    },
+    {
+      "id": "sugar-filling",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "细砂糖（馅料）",
+        "en": "Sugar (filling)",
+        "fr": "Sucre fin (garniture)"
+      }
+    },
+    {
+      "id": "butter-filling",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "黄油（馅料）",
+        "en": "Butter (filling)",
+        "fr": "Beurre (garniture)"
+      }
+    },
+    {
+      "id": "cornstarch-filling",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "玉米淀粉（馅料）",
+        "en": "Cornstarch (filling)",
+        "fr": "Fécule de maïs (garniture)"
+      }
+    },
+    {
+      "id": "egg-yolk-glaze",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蛋黄（烤版刷面）",
+        "en": "Egg yolk (glaze for baked version)",
+        "fr": "Jaune d'œuf (dorure version au four)"
+      }
+    },
+    {
+      "id": "black-sesame-topping",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "黑芝麻（烤版撒面）",
+        "en": "Black sesame seeds (topping for baked version)",
+        "fr": "Graines de sésame noir (garniture version au four)"
+      }
+    },
+    {
+      "id": "flour-paste",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "中筋面粉（排酥面糊水用）",
+        "en": "All-purpose flour (for pai-su flour paste)",
+        "fr": "Farine tout usage (colle à farine pai-su)"
+      }
+    },
+    {
+      "id": "water-paste",
+      "ingredient": "water",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "水（排酥面糊水用）",
+        "en": "Water (for pai-su flour paste)",
+        "fr": "Eau (colle à farine pai-su)"
+      }
+    },
+    {
+      "id": "flour-dusting",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "防粘干粉（排酥用）",
+        "en": "Flour for dusting (for pai-su)",
+        "fr": "Farine de fleurette (pour pai-su)"
+      }
+    },
+    {
+      "id": "egg-white-pai-su",
+      "ingredient": "egg-white",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蛋清（排酥粘合用）",
+        "en": "Egg white (for sealing pai-su)",
+        "fr": "Blanc d'œuf (pour souder le pai-su)"
+      }
+    },
+    {
+      "id": "edible-wafer-paper-pai-su",
+      "ingredient": "edible-wafer-paper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "糯米纸（排酥用，可省略）",
+        "en": "Edible wafer paper (optional, for pai-su)",
+        "fr": "Papier azyme comestible (facultatif, pour pai-su)"
+      }
+    },
+    {
+      "id": "oil-frying",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "炸油（排酥炸制用）",
+        "en": "Cooking oil (for deep-frying pai-su)",
+        "fr": "Huile de cuisson (pour frire le pai-su)"
+      }
+    },
+    {
+      "id": "white-sesame-pai-su",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白芝麻（排酥其他造型可选）",
+        "en": "White sesame seeds (optional pai-su shaping)",
+        "fr": "Graines de sésame blanc (façonnage pai-su facultatif)"
+      }
+    },
+    {
+      "id": "nori-pai-su",
+      "ingredient": "nori",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "海苔（排酥糖果造型可选）",
+        "en": "Nori seaweed (optional candy-shaped pai-su)",
+        "fr": "Algue nori (façonnage bonbon facultatif)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "榴莲酥（烤制版与排酥版）",
+      "steps": [
+        "制作榴莲馅：将300克榴莲肉砸成泥，放入锅中加入15克黄油和15克细砂糖炒至融化，再加入15克玉米淀粉炒至粘稠（冒泡后约1分钟）盛出备用。",
+        "制作水油皮：将125克低筋面粉、25克蛋液、20克细砂糖、20克猪油和50克清水混合揉至光滑。手揉至七八成膜；或厨师机2档搅拌2分钟至无干粉、4档3分钟揉成团、5档8分钟揉出九成膜，冷藏醒发约30分钟。",
+        "制作油酥：将90克猪油和90克黄油混合成泥状，加入120克低筋面粉反复搓捏至细腻，包入保鲜膜整形成方形，在约10–15°C下冷藏约30分钟。",
+        "包酥与第一次三折：将水油皮擀成约油酥2倍大的长方形，包住油酥；擀成厚度约0.5厘米的长方形，折3层，冷冻10分钟。",
+        "第二次三折：将面团按拉伸方向旋转90度，再次擀成厚度约0.5厘米的长方形，折3层，冷冻10分钟。",
+        "第三次三折：将面团按拉伸方向旋转90度，再次擀成厚度约0.5厘米的长方形，折3层，冷冻10分钟。",
+        "【烤制版】将面团旋转90度，擀成厚度约0.5厘米的长方形，用9厘米模具切成圆形（或方形）；放上20克榴莲馅，两片对合（上面的皮比下面的皮长约0.5厘米）。",
+        "【烤制版】表面刷蛋黄液，撒黑芝麻，以烤箱实际温度180°C烘烤约20分钟。",
+        "【排酥版】将三折好的面团擀成厚度约1厘米的长方形，切成宽7厘米的长条，扫去浮粉后刷面糊水（5克中筋面粉与15克水调匀），摞在一起用保鲜膜包裹，上面用刀轻轻压一下，冷冻约1小时至冻硬定型。",
+        "【排酥版】切成厚度0.5厘米的薄片，撒少许干粉防粘，用擀面杖轻敲后擀成厚度0.2厘米的方形薄片；刷蛋清，铺糯米纸后再刷一层蛋清（不铺亦可），放上20–30克榴莲馅包起。",
+        "【排酥版】180°C油温炸约1分半钟，炸至表面微黄变硬，放在厨房纸上吸油即可。（另可卷起收口捏紧两头剪掉、刷蛋清粘白芝麻；或在两头粘刷了蛋清的海苔并剪去多余面头做成糖果造型。）"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "三折开酥后分为两种做法：烤制版（第8–9步）与油炸“排酥”版（第10–12步，含白芝麻卷与海苔糖果两种可选造型）。"
+      ]
+    },
+    "en": {
+      "title": "Crispy Durian Pastry (Baked & Fried Pai-Su Versions)",
+      "steps": [
+        "Make the durian filling: mash 300 g durian flesh into a puree, cook in a pan with 15 g butter and 15 g sugar until melted, then add 15 g cornstarch and stir until thick (about 1 minute after bubbling).",
+        "Make the water-oil dough: combine 125 g cake flour, 25 g beaten egg, 20 g sugar, 20 g lard, and 50 g water. Knead by hand until smooth (70–80% windowpane), or with a stand mixer (speed 2 for 2 min until no dry flour, speed 4 for 3 min to form a dough, speed 5 for 8 min to 90% windowpane). Chill to rest for about 30 minutes.",
+        "Make the oil dough: mix 90 g lard and 90 g butter into a paste, add 120 g cake flour and knead/rub repeatedly until smooth, wrap in plastic film, shape into a square, and chill for about 30 minutes (at roughly 10–15°C).",
+        "Encase and first 3-fold: roll the water-oil dough into a rectangle about twice the size of the oil dough and wrap it around the oil dough. Roll to about 0.5 cm thick, fold into thirds, and freeze for 10 minutes.",
+        "Second 3-fold: rotate the dough 90 degrees along the stretching direction, roll again into a rectangle about 0.5 cm thick, fold into thirds, and freeze for 10 minutes.",
+        "Third 3-fold: rotate the dough 90 degrees again, roll into a rectangle about 0.5 cm thick, fold into thirds, and freeze for 10 minutes.",
+        "Baked version: rotate the dough 90 degrees, roll to about 0.5 cm thick, and cut into rounds (or squares) with a 9 cm cutter. Place 20 g durian filling inside and close the two sides together, leaving the top skin about 0.5 cm longer than the bottom.",
+        "Baked version: brush with egg yolk, sprinkle with black sesame seeds, and bake at an actual oven temperature of 180°C for about 20 minutes.",
+        "Fried pai-su version: roll the laminated dough into a rectangle about 1 cm thick and cut into 7 cm-wide strips. Brush off excess flour, brush with flour-water paste (5 g all-purpose flour mixed with 15 g water), stack together, wrap in plastic film, press lightly on top with a knife, and freeze for about 1 hour until firm.",
+        "Fried pai-su version: slice into 0.5 cm pieces, dust lightly to prevent sticking, tap with a rolling pin, and roll into 0.2 cm-thick square wrappers. Brush with egg white, lay down edible wafer paper and brush again with egg white (or omit wafer paper), add 20–30 g durian filling, and wrap up.",
+        "Fried pai-su version: deep-fry at 180°C for about 1.5 minutes until pale golden and crisp, then drain on kitchen paper. (Optional shapes: roll up, pinch and trim both ends, brush with egg white and coat with white sesame; or brush nori strips with egg white, attach to both pinched ends, and trim excess dough for a candy shape.)"
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "After the three 3-fold laminations, the recipe branches into a baked version (steps 7–8) and a deep-fried \"pai-su\" layered version (steps 9–11, including optional white sesame roll and nori candy shapes)."
+      ]
+    },
+    "fr": {
+      "title": "Feuilletés croustillants au durian (au four et frits pai-su)",
+      "steps": [
+        "Préparez la garniture au durian : écrasez 300 g de chair de durian en purée, faites cuire à la poêle avec 15 g de beurre et 15 g de sucre jusqu'à ce qu'ils fondent, puis ajoutez 15 g de fécule de maïs et remuez jusqu'à épaississement (environ 1 minute après ébullition).",
+        "Préparez la pâte eau-huile : mélangez 125 g de farine à gâteau, 25 g d'œuf battu, 20 g de sucre, 20 g de saindoux et 50 g d'eau. Pétrissez à la main jusqu'à obtenir une pâte lisse (70–80 % du test de la membrane), ou au robot (vitesse 2 pendant 2 min, vitesse 4 pendant 3 min, vitesse 5 pendant 8 min jusqu'à 90 % de membrane), puis réfrigérez environ 30 minutes.",
+        "Préparez la pâte grasse : mélangez 90 g de saindoux et 90 g de beurre en pommade, incorporez 120 g de farine à gâteau en malaxant jusqu'à texture fine, filmez en carré et réfrigérez environ 30 minutes (à environ 10–15 °C).",
+        "Enfermez et faites le 1er pliage en 3 : étalez la pâte eau-huile en rectangle environ 2 fois plus grand que la pâte grasse et enveloppez-la. Étalez sur environ 0,5 cm d'épaisseur, pliez en 3 couches et congelez 10 minutes.",
+        "2e pliage en 3 : tournez la pâte de 90° dans le sens de l'étirement, étalez de nouveau à environ 0,5 cm d'épaisseur, pliez en 3 couches et congelez 10 minutes.",
+        "3e pliage en 3 : tournez encore la pâte de 90°, étalez à environ 0,5 cm d'épaisseur, pliez en 3 couches et congelez 10 minutes.",
+        "Version au four : tournez la pâte de 90°, étalez-la sur environ 0,5 cm d'épaisseur et découpez des disques (ou carrés) à l'emporte-pièce de 9 cm. Déposez 20 g de garniture au durian et refermez les bords, la pâte du dessus dépassant d'environ 0,5 cm celle du dessous.",
+        "Version au four : badigeonnez de jaune d'œuf, parsemez de graines de sésame noir et enfournez à une température réelle de 180 °C pendant environ 20 minutes.",
+        "Version frite pai-su : étalez la pâte feuilletée en rectangle d'environ 1 cm d'épaisseur et coupez en bandes de 7 cm de large. Brossez l'excédent de farine, badigeonnez de colle à farine (5 g de farine tout usage et 15 g d'eau), empilez, filmez, pressez légèrement le dessus avec un couteau et congelez environ 1 heure jusqu'à raffermissement.",
+        "Version frite pai-su : tranchez en morceaux de 0,5 cm, farinez légèrement, tapotez au rouleau et étalez en carrés de 0,2 cm d'épaisseur. Badigeonnez de blanc d'œuf, posez une feuille de papier azyme puis rebadigeonnez de blanc d'œuf (facultatif), ajoutez 20 à 30 g de garniture au durian et refermez.",
+        "Version frite pai-su : faites frire à 180 °C pendant environ 1 minute 30 jusqu'à légère coloration dorée et croustillante, puis égouttez sur papier absorbant. (Autres façonnages : roulez, pincez et coupez les extrémités puis enduisez de blanc d'œuf et de sésame blanc ; ou collez des bandes de nori au blanc d'œuf aux deux extrémités en coupant l'excédent pour former un bonbon.)"
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Après les trois tours simples, la recette se divise en une version au four (étapes 7–8) et une version frite feuilletée « pai-su » (étapes 9–11, incluant les façonnages facultatifs au sésame blanc et en bonbon au nori)."
+      ]
+    }
+  }
+}

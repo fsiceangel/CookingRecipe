@@ -1,0 +1,151 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-mango-mochi",
+  "tags": [
+    "dessert"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=FD3bw1kyDPU",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "glutinous-rice-flour",
+      "ingredient": "glutinous-rice-flour",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "水磨糯米粉",
+        "en": "Wet-milled glutinous rice flour",
+        "fr": "Farine de riz gluant moulue à l'eau"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "玉米淀粉",
+        "en": "Cornstarch",
+        "fr": "Fécule de maïs"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine sugar",
+        "fr": "Sucre fin"
+      }
+    },
+    {
+      "id": "milk",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "180g",
+        "en": "180g",
+        "fr": "180 g"
+      },
+      "name": {
+        "cn": "牛奶",
+        "en": "Milk",
+        "fr": "Lait"
+      }
+    },
+    {
+      "id": "butter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "黄油",
+        "en": "Butter",
+        "fr": "Beurre"
+      }
+    },
+    {
+      "id": "mango-filling",
+      "ingredient": "mango",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "芒果（馅料）",
+        "en": "Mango (filling)",
+        "fr": "Mangue (garniture)"
+      }
+    },
+    {
+      "id": "desiccated-coconut",
+      "ingredient": "desiccated-coconut",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "椰蓉",
+        "en": "Desiccated coconut",
+        "fr": "Noix de coco râpée"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "芒果糯米糍",
+      "steps": [
+        "除黄油外，将水磨糯米粉、玉米淀粉、细砂糖和牛奶混合均匀并过筛，上锅蒸15–25分钟至熟透。",
+        "蒸好后趁热加入黄油，放至略微烫手时把黄油充分揉匀进糯米团中。",
+        "将糯米团分成45g一个的剂子，戴上手套把剂子稍微抻大压薄。",
+        "包入芒果馅料收口，表面粘上一层椰蓉即可；冷藏可保存2天。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "每个面团剂子约45g，成品可冷藏保存2天。"
+      ]
+    },
+    "en": {
+      "title": "Mango Mochi",
+      "steps": [
+        "Combine all ingredients except the butter, strain through a sieve, and steam for 15–25 minutes until cooked through.",
+        "Add the butter right after steaming; once cool enough to handle (still slightly hot), knead until the butter is fully incorporated.",
+        "Divide the dough into 45g portions, put on gloves, and gently stretch each piece larger.",
+        "Wrap around the mango filling, coat in desiccated coconut, and refrigerate for up to 2 days."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Portion into 45g dough balls; keeps refrigerated for up to 2 days."
+      ]
+    },
+    "fr": {
+      "title": "Mochi à la mangue",
+      "steps": [
+        "Mélanger tous les ingrédients sauf le beurre, filtrer au tamis et cuire à la vapeur pendant 15 à 25 minutes.",
+        "Ajouter le beurre hors du feu puis, dès que la pâte est tiède et manipulable, pétrir jusqu'à incorporation complète du beurre.",
+        "Diviser la pâte en pâtons de 45 g, enfiler des gants et étirer légèrement chaque pâton.",
+        "Enfermer la garniture de mangue, rouler dans la noix de coco râpée et conserver jusqu'à 2 jours au réfrigérateur."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Diviser en pâtons de 45 g ; se conserve jusqu'à 2 jours au réfrigérateur."
+      ]
+    }
+  }
+}

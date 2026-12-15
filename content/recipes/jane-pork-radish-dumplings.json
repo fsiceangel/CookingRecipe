@@ -1,0 +1,255 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-pork-radish-dumplings",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=q9HPm9UraTU",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "radish-salted",
+      "ingredient": "radish",
+      "amount": {
+        "cn": "200g（处理后；每500g生青萝卜丝加5g盐腌制挤干）",
+        "en": "200g prepared (from 500g raw shredded green radish salted with 5g salt and squeezed dry)",
+        "fr": "200 g préparé (à partir de 500 g de radis vert râpé, salé avec 5 g de sel et essoré)"
+      },
+      "name": {
+        "cn": "青萝卜（去皮擦丝腌制挤干剁碎）",
+        "en": "Green radish (peeled, shredded, salted, squeezed dry, finely chopped)",
+        "fr": "Radis vert (épluché, râpé, salé, essoré, haché)"
+      }
+    },
+    {
+      "id": "salt-radish-cure",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "5g（腌制500g生青萝卜丝用）",
+        "en": "5g (for salting 500g shredded raw green radish)",
+        "fr": "5 g (pour saler 500 g de radis vert râpé)"
+      },
+      "name": {
+        "cn": "盐（腌萝卜用）",
+        "en": "Salt (for curing radish)",
+        "fr": "Sel (pour dégorger le radis)"
+      }
+    },
+    {
+      "id": "pork-mince-filling",
+      "ingredient": "minced-meat",
+      "amount": {
+        "cn": "400g",
+        "en": "400g",
+        "fr": "400 g"
+      },
+      "name": {
+        "cn": "三肥七瘦猪肉馅",
+        "en": "Ground pork (30% fat, 70% lean)",
+        "fr": "Porc haché (30 % gras, 70 % maigre)"
+      }
+    },
+    {
+      "id": "scallion-ginger-water-filling",
+      "ingredient": "scallion-ginger-water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱姜水（分次打入肉馅）",
+        "en": "Scallion-ginger water (added in batches)",
+        "fr": "Eau infusée à la ciboule et au gingembre (incorporée en plusieurs fois)"
+      }
+    },
+    {
+      "id": "salt-filling",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "4g",
+        "en": "4g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "盐（肉馅调味用）",
+        "en": "Salt (for meat filling)",
+        "fr": "Sel (pour la farce à la viande)"
+      }
+    },
+    {
+      "id": "sugar-filling",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "4g",
+        "en": "4g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "糖（肉馅调味用）",
+        "en": "Sugar (for meat filling)",
+        "fr": "Sucre (pour la farce à la viande)"
+      }
+    },
+    {
+      "id": "white-pepper-filling",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "白胡椒粉",
+        "en": "Ground white pepper",
+        "fr": "Poivre blanc moulu"
+      }
+    },
+    {
+      "id": "light-soy-sauce-filling",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "生抽",
+        "en": "Light soy sauce",
+        "fr": "Sauce soja claire"
+      }
+    },
+    {
+      "id": "dark-soy-sauce-filling",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "老抽",
+        "en": "Dark soy sauce",
+        "fr": "Sauce soja foncée"
+      }
+    },
+    {
+      "id": "oyster-sauce-filling",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "蚝油",
+        "en": "Oyster sauce",
+        "fr": "Sauce huître"
+      }
+    },
+    {
+      "id": "egg-filling",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "1个",
+        "en": "1",
+        "fr": "1"
+      },
+      "name": {
+        "cn": "鸡蛋",
+        "en": "Egg",
+        "fr": "Œuf"
+      }
+    },
+    {
+      "id": "spiced-oil-filling",
+      "ingredient": "spiced-oil",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "香料油",
+        "en": "Spiced oil",
+        "fr": "Huile parfumée aux épices"
+      }
+    },
+    {
+      "id": "sesame-oil-filling",
+      "ingredient": "sesame-oil",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "香油",
+        "en": "Sesame oil",
+        "fr": "Huile de sésame"
+      }
+    },
+    {
+      "id": "scallion-filling",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "葱花",
+        "en": "Chopped scallion",
+        "fr": "Ciboule ciselée"
+      }
+    },
+    {
+      "id": "dumpling-wrappers",
+      "ingredient": "dumpling-wrappers",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "青萝卜猪肉水饺",
+      "steps": [
+        "处理萝卜：青萝卜去皮擦丝，取500g加5g盐腌制10至20分钟，挤干水分后剁碎，取200g备用。",
+        "调制肉馅：400g三肥七瘦猪肉馅中分次加入葱姜水搅拌至吸收，再加入4g盐、4g糖、1g白胡椒粉、20g生抽、5g老抽、10g蚝油和1个鸡蛋拌匀至吸收，接着加入40g香料油和10g香油拌匀。",
+        "拌入蔬菜与包制煮熟：包水饺前拌入50g葱花和200g处理好的青萝卜碎，用饺子皮包好后下锅煮熟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "青萝卜去皮擦丝后，按500g萝卜丝配5g盐腌制10至20分钟并挤干剁碎；本肉馅配方取用200g处理好的萝卜。"
+      ]
+    },
+    "en": {
+      "title": "Pork and Green Radish Dumplings",
+      "steps": [
+        "Prepare the radish: peel and shred green radish, toss 500g with 5g salt, let sit 10–20 minutes, squeeze dry, finely chop, and measure out 200g.",
+        "Season the meat filling: mix 400g ground pork (30% fat, 70% lean) while adding scallion-ginger water in batches until absorbed. Add 4g salt, 4g sugar, 1g ground white pepper, 20g light soy sauce, 5g dark soy sauce, 10g oyster sauce, and 1 egg, stirring until absorbed, then mix in 40g spiced oil and 10g sesame oil evenly.",
+        "Finish and cook: right before wrapping, fold in 50g chopped scallion and the 200g prepared radish. Wrap in dumpling wrappers and boil until cooked through."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "500g peeled shredded green radish is salted with 5g salt for 10–20 minutes, squeezed dry, and chopped; this pork filling uses 200g of the prepared radish."
+      ]
+    },
+    "fr": {
+      "title": "Raviolis au porc et radis vert",
+      "steps": [
+        "Préparer le radis : éplucher et râper le radis vert, mélanger 500 g avec 5 g de sel pendant 10 à 20 minutes, bien essorer, hacher finement et en prélever 200 g.",
+        "Préparer la farce au porc : travailler 400 g de porc haché (30 % gras, 70 % maigre) en incorporant l'eau de ciboule et gingembre en plusieurs fois jusqu'à absorption. Ajouter 4 g de sel, 4 g de sucre, 1 g de poivre blanc moulu, 20 g de sauce soja claire, 5 g de sauce soja foncée, 10 g de sauce huître et 1 œuf jusqu'à absorption, puis incorporer 40 g d'huile parfumée aux épices et 10 g d'huile de sésame.",
+        "Assembler et cuire : juste avant de façonner, incorporer 50 g de ciboule ciselée et les 200 g de radis préparé. Garnir les pâtes à raviolis et pocher à l'eau bouillante jusqu'à cuisson complète."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "500 g de radis vert épluché et râpé sont salés avec 5 g de sel pendant 10 à 20 minutes, essorés puis hachés ; cette farce au porc utilise 200 g de radis préparé."
+      ]
+    }
+  }
+}

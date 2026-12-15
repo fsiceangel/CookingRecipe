@@ -1,0 +1,273 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-salted-egg-yolk-lava-buns",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=wsHpNfjpXk0",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "yeast-dough",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "3g",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "干酵母（面团）",
+        "en": "Active dry yeast (dough)",
+        "fr": "Levure sèche (pâte)"
+      }
+    },
+    {
+      "id": "warm-water-dough",
+      "ingredient": "warm-water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "温水（化酵母）",
+        "en": "Warm water (for dissolving yeast)",
+        "fr": "Eau tiède (pour diluer la levure)"
+      }
+    },
+    {
+      "id": "sugar-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "细砂糖（面团）",
+        "en": "Granulated sugar (dough)",
+        "fr": "Sucre fin (pâte)"
+      }
+    },
+    {
+      "id": "flour-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "300g",
+        "en": "300 g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "中筋面粉（面团）",
+        "en": "All-purpose flour (dough)",
+        "fr": "Farine tout usage (pâte)"
+      }
+    },
+    {
+      "id": "baking-powder-dough",
+      "ingredient": "baking-powder",
+      "amount": {
+        "cn": "3g",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "泡打粉（面团）",
+        "en": "Baking powder (dough)",
+        "fr": "Levure chimique (pâte)"
+      }
+    },
+    {
+      "id": "lard-dough",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "12g",
+        "en": "12 g",
+        "fr": "12 g"
+      },
+      "name": {
+        "cn": "猪油（面团）",
+        "en": "Lard (dough)",
+        "fr": "Saindoux (pâte)"
+      }
+    },
+    {
+      "id": "salted-egg-yolk-filling",
+      "ingredient": "salted-egg-yolk",
+      "amount": {
+        "cn": "60g",
+        "en": "60 g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "生咸蛋黄（烤熟打粉过筛后取60g）",
+        "en": "Salted egg yolks (60 g after baking, grinding, and sifting)",
+        "fr": "Jaunes d'œufs salés (60 g après cuisson, broyage et tamisage)"
+      }
+    },
+    {
+      "id": "white-liquor-yolk",
+      "ingredient": "white-liquor",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白酒（喷咸蛋黄）",
+        "en": "Chinese white liquor (for misting yolks)",
+        "fr": "Alcool blanc chinois (pour vaporiser les jaunes)"
+      }
+    },
+    {
+      "id": "gelatin-filling",
+      "ingredient": "gelatin",
+      "amount": {
+        "cn": "3g",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "吉利丁片（流沙馅）",
+        "en": "Gelatin sheets (lava filling)",
+        "fr": "Gélatine en feuille (garniture coulante)"
+      }
+    },
+    {
+      "id": "water-gelatin",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（泡吉利丁）",
+        "en": "Water (for soaking gelatin)",
+        "fr": "Eau (pour hydrater la gélatine)"
+      }
+    },
+    {
+      "id": "butter-filling",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "60g",
+        "en": "60 g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "融化黄油（流沙馅）",
+        "en": "Melted butter (lava filling)",
+        "fr": "Beurre fondu (garniture coulante)"
+      }
+    },
+    {
+      "id": "sugar-filling",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "细砂糖（流沙馅）",
+        "en": "Granulated sugar (lava filling)",
+        "fr": "Sucre fin (garniture coulante)"
+      }
+    },
+    {
+      "id": "heavy-cream-filling",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "120g",
+        "en": "120 g",
+        "fr": "120 g"
+      },
+      "name": {
+        "cn": "淡奶油（流沙馅）",
+        "en": "Heavy cream (lava filling)",
+        "fr": "Crème liquide entière (garniture coulante)"
+      }
+    },
+    {
+      "id": "custard-powder-filling",
+      "ingredient": "custard-powder",
+      "amount": {
+        "cn": "3g",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "吉士粉（流沙馅）",
+        "en": "Custard powder (lava filling)",
+        "fr": "Poudre à crème anglaise (garniture coulante)"
+      }
+    },
+    {
+      "id": "milk-powder-filling",
+      "ingredient": "milk-powder",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "奶粉（流沙馅）",
+        "en": "Milk powder (lava filling)",
+        "fr": "Lait en poudre (garniture coulante)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "流沙包",
+      "steps": [
+        "准备面团：将3克干酵母用温水化开，再加入25克细砂糖融化。",
+        "取300克中筋面粉加入3克泡打粉，分次倒入酵母水搅成面絮，加入12克猪油揉成团；醒面10分钟后揉至光滑，发酵至两倍大。",
+        "准备咸蛋黄：生咸蛋黄表面喷白酒，170°C烤8–10分钟，打成粉末后过筛一遍，称取60克备用。",
+        "制作流沙馅：3克吉利丁片泡水3分钟备用。将60克融化黄油、30克细砂糖、120克淡奶油、3克吉士粉和15克奶粉搅拌均匀，加入60克咸蛋黄粉和泡软的吉利丁片隔水融化拌匀，过筛后冷冻30分钟，取出分成25克一个的剂子备用。",
+        "包制：发酵好的面团分成45克一个的剂子，揉圆排气后松弛10分钟，擀成包子皮，包入流沙馅收口。",
+        "醒发与蒸制：包好后盖上盖子再醒发20分钟，水开后上锅蒸8分钟，关火焖2分钟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "面团分割为45克一个，流沙馅分割为25克一个。",
+        "原视频同时包含流沙包与金沙奶黄包两种馅料做法，本条为流沙包配方。"
+      ]
+    },
+    "en": {
+      "title": "Salted Egg Yolk Lava Buns (Liu Sha Bao)",
+      "steps": [
+        "Prepare the yeast mixture: dissolve 3 g active dry yeast in warm water, then stir in 25 g granulated sugar until dissolved.",
+        "Mix 300 g all-purpose flour with 3 g baking powder, gradually pour in the yeast water to form shaggy dough, and knead in 12 g lard until a dough forms. Rest for 10 minutes, knead until smooth, and proof until doubled in size.",
+        "Prepare the salted egg yolks: mist raw salted egg yolks with Chinese white liquor, bake at 170°C for 8–10 minutes, grind into powder, sift once, and measure 60 g.",
+        "Make the lava filling: soak 3 g gelatin sheets in water for 3 minutes. Mix 60 g melted butter, 30 g granulated sugar, 120 g heavy cream, 3 g custard powder, and 15 g milk powder until smooth. Add 60 g sifted salted egg yolk powder and the soaked gelatin, melt and stir over a water bath, strain, and freeze for 30 minutes. Divide into 25 g portions.",
+        "Shape the buns: divide the proofed dough into 45 g pieces, roll into balls to degas, rest for 10 minutes, roll into wrappers, and enclose the lava filling.",
+        "Proof and steam: cover and proof the filled buns for 20 minutes. Place over boiling water, steam for 8 minutes, then keep covered with heat off for 2 minutes before serving."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Portion the dough into 45 g pieces and the lava filling into 25 g balls.",
+        "The source video covers both Lava Buns and Golden Custard Buns using the same bun dough; this entry is for the Lava Buns."
+      ]
+    },
+    "fr": {
+      "title": "Brioches vapeur coulantes au jaune d'œuf salé (Liu Sha Bao)",
+      "steps": [
+        "Préparer le levain : diluer 3 g de levure sèche dans de l'eau tiède, puis ajouter 25 g de sucre fin et dissoudre.",
+        "Mélanger 300 g de farine tout usage et 3 g de levure chimique, incorporer l'eau de levure en plusieurs fois pour former des flocons de pâte, puis ajouter 12 g de saindoux et pétrir en boule. Laisser reposer 10 minutes, pétrir jusqu'à obtenir une pâte lisse, puis laisser lever jusqu'à ce qu'elle double de volume.",
+        "Préparer les jaunes d'œufs salés : vaporiser les jaunes crus d'alcool blanc chinois, cuire au four à 170 °C pendant 8 à 10 minutes, réduire en poudre, tamiser une fois et peser 60 g.",
+        "Préparer la garniture coulante : hydrater 3 g de gélatine en feuille dans l'eau pendant 3 minutes. Mélanger 60 g de beurre fondu, 30 g de sucre fin, 120 g de crème liquide entière, 3 g de poudre à crème anglaise et 15 g de lait en poudre. Ajouter 60 g de poudre de jaune d'œuf salé et la gélatine essorée, faire fondre au bain-marie en mélangeant, filtrer au tamis puis congeler 30 minutes. Diviser en portions de 25 g.",
+        "Façonner : diviser la pâte levée en pâtons de 45 g, bouler pour dégazer, laisser détendre 10 minutes, étaler en disques et enfermer la garniture coulante.",
+        "Pousser et cuire à la vapeur : couvrir les brioches façonnées et laisser lever 20 minutes. Cuire à la vapeur au-dessus d'une eau bouillante pendant 8 minutes, puis laisser reposer couvercle fermé 2 minutes hors du feu."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Diviser la pâte en pâtons de 45 g et la garniture coulante en portions de 25 g.",
+        "La vidéo d'origine présente deux garnitures avec la même pâte à brioche ; cette fiche correspond aux brioches coulantes (Liu Sha Bao)."
+      ]
+    }
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-mending-meat-pie",
+  "tags": [
+    "dish",
+    "bakery"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=0JwJQA-gpEk",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "flour-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "300克",
+        "en": "300 g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "中筋面粉",
+        "en": "All-purpose flour",
+        "fr": "Farine tout usage"
+      }
+    },
+    {
+      "id": "salt-dough",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "3克",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "盐（和面用）",
+        "en": "Salt (for dough)",
+        "fr": "Sel (pour la pâte)"
+      }
+    },
+    {
+      "id": "warm-water-dough",
+      "ingredient": "warm-water",
+      "amount": {
+        "cn": "180克",
+        "en": "180 g",
+        "fr": "180 g"
+      }
+    },
+    {
+      "id": "beef-filling",
+      "ingredient": "beef",
+      "amount": {
+        "cn": "400克",
+        "en": "400 g",
+        "fr": "400 g"
+      },
+      "name": {
+        "cn": "牛上脑",
+        "en": "Beef chuck",
+        "fr": "Basses côtes de bœuf"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-water-filling",
+      "ingredient": "sichuan-peppercorn-water",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      }
+    },
+    {
+      "id": "yellow-bean-paste-filling",
+      "ingredient": "yellow-bean-paste",
+      "amount": {
+        "cn": "20克",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "黄酱",
+        "en": "Yellow soybean paste",
+        "fr": "Pâte de soja jaune"
+      }
+    },
+    {
+      "id": "soy-sauce-filling",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "20克",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "黄豆酱油",
+        "en": "Soybean soy sauce",
+        "fr": "Sauce soja"
+      }
+    },
+    {
+      "id": "dark-soy-sauce-filling",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "10克",
+        "en": "10 g",
+        "fr": "10 g"
+      }
+    },
+    {
+      "id": "sugar-filling",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "4克",
+        "en": "4 g",
+        "fr": "4 g"
+      }
+    },
+    {
+      "id": "white-pepper-filling",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "1克",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "白胡椒粉",
+        "en": "White pepper powder",
+        "fr": "Poivre blanc moulu"
+      }
+    },
+    {
+      "id": "egg-filling",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "1个",
+        "en": "1",
+        "fr": "1"
+      }
+    },
+    {
+      "id": "ginger-filling",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "姜末",
+        "en": "Minced ginger",
+        "fr": "Gingembre haché"
+      }
+    },
+    {
+      "id": "sesame-oil-filling",
+      "ingredient": "sesame-oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "香油或香料油",
+        "en": "Sesame oil or spiced oil",
+        "fr": "Huile de sésame ou huile épicée"
+      }
+    },
+    {
+      "id": "scallion-filling",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "200克",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "葱白",
+        "en": "Scallion whites",
+        "fr": "Blancs de cébette"
+      }
+    },
+    {
+      "id": "oil-pan-fry",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（煎制用）",
+        "en": "Cooking oil (for pan-frying)",
+        "fr": "Huile de cuisson (pour la poêle)"
+      }
+    },
+    {
+      "id": "water-steam",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（焖煎用）",
+        "en": "Water (for steaming in the pan)",
+        "fr": "Eau (pour cuire à l'étuvée)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "门钉肉饼",
+      "steps": [
+        "将300克中筋面粉、3克盐与180克温水和成面团，醒面10分钟后揉至光滑，再继续醒面30分钟。",
+        "将100克花椒水分次加入400克牛上脑肉馅中搅打吸收。",
+        "肉馅中加入黄酱、黄豆酱油、老抽、糖和白胡椒粉搅拌均匀，再打入1个鸡蛋并加入姜末，随后淋入香油或香料油拌匀，放入冰箱冷藏30分钟；包制前再拌入200克葱白。",
+        "将冷藏好的肉馅分成60–70克一个的剂子；醒好的面团分成40克一个的剂子，揉圆醒5分钟后擀成饺子皮状，包入肉馅并以包包子的手法捏褶收口。",
+        "锅中放少许油，将肉饼有褶的一面朝上放入，开中火煎至底面上色后翻面。",
+        "待另一面定型后，向锅中加入适量清水焖煮3–5分钟。",
+        "最后开大火将肉饼表面煎硬即可出锅。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "面剂子每个约40克，肉馅每个约60–70克；肉馅拌油时可使用香油或香料油。"
+      ]
+    },
+    "en": {
+      "title": "Mending Beef Meat Pies",
+      "steps": [
+        "Mix 300 g all-purpose flour, 3 g salt, and 180 g warm water into a dough. Rest for 10 minutes, knead until smooth, and rest for another 30 minutes.",
+        "Gradually mix 100 g Sichuan peppercorn water in batches into 400 g minced beef chuck until absorbed.",
+        "Stir yellow soybean paste, soybean soy sauce, dark soy sauce, sugar, and white pepper evenly into the beef. Add 1 egg and minced ginger, then mix in sesame oil or spiced oil and refrigerate for 30 minutes. Fold in 200 g chopped scallion whites right before wrapping.",
+        "Divide the filling into 60–70 g portions. Divide the rested dough into 40 g pieces, roll into balls, rest 5 minutes, and roll out into dumpling-wrapper-like rounds. Wrap the filling inside and pleat to seal like steamed buns.",
+        "Add a little oil to a pan, place the pies pleated-side up, and pan-fry over medium heat until the bottom is browned, then flip.",
+        "Once the other side sets, pour in a little water and steam-braise for 3–5 minutes.",
+        "Turn up to high heat to crisp and firm up the exterior before serving."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Each dough portion is 40 g and each filling portion is 60–70 g; either sesame oil or spiced oil may be used in the filling."
+      ]
+    },
+    "fr": {
+      "title": "Galettes de bœuf Mending",
+      "steps": [
+        "Mélangez 300 g de farine tout usage, 3 g de sel et 180 g d'eau tiède pour former une pâte. Laissez reposer 10 minutes, pétrissez jusqu'à ce qu'elle soit lisse, puis laissez reposer encore 30 minutes.",
+        "Incorporez progressivement 100 g d'eau au poivre du Sichuan en plusieurs fois dans les 400 g de basses côtes de bœuf hachées jusqu'à absorption.",
+        "Ajoutez la pâte de soja jaune, la sauce soja, la sauce soja noire, le sucre et le poivre blanc à la viande et mélangez bien. Incorporez 1 œuf et le gingembre haché, puis l'huile de sésame ou l'huile épicée, mélangez et réfrigérez 30 minutes. Ajoutez les 200 g de blancs de cébette juste avant de façonner.",
+        "Divisez la farce en portions de 60 à 70 g. Divisez la pâte reposée en pâtons de 40 g, formez des boules, laissez reposer 5 minutes et étalez en disques fins comme pour des raviolis. Garnissez de farce et refermez en plissant comme un baozi.",
+        "Huilez légèrement une poêle, déposez les galettes côté plissé vers le haut et faites-les dorer à feu moyen avant de les retourner.",
+        "Une fois l'autre face figée, ajoutez un peu d'eau dans la poêle et laissez cuire à couvert 3 à 5 minutes.",
+        "Passez à feu vif pour raffermir et dorer la croûte avant de servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Chaque pâton pèse 40 g et chaque portion de farce 60 à 70 g ; vous pouvez utiliser de l'huile de sésame ou de l'huile épicée pour la farce."
+      ]
+    }
+  }
+}

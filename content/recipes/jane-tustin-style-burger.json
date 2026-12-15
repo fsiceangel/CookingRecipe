@@ -1,0 +1,214 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-tustin-style-burger",
+  "tags": [
+    "bakery",
+    "dish"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=GN-Bv5bazHM",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "bread-flour-dough",
+      "ingredient": "bread-flour",
+      "amount": {
+        "cn": "100 g",
+        "en": "100 g",
+        "fr": "100 g"
+      }
+    },
+    {
+      "id": "tapioca-starch-dough",
+      "ingredient": "tapioca-starch",
+      "amount": {
+        "cn": "100 g",
+        "en": "100 g",
+        "fr": "100 g"
+      }
+    },
+    {
+      "id": "baking-powder-dough",
+      "ingredient": "baking-powder",
+      "amount": {
+        "cn": "2 g",
+        "en": "2 g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "sugar-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "10 g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "砂糖",
+        "en": "Granulated sugar",
+        "fr": "Sucre en poudre"
+      }
+    },
+    {
+      "id": "yeast-dough",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "2 g",
+        "en": "2 g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "salt-dough",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2 g",
+        "en": "2 g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "egg-dough",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "50 g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "鸡蛋（面团用）",
+        "en": "Egg (for dough)",
+        "fr": "Œuf (pour la pâte)"
+      }
+    },
+    {
+      "id": "milk-dough",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "80 g",
+        "en": "80 g",
+        "fr": "80 g"
+      }
+    },
+    {
+      "id": "corn-oil-dough",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "20 g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "玉米油",
+        "en": "Corn oil",
+        "fr": "Huile de maïs"
+      }
+    },
+    {
+      "id": "black-sesame-topping",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "黑芝麻（撒表面用）",
+        "en": "Black sesame seeds (for topping)",
+        "fr": "Graines de sésame noir (pour parsemer)"
+      }
+    },
+    {
+      "id": "egg-wash",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蛋液（刷表面用）",
+        "en": "Egg wash (for brushing)",
+        "fr": "Dorure à l'œuf (pour badigeonner)"
+      }
+    },
+    {
+      "id": "salad-dressing-filling",
+      "ingredient": "salad-dressing",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "lettuce-filling",
+      "ingredient": "lettuce",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "pickled-cucumber-filling",
+      "ingredient": "pickled-cucumber",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "fried-chicken-filling",
+      "ingredient": "fried-chicken",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "复刻塔斯汀汉堡",
+      "steps": [
+        "盆中加入100 g高筋粉、100 g木薯粉、2 g泡打粉、10 g砂糖、2 g酵母和2 g盐拌匀；另取一碗将50 g鸡蛋、80 g牛奶和20 g玉米油搅拌均匀。",
+        "将液体倒入粉类中揉成光滑面团，分成80 g一个的剂子，搓圆后盖上保鮮膜醒发1小时。",
+        "取出醒好的面团擀成圆形，撒上黑芝麻并刷一层蛋液，放入烤箱中层先以220°C烤5–6分钟，再转250°C烤3–4分钟。",
+        "将烤好的汉堡胚切开，挤上沙拉酱，夹入生菜、酸黄瓜和炸鸡包起来即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "面团按80 g/个分割；两段高温烘烤：烤箱中层220°C烤5–6分钟，再转250°C烤3–4分钟。"
+      ]
+    },
+    "en": {
+      "title": "Tastien-Style Crispy Chicken Burger",
+      "steps": [
+        "In a bowl, mix 100 g bread flour, 100 g tapioca starch, 2 g baking powder, 10 g sugar, 2 g yeast, and 2 g salt. In another bowl, whisk together 50 g egg, 80 g milk, and 20 g corn oil.",
+        "Pour the liquid mixture into the dry ingredients and knead into a smooth dough. Divide into 80 g portions, roll into balls, cover with plastic wrap, and proof for 1 hour.",
+        "Roll each proofed dough ball into a round, sprinkle with black sesame seeds, and brush with egg wash. Bake on the middle rack at 220°C for 5–6 minutes, then increase to 250°C for 3–4 minutes.",
+        "Slice open the baked buns, squeeze in salad dressing, fill with lettuce, pickled cucumber, and fried chicken, and wrap up to serve."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Portion dough into 80 g balls; bake on the middle oven rack at 220°C for 5–6 minutes, then 250°C for 3–4 minutes."
+      ]
+    },
+    "fr": {
+      "title": "Burger façon Tastien",
+      "steps": [
+        "Dans un saladier, mélanger 100 g de farine forte, 100 g de fécule de manioc, 2 g de levure chimique, 10 g de sucre, 2 g de levure boulangère et 2 g de sel. Dans un autre bol, fouetter 50 g d'œuf, 80 g de lait et 20 g d'huile de maïs.",
+        "Verser les liquides sur les poudres et pétrir en pâte lisse. Diviser en pâtons de 80 g, bouler, couvrir de film alimentaire et laisser lever 1 heure.",
+        "Étaler chaque pâton levé en disque, parsemer de sésame noir et badigeonner de dorure à l'œuf. Cuire à mi-hauteur à 220 °C pendant 5 à 6 minutes, puis à 250 °C pendant 3 à 4 minutes.",
+        "Inciser les pains cuits, garnir de sauce salade, de laitue, de cornichons et de poulet frit, puis refermer pour servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Diviser la pâte en pâtons de 80 g ; cuire sur la grille du milieu à 220 °C pendant 5 à 6 minutes, puis à 250 °C pendant 3 à 4 minutes."
+      ]
+    }
+  }
+}

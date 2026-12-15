@@ -1,0 +1,165 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-persimmon-snow-mochi",
+  "tags": [
+    "dessert"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=XsCmogW3cMs",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "persimmon-snow-mochi",
+      "ingredient": "persimmon",
+      "amount": {
+        "cn": "12个（原视频中雪媚娘与大福共用）",
+        "en": "12 (shared across the snow mochi and daifuku in the video)",
+        "fr": "12 (partagés entre les mochis neige et les daifuku dans la vidéo)"
+      },
+      "name": {
+        "cn": "陕西临潼火晶柿子",
+        "en": "Shaanxi Lintong Huojing persimmon",
+        "fr": "Kaki Huojing de Lintong (Shaanxi)"
+      }
+    },
+    {
+      "id": "glutinous-rice-flour-wrapper",
+      "ingredient": "glutinous-rice-flour",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "糯米粉（雪媚娘皮）",
+        "en": "Glutinous rice flour (mochi wrapper)",
+        "fr": "Farine de riz gluant (pâte à mochi)"
+      }
+    },
+    {
+      "id": "cornstarch-wrapper",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "玉米淀粉（雪媚娘皮）",
+        "en": "Cornstarch (mochi wrapper)",
+        "fr": "Fécule de maïs (pâte à mochi)"
+      }
+    },
+    {
+      "id": "sugar-wrapper",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "65g",
+        "en": "65 g",
+        "fr": "65 g"
+      },
+      "name": {
+        "cn": "细砂糖（雪媚娘皮）",
+        "en": "Fine sugar (mochi wrapper)",
+        "fr": "Sucre fin (pâte à mochi)"
+      }
+    },
+    {
+      "id": "milk-wrapper",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "180g",
+        "en": "180 g",
+        "fr": "180 g"
+      },
+      "name": {
+        "cn": "牛奶（雪媚娘皮）",
+        "en": "Milk (mochi wrapper)",
+        "fr": "Lait (pâte à mochi)"
+      }
+    },
+    {
+      "id": "butter-wrapper",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "40g",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "黄油（雪媚娘皮）",
+        "en": "Butter (mochi wrapper)",
+        "fr": "Beurre (pâte à mochi)"
+      }
+    },
+    {
+      "id": "heavy-cream-filling",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "400g",
+        "en": "400 g",
+        "fr": "400 g"
+      },
+      "name": {
+        "cn": "淡奶油（奶油夹心）",
+        "en": "Heavy cream (whipped filling)",
+        "fr": "Crème liquide entière (garniture fouettée)"
+      }
+    },
+    {
+      "id": "icing-sugar-filling",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "24g",
+        "en": "24 g",
+        "fr": "24 g"
+      },
+      "name": {
+        "cn": "糖粉（奶油夹心）",
+        "en": "Icing sugar (whipped filling)",
+        "fr": "Sucre glace (garniture fouettée)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "柿子雪媚娘",
+      "steps": [
+        "准备12个陕西临潼火晶柿子。",
+        "制作雪媚娘皮：将100g糯米粉、30g玉米淀粉、65g细砂糖和180g牛奶搅拌均匀后过筛，蒸15-20分钟；蒸好后加入40g黄油揉匀，分成30g一个的剂子。",
+        "制作奶油夹心：将400g淡奶油加入24g糖粉打发备用。",
+        "组装：将雪媚娘皮擀成约11厘米大小，放入35g打发奶油和火晶柿子，包起来即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "每个雪媚娘皮剂子重30g，擀成约11厘米大小，每个配35g打发奶油和火晶柿子。"
+      ]
+    },
+    "en": {
+      "title": "Persimmon Snow Mochi (Xue Mei Niang)",
+      "steps": [
+        "Prepare 12 Shaanxi Lintong Huojing persimmons.",
+        "To make the snow mochi wrappers, whisk together 100 g glutinous rice flour, 30 g cornstarch, 65 g fine sugar, and 180 g milk, then strain. Steam for 15–20 minutes, knead in 40 g butter while warm until smooth, and divide into 30 g portions.",
+        "To make the cream filling, whip 400 g heavy cream with 24 g icing sugar until firm.",
+        "Roll each 30 g mochi wrapper to about 11 cm across, add 35 g whipped cream and a Huojing persimmon, and wrap to seal."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Divide the steamed mochi dough into 30 g portions, roll to about 11 cm in diameter, and fill each with 35 g whipped cream and a Huojing persimmon."
+      ]
+    },
+    "fr": {
+      "title": "Mochi neige au kaki (Xue Mei Niang)",
+      "steps": [
+        "Préparez 12 kakis Huojing de Lintong (Shaanxi).",
+        "Pour la pâte à mochi, mélangez 100 g de farine de riz gluant, 30 g de fécule de maïs, 65 g de sucre fin et 180 g de lait, puis filtrez au tamis. Faites cuire à la vapeur 15 à 20 minutes, incorporez 40 g de beurre en pétrissant jusqu'à homogénéité et divisez en pâtons de 30 g.",
+        "Pour la garniture, montez 400 g de crème liquide entière avec 24 g de sucre glace.",
+        "Étalez chaque pâton de pâte à mochi sur environ 11 cm, déposez 35 g de crème fouettée et un kaki Huojing, puis refermez délicatement."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Divisez la pâte à mochi en pâtons de 30 g, étalez-les sur environ 11 cm de diamètre et garnissez chacun de 35 g de crème fouettée et d'un kaki Huojing."
+      ]
+    }
+  }
+}

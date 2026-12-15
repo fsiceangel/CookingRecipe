@@ -1,0 +1,114 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-xinjiang-dried-chili-sauce",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=dnqC31FfrMs",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "xinjiang-dried-chili-sauce",
+      "ingredient": "xinjiang-dried-chili",
+      "amount": {
+        "cn": "100 g",
+        "en": "100 g",
+        "fr": "100 g"
+      }
+    },
+    {
+      "id": "water-soaking",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（泡发辣皮子用）",
+        "en": "Water (for soaking dried chilies)",
+        "fr": "Eau (pour réhydrater les piments)"
+      }
+    },
+    {
+      "id": "oil-sauce",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "200 g",
+        "en": "200 g",
+        "fr": "200 g"
+      }
+    },
+    {
+      "id": "garlic-sauce",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "50 g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "蒜末",
+        "en": "Minced garlic",
+        "fr": "Ail haché"
+      }
+    },
+    {
+      "id": "salt-sauce",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "10 g",
+        "en": "10 g",
+        "fr": "10 g"
+      }
+    },
+    {
+      "id": "sugar-sauce",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "20 g",
+        "en": "20 g",
+        "fr": "20 g"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "辣皮子酱",
+      "steps": [
+        "100 g辣皮子泡水一夜，去掉辣椒籽，洗净控干水分后用料理机打碎备用。",
+        "锅中加入200 g油，烧至三成热后加入50 g蒜末和打碎的辣皮子，煮沸后转小火煮10分钟。",
+        "加入10 g盐和20 g糖，继续小火煮2分钟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "辣皮子需提前泡水一夜、去籽洗净并控干水分。"
+      ]
+    },
+    "en": {
+      "title": "Xinjiang Dried Chili Sauce (Lapizi Sauce)",
+      "steps": [
+        "Soak 100 g Xinjiang dried chilies in water overnight, remove the seeds, wash, drain dry, and blitz in a food processor.",
+        "Add 200 g oil to a pan; heat to low-warm (~30% hot), add 50 g minced garlic and the blended chilies, bring to a boil, and simmer over low heat for 10 minutes.",
+        "Add 10 g salt and 20 g sugar, and simmer over low heat for 2 minutes more."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Soak the Xinjiang dried chilies overnight, deseed, rinse, and drain thoroughly before blending."
+      ]
+    },
+    "fr": {
+      "title": "Sauce aux piments séchés du Xinjiang (Lapizi)",
+      "steps": [
+        "Faire tremper 100 g de piments séchés du Xinjiang dans l'eau toute une nuit, retirer les graines, laver, égoutter puis mixer.",
+        "Verser 200 g d'huile dans une poêle ; chauffer à tiède (environ 30 % de chaleur), ajouter 50 g d'ail haché et les piments mixés, porter à ébullition et cuire 10 minutes à feu doux.",
+        "Ajouter 10 g de sel et 20 g de sucre, puis cuire encore 2 minutes à feu doux."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Faire tremper les piments séchés du Xinjiang toute une nuit, les épépiner, les rincer et bien les égoutter avant de les mixer."
+      ]
+    }
+  }
+}

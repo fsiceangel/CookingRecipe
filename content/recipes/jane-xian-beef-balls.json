@@ -1,0 +1,146 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-xian-beef-balls",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=tZ0rnKMoKdY",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "beef-tenderloin",
+      "ingredient": "beef",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "牛里脊",
+        "en": "Beef tenderloin",
+        "fr": "Filet de bœuf"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "4g",
+        "en": "4g",
+        "fr": "4 g"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "4g",
+        "en": "4g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "白糖",
+        "en": "Sugar",
+        "fr": "Sucre blanc"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "花椒粉",
+        "en": "Ground Sichuan peppercorn",
+        "fr": "Poivre du Sichuan moulu"
+      }
+    },
+    {
+      "id": "white-pepper",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "白胡椒粉",
+        "en": "White pepper powder",
+        "fr": "Poivre blanc moulu"
+      }
+    },
+    {
+      "id": "cornstarch-mix",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "25g",
+        "en": "25g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "玉米淀粉（拌肉馅用）",
+        "en": "Cornstarch (for meat paste)",
+        "fr": "Fécule de maïs (pour la farce)"
+      }
+    },
+    {
+      "id": "cornstarch-coating",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "玉米淀粉（裹丸子用）",
+        "en": "Cornstarch (for coating)",
+        "fr": "Fécule de maïs (pour enrober)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "胡辣汤牛肉丸",
+      "steps": [
+        "将牛里脊切块，放入料理机搅打成颗粒状。",
+        "加入盐、白糖、花椒粉和白胡椒粉，继续用料理机搅打成更细的颗粒状。",
+        "加入25g玉米淀粉搅拌均匀。",
+        "将肉馅搓成丸子，表面裹上一层玉米淀粉即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "可用于制作西安肉丸胡辣汤的肉丸配料；搓丸后表面裹粉的玉米淀粉用量未另标克数。"
+      ]
+    },
+    "en": {
+      "title": "Beef Balls for Hulatang",
+      "steps": [
+        "Cut the beef tenderloin into chunks and pulse in a food processor into coarse granules.",
+        "Add the salt, sugar, ground Sichuan peppercorn, and white pepper powder, and process again into finer granules.",
+        "Add the 25g cornstarch and mix until evenly combined.",
+        "Roll the mixture into meatballs and coat the outside with cornstarch."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Used as the meatballs in Xi'an Meatball Hulatang; the extra cornstarch for dusting the formed balls does not have a separate weight specified."
+      ]
+    },
+    "fr": {
+      "title": "Boulettes de bœuf pour Hulatang",
+      "steps": [
+        "Couper le filet de bœuf en morceaux et le hacher au robot en grains grossiers.",
+        "Ajouter le sel, le sucre, le poivre du Sichuan moulu et le poivre blanc moulu, puis mixer de nouveau en grains plus fins.",
+        "Incorporer les 25 g de fécule de maïs et bien mélanger.",
+        "Façonner des boulettes et les enrober de fécule de maïs."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Utilisées pour le Hulatang aux boulettes de bœuf de Xi'an ; la quantité de fécule de maïs supplémentaire pour enrober les boulettes n'est pas précisée."
+      ]
+    }
+  }
+}

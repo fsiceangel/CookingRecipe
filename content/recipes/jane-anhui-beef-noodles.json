@@ -1,0 +1,492 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-anhui-beef-noodles",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=3U5IPeok6kc",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "oil-broth",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "250g",
+        "en": "250 g",
+        "fr": "250 g"
+      },
+      "name": {
+        "cn": "植物油（底汤）",
+        "en": "Vegetable oil (for broth base)",
+        "fr": "Huile végétale (pour le bouillon)"
+      }
+    },
+    {
+      "id": "beef-brisket",
+      "ingredient": "beef-brisket",
+      "amount": {
+        "cn": "500g",
+        "en": "500 g",
+        "fr": "500 g"
+      }
+    },
+    {
+      "id": "dried-chili-pepper",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "干辣椒",
+        "en": "Dried chili peppers",
+        "fr": "Piments séchés"
+      }
+    },
+    {
+      "id": "boiled-eggs",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "鸡蛋（白煮蛋）",
+        "en": "Eggs (hard-boiled)",
+        "fr": "Œufs (durs)"
+      }
+    },
+    {
+      "id": "ham-sausage",
+      "ingredient": "sausage",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "火腿肠",
+        "en": "Ham sausage",
+        "fr": "Saucisse de jambon"
+      }
+    },
+    {
+      "id": "tofu-skin-rolls",
+      "ingredient": "tofu-skin",
+      "amount": {
+        "cn": "若干；原视频未标克数",
+        "en": "Several; no weight specified in the video",
+        "fr": "Plusieurs ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "豆皮卷",
+        "en": "Tofu skin rolls",
+        "fr": "Rouleaux de peau de tofu"
+      }
+    },
+    {
+      "id": "chicken-bouillon",
+      "ingredient": "chicken-bouillon",
+      "amount": {
+        "cn": "适量（随喜）；原视频未标克数",
+        "en": "To taste; no weight specified in the video",
+        "fr": "Selon le goût ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "msg",
+      "ingredient": "msg",
+      "amount": {
+        "cn": "适量（随喜）；原视频未标克数",
+        "en": "To taste; no weight specified in the video",
+        "fr": "Selon le goût ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "beef-bouillon",
+      "ingredient": "beef-bouillon",
+      "amount": {
+        "cn": "适量（随喜）；原视频未标克数",
+        "en": "To taste; no weight specified in the video",
+        "fr": "Selon le goût ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "大喜大牛肉粉",
+        "en": "Dashida beef bouillon powder",
+        "fr": "Bouillon de bœuf en poudre (Dashida)"
+      }
+    },
+    {
+      "id": "onion-aromatics",
+      "ingredient": "onion",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "carrot-aromatics",
+      "ingredient": "carrot",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "scallion-aromatics",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "大葱",
+        "en": "Scallion / Welsh onion",
+        "fr": "Ciboule / poireau chinois"
+      }
+    },
+    {
+      "id": "ginger-aromatics",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      }
+    },
+    {
+      "id": "garlic-aromatics",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "cilantro-root-broth",
+      "ingredient": "cilantro",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "香菜根",
+        "en": "Cilantro roots",
+        "fr": "Racines de coriandre"
+      }
+    },
+    {
+      "id": "star-anise",
+      "ingredient": "star-anise",
+      "amount": {
+        "cn": "1个",
+        "en": "1 whole",
+        "fr": "1 pièce"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "cinnamon-bark",
+      "ingredient": "cinnamon-bark",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "tsaoko",
+      "ingredient": "tsaoko",
+      "amount": {
+        "cn": "1个",
+        "en": "1 whole",
+        "fr": "1 pièce"
+      }
+    },
+    {
+      "id": "fennel-seeds",
+      "ingredient": "fennel-seeds",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "bay-leaf",
+      "ingredient": "bay-leaf",
+      "amount": {
+        "cn": "2片",
+        "en": "2 leaves",
+        "fr": "2 feuilles"
+      }
+    },
+    {
+      "id": "white-pepper",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "doubanjiang",
+      "ingredient": "doubanjiang",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      }
+    },
+    {
+      "id": "ketchup",
+      "ingredient": "ketchup",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "soy-sauce",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "oyster-sauce",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "rock-sugar",
+      "ingredient": "rock-sugar",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "hotpot-base",
+      "ingredient": "hotpot-base",
+      "amount": {
+        "cn": "1块（约90g）",
+        "en": "1 block (approx. 90 g)",
+        "fr": "1 bloc (env. 90 g)"
+      }
+    },
+    {
+      "id": "water-broth",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（浸泡及炖汤）",
+        "en": "Water (for soaking and broth)",
+        "fr": "Eau (pour tremper et cuire le bouillon)"
+      }
+    },
+    {
+      "id": "salt-broth",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（底汤调味）",
+        "en": "Salt (for broth)",
+        "fr": "Sel (pour le bouillon)"
+      }
+    },
+    {
+      "id": "flour-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "300g",
+        "en": "300 g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "中筋面粉（板面）",
+        "en": "All-purpose flour (noodles)",
+        "fr": "Farine tout usage (nouilles)"
+      }
+    },
+    {
+      "id": "water-dough",
+      "ingredient": "water",
+      "amount": {
+        "cn": "156g",
+        "en": "156 g",
+        "fr": "156 g"
+      },
+      "name": {
+        "cn": "清水（和面）",
+        "en": "Water (for dough)",
+        "fr": "Eau (pour la pâte)"
+      }
+    },
+    {
+      "id": "salt-dough",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "3g",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "盐（和面）",
+        "en": "Salt (for dough)",
+        "fr": "Sel (pour la pâte)"
+      }
+    },
+    {
+      "id": "oil-dough",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "植物油（和面）",
+        "en": "Vegetable oil (for dough)",
+        "fr": "Huile végétale (pour la pâte)"
+      }
+    },
+    {
+      "id": "cornstarch-dusting",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "玉米淀粉（防粘撒粉）",
+        "en": "Cornstarch (for dusting)",
+        "fr": "Fécule de maïs (pour saupoudrer)"
+      }
+    },
+    {
+      "id": "leafy-greens-topping",
+      "ingredient": "leafy-greens",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "小青菜（配菜）",
+        "en": "Baby greens / bok choy (for serving)",
+        "fr": "Jeunes pousses de chou chinois (accompagnement)"
+      }
+    },
+    {
+      "id": "cilantro-garnish",
+      "ingredient": "cilantro",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "香菜（点缀）",
+        "en": "Cilantro (for garnish)",
+        "fr": "Coriandre (garniture)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "安徽板面",
+      "steps": [
+        "【底汤】牛腩泡水1小时后擦干水分，切成小块；干辣椒泡水30分钟沥干；干香料用清水浸泡10分钟沥干。",
+        "锅中倒入250g植物油，油温升至100°C时下入洋葱、胡萝卜、大葱、生姜、大蒜和香菜根，小火炸至发黄后捞出弃用。",
+        "转小火下入泡好的干香料炸至发黄，捞出装入料包备用。",
+        "锅中下入干辣椒和牛腩块，煮开后转小火炸10分钟左右。",
+        "下入火锅底料、豆瓣酱和番茄酱，翻炒约2分钟。",
+        "加入足量清水大火烧开，同时放入酱油、蚝油、冰糖、香料包、白煮蛋、火腿肠和豆皮卷等，转小火炖煮1–2小时。",
+        "炖煮30分钟后加盐调味，并按喜好加入鸡精、味精和大喜大牛肉粉。",
+        "【板面】将156g清水与3g盐混匀，分次倒入300g中筋面粉中揉成面絮，再加入20g植物油揉成团，醒面10分钟。",
+        "将面团再揉几下至表面光滑，继续醒面20分钟。",
+        "将面团擀成长方形并切成宽条，撒玉米淀粉后擀长，再拉扯成板面。",
+        "煮熟板面并捞入碗中，搭配小青菜，浇上炖好的牛肉、辣椒、卤蛋、火腿肠及底汤红油，最后撒香菜即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "干香料炸黄后需装入料包再入锅炖煮；底汤炖煮30分钟后再加盐及鸡精、味精、牛肉粉调味。"
+      ]
+    },
+    "en": {
+      "title": "Anhui Beef Noodles",
+      "steps": [
+        "For the broth base: Soak the beef brisket in water for 1 hour, pat dry, and cut into small chunks. Soak the dried chilies in water for 30 minutes and drain. Soak the dried spices in water for 10 minutes and drain.",
+        "Heat 250 g vegetable oil to 100°C, add the onion, carrot, scallion, ginger, garlic, and cilantro roots, and fry over low heat until golden; remove and discard the aromatics.",
+        "Add the soaked dried spices and fry over low heat until golden; remove and pack them into a spice bag.",
+        "Add the dried chilies and beef brisket to the oil, bring to a bubble, then reduce to low heat and fry for about 10 minutes.",
+        "Add the hotpot base, doubanjiang, and ketchup, and stir-fry for about 2 minutes.",
+        "Pour in enough water and bring to a boil over high heat. Add the soy sauce, oyster sauce, rock sugar, spice bag, hard-boiled eggs, ham sausage, and tofu skin rolls, then reduce to low heat and simmer for 1–2 hours.",
+        "After 30 minutes of simmering, season the broth with salt, and add chicken bouillon, MSG, and Dashida beef bouillon powder to taste.",
+        "For the noodles: Dissolve 3 g salt in 156 g water and add gradually to 300 g all-purpose flour, mixing into shaggy curds. Add 20 g vegetable oil, knead into a dough, and rest for 10 minutes.",
+        "Knead a few times until smooth and rest for another 20 minutes.",
+        "Roll the dough into a rectangle, cut into wide strips, dust with cornstarch, roll lengthwise, and pull to stretch into wide flat noodles.",
+        "Boil the noodles until cooked and transfer to a serving bowl with blanched baby greens. Top with the braised beef, chilies, braised egg, ham sausage, and red chili broth, and garnish with cilantro."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Pack the fried dried spices into a spice bag before simmering. Season the broth with salt, chicken bouillon, MSG, and beef bouillon powder after 30 minutes of simmering."
+      ]
+    },
+    "fr": {
+      "title": "Nouilles au bœuf de l'Anhui (Banmian)",
+      "steps": [
+        "Pour le bouillon : faites tremper la poitrine de bœuf dans l'eau pendant 1 heure, séchez-la bien et coupez-la en petits morceaux. Faites tremper les piments séchés 30 minutes et égouttez. Faites tremper les épices séchées 10 minutes et égouttez.",
+        "Chauffez 250 g d'huile végétale à 100 °C, ajoutez l'oignon, la carotte, la ciboule, le gingembre, l'ail et les racines de coriandre, et faites frire à feu doux jusqu'à coloration dorée ; retirez et jetez ces aromates.",
+        "Ajoutez les épices séchées égouttées, faites frire à feu doux jusqu'à ce qu'elles dorent, puis retirez-les et placez-les dans un sachet à épices.",
+        "Ajoutez les piments séchés et le bœuf, portez à frémissement puis baissez à feu doux et faites frire environ 10 minutes.",
+        "Incorporez la base de fondue chinoise, le doubanjiang et le ketchup, et faites sauter environ 2 minutes.",
+        "Ajoutez suffisamment d'eau et portez à ébullition à feu vif. Ajoutez la sauce soja, la sauce huître, le sucre candi, le sachet d'épices, les œufs durs, la saucisse de jambon et les rouleaux de peau de tofu, puis baissez à feu doux et laissez mijoter 1 à 2 heures.",
+        "Après 30 minutes de mijotage, salez et assaisonnez selon votre goût avec le bouillon de poulet, le glutamate et la poudre de bouillon de bœuf Dashida.",
+        "Pour les nouilles : dissolvez 3 g de sel dans 156 g d'eau et incorporez progressivement aux 300 g de farine pour former des grumeaux. Ajoutez 20 g d'huile végétale, pétrissez en boule et laissez reposer 10 minutes.",
+        "Pétrissez quelques instants jusqu'à ce que la pâte soit lisse, puis laissez reposer encore 20 minutes.",
+        "Étalez la pâte en rectangle, découpez en larges lanières, saupoudrez de fécule de maïs, abaissez en longueur puis étirez à la main.",
+        "Faites cuire les nouilles et disposez-les dans un bol avec les légumes verts. Garnissez de bœuf braisé, piments, œuf braisé, saucisse, bouillon pimenté et coriandre fraîche."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Mettez les épices séchées frites dans un sachet à épices avant le mijotage. Assaisonnez le bouillon avec le sel, le bouillon de poulet, le glutamate et la poudre de bouillon de bœuf après 30 minutes de cuisson."
+      ]
+    }
+  }
+}

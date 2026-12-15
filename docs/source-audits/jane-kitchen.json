@@ -2,7 +2,7 @@
   "channel": "https://www.youtube.com/@janekitchen",
   "channelId": "UC5tVUAzIMADnkzzIvHe8Jag",
   "inventoryRetrievedAt": "2026-10-19",
-  "updatedAt": "2026-10-20T07:13:17.992634+00:00",
+  "updatedAt": "2026-12-15T05:20:42.790135+00:00",
   "complete": false,
   "scope": "All recipe content in the 672 public videos and Shorts in the captured inventory. Multi-recipe videos may yield several entries.",
   "policy": {
@@ -17,14 +17,14 @@
   },
   "counts": {
     "videos": 672,
-    "recipesPrepared": 37,
+    "recipesPrepared": 149,
     "byStatus": {
-      "imported": 19,
-      "partially-imported": 4,
+      "imported": 101,
+      "partially-imported": 8,
       "excluded-non-recipe-by-title": 26,
-      "pending-review": 623
+      "pending-review": 537
     },
-    "metadataRetrieved": 202,
+    "metadataRetrieved": 290,
     "audioTranscribed": 79
   },
   "recipes": [
@@ -498,6 +498,1257 @@
         "00:00–03:48"
       ],
       "reviewNotes": []
+    },
+    {
+      "recipeId": "jane-xinjiang-naan",
+      "videoId": "YgOpjnQeA70",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "蛋液和白芝麻在简介中未标克数，已按未标克数处理。",
+        "简介另提及可用相同面团包入雪莲辣椒丝、葡萄干或肉馅制作辣皮子馕、葡萄干馕和肉馕，但未提供馅料克数与肉馅配方，已写入备注说明。"
+      ]
+    },
+    {
+      "recipeId": "jane-jiangxiang-bing",
+      "videoId": "haaZGD6nHuA",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "熬酱用油、清水及烙饼刷油、芝麻、葱花在简介中未标克数，已按未标克数处理。"
+      ]
+    },
+    {
+      "recipeId": "jane-garlic-chili-sauce",
+      "videoId": "dnqC31FfrMs",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "白醋映射至醋（vinegar）并保留白醋名称；视频标题中的“雪莲辣椒丝”在简介中无配方，已列为待审视频补充项。"
+      ]
+    },
+    {
+      "recipeId": "jane-xinjiang-dried-chili-sauce",
+      "videoId": "dnqC31FfrMs",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "辣皮子泡发用水量未在简介中标明，已按未标克数处理。"
+      ]
+    },
+    {
+      "recipeId": "jane-tustin-style-burger",
+      "videoId": "GN-Bv5bazHM",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "表面黑芝麻、蛋液以及夹馅用的沙拉酱、生菜、酸黄瓜、炸鸡在简介中未标克数，且炸鸡为成品组装食材、简介未另附炸鸡配方。"
+      ]
+    },
+    {
+      "recipeId": "jane-mango-mochi",
+      "videoId": "FD3bw1kyDPU",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Description specifies wrapping filling and coating with desiccated coconut without stating exact weights for mango or desiccated coconut."
+      ]
+    },
+    {
+      "recipeId": "jane-italian-meringue-buttercream",
+      "videoId": "L9w08yZ98Sg",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Extracted as a complete standalone buttercream recipe from the multi-recipe description."
+      ]
+    },
+    {
+      "recipeId": "jane-french-buttercream-yolk",
+      "videoId": "L9w08yZ98Sg",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Extracted as a complete standalone buttercream recipe (egg yolk pâte à bombe version) from the multi-recipe description."
+      ]
+    },
+    {
+      "recipeId": "jane-french-buttercream-whole-egg",
+      "videoId": "L9w08yZ98Sg",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Extracted as a complete standalone buttercream recipe (whole-egg pâte à bombe version) from the multi-recipe description."
+      ]
+    },
+    {
+      "recipeId": "jane-preserved-mustard-greens-guokui",
+      "videoId": "vk-cqzv08ko",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "White sesame seeds are mentioned in step 6 without a stated weight."
+      ]
+    },
+    {
+      "recipeId": "jane-whole-egg-swiss-roll",
+      "videoId": "y1JnNY5H6_0",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Mayonnaise and meat floss are specified in step 8 without stated weights."
+      ]
+    },
+    {
+      "recipeId": "jane-biangbiang-noodles",
+      "videoId": "Pn-AQGskWqQ",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Description omits units on 大葱 15 (braised pork) and 生抽 16 (seasoning broth); preserved literally as unit-omitted values likely in grams.",
+        "Hot-oil aromatics, frying oils, water for braising, and salt amounts for toppings are unmeasured in the description.",
+        "Hand-stretching noodle technique is referenced to the video (\"手法见视频\") without step-by-step text detail."
+      ]
+    },
+    {
+      "recipeId": "jane-honey-butter-garlic-chicken-wings",
+      "videoId": "m9KDTUBk_ik",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Potato starch, shallow-frying oil, and chopped parsley garnish have no weights stated in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-cola-chicken-wings",
+      "videoId": "m9KDTUBk_ik",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Vegetable oil for searing and toasted white sesame seeds for garnish have no weights specified in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-chocolate-hazelnut-cake",
+      "videoId": "ngoy6eYSP10",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Corrected description typos '棒子酱'/'棒子仁' to '榛子酱'/'榛子仁' (hazelnut) based on video title '巧克力榛子蛋糕'.",
+        "Description writes '海盐0.75' without unit; preserved as 0.75 g (or 0.5 g fine salt). Cocoa powder dusting amount is not specified.",
+        "Sponge cake base is referenced as a pre-baked 6-inch Japanese sponge cake sliced into 3 layers."
+      ]
+    },
+    {
+      "recipeId": "jane-tomato-shrimp-vermicelli-clay-pot",
+      "videoId": "rlIzW5qH4gA",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Vermicelli weight, broth water, sautéing oil, broth salt/white pepper, and garnish amounts (scallions, cilantro, sesame oil) are unmeasured in the description.",
+        "Author notes an optional variation of 500 g shrimp meat with 50 g diced pork fat for a richer, smoother texture."
+      ]
+    },
+    {
+      "recipeId": "jane-osmanthus-rice-cake",
+      "videoId": "ykoOcon0ueI",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Author provides two base flour routes: commercial Erawan rice/glutinous rice flours (200g + 50g + 40g icing sugar + 150g water) or homemade milled flour from 300g japonica rice + 100g round glutinous rice mixed 4:1 with 16% icing sugar (sifted straight into the mold without pressing).",
+        "Black sesame filling has two options in the description: 100g toasted black sesame + 30g sugar ground into paste, or 100g black sesame paste + 30g commercial icing sugar mixed.",
+        "Osmanthus jam and dried osmanthus amounts are not stated in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-rose-nuts-rice-cake",
+      "videoId": "ykoOcon0ueI",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "The 150g candied pork leaf lard (糖渍板油丁) in the rose nuts filling matches the 50g pork leaf lard + 100g soft white sugar sub-recipe (refrigerated 7 days before use).",
+        "The description states \"玫瑰50g\" in the filling and \"玫瑰酱\" for topping; rose petal jam is used in the filling row with note preserving the original wording.",
+        "Pine nuts and melon seed kernels can be substituted with walnut kernels or peanut kernels per the author's note."
+      ]
+    },
+    {
+      "recipeId": "jane-dried-tofu-meat-sauce",
+      "videoId": "PMyvBcRHiEM",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Complete standalone meat sauce recipe with exact gram weights except simmering water (\"适量\").",
+        "Uses Xinjiang dried chili (lapizi) boiled 20 minutes and blended into a quick ciba chili paste."
+      ]
+    },
+    {
+      "recipeId": "jane-red-oil-rice-noodles",
+      "videoId": "PMyvBcRHiEM",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "None of the rice noodle bowl or Yanduxian-broth adaptation items have stated weights in the description; all use the standard unmeasured fallback.",
+        "The base Yanduxian stock is assumed pre-made (author links to external stock videos in the description); the tomato-enriched modification is included in the steps.",
+        "Peanuts are listed in the ingredient line though not explicitly restated in the assembly step; preserved in the ingredient list and noted as a topping."
+      ]
+    },
+    {
+      "recipeId": "jane-hand-kneaded-baguette",
+      "videoId": "7xd0Z1zRRBg",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Video title mentions three methods (hand-kneaded, stand mixer, and poolish), but the written description only provides the direct hand-kneading method (直接法-手揉). Stand-mixer and poolish methods require video review.",
+        "Description gives three flour hydration formulas (Chinese 75%, French T55/T65 65–70%, Japanese 80%); all three are preserved in ingredient notes and recipe notes."
+      ]
+    },
+    {
+      "recipeId": "jane-shepherds-purse-pork-wonton",
+      "videoId": "Av_g2mAH0ok",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Includes both the shepherd's purse pork wonton filling and the century egg variation (which wraps century egg together with the meat filling) plus the soup base described in the video notes.",
+        "Wonton wrappers, century egg, and soup base ingredients do not have specified weights in the description and use the standard unmeasured fallback."
+      ]
+    },
+    {
+      "recipeId": "jane-vegetarian-shepherds-purse-wonton",
+      "videoId": "Av_g2mAH0ok",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Description lists \"植物油40\" without unit; clearly gram weight in line with the surrounding ingredients, noted transparently.",
+        "Author's shared soup base includes shrimp; noted that strict vegetarians may omit shrimp from the soup base."
+      ]
+    },
+    {
+      "recipeId": "jane-caramel-hazelnut-cream-cake",
+      "videoId": "9CM5_OZbBkQ",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Author description has typo '焦糖棒子' in the decoration line, referring to '焦糖榛子' (caramelized hazelnuts)."
+      ]
+    },
+    {
+      "recipeId": "jane-quick-steamed-buns",
+      "videoId": "b6SAcpDTeCM",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Includes both hand-kneading and stand-mixer kneading options provided by the author for the quick version."
+      ]
+    },
+    {
+      "recipeId": "jane-young-starter-steamed-buns",
+      "videoId": "b6SAcpDTeCM",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": []
+    },
+    {
+      "recipeId": "jane-old-starter-steamed-buns",
+      "videoId": "b6SAcpDTeCM",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": []
+    },
+    {
+      "recipeId": "jane-braised-spring-bamboo-shoots",
+      "videoId": "vEawpH6oBhw",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": []
+    },
+    {
+      "recipeId": "jane-yan-du-xian-bamboo-pork-soup",
+      "videoId": "vEawpH6oBhw",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": []
+    },
+    {
+      "recipeId": "jane-financier",
+      "videoId": "j-2AdMPis1w",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": []
+    },
+    {
+      "recipeId": "jane-anhui-beef-noodles",
+      "videoId": "3U5IPeok6kc",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Translated from author's written YouTube description (底汤 + 板面). Unweighted garnishes/seasonings (eggs, ham sausage, tofu skin rolls, water for broth, salt, bouillon powders, cornstarch, leafy greens, cilantro garnish) marked per video description without fabricated weights."
+      ]
+    },
+    {
+      "recipeId": "jane-japanese-sponge-cake",
+      "videoId": "GZHDntBS0jg",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Authored from the author's YouTube description; the strawberry cream cake assembly from the same description is emitted as a separate recipe (jane-strawberry-cream-cake)."
+      ]
+    },
+    {
+      "recipeId": "jane-strawberry-cream-cake",
+      "videoId": "GZHDntBS0jg",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Extracted from the '草莓奶油蛋糕' assembly section of video GZHDntBS0jg. Cream whipping stiffness and slicing details are summarized from the author's layer-by-layer gram breakdown without adding unstated parameters."
+      ]
+    },
+    {
+      "recipeId": "jane-chinese-tea-eggs",
+      "videoId": "d4sP28XSIsQ",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Authored directly from the author's YouTube description. Water quantity is specified by visual coverage ('没过') in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-rose-flower-cake",
+      "videoId": "45hCGTtIekM",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Authored directly from the author's YouTube description. Alternative '低配口感版' filling ratios and video-linked filling details are preserved in notes."
+      ]
+    },
+    {
+      "recipeId": "jane-bazi-rou",
+      "videoId": "SJPsiNE6i6c",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Cinnamon bark amount is written simply as '桂皮2' without a unit in the description.",
+        "Salt is listed in the ingredients without an explicit addition step in the written method.",
+        "Second recipe from the same video (清爽小菜) is emitted separately as jane-crisp-green-pepper-relish."
+      ]
+    },
+    {
+      "recipeId": "jane-crisp-green-pepper-relish",
+      "videoId": "SJPsiNE6i6c",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Standalone side dish (\"清爽小菜\") included with complete ingredients and steps in the video description. All quantities are unweighed in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-hokkaido-milk-toast",
+      "videoId": "JmJb-HtkzD8",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Primary recipe uses the sponge-dough (中种) method. Stand-mixer speeds/timings plus the author's Direct Method and Yumechikara/Mengli B direct-method flour variations are preserved in notes.",
+        "Shaping details are referenced to the video (\"整形見視頻\") in the author's written description."
+      ]
+    },
+    {
+      "recipeId": "jane-crispy-fried-eggplant",
+      "videoId": "nQ-oAPQm6nI",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": []
+    },
+    {
+      "recipeId": "jane-rose-petal-jam-raw",
+      "videoId": "HB8NjM4FjnE",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Both raw-macerated (生腌) and cooked (熟腌) methods from this video have complete ingredients and steps, so they are emitted as two separate recipe entries."
+      ]
+    },
+    {
+      "recipeId": "jane-rose-petal-jam-cooked",
+      "videoId": "HB8NjM4FjnE",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Author wrote '比熟醃法差半個月球' in step 5 (likely comparing against the raw-macerated method); preserved faithfully in notes without fabricating details."
+      ]
+    },
+    {
+      "recipeId": "jane-olive-vegetable",
+      "videoId": "3Qeabk3rueY",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Author description step 1 writes '橄榄菜500g...去掉核', referring to pitted Chinese olives; preserved in note and ingredient name clarification.",
+        "Water quantity for soaking and pressure cooking is not specified in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-fruit-mille-crepe-cake",
+      "videoId": "SlxHfohqULg",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Fruit weights and sponge cake layer/crumb weights are not stated in the description.",
+        "Description typo '过筛两边备用' interpreted as '过筛两遍备用' (strain twice)."
+      ]
+    },
+    {
+      "recipeId": "jane-stir-fried-assorted-vegetables",
+      "videoId": "_PXCEG7RO9I",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Oil and dark soy sauce used in steps 1 and 2 have no weights specified in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-spring-pancakes",
+      "videoId": "_PXCEG7RO9I",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Description includes both Chao He Cai and Spring Pancakes (plus a 1-sentence quick dumpling-wrapper hack for roast duck pancakes, recorded in notes), while '春卷皮' from the title has no separate recipe/steps in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-yuanxiao-three-fillings",
+      "videoId": "ctur7n946ZU",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Author description gives three fillings with exact weights and a shared rolling/boiling method using unquantified water-milled glutinous rice flour and water."
+      ]
+    },
+    {
+      "recipeId": "jane-golden-shredded-beef-pie",
+      "videoId": "OV81DBhpzHQ",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Converted Traditional Chinese description into Simplified Chinese; all weights, temperatures, and steps match the author description."
+      ]
+    },
+    {
+      "recipeId": "jane-paris-brest",
+      "videoId": "3dXPSasx0RY",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Corrected source description typos in Simplified Chinese: 香草英 -> 香草荚, 棒子 -> 榛子, 法芙娜5克力 -> 法芙娜巧克力, and renumbered choux steps sequentially (omitted 4 in source).",
+        "Both assembly styles (wheel with praline + mousseline cream, and wreath with diplomat cream + strawberries) use 170g each of the prepared pastry cream."
+      ]
+    },
+    {
+      "recipeId": "jane-soy-braised-lamb-spine-hot-pot",
+      "videoId": "sFfqeJmNcAU",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Source description includes complete ingredients and steps for 酱汤羊蝎子, but only ingredients (no oil weight or cooking steps) for 红汤羊蝎子; imported 酱汤羊蝎子 and flagged 红汤羊蝎子 in remainingComponents.",
+        "Corrected source typos: 白蘿下 -> 白萝卜, 耗油 -> 蚝油, 白胡粉 -> 白胡椒粉. Note that 20g rock sugar is listed in ingredients without explicit step placement in the text."
+      ]
+    },
+    {
+      "recipeId": "jane-tiramisu",
+      "videoId": "OzANXjWRqmo",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Corrected source typos in Simplified Chinese: 餅千 -> 饼干, 馬莎拉 -> 马萨拉; interpreted 開水90 as 90g consistent with all other gram measurements."
+      ]
+    },
+    {
+      "recipeId": "jane-classic-tiramisu",
+      "videoId": "1X8aFbMs1z4",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Source states boiling water as \"60\" without a unit next to gram measurements.",
+        "Unsweetened cocoa powder weight is not specified in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-ladyfingers",
+      "videoId": "5TMNLJswx2A",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Icing sugar dusting amount is not specified in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-melon-cake",
+      "videoId": "OKq29JuBn6A",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Sponge cake weight and whether additional fruit besides the scooped melon flesh is used are not specified in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-durian-pastry",
+      "videoId": "PSKm3q_xRFM",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Includes both the baked Chinese laminated pastry version and the deep-fried pai-su (with optional sesame roll and nori candy shapes) branching from step 7.",
+        "Egg yolk glaze, black sesame, dusting flour, egg white wash, optional wafer paper, frying oil, white sesame, and nori do not have stated weights in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-maoxuewang",
+      "videoId": "kL-qbxjNZl4",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Description lists duck blood as 20g (preserved verbatim from author text); verify against video if needed.",
+        "Salt and vegetable stir-fry oil amounts are not weighted in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-braised-shrimp",
+      "videoId": "ctbHycNFeiU",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": []
+    },
+    {
+      "recipeId": "jane-scallion-lamb-marinated",
+      "videoId": "s1aE3OUe6z8",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Wok stir-frying oil weight is not specified in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-scallion-lamb-traditional",
+      "videoId": "s1aE3OUe6z8",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Stir-frying oil weight is not specified in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-fraisier-cake",
+      "videoId": "d_7jvFdLq4g",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Strawberry weight for filling and garnish is not specified in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-xian-meatball-hulatang",
+      "videoId": "tZ0rnKMoKdY",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "蔬菜与肉丸、盐、汤底、油泼辣子在原视频说明中未标注具体克数。",
+        "花菜列于食材清单中，但文字步骤未单独写出其切配与下锅时机；按步骤顺序推测与耐煮根茎或叶菜阶段相关，未擅自补充未说明的操作。",
+        "水淀粉由40g土豆淀粉与80g清水调配，已拆分为独立原料行。"
+      ]
+    },
+    {
+      "recipeId": "jane-xian-beef-balls",
+      "videoId": "tZ0rnKMoKdY",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "玉米淀粉25g用于步骤3拌入肉馅，步骤4裹丸子表面所用玉米淀粉未单独标注克数。"
+      ]
+    },
+    {
+      "recipeId": "jane-baiji-mo",
+      "videoId": "tZ0rnKMoKdY",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": []
+    },
+    {
+      "recipeId": "jane-emerald-cabbage-rolls",
+      "videoId": "CkVum6bMVwM",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "葱姜水按说明由大葱15g、生姜10g与清水70g搅打过滤得50g，已拆分记录；水淀粉由土豆淀粉3g与清水10g调配。",
+        "点缀用的枸杞或葱丝未标注克数，按原步骤标注为适量可选。"
+      ]
+    },
+    {
+      "recipeId": "jane-banana-pound-cake",
+      "videoId": "9tgTqGbYkNs",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": []
+    },
+    {
+      "recipeId": "jane-dry-fried-meatballs",
+      "videoId": "tj5kFjN_zjw",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "All weights and frying temperatures/times are explicitly stated in the author description; deep-frying oil quantity is unstated.",
+        "Scallion-ginger water breakdown (30g scallion, 20g ginger, 80g water blended and strained to 50g) is preserved directly from the description."
+      ]
+    },
+    {
+      "recipeId": "jane-meatball-braised-casserole",
+      "videoId": "tj5kFjN_zjw",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Carrot, leafy greens, cilantro, minced garlic, cooking oil, water, and tofu-soaking salt/Sichuan peppercorn powder appear in the cooking steps without stated weights.",
+        "Source ingredient list reads 醬抽10g while step 4 reads 生抽; mapped to light-soy-sauce."
+      ]
+    },
+    {
+      "recipeId": "jane-borscht",
+      "videoId": "UMFHWIubdDg",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Vegetable, ham, sausage, tomato paste, and ketchup weights are not stated in the description.",
+        "Description step 2 preps sliced ham and diced cabbage (莲花白), while step 3 repeats celery twice and omits explicit mention of cabbage and ham in steps 3-4; preserved faithfully in notes."
+      ]
+    },
+    {
+      "recipeId": "jane-coconut-bread",
+      "videoId": "TSzIOX8RUwU",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Complete dough, coconut filling, shaping, proofing, and baking parameters are specified in the author description; raisins are optional and egg wash amount is unstated."
+      ]
+    },
+    {
+      "recipeId": "jane-coconut-toast",
+      "videoId": "TSzIOX8RUwU",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Author explicitly states dough ingredients match Coconut Bread, with distinct rolling dimensions (30x25 cm), 3-piece loaf shaping, 80%-full proofing at 35°C, and dual-heat baking (top 180°C / bottom 160°C for 40 min)."
+      ]
+    },
+    {
+      "recipeId": "jane-baked-sweet-potato-mont-blanc",
+      "videoId": "DKTUn3_BcTM",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Step 1 prepares a full batch of sweet potato puree (500 g baked sweet potato + 250 g milk + 25 g butter + 3 g salt + 35 g sugar), and Step 7 specifies piping 300 g of it during assembly.",
+        "Finishing icing sugar for dusting in Step 7 has no specified weight in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-cinnamon-roll",
+      "videoId": "Ngi5BWEwGhA",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Egg wash amount for brushing before baking in Step 4 is not specified by weight in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-pork-radish-dumplings",
+      "videoId": "q9HPm9UraTU",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Scallion-ginger water and dumpling wrappers have no specified weights in the description.",
+        "Description shows curing 500g raw shredded green radish with 5g salt and using 200g prepared radish in the pork filling."
+      ]
+    },
+    {
+      "recipeId": "jane-spiced-tofu-radish-dumplings",
+      "videoId": "q9HPm9UraTU",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Dumpling wrapper quantity is not specified by weight in the description.",
+        "Description states preparing green radish in 500g raw batches with 5g salt and using 400g prepared radish for Vegetarian Filling #1; depending on moisture loss, more than one 500g raw batch may be needed to yield 400g squeezed radish."
+      ]
+    },
+    {
+      "recipeId": "jane-simple-tofu-radish-dumplings",
+      "videoId": "q9HPm9UraTU",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Dumpling wrapper quantity is not specified by weight in the description.",
+        "Description states preparing green radish in 500g raw batches with 5g salt and using 400g prepared radish for Vegetarian Filling #2; depending on moisture loss, more than one 500g raw batch may be needed to yield 400g squeezed radish."
+      ]
+    },
+    {
+      "recipeId": "jane-shanghai-pork-cutlet",
+      "videoId": "JYCjzXUOq80",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Flour, beaten egg, panko breadcrumbs, frying oil, and cornstarch slurry amounts for the cutlet sauce are not specified in the author's description."
+      ]
+    },
+    {
+      "recipeId": "jane-japanese-tonkatsu",
+      "videoId": "JYCjzXUOq80",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Flour, beaten egg, panko breadcrumbs, frying oil, and cornstarch slurry amounts for the cutlet sauce are not specified in the author's description."
+      ]
+    },
+    {
+      "recipeId": "jane-sweet-and-sour-pumpkin",
+      "videoId": "9aBOQsuvxjQ",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Only the sweet-and-sour sauce quantities (10g cooking wine, 20g soy sauce, 50g sugar, 40g aged vinegar) are specified in the author's description; batter, pumpkin, aromatics, and garnish weights are not stated."
+      ]
+    },
+    {
+      "recipeId": "jane-henan-hulatang",
+      "videoId": "OCBk9RieosA",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Spice sachet quantities, soup spice powder amounts, and soup garnish/topping weights are not specified in the author's description."
+      ]
+    },
+    {
+      "recipeId": "jane-apple-pie",
+      "videoId": "ImxOS7XDffU",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Optional cinnamon powder or nutmeg powder mentioned parenthetically in step 3 is documented in the step and notes rather than as an unmeasured ingredient row.",
+        "Video also includes a separate savory shortcrust pastry formula (咸酥皮配方), authored as its own entry under the same videoId."
+      ]
+    },
+    {
+      "recipeId": "jane-savory-shortcrust-pastry",
+      "videoId": "ImxOS7XDffU",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Description states '其餘操作同上' (remaining steps same as above) after forming the dough ball, referring to the 1-hour chilling, rolling out, pan lining, pricking, chilling, and 200°C 30-minute baking instructions from the apple pie pastry section."
+      ]
+    },
+    {
+      "recipeId": "jane-pork-pan-fried-buns",
+      "videoId": "NlDnZIHp1v4",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Video also presents a vegetarian chive-egg-vermicelli filling variant using the same dough and pan-frying method, authored as a separate entry under this videoId."
+      ]
+    },
+    {
+      "recipeId": "jane-chive-egg-pan-fried-buns",
+      "videoId": "NlDnZIHp1v4",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Video also presents a pork filling variant using the same dough and pan-frying method, authored as a separate entry under this videoId."
+      ]
+    },
+    {
+      "recipeId": "jane-japanese-croquette",
+      "videoId": "UH9dVnZZ2Sk",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": []
+    },
+    {
+      "recipeId": "jane-salted-egg-yolk-lava-buns",
+      "videoId": "wsHpNfjpXk0",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Warm water weight for yeast and soaking water weight for gelatin are unstated in the description.",
+        "White liquor for misting raw salted egg yolks has no stated weight in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-golden-custard-buns",
+      "videoId": "wsHpNfjpXk0",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Warm water weight for yeast and white liquor amount for misting raw salted egg yolks are unstated in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-matcha-pound-cake",
+      "videoId": "2XHXKywv9cc",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Optional matcha milk sauce lists 5 g matcha powder and 50 g heavy cream in the ingredients, while the written sauce instruction only explicitly states heating and stirring butter and white chocolate over hot water before piping at 25 minutes of baking."
+      ]
+    },
+    {
+      "recipeId": "jane-glutinous-rice-sponge-cake",
+      "videoId": "Mdqi124kWjY",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": []
+    },
+    {
+      "recipeId": "jane-sichuan-poached-beef",
+      "videoId": "t9O-2AMfzr0",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Main protein, vegetable, and toasted chili-peppercorn batch weights are stated in the description; seasonings, cooking oils, cornstarch slurry, and aromatics lack stated weights and are marked accordingly.",
+        "The toasted chili-peppercorn mix (刀口辣椒) is prepared from 60 g dried chilies, 15 g Sichuan peppercorns, and 15 g green Sichuan peppercorns; 20 g of this prepared mix is used in the broth and additional amount is used on top before pouring hot oil."
+      ]
+    },
+    {
+      "recipeId": "jane-leavened-scallion-pancake",
+      "videoId": "ixfNkSHJr4M",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Dough and dry oil-pastry weights are exact; oil weights, baking soda for the scallions, surface water, and sesame seeds are unstated in the description and marked accordingly."
+      ]
+    },
+    {
+      "recipeId": "jane-fleur-de-sel-chocolate-pound-cake",
+      "videoId": "wqQjbNbmfd8",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "All ingredient weights, oven temperature, baking time, and loaf pan dimensions are stated in the author's description."
+      ]
+    },
+    {
+      "recipeId": "jane-clear-stewed-lamb-ribs",
+      "videoId": "9NNJcBj-joY",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Soaking salt, soaking/simmering water, and all dipping sauce ingredients (bird's eye chili, scallions, cilantro, white sesame seeds, hot oil, white sugar, aged vinegar) have no weights stated in the author's description.",
+        "Step 6 mentions both 小葱 (before pouring hot oil) and 葱花 (after pouring hot oil) for the dipping sauce; kept as separate rows with stage-specific names."
+      ]
+    },
+    {
+      "recipeId": "jane-lamb-shaomai",
+      "videoId": "UX7_DnUgYg8",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Cornstarch for dusting and water for misting before steaming do not have stated weights in the description.",
+        "Filling lists 250 g 葱白 (scallion whites) and step 5 states folding in 葱花 (chopped scallions) after chilling without an additional weight.",
+        "'枣糊擀面杖' in the description is a typo for '枣核擀面杖' (tapered jujube-pit rolling pin)."
+      ]
+    },
+    {
+      "recipeId": "jane-basque-cheesecake",
+      "videoId": "CdUaQ6V4vYQ",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Pan size is not specified in the author's description; '磨俱' in the original text is a typo for '模具' (baking pan/mold)."
+      ]
+    },
+    {
+      "recipeId": "jane-hot-and-sour-soup",
+      "videoId": "Yr9aC2DLioI",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Added new ingredient key 'daylily' for 黄花菜.",
+        "Broth water, cooking oil, garlic, scallions, cilantro, and sesame oil have no weights stated in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-mending-meat-pie",
+      "videoId": "0JwJQA-gpEk",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Minced ginger, sesame/spiced oil, pan-frying oil, and steaming water have no weights stated in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-chocolate-mille-crepe-cake",
+      "videoId": "S3n3wqi7V-s",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Author description lists exact weights for batter and chocolate cream; surface dusting cocoa powder is unmeasured and visual cue in step 3 relies on video inspection."
+      ]
+    },
+    {
+      "recipeId": "jane-crispy-hawthorn-char-siu-buns",
+      "videoId": "EGfkmP9QDZc",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "YouTube description gives exact weights for the hawthorn jam and char siu filling, and complete mixer/proofing/baking steps for 10 buns, but omits gram weights for the bread dough and crispy topping ingredients (need video review to fill in exact weights)."
+      ]
+    },
+    {
+      "recipeId": "jane-crispy-youtiao",
+      "videoId": "b0Q6mNHINh0",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": []
+    },
+    {
+      "recipeId": "jane-letao-double-fromage-cheesecake",
+      "videoId": "qu17ba8lVoQ",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Sponge cake weight and mold diameter are not stated in the written description; sponge cake preparation links to another video (https://youtu.be/eynPDjEX_cE)."
+      ]
+    },
+    {
+      "recipeId": "jane-taiwanese-braised-pork-rice",
+      "videoId": "qv1vhz4PAn0",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Description says 'prepare the seasonings shown on screen' without writing exact weights for spices, rice wine, soy sauce, dark soy sauce, hot water, fermented bean curd, rock sugar, spice packet ('料理包'), salt, frying oil, and cooked rice.",
+        "Description notes frying 100 g garlic after the shallots, without specifying when the fried garlic is added during braising or serving.",
+        "500 g pork skin jelly ('皮冻') is required as a prepared ingredient without a sub-recipe in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-persimmon-snow-mochi",
+      "videoId": "XsCmogW3cMs",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "The video prepares 12 persimmons in total and splits the mochi wrapper batch across Persimmon Snow Mochi and Persimmon Daifuku without specifying the exact count assigned to each."
+      ]
+    },
+    {
+      "recipeId": "jane-persimmon-daifuku",
+      "videoId": "XsCmogW3cMs",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Reuses the snow mochi wrapper batch from Persimmon Snow Mochi; exact persimmon count for daifuku alone, total weight of white bean and lotus seed paste, and dusting flour weight (and whether cooked/toasted) are not specified in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-japanese-gyudon",
+      "videoId": "lej7PlCYuWo",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Author description omits cooked rice quantity; egg, water, and shichimi togarashi have no stated weights."
+      ]
+    },
+    {
+      "recipeId": "jane-salted-egg-yolk-pumpkin",
+      "videoId": "s8uYa_ei2SA",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Cornstarch, frying oil, pan oil, and finishing salt and sugar have no stated weights in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-chinese-sugar-flatbread",
+      "videoId": "C3ORms8qNSI",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Initial dough resting duration and frying oil weight are not specified in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-xinjiang-lapizi-beef-noodles",
+      "videoId": "C7Gkcxh-emk",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Exact weights for the stir-fry aromatics, sauces, oil, green pepper, and noodle-brushing oil are not listed in the description; only weights for the dried chilies, beef marinade, and noodle dough are specified."
+      ]
+    },
+    {
+      "recipeId": "jane-hagrid-birthday-cake",
+      "videoId": "JtIHywC85es",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "6-inch chocolate chiffon sponge is used as a pre-baked base (referenced to a prior tutorial). Amounts for Oreo crumbs, chocolate crispearls, optional coconut oil, and green food coloring are not specified in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-sweet-and-sour-pork-ribs",
+      "videoId": "1MkDlB1Pnv4",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Exact amounts for the aromatics/spice packet, frying oil, braising water, optional finishing vinegar, and white sesame seeds are not specified in the description."
+      ]
+    },
+    {
+      "recipeId": "jane-maxim-style-egg-rolls",
+      "videoId": "4NPSbu9dCXg",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "简介第3步原文为“黄油100克，室温发酵”，通常指室温软化或室温状态下的发酵黄油，已在步骤与备注中说明。"
+      ]
+    },
+    {
+      "recipeId": "jane-japanese-dashi",
+      "videoId": "LC_kzCUk-aI",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": []
+    },
+    {
+      "recipeId": "jane-braised-eggplant-noodles",
+      "videoId": "ZIB7IhOJkYw",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Auxiliary aromatics, chili pepper, salt, cooking oil, sesame oil, and water have no stated weights in the video description."
+      ]
+    },
+    {
+      "recipeId": "jane-taiwanese-three-cup-chicken",
+      "videoId": "g4vIqcEKMSI",
+      "recipeReviewed": true,
+      "quantitySource": "author-video-description",
+      "methodSource": "author-video-description",
+      "segments": [],
+      "reviewNotes": [
+        "Cooking oil and finishing sesame oil have no stated weights in the video description."
+      ]
     }
   ],
   "videos": [
@@ -3788,12 +5039,15 @@
       "videoId": "YgOpjnQeA70",
       "url": "https://www.youtube.com/watch?v=YgOpjnQeA70",
       "title": "How to cook Naan【Jane's Kitchen】",
-      "durationSeconds": 451,
+      "durationSeconds": 450,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-xinjiang-naan"
+      ],
+      "metadataSha256": "1f61fa1126f617d5f22c37bd38e85e15ba7531d93cb46be55a21126f25ce3aa1"
     },
     {
       "videoId": "Ni-5ddF77yk",
@@ -3845,10 +5099,13 @@
       "title": "How to cook Incense cake with Sauce【Jane's Kitchen】",
       "durationSeconds": 493,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-jiangxiang-bing"
+      ],
+      "metadataSha256": "39b096db5f67b1ec1bf4d22e64e0e0dd3b9b79ddccc9c46857c4d01c209f3736"
     },
     {
       "videoId": "Qrn7pXa9W1w",
@@ -3900,10 +5157,17 @@
       "title": "「蒜蓉辣醬」「雪蓮辣椒絲」「辣皮子醬」怎麽做？Garlic Chili Sauce cooking recipes【简简厨房】",
       "durationSeconds": 311,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "partially-imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-garlic-chili-sauce",
+        "jane-xinjiang-dried-chili-sauce"
+      ],
+      "metadataSha256": "1230b6f275daecbad3babb6fd7f7b5fafde3f88acbd88e0866aaf533604e54e8",
+      "remainingComponents": [
+        "雪莲辣椒丝（标题提及，但文字简介未给出配料与制作步骤，需审看视频补充）"
+      ]
     },
     {
       "videoId": "GN-Bv5bazHM",
@@ -3911,10 +5175,13 @@
       "title": "「復刻塔斯汀漢堡」怎麽做？Replica Tustin Burger cooking recipes 【简简厨房】",
       "durationSeconds": 321,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-tustin-style-burger"
+      ],
+      "metadataSha256": "ed5d4db41ad1cc446062e524b03c65540b1bd3438ba0b4ab20c7479811e28c93"
     },
     {
       "videoId": "nCfz-DMgGf8",
@@ -3986,12 +5253,15 @@
       "videoId": "FD3bw1kyDPU",
       "url": "https://www.youtube.com/watch?v=FD3bw1kyDPU",
       "title": "「芒果糯米糍」怎麽做？Mango Glutinous Rice Chips【简简厨房】",
-      "durationSeconds": 161,
+      "durationSeconds": 160,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-mango-mochi"
+      ],
+      "metadataSha256": "e769c301dc2565aaee24fefbbeb6a3c1aee5d428f6d15be8d1253a1315b6258f"
     },
     {
       "videoId": "76KKdQ921BU",
@@ -4008,12 +5278,22 @@
       "videoId": "L9w08yZ98Sg",
       "url": "https://www.youtube.com/watch?v=L9w08yZ98Sg",
       "title": "How to cook Buttercream Cake? Chinese traditional cake【JaneKitchen】",
-      "durationSeconds": 390,
+      "durationSeconds": 389,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "partially-imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-italian-meringue-buttercream",
+        "jane-french-buttercream-yolk",
+        "jane-french-buttercream-whole-egg"
+      ],
+      "metadataSha256": "75d215091c518babe3408a16751c651b167d874ced4a1e7fad75f7835488d80e",
+      "remainingComponents": [
+        "蛋乳泥白脱奶油（穆斯林奶油）：仅给出卡仕达酱与软化黄油比例（1:0.5 或 1:1），卡仕达酱做法需另看车轮泡芙期视频。",
+        "糖霜白脱奶油：仅提及糖霜与黄油搅打混合（可加淡奶油），未标明克数且需参考马卡龙期视频。",
+        "白脱奶油蛋糕组装及海绵/戚风蛋糕胚：仅说明蛋糕卷一分为四、取两块组装及糖酒液配方（凉开水50g、朗姆酒20g），缺少蛋糕胚完整做法与具体抹面组装步骤。"
+      ]
     },
     {
       "videoId": "vk-cqzv08ko",
@@ -4021,10 +5301,13 @@
       "title": "How to cook Meigan cai Guokui? 【JaneKitchen】",
       "durationSeconds": 298,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-preserved-mustard-greens-guokui"
+      ],
+      "metadataSha256": "3bfb42ea2c95417cd4d287d59468f6ab9b714ccc827b8d73574b54096d152479"
     },
     {
       "videoId": "y1JnNY5H6_0",
@@ -4032,10 +5315,13 @@
       "title": "How to cook Swiss Roll?【JaneKitchen】",
       "durationSeconds": 234,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-whole-egg-swiss-roll"
+      ],
+      "metadataSha256": "5134deb9c703c6934bda9d79f541dc1d81365bf211aa03551dd3e04b3dd6dcdf"
     },
     {
       "videoId": "Pn-AQGskWqQ",
@@ -4043,21 +5329,28 @@
       "title": "How to cook Biangbiang noodles? 【JaneKitchen】",
       "durationSeconds": 562,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-biangbiang-noodles"
+      ],
+      "metadataSha256": "27f83a2cd2d1b6d2ab3d686212a298dce30c844f372641400c8ee3e10b6da594"
     },
     {
       "videoId": "m9KDTUBk_ik",
       "url": "https://www.youtube.com/watch?v=m9KDTUBk_ik",
       "title": "How to cook Honey Garlic Chicken ＆ Cola chicken? 【JaneKitchen】",
-      "durationSeconds": 313,
+      "durationSeconds": 312,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-honey-butter-garlic-chicken-wings",
+        "jane-cola-chicken-wings"
+      ],
+      "metadataSha256": "ee079d068e05a6d45e79c616aac9a69a464e695321c50824f04b71e62092417a"
     },
     {
       "videoId": "ngoy6eYSP10",
@@ -4065,10 +5358,13 @@
       "title": "How to cook Chocolate Hazelnut Cake?【JaneKitchen】",
       "durationSeconds": 587,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-chocolate-hazelnut-cake"
+      ],
+      "metadataSha256": "4599f353e5478b5e467aedc4b5bfdb7812f559ac6ff11a4bc9ff8996ba14ee1b"
     },
     {
       "videoId": "rlIzW5qH4gA",
@@ -4076,10 +5372,13 @@
       "title": "How to cook Tomato and Shrimp Vermicelli in Clay Pot?【JaneKitchen】",
       "durationSeconds": 414,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-tomato-shrimp-vermicelli-clay-pot"
+      ],
+      "metadataSha256": "704744ef839ef572ef1d0fa1a78eff8b5520257085fe87843e153cd45d8dd1ba"
     },
     {
       "videoId": "ykoOcon0ueI",
@@ -4087,21 +5386,29 @@
       "title": "How to cook Osmanthus Jelly＆Rose Nuts Jelly? Chinese traditional cake【JaneKitchen】",
       "durationSeconds": 631,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-osmanthus-rice-cake",
+        "jane-rose-nuts-rice-cake"
+      ],
+      "metadataSha256": "233846364171bae5498274676c259a0cb841efd87f199e310ddb5ebb27d356fa"
     },
     {
       "videoId": "PMyvBcRHiEM",
       "url": "https://www.youtube.com/watch?v=PMyvBcRHiEM",
       "title": "How to cook Red Oil Spicy Rice Noodles? 【JaneKitchen】",
-      "durationSeconds": 458,
+      "durationSeconds": 457,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-dried-tofu-meat-sauce",
+        "jane-red-oil-rice-noodles"
+      ],
+      "metadataSha256": "67415a423d54ce91153b0e02ff8a7034cb7b1226b4c167760b0c6e9e048f543b"
     },
     {
       "videoId": "7xd0Z1zRRBg",
@@ -4109,10 +5416,13 @@
       "title": "How to cook Baguette? Chinese traditional cake【JaneKitchen】",
       "durationSeconds": 1553,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-hand-kneaded-baguette"
+      ],
+      "metadataSha256": "a9abb2c6500a9a13119383648d1218db5ce5bed5d85e4a4715e7b1a433979a81"
     },
     {
       "videoId": "Av_g2mAH0ok",
@@ -4120,10 +5430,14 @@
       "title": "How to cook Shepherd's Purse Wonton＆Century Egg Wonton? Chinese traditional breakfast【JaneKitchen】",
       "durationSeconds": 252,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-shepherds-purse-pork-wonton",
+        "jane-vegetarian-shepherds-purse-wonton"
+      ],
+      "metadataSha256": "da0786497c69e91a9c592c225ac3e11e0eebda6d9b6d07d2c07921fa88f658d7"
     },
     {
       "videoId": "9CM5_OZbBkQ",
@@ -4131,10 +5445,13 @@
       "title": "How to cook 𝐂𝐚𝐫𝐚𝐦𝐞𝐥 𝐇𝐚𝐳𝐞𝐥𝐧𝐮𝐭 𝐂𝐫𝐞𝐚𝐦 𝐂𝐚𝐤𝐞? 【JaneKitchen】",
       "durationSeconds": 440,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-caramel-hazelnut-cream-cake"
+      ],
+      "metadataSha256": "7e4f4f079b92395756837e00241ecb4290576123985ce330f2ab44ef64e95471"
     },
     {
       "videoId": "b6SAcpDTeCM",
@@ -4142,10 +5459,15 @@
       "title": "How to cook 𝐬𝐭𝐞𝐚𝐦𝐞𝐝 𝐛𝐫𝐞𝐚𝐝? 【JaneKitchen】",
       "durationSeconds": 595,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-quick-steamed-buns",
+        "jane-young-starter-steamed-buns",
+        "jane-old-starter-steamed-buns"
+      ],
+      "metadataSha256": "57f3081b24fee519fb8c61aa72e16826c9999f9ce1ee117275b3cb02a0f41b9e"
     },
     {
       "videoId": "vEawpH6oBhw",
@@ -4153,32 +5475,42 @@
       "title": "How to cook 𝐛𝐫𝐚𝐢𝐬𝐞𝐝 𝐛𝐚𝐦𝐛𝐨𝐨 𝐬𝐡𝐨𝐨𝐭? 【JaneKitchen】",
       "durationSeconds": 336,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-braised-spring-bamboo-shoots",
+        "jane-yan-du-xian-bamboo-pork-soup"
+      ],
+      "metadataSha256": "714f5d49308624037b599a501c9b4466a7aa4f9bc8f4eb04f030feb2b5c162ef"
     },
     {
       "videoId": "j-2AdMPis1w",
       "url": "https://www.youtube.com/watch?v=j-2AdMPis1w",
       "title": "How to cook 𝐟𝐢𝐧𝐚𝐧𝐜𝐢𝐞𝐫? 【JaneKitchen】",
-      "durationSeconds": 264,
+      "durationSeconds": 263,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-financier"
+      ],
+      "metadataSha256": "d69e32b7daf1bb2bbb942f158371f35e4c8fa574e2e2b2071fce21313f0339fe"
     },
     {
       "videoId": "3U5IPeok6kc",
       "url": "https://www.youtube.com/watch?v=3U5IPeok6kc",
       "title": "How to cook 𝐀𝐧𝐡𝐮𝐢 𝐛𝐞𝐞𝐟 𝐧𝐨𝐨𝐝𝐥𝐞𝐬? 【JaneKitchen】",
-      "durationSeconds": 662,
+      "durationSeconds": 661,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-anhui-beef-noodles"
+      ],
+      "metadataSha256": "282b3d8d47bcf1b7e344b1efa26fb680fce340a8adef7c85beebc65037057822"
     },
     {
       "videoId": "GZHDntBS0jg",
@@ -4186,10 +5518,14 @@
       "title": "How to cook 𝐉𝐚𝐩𝐚𝐧𝐞𝐬𝐞 𝐬𝐩𝐨𝐧𝐠𝐞 𝐜𝐚𝐤𝐞? 【JaneKitchen】",
       "durationSeconds": 636,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-japanese-sponge-cake",
+        "jane-strawberry-cream-cake"
+      ],
+      "metadataSha256": "c65bffc2c5391292dec97ea701e8989011775722ce804bcb40610afeb377f6fe"
     },
     {
       "videoId": "d4sP28XSIsQ",
@@ -4197,21 +5533,27 @@
       "title": "How to cook 𝐂𝐡𝐢𝐧𝐞𝐬𝐞 𝐭𝐞𝐚 𝐞𝐠𝐠𝐬? 【JaneKitchen】",
       "durationSeconds": 247,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-chinese-tea-eggs"
+      ],
+      "metadataSha256": "6beebd594d1421e3300695ef5433fbda560a0cc204fad7189d92f7935f6153e6"
     },
     {
       "videoId": "45hCGTtIekM",
       "url": "https://www.youtube.com/watch?v=45hCGTtIekM",
       "title": "How to cook 𝐫𝐨𝐬𝐞 𝐜𝐚𝐤𝐞? Yunnan's typical dessert【JaneKitchen】",
-      "durationSeconds": 415,
+      "durationSeconds": 414,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-rose-flower-cake"
+      ],
+      "metadataSha256": "a25a39bc7cb15b8670c8a9f48bb95c1940b47d758ea4ba98a8c617863506177b"
     },
     {
       "videoId": "SJPsiNE6i6c",
@@ -4219,32 +5561,42 @@
       "title": "How to cook 𝐬𝐭𝐞𝐰𝐞𝐝 𝐦𝐞𝐚𝐭? Shandong, China traditional cuisine【JaneKitchen】",
       "durationSeconds": 438,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-bazi-rou",
+        "jane-crisp-green-pepper-relish"
+      ],
+      "metadataSha256": "43df4711839269d583e12d94a9be7f864bfd33dd4c0940d7bdce040bcb00a3d3"
     },
     {
       "videoId": "JmJb-HtkzD8",
       "url": "https://www.youtube.com/watch?v=JmJb-HtkzD8",
       "title": "How to cook 𝐡𝐨𝐤𝐤𝐚𝐢𝐝𝐨 𝐦𝐢𝐥𝐤 𝐭𝐨𝐚𝐬𝐭? 【JaneKitchen】",
-      "durationSeconds": 411,
+      "durationSeconds": 410,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-hokkaido-milk-toast"
+      ],
+      "metadataSha256": "8994ef35dc2ad5277bac387bcf1c81eec10919fe3b412523fb23d57968f22259"
     },
     {
       "videoId": "nQ-oAPQm6nI",
       "url": "https://www.youtube.com/watch?v=nQ-oAPQm6nI",
       "title": "How to cook 𝐜𝐫𝐢𝐬𝐩𝐲 𝐟𝐫𝐢𝐞𝐝 𝐞𝐠𝐠𝐩𝐥𝐚𝐧𝐭? Chinese home cooked meal【JaneKitchen】",
-      "durationSeconds": 248,
+      "durationSeconds": 247,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-crispy-fried-eggplant"
+      ],
+      "metadataSha256": "438be2b1b6769ad0d6dca6680281063452c84846af7bb7e3f3a8181d2587ea12"
     },
     {
       "videoId": "HB8NjM4FjnE",
@@ -4252,10 +5604,14 @@
       "title": "How to cook 𝐫𝐨𝐬𝐞 𝐩𝐞𝐭𝐚𝐥 𝐣𝐚𝐦? Valentine's Day Gift【JaneKitchen】",
       "durationSeconds": 406,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-rose-petal-jam-raw",
+        "jane-rose-petal-jam-cooked"
+      ],
+      "metadataSha256": "ec6f481bfae5261debfb150035248451e61ae655165eb505fc21039a4b37d203"
     },
     {
       "videoId": "PcbkHU2KU2M",
@@ -4272,56 +5628,75 @@
       "videoId": "3Qeabk3rueY",
       "url": "https://www.youtube.com/watch?v=3Qeabk3rueY",
       "title": "How to cook 𝐨𝐥𝐢𝐯𝐞 𝐤𝐚𝐥𝐞 𝐛𝐨𝐫𝐞𝐜𝐨𝐥𝐞?【JaneKitchen】",
-      "durationSeconds": 227,
+      "durationSeconds": 226,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-olive-vegetable"
+      ],
+      "metadataSha256": "1c0c6b7a30f83758f4715eddb71fd897bac8a885909f01bb91b5ace765ae694f"
     },
     {
       "videoId": "SlxHfohqULg",
       "url": "https://www.youtube.com/watch?v=SlxHfohqULg",
       "title": "How to cook 𝐟𝐫𝐮𝐢𝐭 𝐦𝐢𝐥𝐥𝐞 𝐜𝐫𝐞𝐩𝐞 𝐜𝐚𝐤𝐞? Japan Famous Cake Shop HARBS（ハーブス）【JaneKitchen】",
-      "durationSeconds": 542,
+      "durationSeconds": 541,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-fruit-mille-crepe-cake"
+      ],
+      "metadataSha256": "daa06658e10aaa205ebcfc4a2a662a7bfbda5ebea93bf4f2ceea712bbe0667dd"
     },
     {
       "videoId": "_PXCEG7RO9I",
       "url": "https://www.youtube.com/watch?v=_PXCEG7RO9I",
       "title": "How to cook 𝐬𝐩𝐫𝐢𝐧𝐠 𝐩𝐚𝐧𝐜𝐚𝐤𝐞? Chinese traditional cake【JaneKitchen】",
-      "durationSeconds": 466,
+      "durationSeconds": 465,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "partially-imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-stir-fried-assorted-vegetables",
+        "jane-spring-pancakes"
+      ],
+      "metadataSha256": "5ca61a31987a66a6a1066233cbee09f9972240c912587bbdc5ef830184a75e8d",
+      "remainingComponents": [
+        "春卷皮（标题及简介开头提及，但简介未列出具体配方与步骤，需核对视频）"
+      ]
     },
     {
       "videoId": "ctur7n946ZU",
       "url": "https://www.youtube.com/watch?v=ctur7n946ZU",
       "title": "How to cook 𝐲𝐮𝐚𝐧𝐱𝐢𝐚𝐨? Chinese traditional food【JaneKitchen】",
-      "durationSeconds": 214,
+      "durationSeconds": 213,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-yuanxiao-three-fillings"
+      ],
+      "metadataSha256": "f72fc58857c112ee686f3a322b851043319920a008d1738c6e8b591c754ef064"
     },
     {
       "videoId": "OV81DBhpzHQ",
       "url": "https://www.youtube.com/watch?v=OV81DBhpzHQ",
       "title": "How to cook 𝐜𝐡𝐢𝐧𝐞𝐬𝐞 𝐛𝐞𝐞𝐟 𝐩𝐢𝐞? 【JaneKitchen】",
-      "durationSeconds": 334,
+      "durationSeconds": 333,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-golden-shredded-beef-pie"
+      ],
+      "metadataSha256": "21d97fa43fd79f344a5e58b88a7e0944d4dd4715920f0ecb175886615668ec03"
     },
     {
       "videoId": "3dXPSasx0RY",
@@ -4329,32 +5704,44 @@
       "title": "How to cook 𝐩𝐚𝐫𝐢𝐬-𝐛𝐫𝐞𝐬𝐭? The Iconic French Pastry【JaneKitchen】",
       "durationSeconds": 752,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-paris-brest"
+      ],
+      "metadataSha256": "5afbc9126bdbc556316afa2332c80af05feee5d52363b7f2639149f6910c3bde"
     },
     {
       "videoId": "sFfqeJmNcAU",
       "url": "https://www.youtube.com/watch?v=sFfqeJmNcAU",
       "title": "How to cook 𝐥𝐚𝐦𝐛 𝐬𝐩𝐢𝐧𝐞 𝐡𝐨𝐭 𝐩𝐨𝐭? Delicious Chinese Cuisine【JaneKitchen】",
-      "durationSeconds": 376,
+      "durationSeconds": 375,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "partially-imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-soy-braised-lamb-spine-hot-pot"
+      ],
+      "metadataSha256": "0918afbd9eb5b4024832ad7567d2f81910b07cccc497fc342b05756fdaa9f4e5",
+      "remainingComponents": [
+        "红汤羊蝎子（Red-broth spicy lamb spine hot pot: description lists ingredients only; oil quantity and cooking steps are missing and require video review）"
+      ]
     },
     {
       "videoId": "OzANXjWRqmo",
       "url": "https://www.youtube.com/watch?v=OzANXjWRqmo",
       "title": "How to cook 𝐭𝐢𝐫𝐚𝐦𝐢𝐬𝐮? Classic Italian coffee flavored dessert【JaneKitchen】",
-      "durationSeconds": 199,
+      "durationSeconds": 198,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-tiramisu"
+      ],
+      "metadataSha256": "ba47ab662808e582c294e61939e2492d043555068070efc2783ef64428967492"
     },
     {
       "videoId": "1X8aFbMs1z4",
@@ -4362,32 +5749,41 @@
       "title": "How to cook 𝐭𝐢𝐫𝐚𝐦𝐢𝐬𝐮? Classic Italian coffee flavored dessert【JaneKitchen】",
       "durationSeconds": 392,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-classic-tiramisu"
+      ],
+      "metadataSha256": "9c5504fbbabb90debed14d9ac3f87917ece0ff7fe34a16c5308df90a39f8e95d"
     },
     {
       "videoId": "5TMNLJswx2A",
       "url": "https://www.youtube.com/watch?v=5TMNLJswx2A",
       "title": "How to cook 𝐥𝐚𝐝𝐲𝐟𝐢𝐧𝐠𝐞𝐫?【JaneKitchen】",
-      "durationSeconds": 167,
+      "durationSeconds": 166,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-ladyfingers"
+      ],
+      "metadataSha256": "d91d250359a611e3b1ee424fad339fb06738f6e58174799c9414bd13486430d8"
     },
     {
       "videoId": "OKq29JuBn6A",
       "url": "https://www.youtube.com/watch?v=OKq29JuBn6A",
       "title": "How to cook 𝐦𝐞𝐥𝐨𝐧 𝐜𝐚𝐤𝐞? Happy Chinese New Year🧧【JaneKitchen】",
-      "durationSeconds": 499,
+      "durationSeconds": 498,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-melon-cake"
+      ],
+      "metadataSha256": "bbf4156645a86637a0d4ed7932278fa01cd281614e0d659a9c224c04361af879"
     },
     {
       "videoId": "PSKm3q_xRFM",
@@ -4395,21 +5791,27 @@
       "title": "How to cook 𝐜𝐫𝐢𝐬𝐩𝐲 𝐝𝐮𝐫𝐢𝐚𝐧 𝐩𝐚𝐬𝐭𝐫𝐲 𝐜𝐚𝐤𝐞? Chinese traditional cake【JaneKitchen】",
       "durationSeconds": 1562,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-durian-pastry"
+      ],
+      "metadataSha256": "ccb96d2becabdf802611981eb8e1a5cbfc928a734c8bfce958b5a677ececf6cb"
     },
     {
       "videoId": "kL-qbxjNZl4",
       "url": "https://www.youtube.com/watch?v=kL-qbxjNZl4",
       "title": "How to cook 𝐟𝐫𝐢𝐞𝐝 𝐝𝐮𝐜𝐤𝐬 𝐛𝐥𝐨𝐨𝐝? Traditional Sichuan Cuisine【JaneKitchen】",
-      "durationSeconds": 533,
+      "durationSeconds": 532,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-maoxuewang"
+      ],
+      "metadataSha256": "980a672a9ca01ad0760d08d37eb4469ede8f7420cdf11ee23f0f8f81abc1af06"
     },
     {
       "videoId": "ctbHycNFeiU",
@@ -4417,10 +5819,13 @@
       "title": "How to cook 𝐛𝐫𝐚𝐢𝐬𝐞𝐝 𝐬𝐡𝐫𝐢𝐦𝐩? Chinese home cooking【JaneKitchen】",
       "durationSeconds": 214,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-braised-shrimp"
+      ],
+      "metadataSha256": "afab7c2fb95d4edd211464760520c55ad757b16fc09c4cb070971fc19417fe9c"
     },
     {
       "videoId": "s1aE3OUe6z8",
@@ -4428,10 +5833,14 @@
       "title": "How to cook 𝐬𝐚𝐮𝐭𝐞𝐞𝐝 𝐥𝐚𝐦𝐛 𝐬𝐥𝐢𝐜𝐞𝐬 𝐰𝐢𝐭𝐡 𝐬𝐜𝐚𝐥𝐥𝐢𝐨𝐧? Chinese home cooking【JaneKitchen】",
       "durationSeconds": 397,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-scallion-lamb-marinated",
+        "jane-scallion-lamb-traditional"
+      ],
+      "metadataSha256": "132e2ac6e012fbd7c64c878718b2274b041f3b0d0d208ebe0284d49c9a138708"
     },
     {
       "videoId": "d_7jvFdLq4g",
@@ -4439,10 +5848,13 @@
       "title": "How to cook 𝐟𝐫𝐚𝐢𝐬𝐢𝐞𝐫 𝐜𝐚𝐤𝐞? Classic FRENCH Strawberry Cake【JaneKitchen】",
       "durationSeconds": 744,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-fraisier-cake"
+      ],
+      "metadataSha256": "eec5b6fa5b8e91b7fd540912e236f34733eea935578396d0107bf76a456eb5c7"
     },
     {
       "videoId": "tZ0rnKMoKdY",
@@ -4450,10 +5862,15 @@
       "title": "How to cook 𝐜𝐡𝐢𝐧𝐞𝐬𝐞 𝐡𝐨𝐭 𝐚𝐧𝐝 𝐬𝐨𝐮𝐫 𝐬𝐨𝐮𝐩? 【JaneKitchen】",
       "durationSeconds": 700,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-xian-meatball-hulatang",
+        "jane-xian-beef-balls",
+        "jane-baiji-mo"
+      ],
+      "metadataSha256": "ac0cad0758cbd370427f5c4f5c080869ed0e09a1ad80eff635edc2306d547650"
     },
     {
       "videoId": "CkVum6bMVwM",
@@ -4461,10 +5878,13 @@
       "title": "How to cook 𝐜𝐚𝐛𝐛𝐚𝐠𝐞 𝐫𝐨𝐥𝐥𝐬? Chinese home cooking【JaneKitchen】",
       "durationSeconds": 230,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-emerald-cabbage-rolls"
+      ],
+      "metadataSha256": "95ad60a272ca813bba7ac5f0378c900ea426a1e8de5a27c08a0febb40d1e1609"
     },
     {
       "videoId": "9tgTqGbYkNs",
@@ -4472,10 +5892,13 @@
       "title": "How to cook 𝐛𝐚𝐧𝐚𝐧𝐚 𝐩𝐨𝐮𝐧𝐝 𝐜𝐚𝐤𝐞? 【JaneKitchen】",
       "durationSeconds": 237,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-banana-pound-cake"
+      ],
+      "metadataSha256": "8192565fde4941767c4b283f528f6eb30509e1e87ea8f4b5a4ab5a6504e8bf8b"
     },
     {
       "videoId": "tj5kFjN_zjw",
@@ -4483,10 +5906,14 @@
       "title": "「乾炸丸子」「丸子燴菜」怎麽做？Fried Meatballs【简简厨房】",
       "durationSeconds": 268,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-dry-fried-meatballs",
+        "jane-meatball-braised-casserole"
+      ],
+      "metadataSha256": "db187746d1586d1ef50972698fbbab0ecc08916688ba139b6cefd3e581033e98"
     },
     {
       "videoId": "UMFHWIubdDg",
@@ -4494,10 +5921,13 @@
       "title": "「羅宋湯」怎麽做？Borscht 【简简厨房】",
       "durationSeconds": 433,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-borscht"
+      ],
+      "metadataSha256": "62be4bb7389b5b4672fd791d96291aa68397685dcfd66d5e9bc01144cb700a25"
     },
     {
       "videoId": "TSzIOX8RUwU",
@@ -4505,10 +5935,14 @@
       "title": "「椰蓉麵包」「椰蓉吐司」怎麽做？ Coconut Bread【简简厨房】",
       "durationSeconds": 394,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-coconut-bread",
+        "jane-coconut-toast"
+      ],
+      "metadataSha256": "7fb7553455824c908a2c4c7e2447aba3e6668570d5ca77a91fcad78dc03458a9"
     },
     {
       "videoId": "BS-eIpQGShI",
@@ -4527,10 +5961,13 @@
       "title": "「烤紅薯蒙布朗」怎麼做？ Baked Sweet Potato Mont Blanc【简简厨房】",
       "durationSeconds": 731,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-baked-sweet-potato-mont-blanc"
+      ],
+      "metadataSha256": "4765bbf368acddc5cde2c5ebcd0c35bf073415955fe7561915f90f6139044132"
     },
     {
       "videoId": "Ngi5BWEwGhA",
@@ -4538,10 +5975,13 @@
       "title": "「肉桂麵包捲」怎麼做？ Cinnamon roll | 瑞典國民麵包【简简厨房】",
       "durationSeconds": 646,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-cinnamon-roll"
+      ],
+      "metadataSha256": "589010a4355ce0ba51873a4a50ba1a59976c5cd3d92c552a4f4d5b3d99a66711"
     },
     {
       "videoId": "q9HPm9UraTU",
@@ -4549,10 +5989,15 @@
       "title": "「蘿蔔水餃」怎麼做？ Radish Dumplings | 肉餡和素餡的不同配方 【简简厨房】",
       "durationSeconds": 295,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-pork-radish-dumplings",
+        "jane-spiced-tofu-radish-dumplings",
+        "jane-simple-tofu-radish-dumplings"
+      ],
+      "metadataSha256": "9968f63975f3bd37f4348dd714c83484f5633d854276674a79e4d1213b8bffa5"
     },
     {
       "videoId": "JYCjzXUOq80",
@@ -4560,10 +6005,14 @@
       "title": "老上海炸豬排，日式炸豬排 Deep-fried pork cutlet【简简厨房】",
       "durationSeconds": 474,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-shanghai-pork-cutlet",
+        "jane-japanese-tonkatsu"
+      ],
+      "metadataSha256": "350ff9d66c1911ab78042e96e15cb23032864c18cef84d62ec98645a65a35024"
     },
     {
       "videoId": "WMqkmXHV-9g",
@@ -4582,10 +6031,13 @@
       "title": "糖醋南瓜 Sweet and Sour Pumpkin | 素食版糖醋里脊，味道一絕！【简简厨房】",
       "durationSeconds": 231,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-sweet-and-sour-pumpkin"
+      ],
+      "metadataSha256": "6adc7935ec7ab4b740c778d0a4780547116bdbb604e9324782d18f4e27a24819"
     },
     {
       "videoId": "Rxg77uXFVHY",
@@ -4604,10 +6056,13 @@
       "title": "河南胡辣湯怎麼做 Soup with pepper | 牛骨湯的熬製和保存【简简厨房】",
       "durationSeconds": 649,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-henan-hulatang"
+      ],
+      "metadataSha256": "3c47d45d70324b2c261e7a83a0b5eb294c68b2e992066e097a313acd9680983c"
     },
     {
       "videoId": "ImxOS7XDffU",
@@ -4615,10 +6070,14 @@
       "title": "苹果派 Apple Pie | 甜酥皮，咸酥皮。甜塔皮，咸塔皮【简简厨房】",
       "durationSeconds": 739,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-apple-pie",
+        "jane-savory-shortcrust-pastry"
+      ],
+      "metadataSha256": "533c93ca822df0bbeb3f6b920ee2fa01ddd5e12c2ba34c660859d3dae880c1b9"
     },
     {
       "videoId": "NlDnZIHp1v4",
@@ -4626,10 +6085,14 @@
       "title": "水煎包 Pan Fired Dumplings【简简厨房】",
       "durationSeconds": 374,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-pork-pan-fried-buns",
+        "jane-chive-egg-pan-fried-buns"
+      ],
+      "metadataSha256": "701d653a612b6ec88f805a7730f6f47344d5924818184868d8d359618e9dd024"
     },
     {
       "videoId": "_6Wqdzunf5Y",
@@ -4646,23 +6109,30 @@
       "videoId": "UH9dVnZZ2Sk",
       "url": "https://www.youtube.com/watch?v=UH9dVnZZ2Sk",
       "title": "日式可樂餅的做法，在家做出好吃的可樂餅 | Croquette【简简厨房】",
-      "durationSeconds": 213,
+      "durationSeconds": 212,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-japanese-croquette"
+      ],
+      "metadataSha256": "f2b64bbb48eca10acc381c9d23fd7711d5a9b5074d35fac2ffa92e1770ef251c"
     },
     {
       "videoId": "wsHpNfjpXk0",
       "url": "https://www.youtube.com/watch?v=wsHpNfjpXk0",
       "title": "【保姆級教程】在家如何做出完美好吃的流沙包、奶黃包【简简厨房】",
-      "durationSeconds": 401,
+      "durationSeconds": 400,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-salted-egg-yolk-lava-buns",
+        "jane-golden-custard-buns"
+      ],
+      "metadataSha256": "e6873ec743ea53dec5cfafcc81ac1175a25f468bf3017edf461ff62534b2ad52"
     },
     {
       "videoId": "n-VaaO-dPaQ",
@@ -4681,10 +6151,13 @@
       "title": "抹茶磅蛋糕 | 抹茶奶醬 | 磅蛋糕基礎教程【简简厨房】",
       "durationSeconds": 228,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-matcha-pound-cake"
+      ],
+      "metadataSha256": "1e794ed2f47c274dbc5ad7bdf88ac87173a7da4375f7234a4316e53ee4920272"
     },
     {
       "videoId": "HOuxw_VDM0M",
@@ -4723,12 +6196,15 @@
       "videoId": "Mdqi124kWjY",
       "url": "https://www.youtube.com/watch?v=Mdqi124kWjY",
       "title": "【保姆級教程】粑粑糕，糯米蛋糕的做法。【简简厨房】",
-      "durationSeconds": 156,
+      "durationSeconds": 155,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-glutinous-rice-sponge-cake"
+      ],
+      "metadataSha256": "f04f441192a7f3b03af285837809ed685d420315d94f5c14785e045db284034f"
     },
     {
       "videoId": "t9O-2AMfzr0",
@@ -4736,10 +6212,13 @@
       "title": "【保姆級教程】在家如何做出好吃的水煮牛肉【简简厨房】",
       "durationSeconds": 487,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-sichuan-poached-beef"
+      ],
+      "metadataSha256": "ebdb9af6eb0b5e44a63ca0464591790a2a324a2365a84c27d49a427cbf6c1209"
     },
     {
       "videoId": "8ioqjJBdaJw",
@@ -4756,12 +6235,15 @@
       "videoId": "ixfNkSHJr4M",
       "url": "https://www.youtube.com/watch?v=ixfNkSHJr4M",
       "title": "【保姆級教程】發麵葱花餅的做法 | 中式麵點【简简厨房】",
-      "durationSeconds": 338,
+      "durationSeconds": 337,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-leavened-scallion-pancake"
+      ],
+      "metadataSha256": "f473e515130f69362fafed156541d4a6f63ea0ff0bc67000767084754963d611"
     },
     {
       "videoId": "wqQjbNbmfd8",
@@ -4769,21 +6251,27 @@
       "title": "鹽之花-巧克力磅蛋糕 | 烘焙教程【简简厨房】",
       "durationSeconds": 247,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-fleur-de-sel-chocolate-pound-cake"
+      ],
+      "metadataSha256": "6e6efd927a8646b2d4fdb3ff733a09cf64a11fc0969d712fc647e5abfdceca6f"
     },
     {
       "videoId": "9NNJcBj-joY",
       "url": "https://www.youtube.com/watch?v=9NNJcBj-joY",
       "title": "家常菜教程 | 清炖羊排，清甜不腥【简简厨房】",
-      "durationSeconds": 277,
+      "durationSeconds": 276,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-clear-stewed-lamb-ribs"
+      ],
+      "metadataSha256": "01f85d0b8ecacbd4400ffaeaea387f0e6c34a755243ba5b53f67b4ed25a646b7"
     },
     {
       "videoId": "ZI9WEtUPiWM",
@@ -4802,10 +6290,13 @@
       "title": "【保姆級教程】羊肉燒賣，燒賣皮子做法【简简厨房】",
       "durationSeconds": 466,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-lamb-shaomai"
+      ],
+      "metadataSha256": "0bc9cc2e572d9999cdca24bfdcbf988dbde405cba31359c06121dbd7c95b052c"
     },
     {
       "videoId": "CdUaQ6V4vYQ",
@@ -4813,21 +6304,27 @@
       "title": "【保姆級教程】巴斯克芝士蛋糕，簡單好上手【简简厨房】",
       "durationSeconds": 212,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-basque-cheesecake"
+      ],
+      "metadataSha256": "512da68a954cadb76dcc6ab4654e086e8978e40f86474fcdb11628b4496eb61b"
     },
     {
       "videoId": "Yr9aC2DLioI",
       "url": "https://www.youtube.com/watch?v=Yr9aC2DLioI",
       "title": "【保姆級教程】酸辣汤的做法，熱熱乎乎來一碗【简简厨房】",
-      "durationSeconds": 186,
+      "durationSeconds": 185,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-hot-and-sour-soup"
+      ],
+      "metadataSha256": "432b1038799bd296fb02cafe357b99abe96a92a6a8822a5c77e87c7068537c64"
     },
     {
       "videoId": "43_s9FopWFU",
@@ -4836,9 +6333,10 @@
       "durationSeconds": 813,
       "surface": "video",
       "status": "pending-review",
-      "metadataRetrieved": false,
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [],
+      "metadataSha256": "a7c97ce3294b4c445ab641c77ee1d2fb632cfd0e9659b7c87fd8bf0806eaeb8e"
     },
     {
       "videoId": "0JwJQA-gpEk",
@@ -4846,10 +6344,13 @@
       "title": "【保姆級教程】一口爆汁的門釘肉餅【简简厨房】",
       "durationSeconds": 391,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-mending-meat-pie"
+      ],
+      "metadataSha256": "a8dd803a13d572a1428a806ff8867ddf8625b67d52a4c3910eb427305775cb70"
     },
     {
       "videoId": "S3n3wqi7V-s",
@@ -4857,10 +6358,13 @@
       "title": "【保姆級教程】巧克力千層蛋糕，細膩順滑不苦澀【简简厨房】",
       "durationSeconds": 171,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-chocolate-mille-crepe-cake"
+      ],
+      "metadataSha256": "fb8dae00a7d26fd915e430a210abfefd727d5ccbf5fac514e220cb30e58ea922"
     },
     {
       "videoId": "_8lSXXYnlHE",
@@ -4879,10 +6383,13 @@
       "title": "復刻酥皮山楂叉燒包，山楂醬做法【简简厨房】",
       "durationSeconds": 403,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-crispy-hawthorn-char-siu-buns"
+      ],
+      "metadataSha256": "5d18612e8416e2283a9da71d62d29037c599d0b9c1d3dd8e65a9b7652a81fe3b"
     },
     {
       "videoId": "b0Q6mNHINh0",
@@ -4890,21 +6397,27 @@
       "title": "【保姆級教程】油條 | 如何做得蓬鬆又酥脆【简简厨房】",
       "durationSeconds": 402,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-crispy-youtiao"
+      ],
+      "metadataSha256": "e8cc84a8b640424a8dff775380fd0d06b52b02b4ddfd861c0fddf82d05ebbf2a"
     },
     {
       "videoId": "qu17ba8lVoQ",
       "url": "https://www.youtube.com/watch?v=qu17ba8lVoQ",
       "title": "復刻Letao雙層芝士蛋糕，零失誤詳細做法【简简厨房】",
-      "durationSeconds": 276,
+      "durationSeconds": 275,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-letao-double-fromage-cheesecake"
+      ],
+      "metadataSha256": "58545cf579f8ecc8c921545d9f2d242b9946ecff4bf2b8dab55be293faba8b41"
     },
     {
       "videoId": "qv1vhz4PAn0",
@@ -4912,10 +6425,13 @@
       "title": "【保姆級教程】台灣滷肉飯，如何做得比店家更好吃？【简简厨房】",
       "durationSeconds": 626,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-taiwanese-braised-pork-rice"
+      ],
+      "metadataSha256": "8ca85af818e199f0873b02b7d413aa5df11bad5233816b3c31003b918447a7e4"
     },
     {
       "videoId": "XsCmogW3cMs",
@@ -4923,21 +6439,28 @@
       "title": "柿子雪媚娘、柿子大福【简简厨房】",
       "durationSeconds": 279,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-persimmon-snow-mochi",
+        "jane-persimmon-daifuku"
+      ],
+      "metadataSha256": "553c84787bf6681f9bb8e231734cba2ce7b090240735d1cda47d628b8ef7a40a"
     },
     {
       "videoId": "lej7PlCYuWo",
       "url": "https://www.youtube.com/watch?v=lej7PlCYuWo",
       "title": "【保姆級教程】日式牛丼飯，肥牛飯怎麽做【简简厨房】",
-      "durationSeconds": 158,
+      "durationSeconds": 157,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-japanese-gyudon"
+      ],
+      "metadataSha256": "e69e35f495b8a8c674132cb9f4e9548f64cf5d994da5ea208e670c813a91b689"
     },
     {
       "videoId": "2BP63A5YALg",
@@ -4956,21 +6479,27 @@
       "title": "Salted Egg Yolk Baked Pumpkin",
       "durationSeconds": 218,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-salted-egg-yolk-pumpkin"
+      ],
+      "metadataSha256": "5ea01b9b1a5f3bb9a7688ed34e761d90abfa0d6a55c46ee06ba002fa2f9e3592"
     },
     {
       "videoId": "C3ORms8qNSI",
       "url": "https://www.youtube.com/watch?v=C3ORms8qNSI",
       "title": "Sugar cakes are crispy outside and soft inside",
-      "durationSeconds": 260,
+      "durationSeconds": 259,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-chinese-sugar-flatbread"
+      ],
+      "metadataSha256": "a259387df8470c1571e2b9af27c5b7de902ba4cf44fae8b1f6249d8f8f68005f"
     },
     {
       "videoId": "C7Gkcxh-emk",
@@ -4978,21 +6507,27 @@
       "title": "Xinjiang Spicy Noodles - Chinese spicy noodles recipe",
       "durationSeconds": 314,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-xinjiang-lapizi-beef-noodles"
+      ],
+      "metadataSha256": "2dcaf8edbdec34a98bd96f3d48912573fd640c7fbb561ee95a3f07a9049e7a94"
     },
     {
       "videoId": "JtIHywC85es",
       "url": "https://www.youtube.com/watch?v=JtIHywC85es",
       "title": "【保姆級教程】復刻哈利波特海格蛋糕來啦！ ！【简简厨房】",
-      "durationSeconds": 468,
+      "durationSeconds": 467,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-hagrid-birthday-cake"
+      ],
+      "metadataSha256": "9d1bffdf40b8ae27eac75b6812f46be8b79a90b13539a5272bcdc65ebb83a9e8"
     },
     {
       "videoId": "1MkDlB1Pnv4",
@@ -5000,21 +6535,27 @@
       "title": "【保姆級教程】糖醋排骨的做法【简简厨房】",
       "durationSeconds": 318,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-sweet-and-sour-pork-ribs"
+      ],
+      "metadataSha256": "ba38b8b9909fd30becc22dc6f22f2ca5178ed812a35df5c8d5b3af46db30b9bd"
     },
     {
       "videoId": "4NPSbu9dCXg",
       "url": "https://www.youtube.com/watch?v=4NPSbu9dCXg",
       "title": "Meixin sesame egg roll",
-      "durationSeconds": 368,
+      "durationSeconds": 367,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-maxim-style-egg-rolls"
+      ],
+      "metadataSha256": "bf883bfaf182aeb6a3c36b9f322ea8de839c7d2350d306e1049cdca77db067d1"
     },
     {
       "videoId": "LC_kzCUk-aI",
@@ -5022,10 +6563,13 @@
       "title": "【保姆級教程】日式高湯的做法【简简厨房】",
       "durationSeconds": 270,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-japanese-dashi"
+      ],
+      "metadataSha256": "bdef0cb6aebf1fa0a0c5a00113ae0637d83b516978ed33155463d9d3853608b0"
     },
     {
       "videoId": "hjV7sGpgtUg",
@@ -5045,9 +6589,10 @@
       "durationSeconds": 295,
       "surface": "video",
       "status": "pending-review",
-      "metadataRetrieved": false,
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [],
+      "metadataSha256": "55924598bc0a06d14379bc5fffcf4e49400daa063e070baf7a9431687fdcc40f"
     },
     {
       "videoId": "PwaGRhUla-c",
@@ -5066,10 +6611,13 @@
       "title": "【保姆級教程】茄子燜面的做法【简简厨房】",
       "durationSeconds": 260,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-braised-eggplant-noodles"
+      ],
+      "metadataSha256": "ad19d2ea85833ee1f90cf60a93173ebfea40ce6772cd97ca1bd18fdee017acbf"
     },
     {
       "videoId": "frkUYW_cVFg",
@@ -5086,12 +6634,15 @@
       "videoId": "g4vIqcEKMSI",
       "url": "https://www.youtube.com/watch?v=g4vIqcEKMSI",
       "title": "【保姆級教程】台式三杯鷄的做法，鹹鮮微甜【简简厨房】",
-      "durationSeconds": 220,
+      "durationSeconds": 219,
       "surface": "video",
-      "status": "pending-review",
-      "metadataRetrieved": false,
+      "status": "imported",
+      "metadataRetrieved": true,
       "audioTranscribed": false,
-      "recipeIds": []
+      "recipeIds": [
+        "jane-taiwanese-three-cup-chicken"
+      ],
+      "metadataSha256": "54726ff225478b06f1661b9e493e108e93b9f8e0ae366618caff1606c50d862e"
     },
     {
       "videoId": "S_gPpRQxdWw",

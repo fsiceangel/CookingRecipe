@@ -1,0 +1,240 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-coconut-toast",
+  "tags": [
+    "bakery"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=TSzIOX8RUwU",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "bread-flour",
+      "ingredient": "bread-flour",
+      "amount": {
+        "cn": "250g",
+        "en": "250g",
+        "fr": "250 g"
+      }
+    },
+    {
+      "id": "sugar-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "砂糖（面团用）",
+        "en": "Granulated sugar (for dough)",
+        "fr": "Sucre en poudre (pâte)"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      }
+    },
+    {
+      "id": "yeast",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "干酵母",
+        "en": "Instant dry yeast",
+        "fr": "Levure sèche"
+      }
+    },
+    {
+      "id": "egg-dough",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "170g",
+        "en": "170g",
+        "fr": "170 g"
+      },
+      "name": {
+        "cn": "全蛋液（面团用）",
+        "en": "Beaten whole egg (for dough)",
+        "fr": "Œuf entier battu (pâte)"
+      }
+    },
+    {
+      "id": "butter-dough",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "软化黄油（面团用）",
+        "en": "Softened butter (for dough)",
+        "fr": "Beurre ramolli (pâte)"
+      }
+    },
+    {
+      "id": "butter-filling",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "软化黄油（椰蓉馅用）",
+        "en": "Softened butter (for coconut filling)",
+        "fr": "Beurre ramolli (garniture coco)"
+      }
+    },
+    {
+      "id": "sugar-filling",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "砂糖（椰蓉馅用）",
+        "en": "Granulated sugar (for coconut filling)",
+        "fr": "Sucre en poudre (garniture coco)"
+      }
+    },
+    {
+      "id": "egg-yolk-filling",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "蛋黄（椰蓉馅用）",
+        "en": "Egg yolk (for coconut filling)",
+        "fr": "Jaune d'œuf (garniture coco)"
+      }
+    },
+    {
+      "id": "egg-white-filling",
+      "ingredient": "egg-white",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "蛋清（椰蓉馅用）",
+        "en": "Egg white (for coconut filling)",
+        "fr": "Blanc d'œuf (garniture coco)"
+      }
+    },
+    {
+      "id": "milk-powder",
+      "ingredient": "milk-powder",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "奶粉（椰蓉馅用）",
+        "en": "Milk powder (for coconut filling)",
+        "fr": "Lait en poudre (garniture coco)"
+      }
+    },
+    {
+      "id": "desiccated-coconut",
+      "ingredient": "desiccated-coconut",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "椰蓉（椰蓉馅用）",
+        "en": "Desiccated coconut (for coconut filling)",
+        "fr": "Noix de coco râpée (garniture coco)"
+      }
+    },
+    {
+      "id": "raisin",
+      "ingredient": "raisin",
+      "amount": {
+        "cn": "适量；原视频未标克数（按喜好添加）",
+        "en": "As needed (to taste); no weight specified in the video",
+        "fr": "Selon les besoins (au goût) ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "egg-wash",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蛋液（刷表面用）",
+        "en": "Beaten egg (for egg wash)",
+        "fr": "Œuf battu (dorure)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "椰蓉吐司",
+      "steps": [
+        "按照与椰蓉面包相同的配方与揉面流程（250g高筋粉、40g砂糖、3g盐、3g干酵母、170g全蛋液揉出厚膜后，加入50g软化黄油揉出手套膜），28°C醒发至两倍大。",
+        "按照相同配方制作椰蓉馅（50g软化黄油、30g砂糖、30g蛋黄、30g蛋清、10g奶粉、50g椰蓉及可选葡萄干）。",
+        "将发酵好的面团擀成30×25 cm的方形，均匀抹上椰蓉馅，从一头卷起并捏紧收口边缘。",
+        "将面卷切成3等份，排入吐司盒中，35°C发酵至约8分满。",
+        "取出刷上蛋液，放入烤箱以下火160°C、上火180°C烘烤40分钟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "面团材料与椰蓉馅做法同“椰蓉面包”。",
+        "吐司盒内35°C发酵至8分满；烘烤设置下火160°C、上火180°C烤40分钟。"
+      ]
+    },
+    "en": {
+      "title": "Coconut Loaf Bread",
+      "steps": [
+        "Prepare the dough using the same formula and kneading stages as Twisted Coconut Buns (250g bread flour, 40g sugar, 3g salt, 3g dry yeast, 170g beaten egg kneaded to a thick membrane, then 50g softened butter kneaded to a windowpane membrane) and proof at 28°C until doubled.",
+        "Prepare the coconut filling with 50g softened butter, 30g sugar, 30g egg yolk, 30g egg white, 10g milk powder, 50g desiccated coconut, and optional raisins to taste.",
+        "Roll the proofed dough into a 30×25 cm rectangle, spread the coconut filling evenly over the surface, roll up from one end, and pinch the seam tight.",
+        "Cut the log into 3 equal portions, place them into a loaf pan, and proof at 35°C until about 80% full.",
+        "Brush the top with beaten egg and bake for 40 minutes with bottom heat at 160°C and top heat at 180°C."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Uses the same dough and coconut filling formula as Twisted Coconut Buns.",
+        "Final proof at 35°C until the loaf pan is 80% full; bake with bottom heat at 160°C and top heat at 180°C for 40 minutes."
+      ]
+    },
+    "fr": {
+      "title": "Pain de mie à la noix de coco",
+      "steps": [
+        "Préparer la pâte selon les mêmes proportions et étapes de pétrissage que pour les brioches à la noix de coco (250 g de farine forte, 40 g de sucre, 3 g de sel, 3 g de levure sèche, 170 g d'œuf battu jusqu'à la membrane épaisse, puis 50 g de beurre ramolli jusqu'au voile de gluten) et laisser pousser à 28 °C jusqu'à doubler de volume.",
+        "Préparer la garniture coco avec 50 g de beurre ramolli, 30 g de sucre, 30 g de jaune d'œuf, 30 g de blanc d'œuf, 10 g de lait en poudre, 50 g de noix de coco râpée et des raisins secs facultatifs.",
+        "Étaler la pâte levée en un rectangle de 30×25 cm, tartiner uniformément de garniture coco, rouler en boudin à partir d'un côté et bien souder les bords.",
+        "Couper le boudin en 3 parts égales, les disposer dans un moule à pain de mie et laisser pousser à 35 °C jusqu'à environ 80 % de hauteur.",
+        "Dorer à l'œuf battu et cuire 40 minutes avec chaleur basse à 160 °C et chaleur haute à 180 °C."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Utilise la même pâte et la même garniture coco que les brioches torsadées à la noix de coco.",
+        "Pousse finale à 35 °C jusqu'à 80 % du moule ; cuisson à 160 °C sole (bas) et 180 °C voûte (haut) pendant 40 minutes."
+      ]
+    }
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-taiwanese-three-cup-chicken",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=g4vIqcEKMSI",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "chicken-main",
+      "ingredient": "chicken",
+      "amount": {
+        "cn": "500克",
+        "en": "500g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "鸡肉",
+        "en": "Chicken",
+        "fr": "Poulet"
+      }
+    },
+    {
+      "id": "rice-wine-sauce",
+      "ingredient": "rice-wine",
+      "amount": {
+        "cn": "80克",
+        "en": "80g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "红标米酒",
+        "en": "Red Label rice wine (Michiu)",
+        "fr": "Vin de riz taïwanais (Red Label)"
+      }
+    },
+    {
+      "id": "soy-sauce-sauce",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "40克",
+        "en": "40g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "金兰酱油",
+        "en": "Kimlan soy sauce",
+        "fr": "Sauce soja Kimlan"
+      }
+    },
+    {
+      "id": "dark-soy-sauce-sauce",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "3克",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "老抽",
+        "en": "Dark soy sauce",
+        "fr": "Sauce soja foncée"
+      }
+    },
+    {
+      "id": "rock-sugar-braise",
+      "ingredient": "rock-sugar",
+      "amount": {
+        "cn": "20克",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "冰糖",
+        "en": "Rock sugar",
+        "fr": "Sucre candi"
+      }
+    },
+    {
+      "id": "basil-finishing",
+      "ingredient": "basil",
+      "amount": {
+        "cn": "30克",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "九层塔叶（罗勒）",
+        "en": "Thai basil leaves",
+        "fr": "Feuilles de basilic thaï"
+      }
+    },
+    {
+      "id": "ginger-sliced",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "30克",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "姜片",
+        "en": "Sliced ginger",
+        "fr": "Gingembre en tranches"
+      }
+    },
+    {
+      "id": "garlic-cloves",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "10瓣",
+        "en": "10 cloves",
+        "fr": "10 gousses"
+      },
+      "name": {
+        "cn": "大蒜",
+        "en": "Garlic cloves",
+        "fr": "Gousses d'ail"
+      }
+    },
+    {
+      "id": "oil-stir-fry",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "少量；原视频未标克数",
+        "en": "A small amount; no weight specified in the video",
+        "fr": "Une petite quantité ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油",
+        "en": "Cooking oil",
+        "fr": "Huile de cuisson"
+      }
+    },
+    {
+      "id": "sesame-oil-finishing",
+      "ingredient": "sesame-oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "香油（包尾油）",
+        "en": "Sesame oil (finishing)",
+        "fr": "Huile de sésame (pour la finition)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "台式三杯鸡",
+      "steps": [
+        "将500克鸡肉剁成小块；泡入水中1小时泡出血水后沥干并吸干水分（若用新鲜鸡肉，则直接焯水并撇去浮沫，无需泡水；冷冻鸡肉无需焯水）。",
+        "准备调味与配料：将80克红标米酒、40克金兰酱油、3克老抽配成料汁，备好20克冰糖；摘取30克九层塔叶，切30克姜片，备10瓣大蒜。",
+        "锅中加入少量食用油，下入姜片和大蒜，用小火煸炒至蒜瓣微黄。",
+        "下入鸡肉，转中小火煸炒。",
+        "加入20克冰糖，继续煸炒5-6分钟，将鸡肉中多余水分炒干并煸出鸡油。",
+        "倒入调好的米酒酱油料汁翻拌均匀，大火烧开后盖上锅盖焖煮10分钟（中途约5分钟时可翻面一次）。",
+        "开盖转大火收汁。",
+        "关火后下入九层塔叶翻拌，盖上锅盖焖2分钟；出锅前淋入香油翻拌均匀即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "用普通食用油（如玉米油、菜籽油、花生油）煸炒与黑麻油版本风味相近；香油加热后香味易散失，因此作为出锅前的包尾油淋入。",
+        "如使用新鲜鸡肉可焯水撇去浮沫而无需泡水，冷冻鸡肉则先泡水去血水再擦干、无需焯水。",
+        "可按家庭手边食材灵活调整：九层塔（罗勒）可换为紫苏等喜欢的香草，米酒可用少量白酒并适当多加点糖调整甜咸度，若想汤汁更浓稠也可勾薄芡替代酱油膏。"
+      ]
+    },
+    "en": {
+      "title": "Taiwanese Three-Cup Chicken",
+      "steps": [
+        "Chop 500g chicken into small pieces. Soak in water for 1 hour to draw out blood, then drain and pat dry (if using fresh chicken, blanch and skim the foam instead of soaking; frozen chicken does not need blanching).",
+        "Prepare the seasonings and aromatics: combine 80g Red Label rice wine, 40g Kimlan soy sauce, and 3g dark soy sauce, and set aside 20g rock sugar; pick 30g Thai basil leaves, slice 30g ginger, and prepare 10 garlic cloves.",
+        "Add a small amount of cooking oil to the pan, add the ginger slices and garlic cloves, and stir-fry over low heat until the garlic turns lightly golden.",
+        "Add the chicken and stir-fry over medium-low heat.",
+        "Add the 20g rock sugar and continue stir-frying for 5-6 minutes until excess moisture from the chicken evaporates and chicken fat renders out.",
+        "Pour in the rice wine and soy sauce mixture, toss evenly, bring to a boil over high heat, then cover and braise for 10 minutes (flip halfway through at about 5 minutes).",
+        "Uncover and reduce the sauce over high heat.",
+        "Turn off the heat, stir in the Thai basil leaves, cover, and let steam for 2 minutes; before serving, drizzle with sesame oil and toss well."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Ordinary cooking oil (such as corn, rapeseed, or peanut oil) gives a very similar result to black sesame oil for stir-frying; regular sesame oil loses aroma when heated, so it is drizzled at the end as a finishing oil.",
+        "Fresh chicken can be blanched with foam skimmed instead of soaking, whereas frozen chicken is soaked for 1 hour to draw out blood and patted dry without blanching.",
+        "Substitutions suggested by the author: Thai basil can be replaced with perilla or other preferred herbs; rice wine can be swapped for a small amount of baijiu with a bit more sugar; a thin starch slurry can thicken the sauce if desired instead of soy paste."
+      ]
+    },
+    "fr": {
+      "title": "Poulet aux trois tasses à la taïwanaise",
+      "steps": [
+        "Coupez 500 g de poulet en petits morceaux. Faites tremper 1 heure dans l'eau pour dégorger le sang, puis égouttez et séchez (si vous utilisez du poulet frais, blanchissez-le et écumez sans le faire tremper ; le poulet congelé n'a pas besoin d'être blanchi).",
+        "Préparez les assaisonnements et aromates : mélangez 80 g de vin de riz Red Label, 40 g de sauce soja Kimlan et 3 g de sauce soja foncée, et réservez 20 g de sucre candi ; effeuillez 30 g de basilic thaï, émincez 30 g de gingembre et préparez 10 gousses d'ail.",
+        "Ajoutez un peu d'huile de cuisson dans la poêle, mettez le gingembre et l'ail et faites revenir à feu doux jusqu'à ce que l'ail soit légèrement doré.",
+        "Ajoutez le poulet et faites-le revenir à feu moyen-doux.",
+        "Ajoutez les 20 g de sucre candi et poursuivez la cuisson pendant 5 à 6 minutes pour évaporer l'excédent d'eau et faire fondre la graisse du poulet.",
+        "Versez le mélange de vin de riz et de sauces soja, mélangez bien, portez à ébullition à feu vif, puis couvrez et laissez mijoter 10 minutes (retournez les morceaux à mi-cuisson vers 5 minutes).",
+        "Découvrez et faites réduire la sauce à feu vif.",
+        "Coupez le feu, ajoutez les feuilles de basilic thaï, mélangez, couvrez et laissez infuser 2 minutes ; juste avant de servir, arrosez d'huile de sésame et mélangez."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "L'utilisation d'une huile de cuisson courante (maïs, colza ou arachide) donne un résultat très proche de l'huile de sésame noir ; l'huile de sésame perdant son parfum à la chaleur, elle est ajoutée en finition hors du feu.",
+        "Le poulet frais peut être blanchi et écumé sans trempage préalable, tandis que le poulet congelé est trempé 1 heure pour éliminer le sang puis séché sans être blanchi.",
+        "Substitutions proposées par l'auteure : le basilic thaï peut être remplacé par de la périlla ou une herbe de votre choix ; le vin de riz peut être remplacé par un peu de baijiu avec légèrement plus de sucre ; un peu de fécule diluée peut épaissir la sauce à la place de la pâte de soja."
+      ]
+    }
+  }
+}

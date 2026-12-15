@@ -1,0 +1,416 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-xinjiang-lapizi-beef-noodles",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=C7Gkcxh-emk",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "xinjiang-dried-chili",
+      "ingredient": "xinjiang-dried-chili",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "辣皮子",
+        "en": "Xinjiang dried chili (lapizi)",
+        "fr": "Piment séché du Xinjiang (lapizi)"
+      }
+    },
+    {
+      "id": "beef-tenderloin",
+      "ingredient": "beef",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "牛里脊",
+        "en": "Beef tenderloin",
+        "fr": "Filet de bœuf"
+      }
+    },
+    {
+      "id": "baking-soda-marinade",
+      "ingredient": "baking-soda",
+      "amount": {
+        "cn": "0.5g",
+        "en": "0.5g",
+        "fr": "0,5 g"
+      },
+      "name": {
+        "cn": "小苏打（腌肉用）",
+        "en": "Baking soda (marinade)",
+        "fr": "Bicarbonate de soude (marinade)"
+      }
+    },
+    {
+      "id": "sugar-marinade",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "糖（腌肉用）",
+        "en": "Sugar (marinade)",
+        "fr": "Sucre (marinade)"
+      }
+    },
+    {
+      "id": "cooking-wine-marinade",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "料酒（腌肉用）",
+        "en": "Cooking wine (marinade)",
+        "fr": "Vin de cuisine (marinade)"
+      }
+    },
+    {
+      "id": "light-soy-sauce-marinade",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "生抽（腌肉用）",
+        "en": "Light soy sauce (marinade)",
+        "fr": "Sauce soja claire (marinade)"
+      }
+    },
+    {
+      "id": "cornstarch-marinade",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "生粉（腌肉用）",
+        "en": "Cornstarch (marinade)",
+        "fr": "Fécule de maïs (marinade)"
+      }
+    },
+    {
+      "id": "oil-marinade",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "植物油（腌肉用）",
+        "en": "Vegetable oil (marinade)",
+        "fr": "Huile végétale (marinade)"
+      }
+    },
+    {
+      "id": "oil-stir-fry",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量（平时炒菜的2-3倍）；原视频未标克数",
+        "en": "As needed (2–3x usual stir-fry amount); no weight specified in the video",
+        "fr": "Selon les besoins (2 à 3 fois la quantité habituelle pour un sauté) ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（炒浇头用）",
+        "en": "Oil (for stir-frying)",
+        "fr": "Huile (pour le sauté)"
+      }
+    },
+    {
+      "id": "onion",
+      "ingredient": "onion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "scallion-minced",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱末",
+        "en": "Minced scallion",
+        "fr": "Ciboule hachée"
+      }
+    },
+    {
+      "id": "ginger-minced",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "姜末",
+        "en": "Minced ginger",
+        "fr": "Gingembre haché"
+      }
+    },
+    {
+      "id": "chili-sauce",
+      "ingredient": "chili-sauce",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "辣椒酱",
+        "en": "Chili sauce",
+        "fr": "Sauce pimentée"
+      }
+    },
+    {
+      "id": "ketchup",
+      "ingredient": "ketchup",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "番茄酱",
+        "en": "Ketchup",
+        "fr": "Ketchup"
+      }
+    },
+    {
+      "id": "light-soy-sauce-stir-fry",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "生抽（炒浇头用）",
+        "en": "Light soy sauce (stir-fry)",
+        "fr": "Sauce soja claire (sauté)"
+      }
+    },
+    {
+      "id": "dark-soy-sauce-stir-fry",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "老抽（炒浇头用）",
+        "en": "Dark soy sauce (stir-fry)",
+        "fr": "Sauce soja foncée (sauté)"
+      }
+    },
+    {
+      "id": "white-pepper-stir-fry",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白胡椒粉",
+        "en": "Ground white pepper",
+        "fr": "Poivre blanc moulu"
+      }
+    },
+    {
+      "id": "green-pepper",
+      "ingredient": "bell-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "青椒",
+        "en": "Green bell pepper",
+        "fr": "Poivron vert"
+      }
+    },
+    {
+      "id": "water-stir-fry",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（炒浇头用）",
+        "en": "Water (for sauce)",
+        "fr": "Eau (pour la sauce)"
+      }
+    },
+    {
+      "id": "salt-stir-fry",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量（按口味添加）；原视频未标克数",
+        "en": "To taste; no weight specified in the video",
+        "fr": "Selon le goût ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（炒浇头用）",
+        "en": "Salt (for stir-fry)",
+        "fr": "Sel (pour le sauté)"
+      }
+    },
+    {
+      "id": "garlic-minced",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蒜末",
+        "en": "Minced garlic",
+        "fr": "Ail haché"
+      }
+    },
+    {
+      "id": "flour-noodles",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "400g",
+        "en": "400g",
+        "fr": "400 g"
+      },
+      "name": {
+        "cn": "面粉（面条用）",
+        "en": "Flour (for noodles)",
+        "fr": "Farine (pour les nouilles)"
+      }
+    },
+    {
+      "id": "water-noodles",
+      "ingredient": "water",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "清水（和面用）",
+        "en": "Water (for noodle dough)",
+        "fr": "Eau (pour la pâte à nouilles)"
+      }
+    },
+    {
+      "id": "salt-noodles",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "盐（和面用）",
+        "en": "Salt (for noodle dough)",
+        "fr": "Sel (pour la pâte à nouilles)"
+      }
+    },
+    {
+      "id": "oil-noodles",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（刷面用）",
+        "en": "Oil (for brushing dough)",
+        "fr": "Huile (pour badigeonner la pâte)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "新疆辣皮子拌面",
+      "steps": [
+        "辣皮子50g用热水浸泡1小时，泡软后切成段备用。",
+        "腌制牛肉：牛里脊100g加入小苏打0.5g、糖1g、料酒5g、生抽5g、生粉2g和植物油10g抓拌均匀，冷藏腌制30分钟。",
+        "制作面条面团：面粉400g加入清水200g和盐2g揉成团，醒面10分钟后再次揉匀，再醒10分钟。",
+        "将醒好的面团擀成大圆片，切成长条后刷上油搓细，搓成圆形长条。",
+        "将搓好的面条一圈挨一圈盘起，表面再刷一层油，蒙上保鲜膜醒发1小时。",
+        "炒制浇头：热锅倒凉油（油量为平时炒菜的2–3倍），下入腌好的牛肉炒至变色后捞出。",
+        "锅中加入辣皮子翻炒1分钟，再放入洋葱、葱末和姜末翻炒1分钟；加入辣椒酱、番茄酱、生抽、老抽和白胡椒粉炒香。",
+        "加入青椒、适量清水以及之前炒好的牛肉煮开，煮至青椒断生；中途按口味加盐调味，最后撒入蒜末出锅。",
+        "将醒发好的盘面取出拉长，下锅煮熟，捞出后拌入炒好的辣皮子牛肉浇头即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "辣皮子浸泡与盘面醒发均需1小时，可同步准备以节省时间。",
+        "炒浇头时油量约为平时炒菜的2–3倍。"
+      ]
+    },
+    "en": {
+      "title": "Xinjiang Spicy Chili Beef Laghman Noodles",
+      "steps": [
+        "Soak 50g Xinjiang dried chilies (lapizi) in hot water for 1 hour, then cut into segments.",
+        "Marinate the beef: combine 100g beef tenderloin with 0.5g baking soda, 1g sugar, 5g cooking wine, 5g light soy sauce, 2g cornstarch, and 10g vegetable oil; refrigerate for 30 minutes.",
+        "Make the noodle dough: knead 400g flour, 200g water, and 2g salt into a dough; rest for 10 minutes, knead until smooth again, and rest another 10 minutes.",
+        "Roll the rested dough into a large round sheet, slice into strips, brush with oil, and roll each strip into a thin, round rope.",
+        "Coil the dough ropes snugly one beside another, brush with another coat of oil, cover with plastic wrap, and rest for 1 hour.",
+        "Cook the topping: heat a wok and add cool oil (2–3 times the usual amount for stir-frying); stir-fry the marinated beef until it changes color, then transfer out.",
+        "Add the soaked dried chilies to the wok and stir-fry for 1 minute; add onion, minced scallion, and minced ginger and stir-fry for 1 minute, then stir in chili sauce, ketchup, light soy sauce, dark soy sauce, and white pepper until fragrant.",
+        "Add green bell pepper, water, and the seared beef; bring to a boil and cook until the green bell pepper is just tender-crisp, seasoning with salt to taste partway through and stirring in minced garlic at the end.",
+        "Stretch the rested dough ropes into long noodles, boil until cooked through, and toss with the spicy chili beef topping."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Both soaking the dried chilies and resting the coiled noodle dough take 1 hour, so you can prep them in parallel.",
+        "Use about 2–3 times the usual amount of stir-fry oil for the topping."
+      ]
+    },
+    "fr": {
+      "title": "Nouilles laghman du Xinjiang au bœuf et piments séchés",
+      "steps": [
+        "Faites tremper 50 g de piments séchés du Xinjiang (lapizi) dans de l’eau chaude pendant 1 heure, puis coupez-les en tronçons.",
+        "Faites mariner le bœuf : mélangez 100 g de filet de bœuf avec 0,5 g de bicarbonate de soude, 1 g de sucre, 5 g de vin de cuisine, 5 g de sauce soja claire, 2 g de fécule de maïs et 10 g d’huile végétale, puis réfrigérez 30 minutes.",
+        "Préparez la pâte à nouilles : pétrissez 400 g de farine, 200 g d’eau et 2 g de sel en boule ; laissez reposer 10 minutes, pétrissez de nouveau jusqu’à obtenir une pâte lisse, puis laissez reposer encore 10 minutes.",
+        "Étalez la pâte reposée en un grand disque, découpez-la en bandes, badigeonnez d’huile et roulez chaque bande en un long boudin rond et fin.",
+        "Enroulez les boudins côte à côte en spirale, badigeonnez d’une autre couche d’huile, couvrez de film alimentaire et laissez reposer 1 heure.",
+        "Préparez la garniture : faites chauffer le wok avec de l’huile froide (2 à 3 fois la quantité habituelle d’un sauté), saisissez le bœuf mariné jusqu’à ce qu’il change de couleur, puis réservez-le.",
+        "Ajoutez les piments réhydratés et faites sauter 1 minute ; incorporez l’oignon, la ciboule et le gingembre hachés pendant 1 minute, puis ajoutez la sauce pimentée, le ketchup, la sauce soja claire, la sauce soja foncée et le poivre blanc jusqu’à ce que le mélange soit parfumé.",
+        "Ajoutez le poivron vert, un peu d’eau et le bœuf réservé ; portez à ébullition et laissez cuire jusqu’à ce que le poivron soit juste cuit, en salant selon le goût en cours de cuisson et en ajoutant l’ail haché en fin de cuisson.",
+        "Étirez les boudins de pâte reposés, faites cuire les nouilles à l’eau bouillante jusqu’à ce qu’elles soient cuites, puis mélangez-les avec la garniture au bœuf et piments."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Le trempage des piments séchés et le repos de la pâte enroulée durent chacun 1 heure et peuvent être préparés en parallèle.",
+        "Utilisez environ 2 à 3 fois la quantité d’huile habituelle d’un sauté pour la garniture."
+      ]
+    }
+  }
+}

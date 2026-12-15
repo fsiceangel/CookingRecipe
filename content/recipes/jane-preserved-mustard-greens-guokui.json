@@ -1,0 +1,357 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-preserved-mustard-greens-guokui",
+  "tags": [
+    "bakery",
+    "dish"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=vk-cqzv08ko",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "flour-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "300g",
+        "en": "300g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "中筋面粉（面饼）",
+        "en": "All-purpose flour (dough)",
+        "fr": "Farine tout usage (pâte)"
+      }
+    },
+    {
+      "id": "yeast",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "干酵母",
+        "en": "Dry yeast",
+        "fr": "Levure sèche"
+      }
+    },
+    {
+      "id": "sugar-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "砂糖（面饼）",
+        "en": "Sugar (dough)",
+        "fr": "Sucre (pâte)"
+      }
+    },
+    {
+      "id": "warm-water",
+      "ingredient": "warm-water",
+      "amount": {
+        "cn": "180g（35°C）",
+        "en": "180g (35°C)",
+        "fr": "180 g (35 °C)"
+      },
+      "name": {
+        "cn": "温水（35°C）",
+        "en": "Warm water (35°C)",
+        "fr": "Eau tiède (35 °C)"
+      }
+    },
+    {
+      "id": "flour-oil-pastry",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "面粉（油酥）",
+        "en": "Flour (oil pastry)",
+        "fr": "Farine (pâte à l'huile)"
+      }
+    },
+    {
+      "id": "oil-pastry",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "热油（油酥）",
+        "en": "Hot oil (oil pastry)",
+        "fr": "Huile chaude (pâte à l'huile)"
+      }
+    },
+    {
+      "id": "five-spice-powder",
+      "ingredient": "five-spice-powder",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "五香粉（油酥）",
+        "en": "Five-spice powder (oil pastry)",
+        "fr": "Cinq-épices (pâte à l'huile)"
+      }
+    },
+    {
+      "id": "salt-oil-pastry",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "盐（油酥）",
+        "en": "Salt (oil pastry)",
+        "fr": "Sel (pâte à l'huile)"
+      }
+    },
+    {
+      "id": "pork-mince-filling",
+      "ingredient": "minced-meat",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "猪肉馅（3肥7瘦）",
+        "en": "Ground pork (30% fat, 70% lean)",
+        "fr": "Porc haché (30 % gras, 70 % maigre)"
+      }
+    },
+    {
+      "id": "preserved-mustard-greens",
+      "ingredient": "preserved-mustard-greens",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "梅干菜",
+        "en": "Preserved mustard greens (meigan cai)",
+        "fr": "Feuilles de moutarde séchées (meigan cai)"
+      }
+    },
+    {
+      "id": "scallion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "葱花",
+        "en": "Chopped scallions",
+        "fr": "Ciboule ciselée"
+      }
+    },
+    {
+      "id": "garlic",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "蒜末",
+        "en": "Minced garlic",
+        "fr": "Ail haché"
+      }
+    },
+    {
+      "id": "ginger",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "姜末",
+        "en": "Minced ginger",
+        "fr": "Gingembre haché"
+      }
+    },
+    {
+      "id": "salt-filling",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "盐（馅料）",
+        "en": "Salt (filling)",
+        "fr": "Sel (farce)"
+      }
+    },
+    {
+      "id": "sugar-filling",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "4g",
+        "en": "4g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "糖（馅料）",
+        "en": "Sugar (filling)",
+        "fr": "Sucre (farce)"
+      }
+    },
+    {
+      "id": "white-pepper",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "白胡椒粉",
+        "en": "White pepper powder",
+        "fr": "Poivre blanc moulu"
+      }
+    },
+    {
+      "id": "light-soy-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "生抽",
+        "en": "Light soy sauce",
+        "fr": "Sauce soja claire"
+      }
+    },
+    {
+      "id": "dark-soy-sauce",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "老抽",
+        "en": "Dark soy sauce",
+        "fr": "Sauce soja foncée"
+      }
+    },
+    {
+      "id": "oyster-sauce",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "蚝油",
+        "en": "Oyster sauce",
+        "fr": "Sauce huître"
+      }
+    },
+    {
+      "id": "sesame-oil",
+      "ingredient": "sesame-oil",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "香油",
+        "en": "Sesame oil",
+        "fr": "Huile de sésame"
+      }
+    },
+    {
+      "id": "white-sesame-seeds",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白芝麻",
+        "en": "White sesame seeds",
+        "fr": "Graines de sésame blanc"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "梅干菜锅盔",
+      "steps": [
+        "制作面团：将干酵母和砂糖倒入35°C温水中化开，分次加入中筋面粉中，和成光滑面团。",
+        "发酵约1小时至两倍大（可在烤箱30°C环境下发酵1小时）。",
+        "制作油酥：盆中放入油酥用面粉、盐和五香粉，泼上热油搅匀，放凉备用。",
+        "制作馅料：梅干菜浸泡1小时后反复清洗干净、挤干水分并切碎，与猪肉馅、葱花、姜末、蒜末、盐、糖、白胡椒粉、生抽、老抽、蚝油和香油拌匀，分成6等份。",
+        "将发酵好的面团排气揉匀，醒面10分钟后擀成长45cm、宽30cm的长方形，均匀抹上油酥并卷起，切成6等份。",
+        "每个剂子两头捏紧，从上往下按成饼状并擀成圆形，包入一份梅干菜肉馅，表面撒上白芝麻后擀成薄一点的长方形。",
+        "烤箱220°C开启热风模式烤约8分钟，翻面后再烤约5分钟至熟透酥脆（或使用空气炸锅）。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "共可制作6个锅盔；作者建议放在烘焙石板上烘烤效果更佳，也可用空气炸锅烤制。"
+      ]
+    },
+    "en": {
+      "title": "Preserved Mustard Greens Guokui (Crispy Stuffed Flatbread)",
+      "steps": [
+        "Make the dough: dissolve the dry yeast and sugar in 35°C warm water, pour gradually into the all-purpose flour, and knead into a dough.",
+        "Proof for about 1 hour until doubled in size (or ferment in the oven at 30°C for 1 hour).",
+        "Make the oil pastry: place the pastry flour, salt, and five-spice powder in a bowl, pour hot oil over them, stir until smooth, and let cool.",
+        "Prepare the filling: soak the preserved mustard greens for 1 hour, rinse thoroughly, squeeze dry, and chop finely; mix with the ground pork, scallions, ginger, garlic, salt, sugar, white pepper, light soy sauce, dark soy sauce, oyster sauce, and sesame oil, then divide into 6 equal portions.",
+        "Punch down and knead the proofed dough, rest for 10 minutes, then roll into a 45cm × 30cm rectangle; spread evenly with the cooled oil pastry, roll up into a log, and cut into 6 equal pieces.",
+        "Pinch both ends of each piece closed, press down from top to bottom into a disc, roll into a circle, wrap around one portion of filling, sprinkle with white sesame seeds, and roll out into a thin rectangle.",
+        "Bake at 220°C with convection fan on for about 8 minutes, flip, and bake for about 5 minutes more (or cook in an air fryer)."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Makes 6 guokui flatbreads; baking on a baking stone gives better results, or use an air fryer."
+      ]
+    },
+    "fr": {
+      "title": "Guokui aux feuilles de moutarde séchées et porc",
+      "steps": [
+        "Préparer la pâte : dissoudre la levure sèche et le sucre dans l'eau tiède à 35 °C, puis verser progressivement sur la farine tout usage et pétrir en une pâte.",
+        "Laisser lever environ 1 heure jusqu'à ce que la pâte double de volume (ou 1 heure au four à 30 °C).",
+        "Préparer la pâte à l'huile : mettre la farine, le sel et le cinq-épices dans un bol, verser l'huile chaude par-dessus, bien mélanger et laisser refroidir.",
+        "Préparer la farce : faire tremper les feuilles de moutarde séchées pendant 1 heure, bien les rincer, presser pour éliminer l'eau et hacher finement ; mélanger avec le porc haché, la ciboule, le gingembre, l'ail, le sel, le sucre, le poivre blanc, les sauces soja claire et foncée, la sauce huître et l'huile de sésame, puis diviser en 6 parts égales.",
+        "Dégazer la pâte levée, la pétrir et laisser reposer 10 minutes ; étaler en un rectangle de 45 cm sur 30 cm, badigeonner de pâte à l'huile, rouler en boudin et couper en 6 parts égales.",
+        "Pincer les deux extrémités de chaque pâton, aplatir de haut en bas, étaler en cercle, garnir d'une portion de farce, parsemer de graines de sésame blanc et étaler en un rectangle fin.",
+        "Cuire au four à 220 °C en chaleur tournante environ 8 minutes, retourner puis poursuivre la cuisson environ 5 minutes (ou utiliser une friteuse sans huile)."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Donne 6 galettes guokui ; la cuisson sur une pierre à pizza/cuisson est recommandée (ou à la friteuse sans huile)."
+      ]
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-osmanthus-rice-cake",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=ykoOcon0ueI",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "rice-flour",
+      "ingredient": "rice-flour",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "粘米粉（三象）",
+        "en": "Rice flour (Erawan)",
+        "fr": "Farine de riz (Erawan)"
+      }
+    },
+    {
+      "id": "glutinous-rice-flour",
+      "ingredient": "glutinous-rice-flour",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "糯米粉（三象）",
+        "en": "Glutinous rice flour (Erawan)",
+        "fr": "Farine de riz gluant (Erawan)"
+      }
+    },
+    {
+      "id": "icing-sugar-dough",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "糖粉（糕体用）",
+        "en": "Icing sugar (for cake base)",
+        "fr": "Sucre glace (pour la base)"
+      }
+    },
+    {
+      "id": "water",
+      "ingredient": "water",
+      "amount": {
+        "cn": "150g",
+        "en": "150g",
+        "fr": "150 g"
+      }
+    },
+    {
+      "id": "black-sesame-filling",
+      "ingredient": "black-sesame",
+      "amount": {
+        "cn": "100g（可选黑芝麻馅）",
+        "en": "100g (for optional black sesame filling)",
+        "fr": "100 g (pour garniture sésame noir en option)"
+      },
+      "name": {
+        "cn": "熟黑芝麻（或黑芝麻酱，可选）",
+        "en": "Toasted black sesame seeds (or paste, optional)",
+        "fr": "Sésame noir grillé (ou pâte, en option)"
+      }
+    },
+    {
+      "id": "sugar-filling",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "30g（可选黑芝麻馅）",
+        "en": "30g (for optional black sesame filling)",
+        "fr": "30 g (pour garniture sésame noir en option)"
+      },
+      "name": {
+        "cn": "细砂糖或市售糖粉（黑芝麻馅用，可选）",
+        "en": "Caster or icing sugar (for sesame filling, optional)",
+        "fr": "Sucre fin ou sucre glace (pour garniture sésame, en option)"
+      }
+    },
+    {
+      "id": "osmanthus-jam",
+      "ingredient": "osmanthus-jam",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "dried-osmanthus",
+      "ingredient": "dried-osmanthus",
+      "amount": {
+        "cn": "适量；原视频未标克数（装饰用，可选）",
+        "en": "As needed; no weight specified in the video (optional garnish)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (décoration, en option)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "桂花糕2.0",
+      "steps": [
+        "将粘米粉、糯米粉和糖粉混合，加入水搓匀，用16目筛子过筛。",
+        "若制作黑芝麻馅（可选）：将熟黑芝麻与糖粉/细砂糖一同磨成酱，或直接将黑芝麻酱与市售糖粉拌匀。",
+        "无馅料时将混合粉类全部倒入模具，用刮板刮平并轻压，切成九宫格；若夹入黑芝麻馅，先倒入一半米粉压平、铺入馅料，再倒入剩余米粉压平并分切。若馅料较黏且铺满夹层，切九宫格时只切上层米粉，不要切穿馅料和底层。",
+        "水开上汽后大火蒸15–20分钟，取出在表面点缀糖桂花，再回锅蒸1–2分钟。",
+        "取出后可按喜好撒上干桂花装饰。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "若自制磨粉：粳米300g与圆粒糯米100g分别提前一晚泡水，次日滤网控水5分钟后各自磨粉并用16目筛过筛；按大米粉与糯米粉4:1比例（如200g+50g）加入粉类总量16%的糖粉（40g），直接用16目筛过筛入模具且不要压实，其余蒸制步骤相同。",
+        "黑芝麻馅有两种做法：配方一为熟黑芝麻100g与糖30g（原文原料表写细砂糖、做法写市售糖粉）一同磨成酱；配方二为黑芝麻酱100g与市售糖粉30g直接拌匀。",
+        "成品可冷冻保存1周，建议尽快食用。"
+      ]
+    },
+    "en": {
+      "title": "Steamed Osmanthus Rice Cake (v2.0)",
+      "steps": [
+        "Mix the rice flour, glutinous rice flour, and icing sugar, add water and rub evenly until hydrated, then sift through a 16-mesh sieve.",
+        "For optional black sesame filling: grind toasted black sesame seeds and sugar into a paste, or stir commercial icing sugar into black sesame paste until smooth.",
+        "For a plain cake, pour all sifted flour into the mold, level with a scraper, press lightly, and score into a 3x3 grid. If adding filling, pour in half the flour and press flat, spread the filling, top with the remaining flour, press flat, and score. If the filling is sticky and covers the layer, score only the top flour layer without cutting into the filling or bottom layer.",
+        "Steam over boiling water for 15–20 minutes, remove and spoon sweet osmanthus jam on top, then steam for another 1–2 minutes.",
+        "Garnish with dried osmanthus flowers if desired."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Homemade flour alternative: soak 300g japonica rice and 100g round glutinous rice separately overnight, drain in a strainer for 5 minutes, grind separately, and sift through a 16-mesh sieve. Combine rice flour and glutinous rice flour at a 4:1 ratio (e.g., 200g + 50g) with icing sugar equal to 16% of total flour weight (40g), sift directly into the mold without pressing, then steam as directed.",
+        "Two black sesame filling options are given: blend 100g toasted black sesame seeds with 30g sugar (caster or commercial icing sugar) into a paste, or mix 100g black sesame paste with 30g commercial icing sugar.",
+        "Can be frozen for up to 1 week; best eaten soon."
+      ]
+    },
+    "fr": {
+      "title": "Gâteau de riz cuit à la vapeur à l'osmanthus (v2.0)",
+      "steps": [
+        "Mélangez la farine de riz, la farine de riz gluant et le sucre glace, ajoutez l'eau en frottant uniformément entre les mains, puis tamisez au tamis 16 mesh.",
+        "Pour la garniture au sésame noir (facultatif) : mixez le sésame noir grillé avec le sucre en pâte, ou mélangez la pâte de sésame noir avec le sucre glace.",
+        "Pour un gâteau nature, versez toute la poudre tamisée dans le moule, lissez à la spatule, tassez légèrement et découpez en grille 3x3. Pour un gâteau fourré, versez la moitié de la poudre et tassez, étalez la garniture, recouvrez du reste de poudre, tassez et incisez. Si la garniture est collante et recouvre toute la couche, n'incisez que la couche supérieure sans couper la garniture ni le fond.",
+        "Faites cuire à la vapeur au-dessus d'une eau bouillante pendant 15 à 20 minutes, sortez pour déposer de la confiture d'osmanthus sur le dessus, puis poursuivez la cuisson vapeur 1 à 2 minutes.",
+        "Parsemez éventuellement de fleurs d'osmanthus séchées pour décorer."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Option farine maison : faites tremper séparément 300 g de riz japonica et 100 g de riz gluant rond pendant une nuit, égouttez 5 minutes dans une passoire, moulez séparément et tamisez au tamis 16 mesh. Mélangez la farine de riz et la farine de riz gluant au ratio 4:1 (ex. 200 g + 50 g) avec 16 % du poids total en sucre glace (40 g), tamisez directement dans le moule sans tasser, puis faites cuire à la vapeur de la même manière.",
+        "Deux options pour la garniture au sésame noir : mixer 100 g de sésame noir grillé avec 30 g de sucre en pâte, ou mélanger 100 g de pâte de sésame noir avec 30 g de sucre glace du commerce.",
+        "Se conserve jusqu'à 1 semaine au congélateur ; à consommer de préférence rapidement."
+      ]
+    }
+  }
+}

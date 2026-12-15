@@ -1,0 +1,221 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-vegetarian-shepherds-purse-wonton",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=Av_g2mAH0ok",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "shepherds-purse",
+      "ingredient": "shepherds-purse",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      }
+    },
+    {
+      "id": "glass-noodles",
+      "ingredient": "glass-noodles",
+      "amount": {
+        "cn": "200g（泡发后）",
+        "en": "200g (rehydrated)",
+        "fr": "200 g (réhydratés)"
+      },
+      "name": {
+        "cn": "粉条（泡发后）",
+        "en": "Glass noodles (rehydrated)",
+        "fr": "Vermicelles de patate douce (réhydratés)"
+      }
+    },
+    {
+      "id": "oil-filling",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "40g（原文写“40”，未标单位，按克计）",
+        "en": "40g (written as \"40\" without unit in description; g inferred from context)",
+        "fr": "40 g (indiqué « 40 » sans unité dans la description ; g déduit du contexte)"
+      },
+      "name": {
+        "cn": "植物油",
+        "en": "Vegetable oil",
+        "fr": "Huile végétale"
+      }
+    },
+    {
+      "id": "scallion-filling",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "葱花",
+        "en": "Chopped scallions",
+        "fr": "Ciboule ciselée"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "salt-filling",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "5-6g",
+        "en": "5–6g",
+        "fr": "5 à 6 g"
+      },
+      "name": {
+        "cn": "盐（素馅用）",
+        "en": "Salt (for filling)",
+        "fr": "Sel (pour la farce)"
+      }
+    },
+    {
+      "id": "wonton-wrappers",
+      "ingredient": "wonton-wrappers",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "laver-seaweed",
+      "ingredient": "laver-seaweed",
+      "amount": {
+        "cn": "适量；原视频未标克数（汤底用）",
+        "en": "As needed; no weight specified in the video (for soup base)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (pour le bouillon)"
+      }
+    },
+    {
+      "id": "dried-shrimp",
+      "ingredient": "dried-shrimp",
+      "amount": {
+        "cn": "适量；原视频未标克数（汤底用）",
+        "en": "As needed; no weight specified in the video (for soup base)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (pour le bouillon)"
+      },
+      "name": {
+        "cn": "虾（虾皮或海米，汤底用，素食可省）",
+        "en": "Shrimp / dried shrimp (for soup base; omit for strict vegetarian)",
+        "fr": "Crevettes / crevettes séchées (pour le bouillon ; facultatif pour une version végétarienne)"
+      }
+    },
+    {
+      "id": "cilantro-soup",
+      "ingredient": "cilantro",
+      "amount": {
+        "cn": "适量；原视频未标克数（汤底用）",
+        "en": "As needed; no weight specified in the video (for soup base)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (pour le bouillon)"
+      },
+      "name": {
+        "cn": "香菜（汤底用）",
+        "en": "Cilantro (for soup base)",
+        "fr": "Coriandre (pour le bouillon)"
+      }
+    },
+    {
+      "id": "pickled-mustard-tuber-soup",
+      "ingredient": "pickled-mustard-tuber",
+      "amount": {
+        "cn": "适量；原视频未标克数（汤底用）",
+        "en": "As needed; no weight specified in the video (for soup base)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (pour le bouillon)"
+      },
+      "name": {
+        "cn": "榨菜（汤底用）",
+        "en": "Pickled mustard tuber (for soup base)",
+        "fr": "Tige de moutarde marinée (pour le bouillon)"
+      }
+    },
+    {
+      "id": "salt-soup",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数（汤底用）",
+        "en": "As needed; no weight specified in the video (for soup base)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (pour le bouillon)"
+      },
+      "name": {
+        "cn": "盐（汤底用）",
+        "en": "Salt (for soup base)",
+        "fr": "Sel (pour le bouillon)"
+      }
+    },
+    {
+      "id": "sesame-oil-soup",
+      "ingredient": "sesame-oil",
+      "amount": {
+        "cn": "适量；原视频未标克数（汤底用）",
+        "en": "As needed; no weight specified in the video (for soup base)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (pour le bouillon)"
+      },
+      "name": {
+        "cn": "香油（汤底用）",
+        "en": "Sesame oil (for soup base)",
+        "fr": "Huile de sésame (pour le bouillon)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "荠菜粉条素馄饨",
+      "steps": [
+        "处理荠菜：荠菜摘洗干净，开水下锅焯水，捞出过凉水，挤干水分切碎；将泡发切碎的粉条加入荠菜中。",
+        "起锅烧植物油，下入花椒炸香后捞出丢弃。",
+        "升高油温，下入葱花炸香，连油带葱一起浇在荠菜和粉条上拌匀，再加盐拌匀制成素馅。",
+        "用馄饨皮包入素馅，下锅煮熟。",
+        "碗中放入紫菜、虾（可选）、香菜、榨菜和盐，冲入热汤并放入煮熟的馄饨，淋上香油即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "原视频说明写“植物油40”，未标注单位，按上下文为40g。",
+        "原视频共用汤底含虾，纯素食者可自行省去虾。"
+      ]
+    },
+    "en": {
+      "title": "Vegetarian Shepherd's Purse and Glass Noodle Wontons",
+      "steps": [
+        "Prep the shepherd's purse: pick and wash clean, blanch in boiling water, cool in cold water, squeeze dry, and chop finely; combine with rehydrated, finely chopped glass noodles.",
+        "Heat the vegetable oil in a pan, fry the Sichuan peppercorns until fragrant, then remove and discard the peppercorns.",
+        "Raise the oil temperature, fry the chopped scallions until aromatic, pour the hot scallion oil over the shepherd's purse and glass noodles, mix well, then season with salt and mix.",
+        "Wrap the filling in wonton wrappers and boil until cooked.",
+        "Place dried laver, shrimp (optional), cilantro, pickled mustard tuber, and salt in a bowl, pour in hot broth, add the cooked wontons, and drizzle with sesame oil."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "The description writes \"植物油40\" without a unit; treated as 40g based on the surrounding measurements.",
+        "The shared soup base in the description includes shrimp; omit for a strictly vegetarian version."
+      ]
+    },
+    "fr": {
+      "title": "Wontons végétariens à la bourse-à-pasteur et aux vermicelles",
+      "steps": [
+        "Préparez la bourse-à-pasteur : triez et lavez-la, blanchissez-la à l'eau bouillante, refroidissez à l'eau froide, essorez-la bien et hachez-la ; mélangez-la avec les vermicelles réhydratés et hachés.",
+        "Faites chauffer l'huile végétale, faites frire les grains de poivre du Sichuan jusqu'à ce qu'ils soient parfumés, puis retirez-les.",
+        "Montez la température de l'huile, faites frire la ciboule ciselée jusqu'à ce qu'elle embaume, versez l'huile et la ciboule sur la bourse-à-pasteur et les vermicelles, mélangez bien, puis ajoutez le sel et mélangez.",
+        "Garnissez les feuilles de pâte à wonton avec cette farce et faites-les cuire à l'eau bouillante.",
+        "Placez l'algue nori, les crevettes (facultatif), la coriandre, la tige de moutarde marinée et le sel dans un bol, versez du bouillon chaud, ajoutez les wontons cuits et arrosez d'huile de sésame."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La description indique « 植物油40 » sans unité ; considéré comme 40 g d'après le contexte des autres pesées.",
+        "Le bouillon commun indiqué dans la vidéo contient des crevettes ; omettez-les pour une version strictement végétarienne."
+      ]
+    }
+  }
+}

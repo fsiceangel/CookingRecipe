@@ -1,0 +1,424 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-jiangxiang-bing",
+  "tags": [
+    "bakery",
+    "dish"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=haaZGD6nHuA",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "flour-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "250 g",
+        "en": "250 g",
+        "fr": "250 g"
+      },
+      "name": {
+        "cn": "中筋粉（面团用）",
+        "en": "All-purpose flour (for dough)",
+        "fr": "Farine tout usage (pour la pâte)"
+      }
+    },
+    {
+      "id": "salt-dough",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2 g",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "盐（面团用）",
+        "en": "Salt (for dough)",
+        "fr": "Sel (pour la pâte)"
+      }
+    },
+    {
+      "id": "sugar-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "5 g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "糖（面团用）",
+        "en": "Sugar (for dough)",
+        "fr": "Sucre (pour la pâte)"
+      }
+    },
+    {
+      "id": "warm-water-dough",
+      "ingredient": "warm-water",
+      "amount": {
+        "cn": "150 g",
+        "en": "150 g",
+        "fr": "150 g"
+      },
+      "name": {
+        "cn": "温水（面团用）",
+        "en": "Warm water (for dough)",
+        "fr": "Eau tiède (pour la pâte)"
+      }
+    },
+    {
+      "id": "oil-dough",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "10 g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "植物油（面团用）",
+        "en": "Vegetable oil (for dough)",
+        "fr": "Huile végétale (pour la pâte)"
+      }
+    },
+    {
+      "id": "flour-oil-pastry",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "30 g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "面粉（油酥用）",
+        "en": "Flour (for oil pastry)",
+        "fr": "Farine (pour le roux à l'huile)"
+      }
+    },
+    {
+      "id": "salt-oil-pastry",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2 g",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "盐（油酥用）",
+        "en": "Salt (for oil pastry)",
+        "fr": "Sel (pour le roux à l'huile)"
+      }
+    },
+    {
+      "id": "oil-oil-pastry",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "40 g",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "热油（油酥用）",
+        "en": "Hot oil (for oil pastry)",
+        "fr": "Huile chaude (pour le roux à l'huile)"
+      }
+    },
+    {
+      "id": "onion-sauce",
+      "ingredient": "onion",
+      "amount": {
+        "cn": "60 g",
+        "en": "60 g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "洋葱（酱料用）",
+        "en": "Onion (for sauce)",
+        "fr": "Oignon (pour la sauce)"
+      }
+    },
+    {
+      "id": "ginger-sauce",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "15 g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "姜（酱料用）",
+        "en": "Ginger (for sauce)",
+        "fr": "Gingembre (pour la sauce)"
+      }
+    },
+    {
+      "id": "garlic-sauce",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "30 g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "蒜（酱料用）",
+        "en": "Garlic (for sauce)",
+        "fr": "Ail (pour la sauce)"
+      }
+    },
+    {
+      "id": "doubanjiang-sauce",
+      "ingredient": "doubanjiang",
+      "amount": {
+        "cn": "40 g",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "豆瓣酱（酱料用）",
+        "en": "Doubanjiang (for sauce)",
+        "fr": "Doubanjiang (pour la sauce)"
+      }
+    },
+    {
+      "id": "yellow-bean-paste-sauce",
+      "ingredient": "yellow-bean-paste",
+      "amount": {
+        "cn": "40 g",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "黄豆酱（酱料用）",
+        "en": "Yellow soybean paste (for sauce)",
+        "fr": "Pâte de soja jaune (pour la sauce)"
+      }
+    },
+    {
+      "id": "garlic-chili-sauce-sauce",
+      "ingredient": "garlic-chili-sauce",
+      "amount": {
+        "cn": "50 g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "蒜蓉辣酱（酱料用）",
+        "en": "Garlic chili sauce (for sauce)",
+        "fr": "Sauce piment et ail (pour la sauce)"
+      }
+    },
+    {
+      "id": "oyster-sauce-sauce",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "20 g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "蚝油（酱料用）",
+        "en": "Oyster sauce (for sauce)",
+        "fr": "Sauce d'huître (pour la sauce)"
+      }
+    },
+    {
+      "id": "ketchup-sauce",
+      "ingredient": "ketchup",
+      "amount": {
+        "cn": "50 g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "番茄酱（酱料用）",
+        "en": "Ketchup (for sauce)",
+        "fr": "Ketchup (pour la sauce)"
+      }
+    },
+    {
+      "id": "sugar-sauce",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "10 g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "白糖（酱料用）",
+        "en": "White sugar (for sauce)",
+        "fr": "Sucre blanc (pour la sauce)"
+      }
+    },
+    {
+      "id": "chili-powder-sauce",
+      "ingredient": "chili-powder",
+      "amount": {
+        "cn": "10 g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "辣椒粉（酱料用）",
+        "en": "Chili powder (for sauce)",
+        "fr": "Poudre de piment (pour la sauce)"
+      }
+    },
+    {
+      "id": "cumin-sauce",
+      "ingredient": "cumin",
+      "amount": {
+        "cn": "5 g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "孜然粉（酱料用）",
+        "en": "Ground cumin (for sauce)",
+        "fr": "Cumin moulu (pour la sauce)"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-sauce",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "3 g",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "花椒粉（酱料用）",
+        "en": "Ground Sichuan peppercorn (for sauce)",
+        "fr": "Poivre du Sichuan moulu (pour la sauce)"
+      }
+    },
+    {
+      "id": "five-spice-powder-sauce",
+      "ingredient": "five-spice-powder",
+      "amount": {
+        "cn": "2 g",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "五香粉（酱料用）",
+        "en": "Five-spice powder (for sauce)",
+        "fr": "Poudre cinq épices (pour la sauce)"
+      }
+    },
+    {
+      "id": "oil-sauce",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（熬酱用）",
+        "en": "Cooking oil (for simmering sauce)",
+        "fr": "Huile de cuisson (pour la sauce)"
+      }
+    },
+    {
+      "id": "water-sauce",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（熬酱用）",
+        "en": "Water (for simmering sauce)",
+        "fr": "Eau (pour la sauce)"
+      }
+    },
+    {
+      "id": "oil-griddle",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（烙饼刷锅用）",
+        "en": "Cooking oil (for griddling)",
+        "fr": "Huile de cuisson (pour la cuisson à la crêpière)"
+      }
+    },
+    {
+      "id": "sesame-topping",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "芝麻（撒表面用）",
+        "en": "Sesame seeds (for topping)",
+        "fr": "Graines de sésame (pour parsemer)"
+      }
+    },
+    {
+      "id": "scallion-topping",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱花（撒表面用）",
+        "en": "Chopped scallion (for topping)",
+        "fr": "Ciboule ciselée (pour parsemer)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "酱香饼",
+      "steps": [
+        "制作面团：250 g中筋粉中加入2 g盐、5 g糖，倒入150 g温水搅打成面絮，加入10 g植物油揉成团；醒面10分钟后稍微揉光滑，继续醒面20分钟。",
+        "制作油酥：将40 g油烧热，浇在30 g面粉和2 g盐上拌匀。",
+        "制作酱料：用料理机将60 g洋葱、15 g姜、30 g蒜打成末；另取碗将豆瓣酱、黄豆酱、蒜蓉辣酱、蚝油、番茄酱、白糖、辣椒粉、孜然粉、花椒粉和五香粉拌匀。",
+        "熬制酱料：起锅烧油，下入洋葱姜蒜末大火烧开，转小火炸2–3分钟；倒入调好的酱料大火烧开，转小火炸2–3分钟；再加清水大火烧开，转小火熬约5分钟。",
+        "整形：醒好的面团分成2个剂子，分别擀成大圆片，抹上油酥并拉出几道切口，依次叠起整成饼状；再擀薄擀长（宽约锅直径，长约锅直径的1.5倍）。",
+        "烙制：电饼铛大火或180°C预热刷油，放入一张饼坯并挤打出褶皱，盖盖烙约1分钟；刷油翻面再盖盖烙约1分钟，最后刷酱、撒芝麻和葱花即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "本配方可做2张酱香饼；电饼铛预热至大火或180°C。"
+      ]
+    },
+    "en": {
+      "title": "Jiangxiang Savory Sauce Pancake (Jiangxiang Bing)",
+      "steps": [
+        "Make the dough: combine 250 g all-purpose flour, 2 g salt, and 5 g sugar, stir in 150 g warm water to form shaggy flakes, add 10 g vegetable oil, and knead into a dough. Rest 10 minutes, knead briefly until smooth, and rest another 20 minutes.",
+        "Make the oil pastry: heat 40 g oil until hot and pour it over 30 g flour and 2 g salt; mix until smooth.",
+        "Prep the sauce: blitz 60 g onion, 15 g ginger, and 30 g garlic into a paste in a food processor. In a separate bowl, mix the doubanjiang, yellow soybean paste, garlic chili sauce, oyster sauce, ketchup, white sugar, chili powder, ground cumin, ground Sichuan peppercorn, and five-spice powder.",
+        "Cook the sauce: heat oil in a pan, add the onion-ginger-garlic paste, bring to a boil over high heat, then fry over low heat for 2–3 minutes. Add the mixed sauce pastes, bring to a boil, and fry over low heat for 2–3 minutes. Add water, bring to a boil, and simmer over low heat for about 5 minutes.",
+        "Shape the pancakes: divide the rested dough into 2 portions. Roll each into a large thin round, spread with oil pastry, cut several radial slits, fold the wedges over one another into a round, and roll out thin into an oval (width about the pan diameter, length about 1.5× the pan diameter).",
+        "Griddle: preheat an electric griddle to high or 180°C, brush with oil, lay in one sheet of dough while scrunching folds into it, cover, and cook for about 1 minute. Brush with oil, flip, cover, and cook for about 1 minute more, then brush with sauce and top with sesame seeds and chopped scallion."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Makes 2 savory pancakes; preheat an electric griddle to high heat or 180°C."
+      ]
+    },
+    "fr": {
+      "title": "Galette feuilletée à la sauce parfumée (Jiangxiang Bing)",
+      "steps": [
+        "Préparer la pâte : mélanger 250 g de farine, 2 g de sel et 5 g de sucre, incorporer 150 g d'eau tiède jusqu'à obtenir des flocons, ajouter 10 g d'huile végétale et pétrir en boule. Laisser reposer 10 minutes, pétrir brièvement pour lisser, puis reposer encore 20 minutes.",
+        "Préparer le roux à l'huile : chauffer 40 g d'huile jusqu'à ce qu'elle soit bien chaude et la verser sur 30 g de farine et 2 g de sel, puis mélanger.",
+        "Préparer les bases de sauce : hacher finement 60 g d'oignon, 15 g de gingembre et 30 g d'ail au mixeur. Dans un bol, mélanger le doubanjiang, la pâte de soja jaune, la sauce piment et ail, la sauce d'huître, le ketchup, le sucre, la poudre de piment, le cumin, le poivre du Sichuan et les cinq épices.",
+        "Cuire la sauce : chauffer de l'huile dans une poêle, ajouter le hachis d'oignon, gingembre et ail, porter à ébullition à feu vif puis frire 2 à 3 minutes à feu doux. Ajouter les condiments mélangés, porter à ébullition puis frire 2 à 3 minutes à feu doux. Ajouter de l'eau, porter à ébullition puis laisser mijoter environ 5 minutes à feu doux.",
+        "Façonner : diviser la pâte reposée en 2 pâtons. Étaler chacun en grand disque, tartiner de roux à l'huile, pratiquer quelques entailles radiales, replier les pans les uns sur les autres en galette, puis étaler finement en ovale (largeur égale au diamètre de la poêle, longueur d'environ 1,5 fois le diamètre).",
+        "Cuire : préchauffer la crêpière à feu vif ou 180 °C, huiler, déposer une galette en formant des plis, couvrir et cuire environ 1 minute. Huiler, retourner, couvrir et cuire environ 1 minute de plus, puis badigeonner de sauce et parsemer de sésame et de ciboule."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Donne 2 galettes ; préchauffer une crêpière électrique à feu vif ou à 180 °C."
+      ]
+    }
+  }
+}

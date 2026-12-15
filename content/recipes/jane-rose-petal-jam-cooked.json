@@ -1,0 +1,144 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-rose-petal-jam-cooked",
+  "tags": [
+    "dessert",
+    "bakery"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=HB8NjM4FjnE",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "rose-petals-cooked",
+      "ingredient": "rose-petals",
+      "amount": {
+        "cn": "500g",
+        "en": "500g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "鲜玫瑰花瓣",
+        "en": "Fresh edible rose petals",
+        "fr": "Pétales de rose comestibles frais"
+      }
+    },
+    {
+      "id": "sugar-syrup",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "500g",
+        "en": "500g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine granulated sugar",
+        "fr": "Sucre en poudre fin"
+      }
+    },
+    {
+      "id": "water-syrup",
+      "ingredient": "water",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "清水（熬糖用）",
+        "en": "Water (for syrup)",
+        "fr": "Eau (pour le sirop)"
+      }
+    },
+    {
+      "id": "honey-cooked",
+      "ingredient": "honey",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "蜂蜜",
+        "en": "Honey",
+        "fr": "Miel"
+      }
+    },
+    {
+      "id": "salt-wash-optional",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量（如需清洗花瓣用）；原视频未标克数",
+        "en": "As needed (optional, for brine wash); no weight specified in the video",
+        "fr": "Selon les besoins (facultatif, pour le lavage) ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（可选清洗用淡盐水）",
+        "en": "Salt (optional, for light brine wash)",
+        "fr": "Sel (facultatif, pour bain d'eau salée)"
+      }
+    },
+    {
+      "id": "water-wash-optional",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量（如需清洗花瓣用）；原视频未标克数",
+        "en": "As needed (optional, for washing); no weight specified in the video",
+        "fr": "Selon les besoins (facultatif, pour le lavage) ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（可选清洗用）",
+        "en": "Water (optional, for washing/rinsing)",
+        "fr": "Eau (facultatif, pour laver et rincer)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "玫瑰花酱（熟腌法）",
+      "steps": [
+        "提前将密封罐消毒备用（水煮10分钟、蒸10分钟或100°C烤箱烤10分钟）。",
+        "新鲜可食用玫瑰摘下花瓣；如无明显灰尘无需清洗；如需清洗，用淡盐水浸泡2小时后清水洗净，厨房纸擦干并摊开风干。",
+        "锅中加入细砂糖和100g清水，搅拌至砂糖不再继续溶解。",
+        "加入玫瑰花瓣边加热边搅拌，煮至可溶性固形物达50%–55%（或测温达104–106°C）时停止加热。",
+        "立刻加入蜂蜜充分搅匀，装入密封罐（顶部保留少量空隙），倒扣10分钟逼出空气即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "罐子消毒方法：开水煮10分钟，或蒸10分钟，或烤箱100°C烤10分钟。",
+        "熟腌法做好即可食用，作者提示其风味不如生腌法浓郁（原描述作“比熟腌法差半个月球”）。"
+      ]
+    },
+    "en": {
+      "title": "Rose Petal Jam (Cooked Method)",
+      "steps": [
+        "Sterilize the airtight jars beforehand by boiling for 10 minutes, steaming for 10 minutes, or baking at 100°C for 10 minutes.",
+        "Pick the fresh edible rose petals. Skip washing if free of visible dust; otherwise soak in light salted water for 2 hours, rinse with clean water, pat dry with paper towels, and air-dry completely.",
+        "Combine the fine sugar and 100g water in a pot and stir until no more sugar dissolves.",
+        "Add the rose petals and cook while stirring continuously until soluble solids reach 50%–55% or the temperature reaches 104–106°C, then remove from heat.",
+        "Immediately stir in the honey until well combined, transfer to sterilized airtight jars leaving a small headspace, and invert the jars for 10 minutes to expel air."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Jar sterilization: boil in water for 10 minutes, steam for 10 minutes, or bake at 100°C for 10 minutes.",
+        "Ready to use immediately once cooled, though the author notes its flavor falls slightly short of the raw-macerated version."
+      ]
+    },
+    "fr": {
+      "title": "Confiture de pétales de rose (cuite)",
+      "steps": [
+        "Stérilisez les bocaux hermétiques (ébullition 10 min, vapeur 10 min ou four à 100 °C pendant 10 min).",
+        "Détachez les pétales de rose comestibles frais. S'ils sont propres, ne les lavez pas ; sinon, faites-les tremper 2 heures dans une eau légèrement salée, rincez, épongez et laissez sécher à l'air libre.",
+        "Dans une casserole, mélangez le sucre fin et 100 g d'eau jusqu'à saturation.",
+        "Ajoutez les pétales de rose et faites chauffer en remuant constamment jusqu'à atteindre 50 à 55 % de matière sèche soluble (ou 104 à 106 °C), puis coupez le feu.",
+        "Incorporez immédiatement le miel, mélangez bien, mettez en bocaux en laissant un léger vide en haut, puis retournez les bocaux 10 minutes pour chasser l'air."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Stérilisation des bocaux : faire bouillir 10 minutes, cuire à la vapeur 10 minutes ou passer au four à 100 °C pendant 10 minutes.",
+        "Prête à l'emploi immédiatement, bien que l'autrice indique un arôme légèrement en retrait par rapport à la version macérée à cru."
+      ]
+    }
+  }
+}

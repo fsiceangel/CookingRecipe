@@ -1,0 +1,188 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-olive-vegetable",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=3Qeabk3rueY",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "chinese-olive",
+      "ingredient": "chinese-olive",
+      "amount": {
+        "cn": "500g",
+        "en": "500g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "橄榄（原简介写作橄榄菜）",
+        "en": "Chinese olives (written as olive vegetable in description)",
+        "fr": "Olives chinoises (écrites « légumes aux olives » dans la description)"
+      }
+    },
+    {
+      "id": "preserved-mustard-greens",
+      "ingredient": "preserved-mustard-greens",
+      "amount": {
+        "cn": "250g",
+        "en": "250g",
+        "fr": "250 g"
+      },
+      "name": {
+        "cn": "梅干菜",
+        "en": "Preserved mustard greens (meigancai)",
+        "fr": "Moutarde séchée conservée (meigancai)"
+      }
+    },
+    {
+      "id": "pickled-mustard-greens",
+      "ingredient": "pickled-mustard-greens",
+      "amount": {
+        "cn": "250g",
+        "en": "250g",
+        "fr": "250 g"
+      },
+      "name": {
+        "cn": "酸菜",
+        "en": "Pickled mustard greens",
+        "fr": "Feuilles de moutarde marinées"
+      }
+    },
+    {
+      "id": "oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "750g",
+        "en": "750g",
+        "fr": "750 g"
+      },
+      "name": {
+        "cn": "食用油",
+        "en": "Cooking oil",
+        "fr": "Huile alimentaire"
+      }
+    },
+    {
+      "id": "garlic",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "20颗",
+        "en": "20 cloves",
+        "fr": "20 gousses"
+      },
+      "name": {
+        "cn": "大蒜",
+        "en": "Garlic",
+        "fr": "Ail"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "白糖",
+        "en": "White sugar",
+        "fr": "Sucre blanc"
+      }
+    },
+    {
+      "id": "soy-sauce",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "酱油",
+        "en": "Soy sauce",
+        "fr": "Sauce soja"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "盐",
+        "en": "Salt",
+        "fr": "Sel"
+      }
+    },
+    {
+      "id": "water",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "水（高压锅炖煮用）",
+        "en": "Water (for pressure cooking)",
+        "fr": "Eau (pour la cuisson sous pression)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "橄榄菜",
+      "steps": [
+        "将500g橄榄倒入高压锅压20分钟，取出过滤后去核备用。",
+        "梅干菜250g提前泡水1小时；酸菜250g清洗干净后用料理机搅碎。",
+        "锅中倒入750g食用油，油温升至120°C时下入20颗大蒜和去核的橄榄，炸20分钟。",
+        "加入梅干菜和酸菜翻炒，煸炒10分钟后加入白糖100g、酱油100g和盐15g调味。",
+        "将食材从油中过滤出来（保留炸油），放入高压锅加入适量水，压1小时后再焖1小时。",
+        "取出大火收汁，倒入之前过滤出的炸油，小火熬煮至没有大气泡即可，装瓶密封保存。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "原简介第1步写作“橄榄菜500g…去掉核”，实际指用于制作橄榄菜的带核生橄榄。",
+        "梅干菜泡发及高压锅炖煮所用水的克数未在原视频简介中标明。"
+      ]
+    },
+    "en": {
+      "title": "Olive Vegetable (Ganlan Cai)",
+      "steps": [
+        "Put 500g Chinese olives into a pressure cooker and cook under pressure for 20 minutes; remove, strain, and pit them, then set aside.",
+        "Soak 250g preserved mustard greens in water for 1 hour. Wash 250g pickled mustard greens thoroughly and mince them in a food processor.",
+        "Heat 750g cooking oil to 120°C, add 20 garlic cloves and the pitted olives, and fry for 20 minutes.",
+        "Add the preserved mustard greens and pickled mustard greens and stir-fry for 10 minutes, then season with 100g white sugar, 100g soy sauce, and 15g salt.",
+        "Strain the solids out of the oil (reserving the infused frying oil), transfer the solids to a pressure cooker with water, pressure-cook for 1 hour, and let it sit sealed for 1 hour.",
+        "Remove and reduce the liquid over high heat, pour back the reserved frying oil, and simmer over low heat until no large bubbles remain. Transfer to jars and seal for storage."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Step 1 of the original description says '500g olive vegetable... remove pits', which refers to the fresh pitted Chinese olives used to make olive vegetable.",
+        "Water amounts for soaking the preserved mustard greens and for pressure cooking are not specified in the original description."
+      ]
+    },
+    "fr": {
+      "title": "Condiment aux olives et feuilles de moutarde (Ganlan Cai)",
+      "steps": [
+        "Mettre 500 g d'olives chinoises dans un autocuiseur et cuire sous pression pendant 20 minutes ; égoutter, dénoyauter et réserver.",
+        "Faire tremper 250 g de moutarde séchée (meigancai) dans l'eau pendant 1 heure. Laver soigneusement 250 g de feuilles de moutarde marinées et les hacher au robot.",
+        "Chauffer 750 g d'huile à 120 °C, ajouter 20 gousses d'ail et les olives dénoyautées, et frire pendant 20 minutes.",
+        "Ajouter les deux sortes de moutarde et faire revenir 10 minutes, puis assaisonner avec 100 g de sucre blanc, 100 g de sauce soja et 15 g de sel.",
+        "Filtrer les ingrédients hors de l'huile (conserver l'huile de friture), les placer dans l'autocuiseur avec de l'eau, cuire sous pression pendant 1 heure puis laisser reposer 1 heure à couvert.",
+        "Sortir la préparation et faire réduire le liquide à feu vif, reverser l'huile réservée, puis laisser mijoter à feu doux jusqu'à disparition des grosses bulles. Mettre en bocaux hermétiques pour conserver."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "L'étape 1 de la description originale indique « 500 g de légumes aux olives... dénoyauter », ce qui désigne les olives chinoises fraîches à noyau utilisées pour préparer ce condiment.",
+        "Les quantités d'eau pour tremper la moutarde séchée et pour la cuisson à l'autocuiseur ne sont pas précisées dans la description d'origine."
+      ]
+    }
+  }
+}

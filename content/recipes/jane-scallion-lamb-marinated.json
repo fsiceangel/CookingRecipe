@@ -1,0 +1,258 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-scallion-lamb-marinated",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=s1aE3OUe6z8",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "lamb",
+      "ingredient": "lamb",
+      "amount": {
+        "cn": "250g",
+        "en": "250g",
+        "fr": "250 g"
+      }
+    },
+    {
+      "id": "scallion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "125g",
+        "en": "125g",
+        "fr": "125 g"
+      },
+      "name": {
+        "cn": "葱白",
+        "en": "Scallion whites",
+        "fr": "Blancs de cébette"
+      }
+    },
+    {
+      "id": "baking-soda-marinade",
+      "ingredient": "baking-soda",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "小苏打（腌料）",
+        "en": "Baking soda (marinade)",
+        "fr": "Bicarbonate alimentaire (marinade)"
+      }
+    },
+    {
+      "id": "sugar-marinade",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "糖（腌料）",
+        "en": "Sugar (marinade)",
+        "fr": "Sucre (marinade)"
+      }
+    },
+    {
+      "id": "cooking-wine-marinade",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "12g",
+        "en": "12g",
+        "fr": "12 g"
+      },
+      "name": {
+        "cn": "料酒（腌料）",
+        "en": "Cooking wine (marinade)",
+        "fr": "Vin de cuisine (marinade)"
+      }
+    },
+    {
+      "id": "soy-sauce-marinade",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "12g",
+        "en": "12g",
+        "fr": "12 g"
+      },
+      "name": {
+        "cn": "酱油（腌料）",
+        "en": "Soy sauce (marinade)",
+        "fr": "Sauce soja (marinade)"
+      }
+    },
+    {
+      "id": "cornstarch-marinade",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "生粉（腌料）",
+        "en": "Cornstarch (marinade)",
+        "fr": "Fécule de maïs (marinade)"
+      }
+    },
+    {
+      "id": "oil-marinade",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "25g",
+        "en": "25g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "植物油（腌料）",
+        "en": "Vegetable oil (marinade)",
+        "fr": "Huile végétale (marinade)"
+      }
+    },
+    {
+      "id": "oil-stir-fry",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "植物油（爆炒用）",
+        "en": "Vegetable oil (for stir-frying)",
+        "fr": "Huile végétale (pour la cuisson)"
+      }
+    },
+    {
+      "id": "salt-sauce",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "盐（料汁）",
+        "en": "Salt (sauce)",
+        "fr": "Sel (sauce)"
+      }
+    },
+    {
+      "id": "sugar-sauce",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "白糖（料汁）",
+        "en": "White sugar (sauce)",
+        "fr": "Sucre blanc (sauce)"
+      }
+    },
+    {
+      "id": "cooking-wine-sauce",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "料酒（料汁）",
+        "en": "Cooking wine (sauce)",
+        "fr": "Vin de cuisine (sauce)"
+      }
+    },
+    {
+      "id": "soy-sauce-sauce",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "酱油（料汁）",
+        "en": "Soy sauce (sauce)",
+        "fr": "Sauce soja (sauce)"
+      }
+    },
+    {
+      "id": "aged-vinegar-sauce",
+      "ingredient": "aged-vinegar",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "陈醋（料汁）",
+        "en": "Aged vinegar (sauce)",
+        "fr": "Vinaigre vieilli (sauce)"
+      }
+    },
+    {
+      "id": "msg-sauce",
+      "ingredient": "msg",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "味精（料汁）",
+        "en": "MSG (sauce)",
+        "fr": "Glutamate (sauce)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "葱爆羊肉（腌制版）",
+      "steps": [
+        "羊肉切薄片，加入腌料抓匀腌制30分钟；大葱葱白切滚刀块。另将料汁材料提前调匀备用。",
+        "锅烧热至约300°C以上，倒入植物油，保持大火下入羊肉，爆炒至表面微焦、约8成熟后捞出。",
+        "倒出多余油脂，锅中留底油，大火爆香大葱。",
+        "倒回羊肉并淋入调好的料汁，大火煸炒约1分钟即可出锅。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "此为作者推荐的腌制版做法，热锅约300°C以上大火快炒。"
+      ]
+    },
+    "en": {
+      "title": "Stir-Fried Lamb with Scallions (Marinated Version)",
+      "steps": [
+        "Slice the lamb thinly and marinate with the marinade ingredients for 30 minutes; cut the scallion whites on the diagonal into roll-cut pieces. Combine the sauce ingredients in a small bowl.",
+        "Preheat a wok over 300°C, pour in vegetable oil, add the lamb over high heat, and sear until lightly charred (about 80% cooked), then remove.",
+        "Pour off excess oil, leaving a thin coating in the wok, and stir-fry the scallions over high heat until fragrant.",
+        "Return the lamb to the wok, pour in the mixed sauce, and stir-fry over high heat for about 1 minute before serving."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "This is the author's recommended marinated version, flash-seared in a wok preheated above 300°C."
+      ]
+    },
+    "fr": {
+      "title": "Agneau sauté aux cébettes (version marinée)",
+      "steps": [
+        "Tranchez finement l'agneau et faites-le mariner 30 minutes avec les ingrédients de la marinade ; coupez les blancs de cébette en biseau. Mélangez les ingrédients de la sauce.",
+        "Chauffez un wok à plus de 300 °C, versez l'huile végétale, ajoutez l'agneau à feu vif et faites-le saisir jusqu'à ce qu'il soit légèrement grillé (cuit à 80 %), puis retirez-le.",
+        "Retirez l'excès d'huile en laissant un fond dans le wok et faites sauter les cébettes à feu vif jusqu'à ce qu'elles embaument.",
+        "Remettez l'agneau dans le wok, versez la sauce et faites sauter à feu vif pendant environ 1 minute avant de servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Version marinée recommandée par l'auteur, saisie à feu très vif dans un wok chauffé à plus de 300 °C."
+      ]
+    }
+  }
+}

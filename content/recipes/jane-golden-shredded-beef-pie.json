@@ -1,0 +1,368 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-golden-shredded-beef-pie",
+  "tags": [
+    "dish",
+    "bakery"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=OV81DBhpzHQ",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "flour-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "500g",
+        "en": "500g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "中筋面粉（面团）",
+        "en": "All-purpose flour (dough)",
+        "fr": "Farine tout usage (pâte)"
+      }
+    },
+    {
+      "id": "salt-dough",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "盐（面团）",
+        "en": "Salt (dough)",
+        "fr": "Sel (pâte)"
+      }
+    },
+    {
+      "id": "water-dough",
+      "ingredient": "water",
+      "amount": {
+        "cn": "300g",
+        "en": "300g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "清水（面团）",
+        "en": "Water (dough)",
+        "fr": "Eau (pâte)"
+      }
+    },
+    {
+      "id": "oil-dough-resting",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（抹面醒发用）",
+        "en": "Oil (for coating dough while resting)",
+        "fr": "Huile (pour huiler la pâte au repos)"
+      }
+    },
+    {
+      "id": "flour-oil-paste",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "中筋面粉（油酥）",
+        "en": "All-purpose flour (oil-flour paste)",
+        "fr": "Farine tout usage (pâte à l'huile)"
+      }
+    },
+    {
+      "id": "salt-oil-paste",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "盐（油酥）",
+        "en": "Salt (oil-flour paste)",
+        "fr": "Sel (pâte à l'huile)"
+      }
+    },
+    {
+      "id": "five-spice-oil-paste",
+      "ingredient": "five-spice-powder",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "五香粉（油酥）",
+        "en": "Five-spice powder (oil-flour paste)",
+        "fr": "Poudre cinq-épices (pâte à l'huile)"
+      }
+    },
+    {
+      "id": "oil-oil-paste",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "60g",
+        "en": "60g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "热油（油酥）",
+        "en": "Hot oil (oil-flour paste)",
+        "fr": "Huile chaude (pâte à l'huile)"
+      }
+    },
+    {
+      "id": "beef-filling",
+      "ingredient": "beef",
+      "amount": {
+        "cn": "400g",
+        "en": "400g",
+        "fr": "400 g"
+      },
+      "name": {
+        "cn": "碎牛肉",
+        "en": "Ground beef",
+        "fr": "Bœuf haché"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-water-filling",
+      "ingredient": "sichuan-peppercorn-water",
+      "amount": {
+        "cn": "100g（5g花椒加开水泡至晾凉）",
+        "en": "100g (made from 5g Sichuan peppercorns steeped in boiling water and cooled)",
+        "fr": "100 g (5 g de poivre du Sichuan infusés dans de l'eau bouillante refroidie)"
+      },
+      "name": {
+        "cn": "花椒水（肉馅）",
+        "en": "Sichuan peppercorn water (filling)",
+        "fr": "Eau infusée au poivre du Sichuan (farce)"
+      }
+    },
+    {
+      "id": "salt-filling",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "4g",
+        "en": "4g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "盐（肉馅）",
+        "en": "Salt (filling)",
+        "fr": "Sel (farce)"
+      }
+    },
+    {
+      "id": "sugar-filling",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "4g",
+        "en": "4g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "糖（肉馅）",
+        "en": "Sugar (filling)",
+        "fr": "Sucre (farce)"
+      }
+    },
+    {
+      "id": "white-pepper-filling",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "白胡椒粉（肉馅）",
+        "en": "Ground white pepper (filling)",
+        "fr": "Poivre blanc moulu (farce)"
+      }
+    },
+    {
+      "id": "light-soy-sauce-filling",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "生抽（肉馅）",
+        "en": "Light soy sauce (filling)",
+        "fr": "Sauce soja claire (farce)"
+      }
+    },
+    {
+      "id": "dark-soy-sauce-filling",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "老抽（肉馅）",
+        "en": "Dark soy sauce (filling)",
+        "fr": "Sauce soja foncée (farce)"
+      }
+    },
+    {
+      "id": "oyster-sauce-filling",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "蚝油（肉馅）",
+        "en": "Oyster sauce (filling)",
+        "fr": "Sauce huître (farce)"
+      }
+    },
+    {
+      "id": "egg-filling",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "1个",
+        "en": "1",
+        "fr": "1"
+      },
+      "name": {
+        "cn": "鸡蛋（肉馅）",
+        "en": "Egg (filling)",
+        "fr": "Œuf (farce)"
+      }
+    },
+    {
+      "id": "ginger-filling",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "姜末（肉馅）",
+        "en": "Minced ginger (filling)",
+        "fr": "Gingembre haché (farce)"
+      }
+    },
+    {
+      "id": "spiced-oil-filling",
+      "ingredient": "spiced-oil",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "香料油（肉馅）",
+        "en": "Spiced oil (filling)",
+        "fr": "Huile aromatisée aux épices (farce)"
+      }
+    },
+    {
+      "id": "sesame-oil-filling",
+      "ingredient": "sesame-oil",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "香油（肉馅）",
+        "en": "Sesame oil (filling)",
+        "fr": "Huile de sésame (farce)"
+      }
+    },
+    {
+      "id": "scallion-filling",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "葱花（包之前加入）",
+        "en": "Chopped scallions (added just before shaping)",
+        "fr": "Ciboule ciselée (ajoutée juste avant le façonnage)"
+      }
+    },
+    {
+      "id": "oil-frying",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量（多放）；原视频未标克数",
+        "en": "As needed (generous amount for shallow-frying); no weight specified in the video",
+        "fr": "Selon les besoins (quantité généreuse pour la cuisson à la poêle) ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（煎制用）",
+        "en": "Oil (for pan-frying)",
+        "fr": "Huile (pour la cuisson)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "金丝牛肉饼（爆汁宫廷牛肉饼）",
+      "steps": [
+        "制作面团：将500g中筋面粉与5g盐拌匀，分次加入300g清水揉成团，醒面10分钟后揉至光滑；分成10个剂子，揉圆搓成长条，表面抹油醒面2小时。",
+        "制作油酥：将40g中筋面粉、2g盐和1g五香粉混合，浇入60g烧热的油拌匀成油酥。",
+        "调制肉馅：400g碎牛肉分次搅打吸收100g晾凉的花椒水（5g花椒用开水泡凉），再加入4g盐、4g糖、1g白胡椒粉、20g生抽、10g老抽和10g蚝油拌匀；接着打入1个鸡蛋搅匀，加入20g姜末拌匀，再拌入40g香料油和10g香油抓匀。包制前加入200g葱花拌匀，将馅料分成10份。",
+        "包制成形：取出醒好的面剂子擀平并抻长，抹上油酥，在一端放上1份肉馅；一边拉抻一边交叉折叠卷起，卷到末端时用划条器将面皮划拉出细条，再继续卷起并按扁成饼坯。",
+        "煎制：锅中多放油，烧至170–180°C时下入饼坯，一面定型上色后翻面，转中小火煎至两面金黄即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "共可做10个牛肉饼；葱花需在包馅前再拌入肉馅。",
+        "煎制油温为170–180°C，中小火慢煎至两面金黄。"
+      ]
+    },
+    "en": {
+      "title": "Golden Shredded Beef Pie (Palace-Style Juicy Beef Pie)",
+      "steps": [
+        "Make the dough: Combine 500g all-purpose flour and 5g salt, gradually add 300g water, and knead into a dough. Rest for 10 minutes, then knead until smooth. Divide into 10 portions, roll into balls then into long strips, coat with oil, and rest for 2 hours.",
+        "Make the oil-flour paste: Mix 40g all-purpose flour, 2g salt, and 1g five-spice powder, then pour in 60g hot oil and stir into a smooth paste.",
+        "Prepare the filling: Mix 100g cooled Sichuan peppercorn water (5g peppercorns steeped in boiling water) into 400g ground beef until fully absorbed. Stir in 4g salt, 4g sugar, 1g white pepper, 20g light soy sauce, 10g dark soy sauce, and 10g oyster sauce. Mix in 1 egg, then 20g minced ginger, followed by 40g spiced oil and 10g sesame oil. Just before wrapping, fold in 200g chopped scallions and divide the filling into 10 portions.",
+        "Shape the pies: Flatten and stretch each rested dough strip, spread with oil-flour paste, and place one portion of filling at one end. Wrap by folding diagonally while gently stretching and rolling; near the end, score the tail of the dough into fine strands with a dough cutter, finish rolling, and press flat.",
+        "Pan-fry: Heat a generous amount of oil to 170–180°C, add the pies, flip once the bottom sets and colors, and pan-fry over medium-low heat until golden brown on both sides."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Yields 10 beef pies. Fold the chopped scallions into the filling only right before shaping.",
+        "Fry starting at an oil temperature of 170–180°C, then cook over medium-low heat until golden brown on both sides."
+      ]
+    },
+    "fr": {
+      "title": "Galette feuilletée au bœuf juteux (style palais)",
+      "steps": [
+        "Préparer la pâte : mélanger 500 g de farine et 5 g de sel, ajouter progressivement 300 g d'eau et pétrir en boule. Laisser reposer 10 minutes puis pétrir jusqu'à obtenir une pâte lisse. Diviser en 10 pâtons, former des boules puis des boudins, huiler et laisser reposer 2 heures.",
+        "Préparer la pâte à l'huile : mélanger 40 g de farine, 2 g de sel et 1 g de poudre cinq-épices, puis verser 60 g d'huile très chaude et mélanger.",
+        "Préparer la farce : incorporer 100 g d'eau infusée au poivre du Sichuan refroidie (5 g de poivre du Sichuan infusés dans de l'eau bouillante) dans 400 g de bœuf haché jusqu'à absorption complète. Ajouter 4 g de sel, 4 g de sucre, 1 g de poivre blanc, 20 g de sauce soja claire, 10 g de sauce soja foncée et 10 g de sauce huître. Incorporer 1 œuf, puis 20 g de gingembre haché, puis 40 g d'huile aromatisée aux épices et 10 g d'huile de sésame. Juste avant de garnir, mélanger 200 g de ciboule ciselée et diviser la farce en 10 portions.",
+        "Façonner : aplatir et étirer chaque boudin de pâte reposé, badigeonner de pâte à l'huile et déposer une portion de farce à une extrémité. Envelopper en repliant en biais tout en étirant et roulant ; vers la fin, inciser l'extrémité de la pâte en fins filaments à l'aide d'un coupe-pâte strié, finir de rouler et aplatir légèrement.",
+        "Cuire à la poêle : chauffer généreusement de l'huile à 170–180 °C, déposer les galettes, retourner dès que la face inférieure est prise et colorée, puis cuire à feu moyen-doux jusqu'à ce qu'elles soient bien dorées des deux côtés."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Donne 10 feuilletés au bœuf. Incorporer la ciboule ciselée à la farce juste avant le façonnage.",
+        "Commencer la cuisson dans une huile à 170–180 °C, puis cuire à feu moyen-doux jusqu'à ce que les deux faces soient dorées."
+      ]
+    }
+  }
+}

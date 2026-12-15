@@ -1,0 +1,99 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-melon-cake",
+  "tags": [
+    "dessert"
+  ],
+  "difficulty": 1.5,
+  "videoLink": "https://www.youtube.com/watch?v=OKq29JuBn6A",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "hami-melon",
+      "ingredient": "melon",
+      "amount": {
+        "cn": "1个",
+        "en": "1 whole melon",
+        "fr": "1 melon entier"
+      },
+      "name": {
+        "cn": "哈密瓜",
+        "en": "Hami melon",
+        "fr": "Melon Hami"
+      }
+    },
+    {
+      "id": "heavy-cream",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "200g",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "淡奶油",
+        "en": "Heavy whipping cream",
+        "fr": "Crème liquide entière"
+      }
+    },
+    {
+      "id": "icing-sugar",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "12g",
+        "en": "12 g",
+        "fr": "12 g"
+      }
+    },
+    {
+      "id": "sponge-cake",
+      "ingredient": "sponge-cake",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "蜜瓜蛋糕",
+      "steps": [
+        "准备1个哈密瓜，用勺子挖出果肉和瓜籽，果肉留出备用。",
+        "将200克淡奶油和12克糖粉一起打发。",
+        "在挖空的哈密瓜内依次放入一层蛋糕胚、一层打发奶油、一层水果和一层奶油，重复此步骤填满。",
+        "最后盖上哈密瓜顶盖，冷藏1小时即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "原视频未标明蛋糕胚用量，夹层水果使用挖出的哈密瓜果肉（也可按需搭配其他水果）。"
+      ]
+    },
+    "en": {
+      "title": "Melon Cake",
+      "steps": [
+        "Hollow out 1 Hami melon with a spoon to remove the seeds and flesh, setting the flesh aside.",
+        "Whip 200 g heavy cream with 12 g icing sugar.",
+        "Layer sponge cake, whipped cream, fruit, and whipped cream inside the hollowed melon, repeating the layers.",
+        "Cover with the melon top lid and refrigerate for 1 hour before serving."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Sponge cake weight is not specified in the video; the fruit layer uses the scooped melon flesh (or other fruit as desired)."
+      ]
+    },
+    "fr": {
+      "title": "Gâteau au melon",
+      "steps": [
+        "Évidez 1 melon Hami à la cuillère en retirant les graines et la chair, et réservez la chair.",
+        "Montez 200 g de crème liquide entière avec 12 g de sucre glace.",
+        "Montez le gâteau dans le melon évidé en alternant une couche de génoise, une couche de crème chantilly, une couche de fruits et une couche de crème, puis répétez.",
+        "Replacez le chapeau du melon et réfrigérez pendant 1 heure."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La quantité de génoise n'est pas précisée dans la vidéo ; la couche de fruits utilise la chair de melon prélevée (ou d'autres fruits selon l'envie)."
+      ]
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-ladyfingers",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=5TMNLJswx2A",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "cake-flour",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "90g",
+        "en": "90 g",
+        "fr": "90 g"
+      }
+    },
+    {
+      "id": "egg-yolk",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "60g",
+        "en": "60 g",
+        "fr": "60 g"
+      }
+    },
+    {
+      "id": "sugar-yolk",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "砂糖（蛋黄用）",
+        "en": "Sugar (for egg yolks)",
+        "fr": "Sucre (pour les jaunes d'œufs)"
+      }
+    },
+    {
+      "id": "egg-white",
+      "ingredient": "egg-white",
+      "amount": {
+        "cn": "105g",
+        "en": "105 g",
+        "fr": "105 g"
+      }
+    },
+    {
+      "id": "sugar-meringue",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "70g",
+        "en": "70 g",
+        "fr": "70 g"
+      },
+      "name": {
+        "cn": "砂糖（蛋白用）",
+        "en": "Sugar (for egg whites)",
+        "fr": "Sucre (pour les blancs d'œufs)"
+      }
+    },
+    {
+      "id": "lemon-juice",
+      "ingredient": "lemon-juice",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "柠檬汁（或白醋）",
+        "en": "Lemon juice (or white vinegar)",
+        "fr": "Jus de citron (ou vinaigre blanc)"
+      }
+    },
+    {
+      "id": "icing-sugar-dusting",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "手指饼干",
+      "steps": [
+        "蛋黄加入20克砂糖打发至颜色变浅，提起打蛋头呈堆叠状。",
+        "蛋白加入柠檬汁（或白醋），分三次加入70克砂糖打发至硬性发泡。",
+        "将打发好的蛋黄糊倒入蛋白霜中混合均匀，再筛入低筋面粉翻拌混合。",
+        "挤出6–8厘米长的条状，按需在表面筛一层糖粉，待吸收后再筛第二次。",
+        "放入170°C烤箱烘烤约15分钟。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "糖粉按需分两次筛在表面，第一次吸收后再筛第二次；柠檬汁可用等量白醋替代。"
+      ]
+    },
+    "en": {
+      "title": "Ladyfingers",
+      "steps": [
+        "Whip the egg yolks with 20 g sugar until pale and thick enough to ribbon and stack when the beater is lifted.",
+        "Add the lemon juice (or white vinegar) to the egg whites and whip while adding 70 g sugar in three additions until stiff peaks form.",
+        "Fold the whipped egg yolks into the meringue, then sift in the cake flour and fold until combined.",
+        "Pipe into 6–8 cm strips; dust with icing sugar as needed, wait for it to absorb, then dust a second time.",
+        "Bake at 170°C for about 15 minutes."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Dust with icing sugar twice as needed, applying the second dusting once the first is absorbed; white vinegar may replace lemon juice."
+      ]
+    },
+    "fr": {
+      "title": "Biscuits à la cuillère (Ladyfingers)",
+      "steps": [
+        "Fouettez les jaunes d'œufs avec 20 g de sucre jusqu'à ce qu'ils pâlissent et forment un ruban épais en retombant du fouet.",
+        "Ajoutez le jus de citron (ou le vinaigre blanc) aux blancs d'œufs et montez-les en incorporant 70 g de sucre en trois fois jusqu'au bec ferme.",
+        "Incorporez les jaunes montés dans la meringue, puis tamisez la farine à gâteau par-dessus et mélangez délicatement.",
+        "Pochez des bâtonnets de 6 à 8 cm ; saupoudrez de sucre glace selon les besoins, laissez absorber puis saupoudrez une seconde fois.",
+        "Enfournez à 170 °C pendant environ 15 minutes."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Tamisez le sucre glace en deux fois selon les besoins, en attendant que la première couche soit absorbée avant la seconde ; le jus de citron peut être remplacé par du vinaigre blanc."
+      ]
+    }
+  }
+}

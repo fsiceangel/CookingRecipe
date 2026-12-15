@@ -1,0 +1,231 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-chocolate-hazelnut-cake",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=ngoy6eYSP10",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "sponge-cake-base",
+      "ingredient": "sponge-cake",
+      "amount": {
+        "cn": "1个（6寸日式海绵蛋糕胚，不刷糖酒液版本，切3片）",
+        "en": "1 (6-inch Japanese sponge cake, unsoaked version, sliced into 3 layers)",
+        "fr": "1 (génoise japonaise de 15 cm / 6 pouces, version sans sirop préalable, tranchée en 3 disques)"
+      },
+      "name": {
+        "cn": "6寸日式海绵蛋糕胚",
+        "en": "6-inch Japanese sponge cake base",
+        "fr": "Base de génoise japonaise (6 pouces)"
+      }
+    },
+    {
+      "id": "hazelnut-praline",
+      "ingredient": "hazelnut",
+      "amount": {
+        "cn": "100g（熟）",
+        "en": "100 g (roasted)",
+        "fr": "100 g (torréfiées)"
+      },
+      "name": {
+        "cn": "榛子仁（巧克力榛子酱）",
+        "en": "Hazelnuts (chocolate hazelnut praline paste)",
+        "fr": "Noisettes (pâte chocolat-noisette)"
+      }
+    },
+    {
+      "id": "sugar-praline",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "细砂糖（巧克力榛子酱）",
+        "en": "Fine sugar (chocolate hazelnut praline paste)",
+        "fr": "Sucre fin (pâte chocolat-noisette)"
+      }
+    },
+    {
+      "id": "water-praline",
+      "ingredient": "water",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "清水（巧克力榛子酱）",
+        "en": "Water (chocolate hazelnut praline paste)",
+        "fr": "Eau (pâte chocolat-noisette)"
+      }
+    },
+    {
+      "id": "dark-chocolate-praline",
+      "ingredient": "dark-chocolate",
+      "amount": {
+        "cn": "30g（法芙娜加勒比黑巧克力）",
+        "en": "30 g (Valrhona Caraïbe dark chocolate)",
+        "fr": "30 g (chocolat noir Valrhona Caraïbe)"
+      },
+      "name": {
+        "cn": "黑巧克力（巧克力榛子酱）",
+        "en": "Dark chocolate (chocolate hazelnut praline paste)",
+        "fr": "Chocolat noir (pâte chocolat-noisette)"
+      }
+    },
+    {
+      "id": "salt-praline",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "0.75g（原描述作海盐0.75，或细盐0.5g）",
+        "en": "0.75 g (0.75 sea salt in description; or 0.5 g fine salt)",
+        "fr": "0,75 g (0,75 indiqué en description pour le sel de mer ; ou 0,5 g de sel fin)"
+      },
+      "name": {
+        "cn": "海盐/细盐（巧克力榛子酱）",
+        "en": "Sea salt or fine salt (chocolate hazelnut praline paste)",
+        "fr": "Sel de mer ou sel fin (pâte chocolat-noisette)"
+      }
+    },
+    {
+      "id": "dark-chocolate-cream",
+      "ingredient": "dark-chocolate",
+      "amount": {
+        "cn": "100g（法芙娜加勒比黑巧克力）",
+        "en": "100 g (Valrhona Caraïbe dark chocolate)",
+        "fr": "100 g (chocolat noir Valrhona Caraïbe)"
+      },
+      "name": {
+        "cn": "黑巧克力（巧克力奶油）",
+        "en": "Dark chocolate (whipped chocolate cream)",
+        "fr": "Chocolat noir (crème chantilly au chocolat)"
+      }
+    },
+    {
+      "id": "heavy-cream-chocolate",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "500g（蓝风车淡奶油；锅煮需多备20–30g补损耗）",
+        "en": "500 g (heavy cream; add 20–30 g extra if boiling in a pot to offset evaporation loss)",
+        "fr": "500 g (crème liquide entière ; ajouter 20 à 30 g en casserole pour compenser la perte)"
+      },
+      "name": {
+        "cn": "淡奶油（巧克力奶油）",
+        "en": "Heavy cream (whipped chocolate cream)",
+        "fr": "Crème liquide entière (crème chantilly au chocolat)"
+      }
+    },
+    {
+      "id": "sugar-cream",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "细砂糖（巧克力奶油）",
+        "en": "Fine sugar (whipped chocolate cream)",
+        "fr": "Sucre fin (crème chantilly au chocolat)"
+      }
+    },
+    {
+      "id": "water-syrup",
+      "ingredient": "water",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "凉开水（糖酒液）",
+        "en": "Cooled boiled water (soaking syrup)",
+        "fr": "Eau bouillie refroidie (sirop d’imbibage)"
+      }
+    },
+    {
+      "id": "kirsch-syrup",
+      "ingredient": "kirsch",
+      "amount": {
+        "cn": "20g（洛奇樱桃酒或朗姆酒）",
+        "en": "20 g (kirsch or rum)",
+        "fr": "20 g (kirsch ou rhum)"
+      },
+      "name": {
+        "cn": "樱桃酒或朗姆酒（糖酒液）",
+        "en": "Kirsch or rum (soaking syrup)",
+        "fr": "Kirsch ou rhum (sirop d’imbibage)"
+      }
+    },
+    {
+      "id": "cocoa-powder-dusting",
+      "ingredient": "cocoa-powder",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "可可粉（表面装饰）",
+        "en": "Cocoa powder (dusting)",
+        "fr": "Cacao en poudre (finition)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "巧克力榛子蛋糕",
+      "steps": [
+        "烘烤榛子：若使用生榛子，入烤箱160℃烤10分钟左右；或直接使用已烘烤熟的榛子仁。",
+        "熬糖拌榛子：锅中加入30g细砂糖和10g清水，中小火加热至焦糖色，倒入烘烤好的榛子拌匀，继续小火加热至深焦糖色。",
+        "打制巧克力榛子酱：离火倒在油纸上铺平，完全冷却后掰碎，放入破壁机加海盐搅打至细腻酱状或糊状；将30g黑巧克力隔热水融化后与榛子酱混合均匀。",
+        "制作巧克力奶油：碗中放入100g黑巧克力和30g细砂糖，将500g淡奶油煮开后倒入碗中静置5分钟，搅拌均匀；放凉后冷藏一夜（或隔冰水降温后冷冻2小时），再打发至接近硬挺的状态。",
+        "调配糖酒液：将50g凉开水与20g樱桃酒（或朗姆酒）混合均匀。",
+        "分层组装与装饰：第一层海绵蛋糕胚刷糖酒液，抹30g巧克力榛子酱和120g巧克力奶油；叠第二层蛋糕胚，重复刷糖酒液、抹30g巧克力榛子酱和120g巧克力奶油；盖上第三层蛋糕胚并刷糖酒液，用巧克力奶油抹面后用直径1.5cm小口裱花嘴裱花，最后表面撒可可粉即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "用普通家用破壁机磨榛子酱时，每次搅打后需等机器冷却再继续磨，直至呈细腻酱状。",
+        "用锅煮淡奶油时，建议比配方多加20–30g以抵消损耗；组装夹心每层用巧克力榛子酱30g、巧克力奶油120g，裱花使用小口直径1.5cm裱花嘴。"
+      ]
+    },
+    "en": {
+      "title": "Chocolate Hazelnut Cake",
+      "steps": [
+        "Roast hazelnuts: if starting with raw hazelnuts, bake at 160°C for about 10 minutes, or use pre-roasted hazelnuts.",
+        "Caramelize: heat 30 g sugar and 10 g water in a pan over medium-low heat to a caramel color, stir in the roasted hazelnuts, and continue cooking over low heat until deep caramel.",
+        "Blend the chocolate hazelnut paste: pour onto parchment paper, spread flat, and cool completely before breaking into pieces. Blend with the salt in a high-speed blender until smooth and pasty, then mix with 30 g melted dark chocolate (melted over hot water).",
+        "Make the whipped chocolate cream: place 100 g dark chocolate and 30 g sugar in a bowl, bring 500 g heavy cream to a boil, pour over the chocolate, let sit 5 minutes, and stir smooth. Cool and chill overnight (or chill over an ice bath then freeze for 2 hours), then whip until nearly stiff peaks.",
+        "Make the soaking syrup: combine 50 g cooled boiled water with 20 g kirsch (or rum).",
+        "Assemble and decorate: brush the first sponge layer with syrup and spread with 30 g chocolate hazelnut paste and 120 g chocolate cream; top with the second sponge layer and repeat with syrup, 30 g paste, and 120 g cream; place the third layer on top, brush with syrup, frost the cake with chocolate cream, pipe decorations using a 1.5 cm tip, and dust with cocoa powder."
+      ],
+      "notes": [
+        "Source: Jane's Kitchen.",
+        "When grinding praline in a household high-speed blender, pause between pulses to let the motor cool until the hazelnut paste becomes smooth.",
+        "If heating the heavy cream in a saucepan, add 20–30 g extra to account for cooking loss. Assembly uses 30 g chocolate hazelnut paste and 120 g chocolate cream per filling layer, and a 1.5 cm piping tip."
+      ]
+    },
+    "fr": {
+      "title": "Gâteau au chocolat et aux noisettes",
+      "steps": [
+        "Torréfier les noisettes : si elles sont crues, enfourner à 160 °C pendant environ 10 minutes, ou utiliser des noisettes déjà torréfiées.",
+        "Caraméliser : chauffer 30 g de sucre et 10 g d’eau à feu moyen-doux jusqu’à coloration caramel, incorporer les noisettes et poursuivre à feu doux jusqu’à obtenir un caramel foncé.",
+        "Réaliser la pâte chocolat-noisette : étaler sur du papier sulfurisé, laisser refroidir complètement puis casser en morceaux. Mixer avec le sel jusqu’à obtenir une pâte lisse, puis incorporer 30 g de chocolat noir fondu au bain-marie.",
+        "Préparer la crème chantilly au chocolat : placer 100 g de chocolat noir et 30 g de sucre dans un bol, verser 500 g de crème liquide portée à ébullition, laisser reposer 5 minutes et mélanger. Refroidir et réfrigérer toute une nuit (ou refroidir sur bain de glace puis placer 2 heures au congélateur), puis monter jusqu’à consistance presque ferme.",
+        "Préparer le sirop : mélanger 50 g d’eau bouillie refroidie avec 20 g de kirsch (ou de rhum).",
+        "Monter et décorer : imbiber le premier disque de génoise de sirop, garnir de 30 g de pâte chocolat-noisette et 120 g de crème au chocolat ; poser le deuxième disque et répéter l’opération ; couvrir du troisième disque, imbiber, masquer de crème au chocolat, pocher avec une douille de 1,5 cm et saupoudrer de cacao en poudre."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Avec un blender domestique, faire des pauses entre chaque broyage pour laisser refroidir le moteur jusqu’à obtenir une pâte de noisette bien lisse.",
+        "Si vous faites bouillir la crème en casserole, prévoir 20 à 30 g supplémentaires pour compenser l’évaporation. Montage : 30 g de pâte chocolat-noisette et 120 g de crème chocolat par couche, et douille de 1,5 cm de diamètre."
+      ]
+    }
+  }
+}

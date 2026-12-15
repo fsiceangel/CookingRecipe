@@ -1,0 +1,294 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-crispy-fried-eggplant",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=nQ-oAPQm6nI",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "eggplant",
+      "ingredient": "eggplant",
+      "amount": {
+        "cn": "1个",
+        "en": "1",
+        "fr": "1"
+      },
+      "name": {
+        "cn": "紫皮茄子",
+        "en": "Purple eggplant",
+        "fr": "Aubergine violette"
+      }
+    },
+    {
+      "id": "water-mist",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（喷湿茄子用）",
+        "en": "Water (for misting eggplant)",
+        "fr": "Eau (pour vaporiser l'aubergine)"
+      }
+    },
+    {
+      "id": "cornstarch-coating",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "干淀粉",
+        "en": "Dry cornstarch",
+        "fr": "Fécule de maïs sèche"
+      }
+    },
+    {
+      "id": "oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（油炸及炒香用）",
+        "en": "Oil (for deep-frying and sautéing)",
+        "fr": "Huile (pour la friture et la cuisson des aromates)"
+      }
+    },
+    {
+      "id": "dried-chili-segments",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "干辣椒段",
+        "en": "Dried chili segments",
+        "fr": "Piments séchés en tronçons"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "花椒",
+        "en": "Sichuan peppercorns",
+        "fr": "Poivre du Sichuan"
+      }
+    },
+    {
+      "id": "green-sichuan-peppercorn",
+      "ingredient": "green-sichuan-peppercorn",
+      "amount": {
+        "cn": "1g（可选）",
+        "en": "1g (optional)",
+        "fr": "1 g (facultatif)"
+      },
+      "name": {
+        "cn": "麻椒（可选）",
+        "en": "Green Sichuan peppercorns (optional)",
+        "fr": "Poivre du Sichuan vert (facultatif)"
+      }
+    },
+    {
+      "id": "scallion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "葱花",
+        "en": "Chopped scallion",
+        "fr": "Ciboule ciselée"
+      }
+    },
+    {
+      "id": "ginger",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "姜末",
+        "en": "Minced ginger",
+        "fr": "Gingembre haché"
+      }
+    },
+    {
+      "id": "light-soy-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "酱油（碗汁）",
+        "en": "Soy sauce (sauce)",
+        "fr": "Sauce soja (sauce)"
+      }
+    },
+    {
+      "id": "oyster-sauce",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "蚝油（碗汁）",
+        "en": "Oyster sauce (sauce)",
+        "fr": "Sauce huître (sauce)"
+      }
+    },
+    {
+      "id": "sugar-sauce",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "白糖（碗汁）",
+        "en": "White sugar (sauce)",
+        "fr": "Sucre blanc (sauce)"
+      }
+    },
+    {
+      "id": "aged-vinegar-sauce",
+      "ingredient": "aged-vinegar",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "陈醋（碗汁）",
+        "en": "Aged vinegar (sauce)",
+        "fr": "Vinaigre vieilli (sauce)"
+      }
+    },
+    {
+      "id": "water-sauce",
+      "ingredient": "water",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "清水（碗汁）",
+        "en": "Water (sauce)",
+        "fr": "Eau (sauce)"
+      }
+    },
+    {
+      "id": "garlic",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "蒜末",
+        "en": "Minced garlic",
+        "fr": "Ail haché"
+      }
+    },
+    {
+      "id": "cilantro",
+      "ingredient": "cilantro",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "香菜",
+        "en": "Cilantro",
+        "fr": "Coriandre fraîche"
+      }
+    },
+    {
+      "id": "white-sesame-seeds",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "白芝麻",
+        "en": "White sesame seeds",
+        "fr": "Graines de sésame blanc"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "风味茄子",
+      "steps": [
+        "紫皮茄子纵切一分为四，再切成菱形薄片；表面喷水后裹上干淀粉，如此反复几次。",
+        "油温升至210°C开大火，下入茄子炸约1–2分钟至微黄后捞出。",
+        "维持210°C油温开大火复炸约30秒，至茄子边缘焦黄捞出控油。",
+        "将酱油、蚝油、白糖、陈醋与清水混合成碗汁。另起锅烧油，下入干辣椒段、花椒、可选麻椒、葱花和姜末煸香，倒入碗汁大火煮开后转小火熬煮至浓稠。",
+        "关火，倒入炸好的茄子迅速翻拌均匀，再撒入蒜末、香菜和白芝麻拌匀即可出锅。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "重复“喷水—裹干淀粉”数次能让茄子外衣更酥脆；二次高温复炸（210°C）可逼出多余油脂并使边缘焦脆。"
+      ]
+    },
+    "en": {
+      "title": "Crispy Sweet-and-Sour Fried Eggplant (Fengwei Eggplant)",
+      "steps": [
+        "Quarter the purple eggplant lengthwise and slice thinly on the bias into diamond shapes; mist lightly with water and toss with dry cornstarch, repeating the mist-and-coat process several times.",
+        "Heat oil to 210°C over high heat and fry the coated eggplant for 1–2 minutes until pale golden; remove and drain.",
+        "Return the eggplant to 210°C oil over high heat for a second fry of about 30 seconds until the edges are crisp and browned, then drain.",
+        "Whisk the soy sauce, oyster sauce, sugar, aged vinegar, and 30g water into a sauce. Heat a little oil in a wok, sauté the dried chili segments, Sichuan peppercorns, optional green Sichuan peppercorns, chopped scallion, and minced ginger until fragrant, pour in the sauce, bring to a boil over high heat, and simmer on low until thickened.",
+        "Turn off the heat, add the fried eggplant and toss to coat evenly, then sprinkle in the minced garlic, cilantro, and white sesame seeds and toss again before serving."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Repeating the water-mist and dry-starch coating creates a thicker, crisper crust, while double-frying at 210°C keeps the eggplant light and crunchy."
+      ]
+    },
+    "fr": {
+      "title": "Aubergines croustillantes aigres-douces (Fengwei Qiezi)",
+      "steps": [
+        "Coupez l'aubergine violette en quatre dans la longueur puis en fines lamelles en biais ; vaporisez d'eau et enrobez de fécule de maïs sèche à plusieurs reprises.",
+        "Faites frire dans l'huile à 210 °C à feu vif pendant 1 à 2 minutes jusqu'à légère coloration dorée, puis égouttez.",
+        "Plongez de nouveau les aubergines dans l'huile à 210 °C à feu vif pendant environ 30 secondes jusqu'à ce que les bords soient dorés et croustillants, puis égouttez.",
+        "Mélangez la sauce soja, la sauce huître, le sucre, le vinaigre vieilli et 30 g d'eau. Chauffez un peu d'huile dans un wok, faites revenir les piments séchés, les poivres du Sichuan, la ciboule et le gingembre haché, versez la sauce, portez à ébullition à feu vif puis laissez épaissir à feu doux.",
+        "Coupez le feu, incorporez les aubergines frites pour bien les enrober, puis ajoutez l'ail haché, la coriandre et le sésame blanc et mélangez une dernière fois."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Répéter la vaporisation d'eau et l'enrobage de fécule sèche donne une croûte plus croustillante ; la double friture à 210 °C garde l'aubergine bien croquante."
+      ]
+    }
+  }
+}

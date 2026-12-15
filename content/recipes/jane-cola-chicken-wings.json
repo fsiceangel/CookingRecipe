@@ -1,0 +1,214 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-cola-chicken-wings",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=m9KDTUBk_ik",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "chicken-wings-main",
+      "ingredient": "chicken-wings",
+      "amount": {
+        "cn": "500g（约10–12个）",
+        "en": "500 g (about 10–12 wings)",
+        "fr": "500 g (environ 10 à 12 ailes)"
+      }
+    },
+    {
+      "id": "salt-marinade",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "盐（腌料）",
+        "en": "Salt (marinade)",
+        "fr": "Sel (marinade)"
+      }
+    },
+    {
+      "id": "white-pepper-marinade",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "1g",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "白胡椒粉（腌料）",
+        "en": "White pepper powder (marinade)",
+        "fr": "Poivre blanc moulu (marinade)"
+      }
+    },
+    {
+      "id": "light-soy-sauce-marinade",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "生抽（腌料）",
+        "en": "Light soy sauce (marinade)",
+        "fr": "Sauce soja claire (marinade)"
+      }
+    },
+    {
+      "id": "cooking-wine-marinade",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "料酒（腌料）",
+        "en": "Cooking wine (marinade)",
+        "fr": "Vin de cuisine (marinade)"
+      }
+    },
+    {
+      "id": "oil-pan-fry",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "植物油（煎制用）",
+        "en": "Vegetable oil (for searing)",
+        "fr": "Huile végétale (pour saisir)"
+      }
+    },
+    {
+      "id": "ginger-aromatics",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "姜片",
+        "en": "Sliced ginger",
+        "fr": "Gingembre en tranches"
+      }
+    },
+    {
+      "id": "star-anise-aromatics",
+      "ingredient": "star-anise",
+      "amount": {
+        "cn": "1个",
+        "en": "1 whole",
+        "fr": "1 étoile"
+      },
+      "name": {
+        "cn": "八角",
+        "en": "Star anise",
+        "fr": "Badiane (anis étoilé)"
+      }
+    },
+    {
+      "id": "cooking-wine-braise",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "料酒（烹煮）",
+        "en": "Cooking wine (braising)",
+        "fr": "Vin de cuisine (cuisson)"
+      }
+    },
+    {
+      "id": "light-soy-sauce-braise",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "生抽（烹煮）",
+        "en": "Light soy sauce (braising)",
+        "fr": "Sauce soja claire (cuisson)"
+      }
+    },
+    {
+      "id": "cola-braise",
+      "ingredient": "cola",
+      "amount": {
+        "cn": "1罐（330g）",
+        "en": "1 can (330 g)",
+        "fr": "1 canette (330 g)"
+      }
+    },
+    {
+      "id": "sesame-seeds-garnish",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数（熟）",
+        "en": "As needed; no weight specified in the video (toasted)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (torréfiées)"
+      },
+      "name": {
+        "cn": "熟白芝麻（撒面）",
+        "en": "Toasted white sesame seeds (garnish)",
+        "fr": "Graines de sésame blanc torréfiées (finition)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "可乐鸡翅",
+      "steps": [
+        "处理鸡翅：鸡翅泡清水1小时泡出血水，挤一下血管后沥干水分，再用厨房纸擦干。",
+        "腌制：加入盐、白胡椒粉、10g生抽和10g料酒揉搓均匀，冷藏腌制2小时（过夜更佳；赶时间也可腌30分钟）。",
+        "煸香香料与煎鸡翅：锅中倒入植物油，下姜片和八角小火煸至姜片微黄；放入鸡翅中火煎至两面金黄。",
+        "调味焖煮：淋入20g料酒翻炒两下，再淋入20g生抽翻炒两下；倒入可乐大火煮开后加盖转小火煮约15分钟。",
+        "收汁出锅：出锅前开大火将汤汁收浓，盛盘撒上熟白芝麻即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "冷藏腌制2小时或过夜更佳；若赶时间可腌30分钟，但中心入味稍差。"
+      ]
+    },
+    "en": {
+      "title": "Cola Chicken Wings",
+      "steps": [
+        "Prep the wings: soak chicken wings in plain water for 1 hour to draw out blood, press along the veins, drain, and pat dry with paper towels.",
+        "Marinate: rub the wings with salt, white pepper, 10 g light soy sauce, and 10 g cooking wine, then refrigerate for 2 hours (overnight is best, or 30 minutes if pressed for time).",
+        "Sear with aromatics: add vegetable oil to a pan, fry sliced ginger and star anise over low heat until the ginger turns lightly golden, then add the wings and sear over medium heat until golden on both sides.",
+        "Braise in cola: pour in 20 g cooking wine and toss briefly, then add 20 g light soy sauce and toss briefly. Pour in the cola, bring to a boil over high heat, cover, and simmer over low heat for about 15 minutes.",
+        "Reduce and serve: uncover and reduce the sauce until thickened before serving, then sprinkle with toasted white sesame seeds."
+      ],
+      "notes": [
+        "Source: Jane's Kitchen.",
+        "Chilled marination for 2 hours or overnight gives the best flavor; 30 minutes works when rushed, though the center will be slightly less seasoned."
+      ]
+    },
+    "fr": {
+      "title": "Ailes de poulet au cola",
+      "steps": [
+        "Préparer les ailes : faire tremper les ailes 1 heure dans l’eau claire pour dégorger le sang, presser les veines, égoutter et essuyer avec du papier absorbant.",
+        "Mariner : masser avec le sel, le poivre blanc, 10 g de sauce soja claire et 10 g de vin de cuisine, puis réfrigérer 2 heures (idéalement toute une nuit, ou 30 minutes si pressé).",
+        "Saisir avec les aromates : chauffer l’huile végétale, faire revenir le gingembre et la badiane à feu doux jusqu’à légère coloration du gingembre, puis ajouter les ailes et saisir à feu moyen des deux côtés jusqu’à coloration dorée.",
+        "Mijoter au cola : déglacer avec 20 g de vin de cuisine puis 20 g de sauce soja claire en remuant brièvement à chaque ajout. Verser le cola, porter à ébullition à feu vif, couvrir et laisser mijoter à feu doux environ 15 minutes.",
+        "Réduire et servir : faire réduire la sauce jusqu’à consistance sirupeuse avant de servir, puis parsemer de graines de sésame blanc torréfiées."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Mariner au frais pendant 2 heures ou toute une nuit donne un meilleur résultat ; 30 minutes suffisent si vous êtes pressé mais l’intérieur sera un peu moins assaisonné."
+      ]
+    }
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-hot-and-sour-soup",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=Yr9aC2DLioI",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "shiitake-mushroom",
+      "ingredient": "shiitake-mushroom",
+      "amount": {
+        "cn": "50克",
+        "en": "50 g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "wood-ear-mushroom",
+      "ingredient": "wood-ear-mushroom",
+      "amount": {
+        "cn": "50克",
+        "en": "50 g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "tofu",
+      "ingredient": "tofu",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "内酯豆腐",
+        "en": "Silken (lactone) tofu",
+        "fr": "Tofu soyeux (au lactone)"
+      }
+    },
+    {
+      "id": "ham",
+      "ingredient": "ham",
+      "amount": {
+        "cn": "50克",
+        "en": "50 g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "enoki-mushroom",
+      "ingredient": "enoki-mushroom",
+      "amount": {
+        "cn": "50克",
+        "en": "50 g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "daylily",
+      "ingredient": "daylily",
+      "amount": {
+        "cn": "25克",
+        "en": "25 g",
+        "fr": "25 g"
+      }
+    },
+    {
+      "id": "egg",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "1个",
+        "en": "1",
+        "fr": "1"
+      }
+    },
+    {
+      "id": "scallion-aromatics",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱花（爆香用）",
+        "en": "Chopped scallions (for aromatics)",
+        "fr": "Cébette hachée (pour faire revenir)"
+      }
+    },
+    {
+      "id": "garlic",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蒜末",
+        "en": "Minced garlic",
+        "fr": "Ail haché"
+      }
+    },
+    {
+      "id": "oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "底油",
+        "en": "Cooking oil",
+        "fr": "Huile de cuisson"
+      }
+    },
+    {
+      "id": "aged-vinegar",
+      "ingredient": "aged-vinegar",
+      "amount": {
+        "cn": "50克",
+        "en": "50 g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "light-soy-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "15克",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "生抽",
+        "en": "Light soy sauce",
+        "fr": "Sauce soja claire"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "3克",
+        "en": "3 g",
+        "fr": "3 g"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "4克",
+        "en": "4 g",
+        "fr": "4 g"
+      }
+    },
+    {
+      "id": "white-pepper",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "5克",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "白胡椒粉",
+        "en": "White pepper powder",
+        "fr": "Poivre blanc moulu"
+      }
+    },
+    {
+      "id": "water-soup",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（煮汤用）",
+        "en": "Water (for soup)",
+        "fr": "Eau (pour la soupe)"
+      }
+    },
+    {
+      "id": "potato-starch",
+      "ingredient": "potato-starch",
+      "amount": {
+        "cn": "15克",
+        "en": "15 g",
+        "fr": "15 g"
+      }
+    },
+    {
+      "id": "water-slurry",
+      "ingredient": "water",
+      "amount": {
+        "cn": "45克",
+        "en": "45 g",
+        "fr": "45 g"
+      },
+      "name": {
+        "cn": "清水（调水淀粉用）",
+        "en": "Water (for starch slurry)",
+        "fr": "Eau (pour la liaison)"
+      }
+    },
+    {
+      "id": "sesame-oil",
+      "ingredient": "sesame-oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "scallion-garnish",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱花（出锅用）",
+        "en": "Chopped scallions (for garnish)",
+        "fr": "Cébette hachée (pour la finition)"
+      }
+    },
+    {
+      "id": "cilantro",
+      "ingredient": "cilantro",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "酸辣汤",
+      "steps": [
+        "准备所有主配料并切丝；将陈醋、生抽、盐、糖和白胡椒粉混合成料汁；另将土豆淀粉与45克清水调成水淀粉备用。",
+        "起锅加入底油，爆香葱花和蒜末后，放入香菇煸炒。",
+        "趁锅内油温较高时倒入料汁和适量清水，大火烧开。",
+        "下入木耳、内酯豆腐、火腿、金针菇和黄花菜，转小火煮5分钟，期间轻轻推动并尝一下咸淡。",
+        "淋入调好的水淀粉勾芡。",
+        "保持小火，一边缓缓淋入打散的蛋液一边轻轻搅拌形成蛋花。",
+        "关火后淋入香油，撒上葱花和香菜即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "煮汤用的清水以及底油、蒜末、葱花、香菜、香油在原文字说明中未标明具体克数，按需适量使用即可。"
+      ]
+    },
+    "en": {
+      "title": "Hot and Sour Soup",
+      "steps": [
+        "Prepare and shred the main ingredients. Mix aged vinegar, light soy sauce, salt, sugar, and white pepper into a seasoning sauce, and stir potato starch with 45 g water into a slurry.",
+        "Heat a little cooking oil in a pot, sauté chopped scallions and minced garlic until fragrant, then add shiitake mushrooms and stir-fry.",
+        "While the oil temperature is still high, pour in the seasoning sauce and soup water, and bring to a boil over high heat.",
+        "Add wood ear mushrooms, silken tofu, ham, enoki mushrooms, and daylily buds. Simmer over low heat for 5 minutes, stirring gently and tasting for seasoning.",
+        "Stir in the potato starch slurry to thicken the soup.",
+        "Over low heat, slowly drizzle in the beaten egg while stirring gently to form egg ribbons.",
+        "Finish with sesame oil, chopped scallions, and cilantro before serving."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Exact weights for the soup water, cooking oil, minced garlic, scallions, cilantro, and sesame oil are not specified in the video description; adjust to taste."
+      ]
+    },
+    "fr": {
+      "title": "Soupe aigre-piquante",
+      "steps": [
+        "Préparez et taillez les ingrédients en lanières. Mélangez le vinaigre vieilli, la sauce soja claire, le sel, le sucre et le poivre blanc pour la sauce, puis délayez la fécule de pomme de terre dans 45 g d'eau.",
+        "Faites chauffer un fond d'huile dans une casserole, faites revenir la cébette hachée et l'ail jusqu'à ce qu'ils soient parfumés, puis ajoutez les shiitakés et faites-les sauter.",
+        "Lorsque l'huile est bien chaude, versez le mélange d'assaisonnement et l'eau pour le bouillon, puis portez à ébullition à feu vif.",
+        "Ajoutez les champignons noirs, le tofu soyeux, le jambon, les champignons enoki et les boutons d'hémérocalle. Laissez mijoter 5 minutes à feu doux en remuant délicatement et rectifiez l'assaisonnement.",
+        "Incorporez la fécule délayée pour épaissir la soupe.",
+        "À feu doux, versez l'œuf battu en filet tout en remuant doucement pour former des filaments.",
+        "Hors du feu, ajoutez l'huile de sésame, la cébette hachée et la coriandre avant de servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Les quantités exactes d'eau pour le bouillon, d'huile, d'ail haché, de cébette, de coriandre et d'huile de sésame ne sont pas précisées dans la description d'origine ; ajustez selon vos besoins."
+      ]
+    }
+  }
+}

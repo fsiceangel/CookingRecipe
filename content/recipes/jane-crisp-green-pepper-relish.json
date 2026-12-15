@@ -1,0 +1,162 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-crisp-green-pepper-relish",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 1,
+  "videoLink": "https://www.youtube.com/watch?v=SJPsiNE6i6c",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "green-pepper",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "青椒",
+        "en": "Green pepper",
+        "fr": "Piment vert"
+      }
+    },
+    {
+      "id": "scallion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "小葱",
+        "en": "Scallion",
+        "fr": "Ciboule"
+      }
+    },
+    {
+      "id": "garlic",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "大蒜",
+        "en": "Garlic",
+        "fr": "Ail"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "少许；原视频未标克数",
+        "en": "A pinch; no weight specified in the video",
+        "fr": "Une pincée ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐",
+        "en": "Salt",
+        "fr": "Sel"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-powder",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "少许；原视频未标克数",
+        "en": "A pinch; no weight specified in the video",
+        "fr": "Une pincée ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "花椒粉",
+        "en": "Ground Sichuan peppercorn",
+        "fr": "Poivre du Sichuan moulu"
+      }
+    },
+    {
+      "id": "hot-oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "热油",
+        "en": "Hot oil",
+        "fr": "Huile chaude"
+      }
+    },
+    {
+      "id": "soy-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "一点；原视频未标克数",
+        "en": "A little; no weight specified in the video",
+        "fr": "Un peu ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "酱油",
+        "en": "Soy sauce",
+        "fr": "Sauce soja"
+      }
+    },
+    {
+      "id": "aged-vinegar",
+      "ingredient": "aged-vinegar",
+      "amount": {
+        "cn": "一点；原视频未标克数",
+        "en": "A little; no weight specified in the video",
+        "fr": "Un peu ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "陈醋",
+        "en": "Aged vinegar",
+        "fr": "Vinaigre vieilli"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "清爽青椒葱蒜小菜",
+      "steps": [
+        "将青椒、小葱和大蒜放入料理机打碎。",
+        "加入少许盐和少许花椒粉，泼入热油激出香味。",
+        "再加入一点酱油和一点陈醋，拌匀即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "本品为视频简介中附带的清爽小菜，所有食材克数均未在原文标明。"
+      ]
+    },
+    "en": {
+      "title": "Refreshing Chopped Green Pepper Relish",
+      "steps": [
+        "Pulse the green pepper, scallion, and garlic in a food processor until finely chopped.",
+        "Add a pinch of salt and ground Sichuan peppercorn, then pour hot oil over the mixture.",
+        "Add a splash of soy sauce and aged vinegar, and mix well to serve."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Included in the video description as a refreshing side dish; no exact ingredient weights are stated."
+      ]
+    },
+    "fr": {
+      "title": "Condiment frais aux piments verts, ciboule et ail",
+      "steps": [
+        "Hachez finement le piment vert, la ciboule et l'ail au robot culinaire.",
+        "Ajoutez une pincée de sel et de poivre du Sichuan moulu, puis versez de l'huile très chaude par-dessus.",
+        "Ajoutez un filet de sauce soja et de vinaigre vieilli, puis mélangez bien."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Plat d'accompagnement rafraîchissant fourni dans la description de la vidéo ; aucun poids exact n'est précisé."
+      ]
+    }
+  }
+}

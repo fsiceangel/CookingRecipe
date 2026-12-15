@@ -1,0 +1,185 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-yuanxiao-three-fillings",
+  "tags": [
+    "dessert"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=ctur7n946ZU",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "glutinous-rice-flour",
+      "ingredient": "glutinous-rice-flour",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "水磨糯米粉",
+        "en": "Water-milled glutinous rice flour",
+        "fr": "Farine de riz gluant moulue à l'eau"
+      }
+    },
+    {
+      "id": "water",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "水（沾水及煮制用）",
+        "en": "Water (for dipping and boiling)",
+        "fr": "Eau (pour tremper et pocher)"
+      }
+    },
+    {
+      "id": "dark-chocolate",
+      "ingredient": "dark-chocolate",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "黑巧克力（巧克力榛子馅；原视频用法芙娜加勒比）",
+        "en": "Dark chocolate (for chocolate hazelnut filling; Valrhona Caraïbe used)",
+        "fr": "Chocolat noir (pour farce chocolat-noisette ; Valrhona Caraïbe utilisé)"
+      }
+    },
+    {
+      "id": "heavy-cream",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "淡奶油（巧克力榛子馅；原视频用蓝风车）",
+        "en": "Heavy cream (for chocolate hazelnut filling)",
+        "fr": "Crème liquide entière (pour farce chocolat-noisette)"
+      }
+    },
+    {
+      "id": "hazelnut-paste",
+      "ingredient": "hazelnut-paste",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "榛子酱（巧克力榛子馅，带颗粒感更佳）",
+        "en": "Hazelnut paste (for chocolate hazelnut filling, crunchy preferred)",
+        "fr": "Pâte de noisette (pour farce chocolat-noisette, idéalement avec éclats)"
+      }
+    },
+    {
+      "id": "red-bean-paste-rose",
+      "ingredient": "red-bean-paste",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "红豆沙（玫瑰豆沙馅，带颗粒感更佳）",
+        "en": "Red bean paste (for rose red bean filling, textured preferred)",
+        "fr": "Pâte de haricots rouges (pour farce rose-haricots rouges, avec texture)"
+      }
+    },
+    {
+      "id": "rose-jam",
+      "ingredient": "rose-jam",
+      "amount": {
+        "cn": "25g",
+        "en": "25g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "玫瑰酱（玫瑰豆沙馅）",
+        "en": "Rose petal jam (for rose red bean filling)",
+        "fr": "Confiture de pétales de rose (pour farce rose-haricots rouges)"
+      }
+    },
+    {
+      "id": "hawthorn-jam",
+      "ingredient": "hawthorn-jam",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "山楂酱（山楂馅）",
+        "en": "Hawthorn jam (for hawthorn filling)",
+        "fr": "Confiture d'aubépine (pour farce à l'aubépine)"
+      }
+    },
+    {
+      "id": "red-bean-paste-hawthorn",
+      "ingredient": "red-bean-paste",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "红豆沙（山楂馅）",
+        "en": "Red bean paste (for hawthorn filling)",
+        "fr": "Pâte de haricots rouges (pour farce à l'aubépine)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "三味元宵（巧克力榛子、玫瑰豆沙、山楂）",
+      "steps": [
+        "制作巧克力榛子馅：50g黑巧克力切碎，50g淡奶油煮开后倒入巧克力中静置5分钟，拌匀后加入50g榛子酱混合，冷冻变硬后搓成15g一个的圆球。",
+        "制作玫瑰豆沙馅：将25g玫瑰酱过滤掉多余糖浆，与50g红豆沙混合均匀，搓成15g一个的圆球。",
+        "制作山楂馅：将50g山楂酱与50g红豆沙混合均匀，搓成15g一个的圆球。",
+        "滚制元宵：将馅料球放入水磨糯米粉中滚几圈，捞出后放入水中快速浸过再捞出，重新放回糯米粉中滚几圈；如此重复6–7次，直到滚成大元宵。",
+        "煮制：水开后下入元宵，用勺子轻推防止粘底，煮约7–10分钟至元宵全部浮起即可捞出。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "三种馅料均搓成15g一个的圆球；水磨糯米粉与水的用量未标注。",
+        "原视频巧克力榛子馅选用带颗粒感的榛子酱，玫瑰豆沙馅选用带颗粒感的红豆沙。"
+      ]
+    },
+    "en": {
+      "title": "Yuanxiao with Three Fillings (Chocolate Hazelnut, Rose Red Bean, Hawthorn)",
+      "steps": [
+        "Make the chocolate hazelnut filling: chop 50g dark chocolate; bring 50g heavy cream to a boil, pour over the chocolate, let sit 5 minutes, and stir smooth. Mix in 50g hazelnut paste, freeze until firm, and roll into 15g balls.",
+        "Make the rose red bean filling: strain excess syrup from 25g rose petal jam, mix thoroughly with 50g red bean paste, and roll into 15g balls.",
+        "Make the hawthorn filling: mix 50g hawthorn jam with 50g red bean paste until combined, and roll into 15g balls.",
+        "Coat the yuanxiao: roll the filling balls in water-milled glutinous rice flour, lift out, dip quickly into water and remove immediately, then roll in the flour again; repeat 6–7 times until plump yuanxiao form.",
+        "Cook: drop the yuanxiao into boiling water, gently push with a spoon to prevent sticking, and boil for about 7–10 minutes until they float to the surface."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "All three fillings are portioned into 15g balls; exact quantities for water-milled glutinous rice flour and water are not specified.",
+        "The author notes that crunchy hazelnut paste and textured red bean paste give the best result."
+      ]
+    },
+    "fr": {
+      "title": "Yuanxiao aux trois farces (chocolat-noisette, rose-haricots rouges, aubépine)",
+      "steps": [
+        "Préparer la farce chocolat-noisette : hacher 50 g de chocolat noir ; porter 50 g de crème liquide entière à ébullition, verser sur le chocolat, laisser reposer 5 minutes et lisser. Incorporer 50 g de pâte de noisette, congeler jusqu'à raffermissement et former des boules de 15 g.",
+        "Préparer la farce rose-haricots rouges : égoutter l'excédent de sirop de 25 g de confiture de pétales de rose, mélanger avec 50 g de pâte de haricots rouges et former des boules de 15 g.",
+        "Préparer la farce à l'aubépine : mélanger 50 g de confiture d'aubépine avec 50 g de pâte de haricots rouges et former des boules de 15 g.",
+        "Façonner les yuanxiao : rouler les boules de farce dans la farine de riz gluant moulue à l'eau, les plonger très brièvement dans l'eau puis les rouler de nouveau dans la farine ; répéter 6 à 7 fois jusqu'à obtenir de gros yuanxiao.",
+        "Cuire : plonger les yuanxiao dans l'eau bouillante, remuer doucement avec une cuillère pour éviter qu'ils n'attachent et cuire 7 à 10 minutes jusqu'à ce qu'ils remontent à la surface."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Les trois farces sont façonnées en boules de 15 g ; les quantités de farine de riz gluant moulue à l'eau et d'eau ne sont pas précisées.",
+        "L'auteure recommande une pâte de noisette avec éclats et une pâte de haricots rouges avec texture."
+      ]
+    }
+  }
+}

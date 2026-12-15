@@ -1,0 +1,177 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-classic-tiramisu",
+  "tags": [
+    "dessert"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=1X8aFbMs1z4",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "mascarpone",
+      "ingredient": "mascarpone",
+      "amount": {
+        "cn": "250g",
+        "en": "250 g",
+        "fr": "250 g"
+      }
+    },
+    {
+      "id": "egg-yolk",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "45g",
+        "en": "45 g",
+        "fr": "45 g"
+      }
+    },
+    {
+      "id": "egg-white",
+      "ingredient": "egg-white",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "0.5g",
+        "en": "0.5 g",
+        "fr": "0,5 g"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "35g",
+        "en": "35 g",
+        "fr": "35 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Caster sugar",
+        "fr": "Sucre fin"
+      }
+    },
+    {
+      "id": "instant-coffee-liqueur",
+      "ingredient": "instant-coffee",
+      "amount": {
+        "cn": "6g",
+        "en": "6 g",
+        "fr": "6 g"
+      },
+      "name": {
+        "cn": "意利中度烘焙速溶咖啡（咖啡酒用）",
+        "en": "Illy medium-roast instant coffee (for coffee liqueur)",
+        "fr": "Café soluble Illy torréfaction moyenne (pour la liqueur de café)"
+      }
+    },
+    {
+      "id": "boiling-water-liqueur",
+      "ingredient": "water",
+      "amount": {
+        "cn": "60（原文未写单位，按前后文为克）",
+        "en": "60 (unit omitted in source, likely g)",
+        "fr": "60 (unité omise dans la source, probablement g)"
+      },
+      "name": {
+        "cn": "开水（咖啡酒用）",
+        "en": "Boiling water (for coffee liqueur)",
+        "fr": "Eau bouillante (pour la liqueur de café)"
+      }
+    },
+    {
+      "id": "marsala-wine-liqueur",
+      "ingredient": "marsala-wine",
+      "amount": {
+        "cn": "12g",
+        "en": "12 g",
+        "fr": "12 g"
+      },
+      "name": {
+        "cn": "马萨拉白葡萄酒（咖啡酒用）",
+        "en": "Marsala white wine (for coffee liqueur)",
+        "fr": "Vin blanc Marsala (pour la liqueur de café)"
+      }
+    },
+    {
+      "id": "ladyfingers",
+      "ingredient": "ladyfingers",
+      "amount": {
+        "cn": "18个（市售，分两层每层9个）",
+        "en": "18 store-bought (2 layers of 9)",
+        "fr": "18 du commerce (2 couches de 9)"
+      }
+    },
+    {
+      "id": "cocoa-powder-dusting",
+      "ingredient": "cocoa-powder",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "无糖可可粉",
+        "en": "Unsweetened cocoa powder",
+        "fr": "Cacao en poudre non sucré"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "传统经典版提拉米苏（生蛋版）",
+      "steps": [
+        "制作咖啡酒：用开水冲开速溶咖啡，放凉后加入马萨拉白葡萄酒拌匀。",
+        "将蛋黄和马斯卡彭奶酪搅拌至顺滑。",
+        "蛋白加入盐，分三次加入细砂糖，打发至提起呈小弯钩状。",
+        "取三分之一打发蛋白倒入蛋黄奶酪糊中混合均匀，再全部倒回剩余蛋白中翻拌均匀。",
+        "市售手指饼干刮去表面糖皮，用刷子刷上咖啡酒。",
+        "铺两层手指饼干（每层9个），每铺一层倒入一半奶酪糊。",
+        "冷藏8小时后食用，食用前在表面筛上无糖可可粉。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "传统生蛋版提拉米苏，约需可生食鸡蛋3个（拆分为蛋黄45克、蛋白100克）。"
+      ]
+    },
+    "en": {
+      "title": "Classic Tiramisu (Raw-Egg Version)",
+      "steps": [
+        "Make the coffee liqueur by dissolving the instant coffee in boiling water, letting it cool, and stirring in the Marsala white wine.",
+        "Mix the egg yolks and mascarpone until smooth.",
+        "Add the salt to the egg whites and whip while adding the sugar in three additions until soft peaks with small hooks form.",
+        "Fold one-third of the whipped egg whites into the yolk-mascarpone mixture, then pour the mixture back into the remaining egg whites and fold until combined.",
+        "Scrape the sugar crust off the ladyfingers and brush them with the coffee liqueur.",
+        "Arrange 9 ladyfingers for the first layer and pour half the mascarpone mixture over them; repeat for a second layer of 9 ladyfingers and the remaining mixture.",
+        "Refrigerate for 8 hours before serving, dusting with unsweetened cocoa powder right before eating."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Classic raw-egg tiramisu; requires about 3 pasteurized/raw-edible eggs (yielding 45 g egg yolk and 100 g egg white)."
+      ]
+    },
+    "fr": {
+      "title": "Tiramisu classique traditionnel (aux œufs crus)",
+      "steps": [
+        "Préparez la liqueur de café : dissolvez le café soluble dans l'eau bouillante, laissez refroidir puis ajoutez le vin blanc Marsala.",
+        "Mélangez les jaunes d'œufs et le mascarpone jusqu'à obtenir une texture lisse.",
+        "Ajoutez le sel aux blancs d'œufs et montez-les en incorporant le sucre en trois fois jusqu'à former de petits becs d'oiseau.",
+        "Incorporez un tiers des blancs montés au mélange jaunes-mascarpone, puis reversez le tout dans le reste des blancs et mélangez délicatement.",
+        "Grattez la croûte de sucre des biscuits à la cuillère et badigeonnez-les de liqueur de café au pinceau.",
+        "Disposez 9 biscuits pour la première couche et versez la moitié de la crème au mascarpone, puis répétez avec 9 autres biscuits et le reste de crème.",
+        "Réfrigérez 8 heures avant de déguster, et saupoudrez de cacao en poudre non sucré juste avant de servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Tiramisu classique aux œufs crus ; prévoir environ 3 œufs consommables crus (soit 45 g de jaunes et 100 g de blancs)."
+      ]
+    }
+  }
+}

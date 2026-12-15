@@ -1,0 +1,586 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-biangbiang-noodles",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=Pn-AQGskWqQ",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "flour-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "300g",
+        "en": "300 g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "中筋面粉（面团）",
+        "en": "All-purpose flour (dough)",
+        "fr": "Farine T55 (pâte)"
+      }
+    },
+    {
+      "id": "water-dough",
+      "ingredient": "water",
+      "amount": {
+        "cn": "156g",
+        "en": "156 g",
+        "fr": "156 g"
+      },
+      "name": {
+        "cn": "水（面团）",
+        "en": "Water (dough)",
+        "fr": "Eau (pâte)"
+      }
+    },
+    {
+      "id": "salt-dough",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "3g",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "盐（面团）",
+        "en": "Salt (dough)",
+        "fr": "Sel (pâte)"
+      }
+    },
+    {
+      "id": "oil-dough",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "植物油（揉面）",
+        "en": "Vegetable oil (dough)",
+        "fr": "Huile végétale (pâte)"
+      }
+    },
+    {
+      "id": "oil-brush",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "植物油（抹面剂子用）",
+        "en": "Vegetable oil (for brushing dough discs)",
+        "fr": "Huile végétale (pour badigeonner les pâtons)"
+      }
+    },
+    {
+      "id": "leafy-greens-garnish",
+      "ingredient": "leafy-greens",
+      "amount": {
+        "cn": "适量；原视频未标克数（可选）",
+        "en": "As needed; no weight specified in the video (optional)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (facultatif)"
+      },
+      "name": {
+        "cn": "青菜（烫菜配菜，可选）",
+        "en": "Leafy greens (blanched, optional)",
+        "fr": "Légumes verts (blanchis, facultatif)"
+      }
+    },
+    {
+      "id": "tomato-topping",
+      "ingredient": "tomato",
+      "amount": {
+        "cn": "2个（大）",
+        "en": "2 large",
+        "fr": "2 grosses"
+      },
+      "name": {
+        "cn": "西红柿（西红柿鸡蛋卤）",
+        "en": "Tomatoes (tomato-egg topping)",
+        "fr": "Tomates (garniture tomate-œufs)"
+      }
+    },
+    {
+      "id": "egg-topping",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "3个",
+        "en": "3",
+        "fr": "3"
+      },
+      "name": {
+        "cn": "鸡蛋（西红柿鸡蛋卤）",
+        "en": "Eggs (tomato-egg topping)",
+        "fr": "Œufs (garniture tomate-œufs)"
+      }
+    },
+    {
+      "id": "scallion-tomato-egg",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "葱花（西红柿鸡蛋卤）",
+        "en": "Chopped scallions (tomato-egg topping)",
+        "fr": "Cébette ciselée (garniture tomate-œufs)"
+      }
+    },
+    {
+      "id": "light-soy-sauce-tomato-egg",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "生抽（西红柿鸡蛋卤）",
+        "en": "Light soy sauce (tomato-egg topping)",
+        "fr": "Sauce soja claire (garniture tomate-œufs)"
+      }
+    },
+    {
+      "id": "sugar-tomato-egg",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "白糖（西红柿鸡蛋卤）",
+        "en": "White sugar (tomato-egg topping)",
+        "fr": "Sucre blanc (garniture tomate-œufs)"
+      }
+    },
+    {
+      "id": "salt-tomato-egg",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（西红柿鸡蛋卤）",
+        "en": "Salt (tomato-egg topping)",
+        "fr": "Sel (garniture tomate-œufs)"
+      }
+    },
+    {
+      "id": "oil-tomato-egg",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（炒西红柿鸡蛋卤）",
+        "en": "Oil (for tomato-egg topping)",
+        "fr": "Huile (pour garniture tomate-œufs)"
+      }
+    },
+    {
+      "id": "pork-belly-braise",
+      "ingredient": "pork-belly",
+      "amount": {
+        "cn": "500g（三肥七瘦带皮）",
+        "en": "500 g (skin-on, 30% fat / 70% lean)",
+        "fr": "500 g (avec couenne, 30 % gras / 70 % maigre)"
+      },
+      "name": {
+        "cn": "带皮五花肉（肉臊子卤）",
+        "en": "Pork belly with skin (braised pork topping)",
+        "fr": "Poitrine de porc avec couenne (garniture porc braisé)"
+      }
+    },
+    {
+      "id": "scallion-braise",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "15（原描述未标单位，应为克）",
+        "en": "15 (unit omitted in description; likely g)",
+        "fr": "15 (unité non précisée dans la description ; probablement g)"
+      },
+      "name": {
+        "cn": "大葱（肉臊子卤）",
+        "en": "Scallion (braised pork topping)",
+        "fr": "Cébette (garniture porc braisé)"
+      }
+    },
+    {
+      "id": "ginger-braise",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "生姜（肉臊子卤）",
+        "en": "Ginger (braised pork topping)",
+        "fr": "Gingembre (garniture porc braisé)"
+      }
+    },
+    {
+      "id": "garlic-braise",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "蒜末（肉臊子卤）",
+        "en": "Minced garlic (braised pork topping)",
+        "fr": "Ail haché (garniture porc braisé)"
+      }
+    },
+    {
+      "id": "cooking-wine-braise",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "料酒（肉臊子卤）",
+        "en": "Cooking wine (braised pork topping)",
+        "fr": "Vin de cuisine (garniture porc braisé)"
+      }
+    },
+    {
+      "id": "soy-sauce-braise",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "酱油（肉臊子卤）",
+        "en": "Soy sauce (braised pork topping)",
+        "fr": "Sauce soja (garniture porc braisé)"
+      }
+    },
+    {
+      "id": "rock-sugar-braise",
+      "ingredient": "rock-sugar",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "冰糖（肉臊子卤）",
+        "en": "Rock sugar (braised pork topping)",
+        "fr": "Sucre candi (garniture porc braisé)"
+      }
+    },
+    {
+      "id": "dark-soy-sauce-braise",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "老抽（肉臊子卤）",
+        "en": "Dark soy sauce (braised pork topping)",
+        "fr": "Sauce soja foncée (garniture porc braisé)"
+      }
+    },
+    {
+      "id": "thirteen-spice-braise",
+      "ingredient": "thirteen-spice",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "十三香（肉臊子卤）",
+        "en": "Thirteen-spice powder (braised pork topping)",
+        "fr": "Poudre treize épices (garniture porc braisé)"
+      }
+    },
+    {
+      "id": "white-pepper-braise",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "1g",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "白胡椒粉（肉臊子卤）",
+        "en": "White pepper powder (braised pork topping)",
+        "fr": "Poivre blanc moulu (garniture porc braisé)"
+      }
+    },
+    {
+      "id": "salt-braise",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（肉臊子卤）",
+        "en": "Salt (braised pork topping)",
+        "fr": "Sel (garniture porc braisé)"
+      }
+    },
+    {
+      "id": "oil-braise",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "少许；原视频未标克数",
+        "en": "A little; no weight specified in the video",
+        "fr": "Un peu ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（炒肉臊子卤）",
+        "en": "Oil (for braised pork topping)",
+        "fr": "Huile (pour garniture porc braisé)"
+      }
+    },
+    {
+      "id": "water-braise",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数（热水）",
+        "en": "As needed; no weight specified in the video (hot water)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (eau chaude)"
+      },
+      "name": {
+        "cn": "热水（炖肉臊子卤）",
+        "en": "Hot water (for braised pork topping)",
+        "fr": "Eau chaude (pour garniture porc braisé)"
+      }
+    },
+    {
+      "id": "water-seasoning",
+      "ingredient": "water",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "水（调料水）",
+        "en": "Water (seasoning broth)",
+        "fr": "Eau (bouillon d’assaisonnement)"
+      }
+    },
+    {
+      "id": "vinegar-seasoning",
+      "ingredient": "vinegar",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "醋（调料水）",
+        "en": "Vinegar (seasoning broth)",
+        "fr": "Vinaigre (bouillon d’assaisonnement)"
+      }
+    },
+    {
+      "id": "light-soy-sauce-seasoning",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "16（原描述未标单位，应为克）",
+        "en": "16 (unit omitted in description; likely g)",
+        "fr": "16 (unité non précisée dans la description ; probablement g)"
+      },
+      "name": {
+        "cn": "生抽（调料水）",
+        "en": "Light soy sauce (seasoning broth)",
+        "fr": "Sauce soja claire (bouillon d’assaisonnement)"
+      }
+    },
+    {
+      "id": "salt-seasoning",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "4g",
+        "en": "4 g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "盐（调料水）",
+        "en": "Salt (seasoning broth)",
+        "fr": "Sel (bouillon d’assaisonnement)"
+      }
+    },
+    {
+      "id": "sugar-seasoning",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "4g",
+        "en": "4 g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "白糖（调料水）",
+        "en": "White sugar (seasoning broth)",
+        "fr": "Sucre blanc (bouillon d’assaisonnement)"
+      }
+    },
+    {
+      "id": "thirteen-spice-seasoning",
+      "ingredient": "thirteen-spice",
+      "amount": {
+        "cn": "0.5g（可选）",
+        "en": "0.5 g (optional)",
+        "fr": "0,5 g (facultatif)"
+      },
+      "name": {
+        "cn": "十三香（调料水，可选）",
+        "en": "Thirteen-spice powder (seasoning broth, optional)",
+        "fr": "Poudre treize épices (bouillon d’assaisonnement, facultatif)"
+      }
+    },
+    {
+      "id": "white-pepper-seasoning",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "0.5g（可选）",
+        "en": "0.5 g (optional)",
+        "fr": "0,5 g (facultatif)"
+      },
+      "name": {
+        "cn": "白胡椒粉（调料水，可选）",
+        "en": "White pepper powder (seasoning broth, optional)",
+        "fr": "Poivre blanc moulu (bouillon d’assaisonnement, facultatif)"
+      }
+    },
+    {
+      "id": "scallion-finish",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱花（油泼用）",
+        "en": "Chopped scallions (for hot-oil pour)",
+        "fr": "Cébette ciselée (pour huile brûlante)"
+      }
+    },
+    {
+      "id": "garlic-finish",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蒜末（油泼用）",
+        "en": "Minced garlic (for hot-oil pour)",
+        "fr": "Ail haché (pour huile brûlante)"
+      }
+    },
+    {
+      "id": "chili-powder-finish",
+      "ingredient": "chili-powder",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "粗辣椒面/秦椒面（油泼用）",
+        "en": "Coarse chili flakes / Qinjiao chili powder (for hot-oil pour)",
+        "fr": "Piment grossièrement moulu / piment Qinjiao (pour huile brûlante)"
+      }
+    },
+    {
+      "id": "oil-finish",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数（加热至200℃左右）",
+        "en": "As needed; no weight specified in the video (heated to ~200°C)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (chauffée à env. 200 °C)"
+      },
+      "name": {
+        "cn": "热油（油泼用）",
+        "en": "Hot oil (for hot-oil pour)",
+        "fr": "Huile chaude (pour verser à chaud)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "Biangbiang面（三合一油泼扯面）",
+      "steps": [
+        "制作面团：中筋面粉中加入盐，分次加水搅打成面絮，再加入20g植物油揉成团，醒面10分钟。",
+        "反复揉醒：将面团揉几下至大致光滑后再醒面10分钟，然后揉至光滑。分成10个约50g的剂子（做biangbiang面可分成5个剂子），揉圆后醒面10分钟。",
+        "抹油松弛：将剂子擀成小圆片，表面抹油后醒面2小时。",
+        "制作西红柿鸡蛋卤：西红柿去皮切丁；锅中油温升至200℃左右下鸡蛋炒成块状盛出备用。锅留底油爆香葱花，下西红柿煸炒出汁，加盐、白糖和生抽调味后倒入炒好的鸡蛋翻炒均匀出锅。",
+        "制作肉臊子卤：带皮五花肉（三肥七瘦）切丁。锅中放少许油，下葱、姜、蒜末煸至微黄飘香，下五花肉大火煸炒约1分钟至微黄；沿锅边依次淋入料酒和酱油翻炒至酱汁吸收。",
+        "加入热水大火煮开（可撇去浮沫），再加入冰糖、老抽、十三香和白胡椒粉，加盖转小火炖20分钟；尝味后加盐调味，继续炖10分钟。",
+        "煮制调料水：将水、醋、生抽、盐、白糖以及可选的十三香、白胡椒粉混合后熬煮烧开备用。",
+        "煮面与油泼：将醒好的面片扯长（手法见原视频），水开下锅煮熟，可顺便烫点青菜。捞出面条，依次浇上调料水、西红柿鸡蛋卤和肉臊子卤，表面放葱花、蒜末和粗辣椒面，将烧至200℃左右的热油泼在料头上即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "面团按每个约50g可分10个剂子；若做宽厚biangbiang面，可分成5个剂子。",
+        "扯面具体手法可参考原视频演示；烫青菜及调料水中的十三香、白胡椒粉均为可选。"
+      ]
+    },
+    "en": {
+      "title": "Biangbiang Noodles (Three-Topping Hot-Oil Pulled Noodles)",
+      "steps": [
+        "Make the dough: mix salt into the all-purpose flour, add water in batches and stir into shaggy flakes, then knead in 20 g vegetable oil to form a dough and rest 10 minutes.",
+        "Knead and rest: knead briefly until mostly smooth and rest 10 minutes, then knead until smooth. Divide into 10 pieces of about 50 g each (or 5 pieces for wider biangbiang noodles), shape into balls, and rest 10 minutes.",
+        "Oil and rest: roll each ball into a small disc, coat with oil, and rest for 2 hours.",
+        "Make the tomato-egg topping: peel and dice the tomatoes. Heat oil to about 200°C, scramble the eggs into curds, and set aside. In the residual oil, sauté chopped scallions until fragrant, add tomatoes and stir-fry until juicy, season with salt, sugar, and light soy sauce, then return the eggs, toss evenly, and remove from heat.",
+        "Make the braised pork topping: dice the skin-on pork belly. Heat a little oil in a pot, sauté the scallion, ginger, and minced garlic until lightly golden and fragrant, add the pork belly and stir-fry over high heat for about 1 minute until lightly browned. Pour cooking wine and then soy sauce along the edge of the pot, stir-frying until the sauces are absorbed.",
+        "Add hot water and bring to a boil over high heat (skim foam if desired). Add rock sugar, dark soy sauce, thirteen-spice powder, and white pepper, cover, and simmer on low for 20 minutes. Taste, season with salt, and simmer for 10 minutes more.",
+        "Make the seasoning broth: combine water, vinegar, light soy sauce, salt, sugar, and optional thirteen-spice and white pepper, then bring to a boil.",
+        "Cook and finish with hot oil: stretch the rested dough discs into noodles (see video for hand technique), cook in boiling water, and blanch leafy greens if desired. Drain into bowls, spoon over the seasoning broth, tomato-egg topping, and braised pork topping, top with chopped scallions, minced garlic, and coarse chili powder, and pour over oil heated to about 200°C."
+      ],
+      "notes": [
+        "Source: Jane's Kitchen.",
+        "The dough divides into 10 pieces of about 50 g each, or 5 larger pieces for wide biangbiang noodles.",
+        "Refer to the original video for the hand-stretching technique; blanched greens and the spices in the seasoning broth are optional."
+      ]
+    },
+    "fr": {
+      "title": "Nouilles Biangbiang (nouilles étirées aux trois garnitures et huile brûlante)",
+      "steps": [
+        "Préparer la pâte : mélanger le sel à la farine, ajouter l’eau en plusieurs fois en remuant jusqu’à former des flocons, puis incorporer 20 g d’huile végétale, pétrir en boule et laisser reposer 10 minutes.",
+        "Pétrir et reposer : pétrir brièvement jusqu’à ce que la pâte soit presque lisse, reposer 10 minutes, puis pétrir jusqu’à ce qu’elle soit bien lisse. Diviser en 10 pâtons d’environ 50 g (ou 5 pour des biangbiang plus larges), bouler et reposer 10 minutes.",
+        "Huiler et détendre : abaisser chaque pâton en petit disque, badigeonner d’huile et laisser reposer 2 heures.",
+        "Préparer la garniture tomate-œufs : peler et couper les tomates en dés. Chauffer l’huile à environ 200 °C, brouiller les œufs en gros morceaux et réserver. Dans le reste d’huile, faire revenir la cébette, ajouter les tomates et faire sauter jusqu’à obtenir du jus, assaisonner de sel, sucre et sauce soja claire, remettre les œufs, mélanger et débarrasser.",
+        "Préparer la garniture au porc braisé : couper la poitrine de porc avec couenne en dés. Dans un peu d’huile, faire dorer légèrement la cébette, le gingembre et l’ail haché jusqu’à ce qu’ils embaument, ajouter le porc à feu vif et faire revenir environ 1 minute jusqu’à légère coloration. Verser le vin de cuisine puis la sauce soja sur le bord du wok en remuant jusqu’à absorption.",
+        "Ajouter de l’eau chaude, porter à ébullition à feu vif (écumer si souhaité), puis ajouter le sucre candi, la sauce soja foncée, les treize épices et le poivre blanc. Couvrir et mijoter à feu doux 20 minutes ; goûter, saler et poursuivre 10 minutes.",
+        "Préparer le bouillon d’assaisonnement : réunir l’eau, le vinaigre, la sauce soja claire, le sel, le sucre ainsi que les treize épices et le poivre blanc facultatifs, puis porter à ébullition.",
+        "Cuire et arroser d’huile chaude : étirer les disques reposés en lanières (voir le geste en vidéo), les cuire à l’eau bouillante en y blanchissant des légumes verts si désiré. Égoutter les nouilles, arroser de bouillon d’assaisonnement, garnir de tomate-œufs et de porc braisé, déposer cébette, ail haché et piment grossier, puis verser dessus l’huile chauffée à environ 200 °C."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La pâte se divise en 10 pâtons d’environ 50 g chacun, ou en 5 grands pâtons pour de larges nouilles biangbiang.",
+        "Voir la vidéo d’origine pour le geste d’étirement ; les légumes verts blanchis et les épices du bouillon d’assaisonnement sont facultatifs."
+      ]
+    }
+  }
+}

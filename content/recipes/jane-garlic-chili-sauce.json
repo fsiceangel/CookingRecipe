@@ -1,0 +1,153 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-garlic-chili-sauce",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=dnqC31FfrMs",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "chili-pepper-sauce",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "250 g",
+        "en": "250 g",
+        "fr": "250 g"
+      },
+      "name": {
+        "cn": "小米辣",
+        "en": "Bird's eye chili",
+        "fr": "Piment oiseau"
+      }
+    },
+    {
+      "id": "garlic-sauce",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "250 g（打碎后分成两份，分两次下锅）",
+        "en": "250 g (minced and divided into 2 halves)",
+        "fr": "250 g (haché et divisé en 2 moitiés)"
+      },
+      "name": {
+        "cn": "大蒜",
+        "en": "Garlic",
+        "fr": "Ail"
+      }
+    },
+    {
+      "id": "sweet-bean-sauce-sauce",
+      "ingredient": "sweet-bean-sauce",
+      "amount": {
+        "cn": "50 g",
+        "en": "50 g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "soy-sauce-sauce",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "25 g",
+        "en": "25 g",
+        "fr": "25 g"
+      }
+    },
+    {
+      "id": "white-vinegar-sauce",
+      "ingredient": "vinegar",
+      "amount": {
+        "cn": "25 g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "白醋",
+        "en": "White vinegar",
+        "fr": "Vinaigre blanc"
+      }
+    },
+    {
+      "id": "salt-sauce",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "10 g",
+        "en": "10 g",
+        "fr": "10 g"
+      }
+    },
+    {
+      "id": "sugar-sauce",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "30 g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "白糖",
+        "en": "White sugar",
+        "fr": "Sucre blanc"
+      }
+    },
+    {
+      "id": "oil-sauce",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "200 g",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "植物油",
+        "en": "Vegetable oil",
+        "fr": "Huile végétale"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "蒜蓉辣酱",
+      "steps": [
+        "250 g小米辣洗净用料理机打碎；250 g大蒜打碎后分成两份备用。",
+        "调酱汁：将50 g甜面酱、25 g酱油、25 g白醋、10 g盐和30 g白糖搅拌均匀。",
+        "起锅烧200 g植物油至三成热，下入一半蒜末，煮沸后转小火煸炒3分钟。",
+        "加入打碎的250 g小米辣，沸腾后转小火煸炒5分钟。",
+        "倒入调好的酱汁，沸腾后转小火煮5分钟；最后关火倒入另一半蒜末搅拌均匀即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "蒜末分两批加入：一半随热油煸香，另一半在关火后拌入以保留生蒜香气。"
+      ]
+    },
+    "en": {
+      "title": "Garlic Chili Sauce",
+      "steps": [
+        "Wash 250 g bird's eye chilies and blitz in a food processor; blitz 250 g garlic and divide into two equal portions.",
+        "Mix the sauce base: stir together 50 g sweet bean sauce, 25 g soy sauce, 25 g white vinegar, 10 g salt, and 30 g white sugar until smooth.",
+        "Heat 200 g vegetable oil in a pan to low-warm (~30% hot), add half the minced garlic, bring to a bubble, and fry over low heat for 3 minutes.",
+        "Add the 250 g minced chilies, bring to a boil, and fry over low heat for 5 minutes.",
+        "Pour in the sauce mixture, bring to a boil, and simmer over low heat for 5 minutes; turn off the heat, stir in the remaining half of the minced garlic, and mix well."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Half of the minced garlic is fried in oil for depth, and the second half is stirred in off-heat for fresh garlic aroma."
+      ]
+    },
+    "fr": {
+      "title": "Sauce piment et ail",
+      "steps": [
+        "Laver 250 g de piments oiseau et les mixer ; mixer 250 g d'ail et diviser en deux parts égales.",
+        "Préparer la base de sauce : mélanger 50 g de sauce de haricots sucrée, 25 g de sauce soja, 25 g de vinaigre blanc, 10 g de sel et 30 g de sucre blanc.",
+        "Chauffer 200 g d'huile végétale à feu doux-tiède (environ 30 % de chaleur), ajouter la moitié de l'ail haché, porter à frémissement et faire revenir 3 minutes à feu doux.",
+        "Ajouter les 250 g de piments mixés, porter à ébullition et faire revenir 5 minutes à feu doux.",
+        "Verser le mélange de sauce, porter à ébullition et laisser mijoter 5 minutes à feu doux ; couper le feu, incorporer la seconde moitié d'ail haché et bien mélanger."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La moitié de l'ail haché est revenue dans l'huile et l'autre moitié est incorporée hors du feu pour préserver le parfum d'ail frais."
+      ]
+    }
+  }
+}

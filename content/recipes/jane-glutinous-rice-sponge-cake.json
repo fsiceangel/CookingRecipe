@@ -1,0 +1,141 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-glutinous-rice-sponge-cake",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=Mdqi124kWjY",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "glutinous-rice-flour-batter",
+      "ingredient": "glutinous-rice-flour",
+      "amount": {
+        "cn": "90g",
+        "en": "90 g",
+        "fr": "90 g"
+      },
+      "name": {
+        "cn": "糯米粉",
+        "en": "Glutinous rice flour",
+        "fr": "Farine de riz gluant"
+      }
+    },
+    {
+      "id": "baking-powder-batter",
+      "ingredient": "baking-powder",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "泡打粉",
+        "en": "Baking powder",
+        "fr": "Levure chimique"
+      }
+    },
+    {
+      "id": "butter-batter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "黄油",
+        "en": "Butter",
+        "fr": "Beurre"
+      }
+    },
+    {
+      "id": "milk-batter",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "牛奶",
+        "en": "Milk",
+        "fr": "Lait"
+      }
+    },
+    {
+      "id": "egg-batter",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "150g",
+        "en": "150 g",
+        "fr": "150 g"
+      },
+      "name": {
+        "cn": "全蛋液",
+        "en": "Whole egg",
+        "fr": "Œuf entier"
+      }
+    },
+    {
+      "id": "sugar-batter",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "40g",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Granulated sugar",
+        "fr": "Sucre fin"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "粑粑糕（糯米蛋糕）",
+      "steps": [
+        "将90克糯米粉与2克泡打粉混合备用；另将30克黄油与30克牛奶混合，隔水加热至50–60°C备用。",
+        "取150克全蛋液加入40克细砂糖，高速打发4分钟，再转低速打发2分钟。",
+        "加入全部粉类搅拌至无干粉，再顺着刮刀淋入温热的黄油牛奶混合液拌匀。",
+        "从高处将面糊倒入模具并震出大气泡，送入烤箱中下层150°C烤30–35分钟。",
+        "出炉后脱模放凉，切块即可食用。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "全蛋液加热至36°C更容易打发；若烤后出现布丁层，通常是打发后消泡所致，做好全蛋海绵打发即可避免。"
+      ]
+    },
+    "en": {
+      "title": "Glutinous Rice Sponge Cake (Baba Gao)",
+      "steps": [
+        "Combine 90 g glutinous rice flour and 2 g baking powder and set aside. Mix 30 g butter with 30 g milk and heat over a water bath to 50–60°C.",
+        "Whip 150 g whole egg with 40 g granulated sugar at high speed for 4 minutes, then at low speed for 2 minutes.",
+        "Fold in all the dry ingredients until no dry flour remains, then pour the warm butter-milk mixture down a spatula and fold until evenly combined.",
+        "Pour the batter into the pan from a height and tap to release large air bubbles. Bake on the lower-middle rack at 150°C for 30–35 minutes.",
+        "Remove from the oven, unmold, let cool, and cut into pieces to serve."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Warming the whole egg to 36°C makes it easier to whip. A dense pudding-like layer at the bottom indicates deflated batter; proper whole-egg sponge whipping prevents this."
+      ]
+    },
+    "fr": {
+      "title": "Gâteau moelleux au riz gluant (Baba Gao)",
+      "steps": [
+        "Mélanger 90 g de farine de riz gluant avec 2 g de levure chimique et réserver. Réunir 30 g de beurre et 30 g de lait et chauffer au bain-marie à 50–60 °C.",
+        "Fouetter 150 g d'œuf entier avec 40 g de sucre fin à grande vitesse pendant 4 minutes, puis à petite vitesse pendant 2 minutes.",
+        "Incorporer toutes les poudres jusqu'à disparition de la farine sèche, puis verser le mélange tiède beurre-lait le long d'une spatule et mélanger délicatement jusqu'à homogénéité.",
+        "Verser la pâte d'une certaine hauteur dans le moule, tapoter pour chasser les grosses bulles d'air et cuire sur la grille inférieure-centrale à 150 °C pendant 30 à 35 minutes.",
+        "Démouler à la sortie du four, laisser refroidir et découper en morceaux avant de servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Tiédir les œufs entiers à 36 °C facilite le montage. Une couche type flan au fond indique généralement une pâte retombée ; un bon montage génoise aux œufs entiers permet de l'éviter."
+      ]
+    }
+  }
+}

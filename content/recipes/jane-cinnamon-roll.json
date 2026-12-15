@@ -1,0 +1,250 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-cinnamon-roll",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=Ngi5BWEwGhA",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "bread-flour-dough",
+      "ingredient": "bread-flour",
+      "amount": {
+        "cn": "250g",
+        "en": "250g",
+        "fr": "250 g"
+      },
+      "name": {
+        "cn": "高筋面粉（面团用）",
+        "en": "Bread flour (for dough)",
+        "fr": "Farine de force (pour la pâte)"
+      }
+    },
+    {
+      "id": "yeast-dough",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "酵母（面团用）",
+        "en": "Yeast (for dough)",
+        "fr": "Levure boulangère (pour la pâte)"
+      }
+    },
+    {
+      "id": "salt-dough",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "盐（面团用）",
+        "en": "Salt (for dough)",
+        "fr": "Sel (pour la pâte)"
+      }
+    },
+    {
+      "id": "sugar-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "细砂糖（面团用）",
+        "en": "Caster sugar (for dough)",
+        "fr": "Sucre semoule (pour la pâte)"
+      }
+    },
+    {
+      "id": "egg-dough",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "170g",
+        "en": "170g",
+        "fr": "170 g"
+      },
+      "name": {
+        "cn": "全蛋液（面团用）",
+        "en": "Beaten whole egg (for dough)",
+        "fr": "Œuf entier battu (pour la pâte)"
+      }
+    },
+    {
+      "id": "butter-dough",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "125g",
+        "en": "125g",
+        "fr": "125 g"
+      },
+      "name": {
+        "cn": "软化黄油（面团用）",
+        "en": "Softened butter (for dough)",
+        "fr": "Beurre ramolli (pour la pâte)"
+      }
+    },
+    {
+      "id": "apple-caramel",
+      "ingredient": "apple",
+      "amount": {
+        "cn": "250g",
+        "en": "250g",
+        "fr": "250 g"
+      },
+      "name": {
+        "cn": "苹果丁（焦糖苹果酱用）",
+        "en": "Diced apple (for caramelized apple filling)",
+        "fr": "Pomme en dés (pour la garniture aux pommes caramélisées)"
+      }
+    },
+    {
+      "id": "lemon-juice-caramel",
+      "ingredient": "lemon-juice",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "柠檬汁（焦糖苹果酱用）",
+        "en": "Lemon juice (for caramelized apple filling)",
+        "fr": "Jus de citron (pour la garniture aux pommes caramélisées)"
+      }
+    },
+    {
+      "id": "butter-caramel",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "25g",
+        "en": "25g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "黄油（焦糖苹果酱用）",
+        "en": "Butter (for caramelized apple filling)",
+        "fr": "Beurre (pour la garniture aux pommes caramélisées)"
+      }
+    },
+    {
+      "id": "sugar-caramel",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "25g",
+        "en": "25g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "细砂糖（焦糖苹果酱用）",
+        "en": "Caster sugar (for caramelized apple filling)",
+        "fr": "Sucre semoule (pour la garniture aux pommes caramélisées)"
+      }
+    },
+    {
+      "id": "butter-filling",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "软化黄油（抹面片用）",
+        "en": "Softened butter (for spreading on dough)",
+        "fr": "Beurre ramolli (pour tartiner la pâte)"
+      }
+    },
+    {
+      "id": "brown-sugar-filling",
+      "ingredient": "brown-sugar",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "打碎的红糖（馅料用）",
+        "en": "Crushed brown sugar (for filling)",
+        "fr": "Sucre roux finement moulu (pour la garniture)"
+      }
+    },
+    {
+      "id": "cinnamon-powder-filling",
+      "ingredient": "cinnamon-powder",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "肉桂粉（馅料用）",
+        "en": "Ground cinnamon (for filling)",
+        "fr": "Cannelle moulue (pour la garniture)"
+      }
+    },
+    {
+      "id": "egg-wash",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蛋液（表面刷液用）",
+        "en": "Beaten egg (for egg wash)",
+        "fr": "Œuf battu (pour la dorure)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "瑞典肉桂面包卷（焦糖苹果馅）",
+      "steps": [
+        "制作面团：厨师机中加入250g高筋面粉、5g酵母、3g盐、40g细砂糖和170g全蛋液，2档搅拌2分钟至无干粉，4档揉3分钟成团，5档揉8分钟出厚膜；分两次加入125g软化黄油揉匀后转高速揉出手套膜，25°C发酵1小时。",
+        "炒制焦糖苹果酱：将250g苹果丁、15g柠檬汁、25g黄油和25g细砂糖倒入平底锅，中火熬干水分至呈焦黄色后盛出放凉；红糖提前打碎备用。",
+        "擀卷整形：发酵好的面团排气后冷冻半小时，取出擀成面片，依次抹上30g软化黄油，撒30g打碎的红糖、15g肉桂粉和放凉的焦糖苹果酱，从上端卷起。",
+        "二发与烘烤：将面卷切成约5厘米的剂子，整理后放入烤盘，30°C发酵1小时至两倍大，表面刷一层蛋液，放入180°C烤箱烘烤15分钟左右。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "一发温度为25°C发酵1小时；整形前冷冻30分钟便于擀开；二发温度为30°C发酵1小时至两倍大；烘烤温度180°C约15分钟。"
+      ]
+    },
+    "en": {
+      "title": "Swedish Cinnamon Rolls (Kanelbulle) with Caramelized Apple",
+      "steps": [
+        "Prepare the dough: add 250g bread flour, 5g yeast, 3g salt, 40g caster sugar, and 170g beaten whole egg to a stand mixer. Mix on speed 2 for 2 minutes until no dry flour remains, speed 4 for 3 minutes until dough forms, and speed 5 for 8 minutes to develop a thick membrane. Incorporate 125g softened butter in two additions, then knead on high speed until windowpane stage. Proof at 25°C for 1 hour.",
+        "Cook the caramelized apple filling: add 250g diced apple, 15g lemon juice, 25g butter, and 25g caster sugar to a skillet. Cook over medium heat until moisture evaporates and apples turn golden caramel, then transfer out to cool. Crush the brown sugar until fine and set aside.",
+        "Shape the rolls: degas the proofed dough and freeze for 30 minutes. Roll into a flat sheet, spread with 30g softened butter, sprinkle with 30g crushed brown sugar and 15g ground cinnamon, top with the cooled caramelized apples, and roll up tightly from the top edge.",
+        "Final proof and bake: slice the log into roughly 5 cm pieces, tidy their shape, and arrange in a baking pan. Proof at 30°C for 1 hour until doubled in size, brush with beaten egg, and bake at 180°C for about 15 minutes."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "First proof: 25°C for 1 hour; chill in the freezer for 30 minutes before rolling; final proof: 30°C for 1 hour until doubled; bake at 180°C for about 15 minutes."
+      ]
+    },
+    "fr": {
+      "title": "Roulés suédois à la cannelle et aux pommes caramélisées (Kanelbulle)",
+      "steps": [
+        "Préparer la pâte : placer 250 g de farine de force, 5 g de levure boulangère, 3 g de sel, 40 g de sucre semoule et 170 g d'œuf entier battu dans le robot. Pétrir 2 minutes en vitesse 2 jusqu'à absorption de la farine, 3 minutes en vitesse 4 pour former la pâte, puis 8 minutes en vitesse 5 jusqu'à obtenir une membrane épaisse. Incorporer 125 g de beurre ramolli en deux fois, puis pétrir à vitesse rapide jusqu'au stade du voile. Laisser lever 1 heure à 25 °C.",
+        "Préparer les pommes caramélisées : mettre 250 g de pomme en dés, 15 g de jus de citron, 25 g de beurre et 25 g de sucre semoule dans une poêle. Cuire à feu moyen jusqu'à évaporation complète de l'eau et coloration caramel doré, puis laisser refroidir. Réduire le sucre roux en poudre fine.",
+        "Façonner les roulés : dégazer la pâte levée et la placer 30 minutes au congélateur. L'étaler en rectangle, tartiner de 30 g de beurre ramolli, parsemer de 30 g de sucre roux moulu, 15 g de cannelle moulue et des pommes caramélisées refroidies, puis rouler depuis le bord supérieur.",
+        "Seconde pousse et cuisson : découper le boudin en tronçons d'environ 5 cm, les ajuster sur une plaque de cuisson et laisser pousser 1 heure à 30 °C jusqu'à ce qu'ils doublent de volume. Dorer à l'œuf battu et cuire environ 15 minutes à 180 °C."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Première pousse à 25 °C pendant 1 heure ; passage au congélateur 30 minutes avant d'étaler ; seconde pousse à 30 °C pendant 1 heure jusqu'à doubler de volume ; cuisson à 180 °C environ 15 minutes."
+      ]
+    }
+  }
+}

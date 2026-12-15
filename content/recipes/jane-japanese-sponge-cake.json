@@ -1,0 +1,164 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-japanese-sponge-cake",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=GZHDntBS0jg",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "whole-egg-liquid",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "全蛋液",
+        "en": "Beaten whole eggs",
+        "fr": "Œufs entiers battus"
+      }
+    },
+    {
+      "id": "egg-yolk",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "60g",
+        "en": "60 g",
+        "fr": "60 g"
+      }
+    },
+    {
+      "id": "fine-sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "80g",
+        "en": "80 g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine granulated sugar",
+        "fr": "Sucre en poudre fin"
+      }
+    },
+    {
+      "id": "cake-flour",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "70g",
+        "en": "70 g",
+        "fr": "70 g"
+      }
+    },
+    {
+      "id": "baking-powder-optional",
+      "ingredient": "baking-powder",
+      "amount": {
+        "cn": "1g（可选）",
+        "en": "1 g (optional)",
+        "fr": "1 g (facultatif)"
+      },
+      "name": {
+        "cn": "泡打粉（可选）",
+        "en": "Baking powder (optional)",
+        "fr": "Levure chimique (facultatif)"
+      }
+    },
+    {
+      "id": "butter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      }
+    },
+    {
+      "id": "corn-oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "玉米油",
+        "en": "Corn oil",
+        "fr": "Huile de maïs"
+      }
+    },
+    {
+      "id": "milk",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "日式海绵蛋糕",
+      "steps": [
+        "将黄油、玉米油和牛奶隔水融化混合，并保温在50–60°C备用。",
+        "低筋面粉过筛，与泡打粉（如使用）混合均匀。",
+        "盆中加入全蛋液、蛋黄和细砂糖搅匀，可根据需要隔水加热至36–38°C。",
+        "高速打发蛋液至表面纹路缓慢消失（约4分钟），再转低速整理气泡打发约2分钟。",
+        "筛入粉类，翻拌均匀，约30下左右。",
+        "取一小部分面糊倒入保温的黄油玉米油牛奶混合液中拌匀。",
+        "将乳化后的混合液倒回剩余面糊中，翻拌均匀，约40下左右。",
+        "倒入6寸模具中轻震两下排出大气泡，放入烤箱中下层，实际温度160°C烘烤约35分钟。",
+        "出炉后轻震两下，迅速倒扣晾架并脱模；趁尚有余温时翻面，放凉后可装入保鲜袋冷冻保存。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "适用于6寸蛋糕模具；烤箱实际温度160°C，中下层烤约35分钟。泡打粉及全蛋液隔水加热至36–38°C均为可选步骤。",
+        "出炉后仍有余温时翻面，彻底放凉后可装入保鲜袋冷冻保存；可搭配同视频的草莓奶油蛋糕组装方案。"
+      ]
+    },
+    "en": {
+      "title": "Japanese Sponge Cake",
+      "steps": [
+        "Melt the butter, corn oil, and milk together over a water bath and keep warm at 50–60°C.",
+        "Sift the cake flour and mix with the baking powder (if using).",
+        "Whisk the whole eggs, egg yolks, and fine sugar together in a bowl; optionally warm over a water bath to 36–38°C.",
+        "Beat on high speed for about 4 minutes until ribbons dissolve slowly, then beat on low speed for about 2 minutes to refine the air bubbles.",
+        "Sift the flour mixture over the egg foam and fold gently about 30 times until combined.",
+        "Scoop a small portion of batter into the warm butter-oil-milk mixture and stir until smooth and emulsified.",
+        "Pour that mixture back into the main batter and fold evenly about 40 times.",
+        "Pour into a 6-inch cake pan, tap twice to release large bubbles, and bake on the lower-middle rack at 160°C (actual temperature) for about 35 minutes.",
+        "Remove from the oven, tap twice, and immediately invert to cool and unmold. Flip upright while still slightly warm, cool completely, and freeze in a sealed bag if storing."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Sized for a 6-inch round cake pan; bake on the lower-middle rack at an actual oven temperature of 160°C for about 35 minutes. Baking powder and warming the egg mixture to 36–38°C over a water bath are optional.",
+        "Flip the cake right-side up while still slightly warm; once cooled, store in a freezer bag in the freezer, or use for the strawberry cream cake assembly from the same video."
+      ]
+    },
+    "fr": {
+      "title": "Génoise japonaise",
+      "steps": [
+        "Faites fondre et mélangez le beurre, l'huile de maïs et le lait au bain-marie, puis maintenez au chaud à 50–60 °C.",
+        "Tamisez la farine à gâteau et mélangez-la avec la levure chimique (si utilisée).",
+        "Mélangez les œufs entiers battus, les jaunes d'œufs et le sucre fin dans un bol ; tiédissez éventuellement au bain-marie jusqu'à 36–38 °C.",
+        "Fouettez à grande vitesse environ 4 minutes jusqu'à ce que le ruban disparaisse lentement, puis fouettez à petite vitesse environ 2 minutes pour affiner les bulles.",
+        "Tamisez les poudres sur l'appareil et incorporez à la maryse en environ 30 mouvements.",
+        "Prélevez une petite portion de pâte et mélangez-la soigneusement dans le mélange tiède beurre-huile-lait.",
+        "Reversez ce mélange émulsionné dans le reste de la pâte et incorporez en environ 40 mouvements.",
+        "Versez dans un moule de 15 cm, tapotez deux fois et enfournez sur la grille inférieure-centrale à 160 °C (température réelle) pendant environ 35 minutes.",
+        "À la sortie du four, tapotez deux fois, retournez aussitôt pour démouler et laissez tiédir. Remettez à l'endroit tant qu'il reste un peu tiède, laissez refroidir complètement et congelez en sac hermétique si besoin."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Pour un moule rond de 15 cm (6 pouces) ; cuire sur la grille inférieure-centrale à 160 °C (température réelle) pendant environ 35 minutes. La levure chimique et le bain-marie des œufs à 36–38 °C sont facultatifs.",
+        "Retournez le gâteau à l'endroit tant qu'il est encore légèrement tiède ; une fois refroidi, conservez-le au congélateur dans un sac hermétique ou utilisez-le pour le gâteau à la crème et aux fraises."
+      ]
+    }
+  }
+}

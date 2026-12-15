@@ -1,0 +1,147 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-spring-pancakes",
+  "tags": [
+    "bakery",
+    "dish"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=_PXCEG7RO9I",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "flour-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "250g",
+        "en": "250g",
+        "fr": "250 g"
+      },
+      "name": {
+        "cn": "中筋面粉（面团用）",
+        "en": "All-purpose flour (for dough)",
+        "fr": "Farine tout usage (pour la pâte)"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "盐",
+        "en": "Salt",
+        "fr": "Sel"
+      }
+    },
+    {
+      "id": "warm-water",
+      "ingredient": "warm-water",
+      "amount": {
+        "cn": "150g（50–60°C）",
+        "en": "150g (50–60°C)",
+        "fr": "150 g (50–60 °C)"
+      },
+      "name": {
+        "cn": "温水",
+        "en": "Warm water",
+        "fr": "Eau tiède"
+      }
+    },
+    {
+      "id": "flour-oil-paste",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "面粉（油酥用）",
+        "en": "Flour (for oil paste)",
+        "fr": "Farine (pour la pâte à l'huile)"
+      }
+    },
+    {
+      "id": "oil-paste",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "植物油（油酥用）",
+        "en": "Vegetable oil (for oil paste)",
+        "fr": "Huile végétale (pour la pâte à l'huile)"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "玉米淀粉（防粘用）",
+        "en": "Cornstarch (for dusting)",
+        "fr": "Fécule de maïs (pour fleurer)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "春饼",
+      "steps": [
+        "在250g中筋面粉中加入2g盐，分次倒入150g温水（50–60°C），和成粗糙面团后醒面10分钟。",
+        "大致揉几下至面团较光滑，再醒面10分钟。",
+        "将面团搓成长条并分成两份，每份搓长后切成10个剂子，共20个，每个约20g。",
+        "剂子横截面朝上，两面沾玉米淀粉按扁，擀成饺子皮大小。",
+        "将20g面粉与40g植物油调成油酥，每张饼皮抹上油酥后10张摞在一起，边缘捏合，来回擀压成直径约20cm的圆形。",
+        "水开上汽后转小火蒸10分钟，取出趁热揭开，每张叠成扇形摞在一起。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "油酥制作即是将20g面粉与40g植物油混合；玉米淀粉具体用量未标明。",
+        "春饼快手版（烤鸭饼）：取10张饺子皮抹油摞在一起，擀成约15cm大圆片，上锅蒸10分钟。"
+      ]
+    },
+    "en": {
+      "title": "Steamed Spring Pancakes (Chunbing)",
+      "steps": [
+        "Add 2g salt to 250g all-purpose flour, gradually pour in 150g warm water (50–60°C), mix into a rough dough, and rest for 10 minutes.",
+        "Knead briefly until fairly smooth, then rest for another 10 minutes.",
+        "Roll the dough into a log, divide in half, roll each half out, and cut each into 10 pieces (20 pieces total, about 20g each).",
+        "Place each piece cut-side up, coat both sides with cornstarch, press flat, and roll into the size of a dumpling wrapper.",
+        "Mix 20g flour and 40g vegetable oil into a paste; brush onto each wrapper, stack 10 together, pinch the edges sealed, and roll evenly back and forth into a 20 cm circle.",
+        "Steam over boiling water on low heat for 10 minutes, remove and peel apart into individual pancakes, folding each into a fan shape to stack."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "The oil paste is made by mixing 20g flour with 40g vegetable oil; the amount of cornstarch for dusting is not specified.",
+        "Quick version (roast duck pancakes): brush oil between 10 dumpling wrappers, stack them, roll into a ~15 cm disc, and steam for 10 minutes."
+      ]
+    },
+    "fr": {
+      "title": "Crêpes de printemps à la vapeur (Chunbing)",
+      "steps": [
+        "Ajouter 2 g de sel à 250 g de farine tout usage, incorporer progressivement 150 g d'eau tiède (50–60 °C) pour former une pâte grossière, puis laisser reposer 10 minutes.",
+        "Pétrir brièvement jusqu'à ce que la pâte soit assez lisse, puis laisser reposer encore 10 minutes.",
+        "Rouler la pâte en boudin, diviser en deux, allonger chaque moitié et découper en 10 pâtons chacune (20 pâtons d'environ 20 g).",
+        "Disposer les pâtons face coupée vers le haut, enrober les deux faces de fécule de maïs, aplatir et étaler à la taille d'une feuille à ravioli.",
+        "Mélanger 20 g de farine et 40 g d'huile végétale ; badigeonner chaque disque, les empiler par 10, pincer les bords pour sceller et étaler régulièrement en un disque de 20 cm.",
+        "Cuire à la vapeur sur eau bouillante à feu doux pendant 10 minutes, puis décoller les crêpes une à une et les plier en éventail pour les empiler."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La pâte à l'huile s'obtient en mélangeant 20 g de farine et 40 g d'huile végétale ; la quantité de fécule de maïs pour fleurer n'est pas précisée.",
+        "Version rapide (crêpes à canard laqué) : badigeonner 10 feuilles à raviolis d'huile, les empiler, étaler en un disque d'environ 15 cm et cuire à la vapeur 10 minutes."
+      ]
+    }
+  }
+}

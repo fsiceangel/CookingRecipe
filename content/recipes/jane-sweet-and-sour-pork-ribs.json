@@ -1,0 +1,281 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-sweet-and-sour-pork-ribs",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=1MkDlB1Pnv4",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "pork-ribs",
+      "ingredient": "pork-ribs",
+      "amount": {
+        "cn": "500g",
+        "en": "500g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "小精排",
+        "en": "Bite-sized pork ribs",
+        "fr": "Petits travers de porc"
+      }
+    },
+    {
+      "id": "star-anise",
+      "ingredient": "star-anise",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "cinnamon-bark",
+      "ingredient": "cinnamon-bark",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "fennel-seeds",
+      "ingredient": "fennel-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "bay-leaf",
+      "ingredient": "bay-leaf",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "dried-chili",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "干辣椒",
+        "en": "Dried chili pepper",
+        "fr": "Piment séché"
+      }
+    },
+    {
+      "id": "scallion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "大葱",
+        "en": "Scallion",
+        "fr": "Ciboule"
+      }
+    },
+    {
+      "id": "ginger-slices",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "姜片",
+        "en": "Sliced ginger",
+        "fr": "Gingembre en tranches"
+      }
+    },
+    {
+      "id": "garlic",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "cooking-wine-sauce",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "料酒（糖醋汁用）",
+        "en": "Cooking wine (sweet and sour sauce)",
+        "fr": "Vin de cuisine (sauce aigre-douce)"
+      }
+    },
+    {
+      "id": "light-soy-sauce-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "生抽（糖醋汁用）",
+        "en": "Light soy sauce (sweet and sour sauce)",
+        "fr": "Sauce soja claire (sauce aigre-douce)"
+      }
+    },
+    {
+      "id": "rock-sugar-sauce",
+      "ingredient": "rock-sugar",
+      "amount": {
+        "cn": "60g",
+        "en": "60g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "冰糖（糖醋汁用）",
+        "en": "Rock sugar (sweet and sour sauce)",
+        "fr": "Sucre candi (sauce aigre-douce)"
+      }
+    },
+    {
+      "id": "aged-vinegar-sauce",
+      "ingredient": "aged-vinegar",
+      "amount": {
+        "cn": "80g",
+        "en": "80g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "陈醋（糖醋汁用）",
+        "en": "Aged vinegar (sweet and sour sauce)",
+        "fr": "Vinaigre noir vieilli (sauce aigre-douce)"
+      }
+    },
+    {
+      "id": "vinegar-adjust",
+      "ingredient": "vinegar",
+      "amount": {
+        "cn": "适量（可选，按口味添加）；原视频未标克数",
+        "en": "As needed (optional, to taste); no weight specified in the video",
+        "fr": "Selon le goût (facultatif) ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "醋（二次调味，可选）",
+        "en": "Vinegar (optional adjustment)",
+        "fr": "Vinaigre (ajustement facultatif)"
+      }
+    },
+    {
+      "id": "oil-frying",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（炸排骨用）",
+        "en": "Oil (for frying)",
+        "fr": "Huile (pour la friture)"
+      }
+    },
+    {
+      "id": "water-braising",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "开水（炖煮用）",
+        "en": "Boiling water (for braising)",
+        "fr": "Eau bouillante (pour le braisage)"
+      }
+    },
+    {
+      "id": "white-sesame-seeds",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白芝麻",
+        "en": "White sesame seeds",
+        "fr": "Graines de sésame blanc"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "糖醋排骨",
+      "steps": [
+        "小精排500g浸泡出血水，清洗干净后擦干表面水分。",
+        "准备基础香料包：八角、花椒、桂皮、小茴香、香叶、干辣椒、大葱、姜片、大蒜；另将料酒20g、生抽40g、冰糖60g、陈醋80g调成糖醋汁。",
+        "锅中倒油烧至110°C，下入排骨大火炸1分钟后捞出。",
+        "将炸好的排骨重新放入锅中，加入适量开水烧开，倒入糖醋汁并放入香料包，炖煮30分钟。",
+        "转中火收汁10分钟，尝味后按喜好补加适量醋，再继续炖煮10分钟。",
+        "最后转大火收浓汤汁，撒入白芝麻翻匀即可出锅。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "糖醋汁比例为料酒20g、生抽40g、冰糖60g、陈醋80g。"
+      ]
+    },
+    "en": {
+      "title": "Sweet and Sour Pork Ribs",
+      "steps": [
+        "Soak 500g bite-sized pork ribs to draw out excess blood, rinse clean, and pat completely dry.",
+        "Prepare the spice packet with star anise, Sichuan peppercorns, cinnamon bark, fennel seeds, bay leaf, dried chili pepper, scallion, sliced ginger, and garlic; mix 20g cooking wine, 40g light soy sauce, 60g rock sugar, and 80g aged vinegar into the sweet and sour sauce.",
+        "Heat oil to 110°C, add the ribs, and fry over high heat for 1 minute, then remove.",
+        "Transfer the fried ribs to a pot, add boiling water and bring to a boil, pour in the sweet and sour sauce and add the spice packet, then braise for 30 minutes.",
+        "Reduce over medium heat for 10 minutes, taste and add extra vinegar if desired, then simmer for another 10 minutes.",
+        "Turn to high heat to reduce and glaze the sauce, and toss with white sesame seeds to finish."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "The sweet and sour sauce uses a 20g cooking wine, 40g light soy sauce, 60g rock sugar, and 80g aged vinegar ratio."
+      ]
+    },
+    "fr": {
+      "title": "Travers de porc sauce aigre-douce",
+      "steps": [
+        "Faites tremper 500 g de petits travers de porc pour éliminer l’excès de sang, rincez-les soigneusement et épongez-les bien.",
+        "Préparez le sachet d’épices et d’aromates (badiane, poivre du Sichuan, écorce de cannelle, graines de fenouil, feuille de laurier, piment séché, ciboule, gingembre en tranches et ail) ; mélangez 20 g de vin de cuisine, 40 g de sauce soja claire, 60 g de sucre candi et 80 g de vinaigre noir vieilli pour la sauce aigre-douce.",
+        "Faites chauffer l’huile à 110 °C, plongez les travers et faites-les frire à feu vif pendant 1 minute, puis égouttez-les.",
+        "Déposez les travers frits dans une casserole, ajoutez de l’eau bouillante et portez à ébullition, versez la sauce aigre-douce avec le sachet d’épices et laissez mijoter 30 minutes.",
+        "Faites réduire à feu moyen pendant 10 minutes, goûtez et ajoutez du vinaigre si besoin, puis poursuivez la cuisson 10 minutes supplémentaires.",
+        "Terminez la réduction à feu vif jusqu’à obtenir un glaçage brillant et parsemez de graines de sésame blanc."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La sauce aigre-douce suit les proportions 20 g de vin de cuisine, 40 g de sauce soja claire, 60 g de sucre candi et 80 g de vinaigre noir vieilli."
+      ]
+    }
+  }
+}

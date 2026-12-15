@@ -1,0 +1,202 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-crispy-youtiao",
+  "tags": [
+    "bakery"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=b0Q6mNHINh0",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "flour-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "250克",
+        "en": "250 g",
+        "fr": "250 g"
+      },
+      "name": {
+        "cn": "中筋面粉（和面用）",
+        "en": "All-purpose flour (for dough)",
+        "fr": "Farine tout usage (pâte)"
+      }
+    },
+    {
+      "id": "baking-powder-dough",
+      "ingredient": "baking-powder",
+      "amount": {
+        "cn": "4克",
+        "en": "4 g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "泡打粉",
+        "en": "Baking powder",
+        "fr": "Levure chimique"
+      }
+    },
+    {
+      "id": "baking-soda-dough",
+      "ingredient": "baking-soda",
+      "amount": {
+        "cn": "2克",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "小苏打",
+        "en": "Baking soda",
+        "fr": "Bicarbonate de soude"
+      }
+    },
+    {
+      "id": "egg-dough",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "1个",
+        "en": "1",
+        "fr": "1"
+      },
+      "name": {
+        "cn": "鸡蛋",
+        "en": "Egg",
+        "fr": "Œuf"
+      }
+    },
+    {
+      "id": "water-dough",
+      "ingredient": "water",
+      "amount": {
+        "cn": "100-110克",
+        "en": "100–110 g",
+        "fr": "100–110 g"
+      },
+      "name": {
+        "cn": "水",
+        "en": "Water",
+        "fr": "Eau"
+      }
+    },
+    {
+      "id": "salt-dough",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "4克",
+        "en": "4 g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "盐",
+        "en": "Salt",
+        "fr": "Sel"
+      }
+    },
+    {
+      "id": "sugar-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "4克",
+        "en": "4 g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "糖",
+        "en": "Sugar",
+        "fr": "Sucre"
+      }
+    },
+    {
+      "id": "oil-dough",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "20克",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "油（和面用）",
+        "en": "Oil (for dough)",
+        "fr": "Huile (pâte)"
+      }
+    },
+    {
+      "id": "flour-dusting",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "适量（面板撒粉）；原视频未标克数",
+        "en": "As needed for dusting; no weight specified in the video",
+        "fr": "Selon les besoins pour fariner ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "干面粉（面板防粘）",
+        "en": "Dry flour (for dusting)",
+        "fr": "Farine sèche (pour fariner le plan de travail)"
+      }
+    },
+    {
+      "id": "oil-frying",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量（炸制用）；原视频未标克数",
+        "en": "As needed for deep-frying; no weight specified in the video",
+        "fr": "Selon les besoins pour la friture ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（炸制用）",
+        "en": "Oil (for deep-frying)",
+        "fr": "Huile (pour la friture)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "酥脆油条",
+      "steps": [
+        "将250克中筋面粉、4克泡打粉和2克小苏打混合；另取一碗将1个鸡蛋、100-110克水、4克盐、4克糖和20克油混合均匀。",
+        "分次将蛋液混合物加入面粉中，和成面絮后揣成团（避免起筋），成团后盖上盖子醒面20分钟。",
+        "醒面时间到后，再次将面团揣一下直至表面光滑。",
+        "在面板上撒干面粉防粘，将面团卷起装入保鲜袋，常温醒发4小时或冷藏醒发一夜。",
+        "取出面团抻长并擀薄，切成2-3厘米宽的面片，每两条叠在一起，用刀背在中间按压紧实。",
+        "油温烧至190℃后转小火，下入油条坯，待其浮起后用筷子拨动，炸至两面上色即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "和面时采用揣面手法，避免过度揉面导致起筋。",
+        "油温需升至190℃后转小火下锅炸制。"
+      ]
+    },
+    "en": {
+      "title": "Crispy Youtiao (Chinese Fried Dough)",
+      "steps": [
+        "Whisk together 250 g all-purpose flour, 4 g baking powder, and 2 g baking soda. In another bowl, mix 1 egg, 100–110 g water, 4 g salt, 4 g sugar, and 20 g oil until combined.",
+        "Gradually pour the liquid mixture into the flour, stir into shaggy curds, and fold-press into a dough without developing gluten; cover and rest for 20 minutes.",
+        "After resting, fold and press the dough again until smooth.",
+        "Dust a work surface with dry flour, roll up the dough, seal in a food-safe bag, and proof at room temperature for 4 hours or refrigerate overnight.",
+        "Stretch and roll the dough thin, cut into 2–3 cm strips, stack two strips together, and press firmly down the center with the back of a knife.",
+        "Heat oil to 190°C, reduce to low heat, lower in the strips, and once they float, turn and agitate them with chopsticks until browned on both sides."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Use a folding-and-pressing kneading motion rather than vigorous kneading to prevent excessive gluten development.",
+        "Heat the oil to 190°C before lowering the heat to low and frying the dough strips."
+      ]
+    },
+    "fr": {
+      "title": "Youtiao Croustillants (Beignets Salés Chinois)",
+      "steps": [
+        "Mélangez 250 g de farine tout usage, 4 g de levure chimique et 2 g de bicarbonate de soude. Dans un autre bol, battez ensemble 1 œuf, 100–110 g d'eau, 4 g de sel, 4 g de sucre et 20 g d'huile.",
+        "Versez progressivement le mélange liquide dans la farine, formez des flocons puis rassemblez la pâte par pressions sans pétrir pour éviter de former du gluten ; couvrez et laissez reposer 20 minutes.",
+        "Après le repos, pliez et pressez de nouveau la pâte jusqu'à ce qu'elle soit lisse.",
+        "Farinez légèrement le plan de travail, enroulez la pâte, glissez-la dans un sac de conservation et laissez reposer 4 heures à température ambiante ou une nuit au réfrigérateur.",
+        "Étirez puis abaissez finement la pâte, découpez des bandes de 2 à 3 cm de large, superposez-les par deux et pressez fermement au centre avec le dos d'un couteau.",
+        "Chauffez l'huile à 190 °C, passez à feu doux, plongez les bandes de pâte et, dès qu'elles remontent à la surface, faites-les tourner avec des baguettes jusqu'à ce qu'elles soient dorées des deux côtés."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Pétrissez par pliages et pressions afin d'éviter de développer le réseau de gluten.",
+        "Montez l'huile à 190 °C puis baissez à feu doux avant de plonger les beignets."
+      ]
+    }
+  }
+}

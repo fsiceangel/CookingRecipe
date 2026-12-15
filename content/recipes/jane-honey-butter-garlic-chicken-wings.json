@@ -1,0 +1,191 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-honey-butter-garlic-chicken-wings",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=m9KDTUBk_ik",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "chicken-wings-main",
+      "ingredient": "chicken-wings",
+      "amount": {
+        "cn": "500g（约10–12个）",
+        "en": "500 g (about 10–12 wings)",
+        "fr": "500 g (environ 10 à 12 ailes)"
+      }
+    },
+    {
+      "id": "salt-marinade",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "盐（腌料）",
+        "en": "Salt (marinade)",
+        "fr": "Sel (marinade)"
+      }
+    },
+    {
+      "id": "black-pepper-marinade",
+      "ingredient": "black-pepper",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "黑胡椒（腌料）",
+        "en": "Black pepper (marinade)",
+        "fr": "Poivre noir (marinade)"
+      }
+    },
+    {
+      "id": "potato-starch-coating",
+      "ingredient": "potato-starch",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "土豆淀粉（拍粉用）",
+        "en": "Potato starch (for coating)",
+        "fr": "Fécule de pomme de terre (pour enrober)"
+      }
+    },
+    {
+      "id": "oil-frying",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数（半煎炸用）",
+        "en": "As needed; no weight specified in the video (for shallow-frying)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (pour friture peu profonde)"
+      },
+      "name": {
+        "cn": "油（半煎炸用）",
+        "en": "Oil (for shallow-frying)",
+        "fr": "Huile (pour friture peu profonde)"
+      }
+    },
+    {
+      "id": "butter-sauce",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "40g",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "黄油（酱汁）",
+        "en": "Butter (sauce)",
+        "fr": "Beurre (sauce)"
+      }
+    },
+    {
+      "id": "garlic-sauce",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "40g",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "蒜末（酱汁）",
+        "en": "Minced garlic (sauce)",
+        "fr": "Ail haché (sauce)"
+      }
+    },
+    {
+      "id": "soy-sauce-sauce",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "酱油（酱汁）",
+        "en": "Soy sauce (sauce)",
+        "fr": "Sauce soja (sauce)"
+      }
+    },
+    {
+      "id": "honey-sauce",
+      "ingredient": "honey",
+      "amount": {
+        "cn": "60g",
+        "en": "60 g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "蜂蜜（酱汁）",
+        "en": "Honey (sauce)",
+        "fr": "Miel (sauce)"
+      }
+    },
+    {
+      "id": "parsley-garnish",
+      "ingredient": "parsley",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "欧芹碎（出锅撒面）",
+        "en": "Chopped parsley (garnish)",
+        "fr": "Persil haché (finition)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "蒜香蜂蜜黄油鸡翅",
+      "steps": [
+        "处理鸡翅：鸡翅用清水浸泡1小时泡出血水，挤一下血管后沥干水分，并用厨房纸擦干。",
+        "腌制：加入盐和黑胡椒揉搓均匀，冷藏腌制2小时（过夜更佳；赶时间也可腌30分钟）。",
+        "裹粉：给鸡翅拍上一层土豆淀粉，然后抖掉多余淀粉。",
+        "半煎炸：起锅烧油，放入鸡翅盖盖小火煎至一面酥脆金黄，翻面继续盖盖煎至另一面酥脆金黄，全程约10–12分钟。",
+        "熬制酱汁并拌匀：另起锅或倒净余油后放入黄油化开，下蒜末煸香，加入酱油和蜂蜜拌匀；倒入煎好的鸡翅翻拌挂汁，出锅撒欧芹碎即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "冷藏腌制2小时或过夜更入味；若时间紧张可腌30分钟，但中心入味会稍弱。"
+      ]
+    },
+    "en": {
+      "title": "Honey Butter Garlic Chicken Wings",
+      "steps": [
+        "Prep the wings: soak chicken wings in plain water for 1 hour to draw out blood, press along the veins, drain, and pat dry with paper towels.",
+        "Marinate: rub the wings with salt and black pepper, then refrigerate for 2 hours (overnight is best, or 30 minutes if pressed for time).",
+        "Coat: dredge the wings in potato starch and shake off any excess.",
+        "Shallow-fry: heat oil in a pan, add the wings, cover, and cook over low heat until crispy and golden on one side; flip, cover, and cook until crispy and golden on the other side, about 10–12 minutes total.",
+        "Glaze and serve: melt butter in the pan, sauté minced garlic until fragrant, and stir in soy sauce and honey. Toss in the fried wings to coat evenly and finish with chopped parsley."
+      ],
+      "notes": [
+        "Source: Jane's Kitchen.",
+        "Marinating chilled for 2 hours or overnight gives deeper flavor; a 30-minute marinade works in a pinch but seasons the center less thoroughly."
+      ]
+    },
+    "fr": {
+      "title": "Ailes de poulet au beurre, miel et ail",
+      "steps": [
+        "Préparer les ailes : faire tremper les ailes dans l’eau claire 1 heure pour dégorger le sang, presser les veines, égoutter et sécher avec du papier absorbant.",
+        "Mariner : masser les ailes avec le sel et le poivre noir, puis réfrigérer 2 heures (idéalement toute une nuit, ou 30 minutes si vous êtes pressé).",
+        "Enrober : fariner les ailes de fécule de pomme de terre en secouant l’excédent.",
+        "Frire à mi-hauteur : chauffer l’huile dans une poêle, déposer les ailes, couvrir et cuire à feu doux jusqu’à ce qu’une face soit dorée et croustillante ; retourner, couvrir et dorer l’autre face, environ 10 à 12 minutes au total.",
+        "Glacer et servir : faire fondre le beurre, faire revenir l’ail haché, puis incorporer la sauce soja et le miel. Enrober les ailes frites de sauce et parsemer de persil haché."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Une marinade au frais de 2 heures ou toute une nuit donne plus de goût ; en cas d’urgence, 30 minutes suffisent mais l’intérieur sera moins parfumé."
+      ]
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-persimmon-daifuku",
+  "tags": [
+    "dessert"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=XsCmogW3cMs",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "persimmon-daifuku",
+      "ingredient": "persimmon",
+      "amount": {
+        "cn": "适量（与柿子雪媚娘共用12个）；原视频未单独标明数量",
+        "en": "As needed (shared from the 12 persimmons in the video); individual count not specified",
+        "fr": "Selon les besoins (partagés sur les 12 kakis de la vidéo) ; quantité dédiée non précisée"
+      },
+      "name": {
+        "cn": "陕西临潼火晶柿子",
+        "en": "Shaanxi Lintong Huojing persimmon",
+        "fr": "Kaki Huojing de Lintong (Shaanxi)"
+      }
+    },
+    {
+      "id": "white-bean-lotus-paste",
+      "ingredient": "white-bean-lotus-paste",
+      "amount": {
+        "cn": "适量（每个取35g）；原视频未标总克数",
+        "en": "As needed (35 g per piece); total weight not specified in the video",
+        "fr": "Selon les besoins (35 g par pièce) ; poids total non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白豆沙莲蓉馅",
+        "en": "White bean and lotus seed paste",
+        "fr": "Pâte de haricots blancs et graines de lotus"
+      }
+    },
+    {
+      "id": "glutinous-rice-flour-wrapper",
+      "ingredient": "glutinous-rice-flour",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "糯米粉（雪媚娘皮）",
+        "en": "Glutinous rice flour (mochi wrapper)",
+        "fr": "Farine de riz gluant (pâte à mochi)"
+      }
+    },
+    {
+      "id": "cornstarch-wrapper",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "玉米淀粉（雪媚娘皮）",
+        "en": "Cornstarch (mochi wrapper)",
+        "fr": "Fécule de maïs (pâte à mochi)"
+      }
+    },
+    {
+      "id": "sugar-wrapper",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "65g",
+        "en": "65 g",
+        "fr": "65 g"
+      },
+      "name": {
+        "cn": "细砂糖（雪媚娘皮）",
+        "en": "Fine sugar (mochi wrapper)",
+        "fr": "Sucre fin (pâte à mochi)"
+      }
+    },
+    {
+      "id": "milk-wrapper",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "180g",
+        "en": "180 g",
+        "fr": "180 g"
+      },
+      "name": {
+        "cn": "牛奶（雪媚娘皮）",
+        "en": "Milk (mochi wrapper)",
+        "fr": "Lait (pâte à mochi)"
+      }
+    },
+    {
+      "id": "butter-wrapper",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "40g",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "黄油（雪媚娘皮）",
+        "en": "Butter (mochi wrapper)",
+        "fr": "Beurre (pâte à mochi)"
+      }
+    },
+    {
+      "id": "glutinous-rice-flour-dusting",
+      "ingredient": "glutinous-rice-flour",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "糯米粉（防粘撒粉用）",
+        "en": "Glutinous rice flour (for dusting)",
+        "fr": "Farine de riz gluant (pour saupoudrer)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "柿子大福",
+      "steps": [
+        "准备雪媚娘皮（做法同柿子雪媚娘：100g糯米粉、30g玉米淀粉、65g细砂糖、180g牛奶搅匀过筛，蒸15-20分钟后加40g黄油揉匀，分剂擀开）。",
+        "取白豆沙莲蓉馅分成35g一个的剂子，包入火晶柿子。",
+        "用雪媚娘皮将包好馅料的柿子包起来，表面撒上糯米粉整形即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "本品外皮直接沿用同视频中的雪媚娘皮配方（每个剂子约30g），馅料选用成品白豆沙莲蓉馅，每份35g。"
+      ]
+    },
+    "en": {
+      "title": "Persimmon Daifuku",
+      "steps": [
+        "Prepare the snow mochi wrappers following the Persimmon Snow Mochi method (whisk and strain 100 g glutinous rice flour, 30 g cornstarch, 65 g fine sugar, and 180 g milk; steam 15–20 minutes, knead in 40 g butter, divide into 30 g portions, and roll out).",
+        "Divide the white bean and lotus seed paste into 35 g portions and wrap each around a Huojing persimmon.",
+        "Wrap each paste-coated persimmon in a snow mochi wrapper, then dust with glutinous rice flour and shape."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Uses the same snow mochi wrapper batch as Persimmon Snow Mochi (30 g portions) paired with 35 g portions of white bean and lotus seed paste."
+      ]
+    },
+    "fr": {
+      "title": "Daifuku au kaki",
+      "steps": [
+        "Préparez la pâte à mochi selon la méthode du mochi neige au kaki (mélangez et filtrez 100 g de farine de riz gluant, 30 g de fécule de maïs, 65 g de sucre fin et 180 g de lait, cuisez à la vapeur 15 à 20 minutes, incorporez 40 g de beurre, divisez en pâtons de 30 g et étalez).",
+        "Divisez la pâte de haricots blancs et graines de lotus en portions de 35 g et enveloppez-en chaque kaki Huojing.",
+        "Enveloppez chaque kaki garni dans une abaisse de pâte à mochi, saupoudrez de farine de riz gluant et façonnez."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Utilise la même pâte à mochi que le mochi neige au kaki (pâtons de 30 g) avec des portions de 35 g de pâte de haricots blancs et graines de lotus."
+      ]
+    }
+  }
+}

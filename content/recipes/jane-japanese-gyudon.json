@@ -1,0 +1,193 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-japanese-gyudon",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=lej7PlCYuWo",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "fatty-beef",
+      "ingredient": "fatty-beef",
+      "amount": {
+        "cn": "200克",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "肥牛",
+        "en": "Thinly sliced fatty beef",
+        "fr": "Fines tranches de bœuf persillé"
+      }
+    },
+    {
+      "id": "white-onion",
+      "ingredient": "onion",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "白洋葱",
+        "en": "White onion",
+        "fr": "Oignon blanc"
+      }
+    },
+    {
+      "id": "dashi-broth",
+      "ingredient": "dashi",
+      "amount": {
+        "cn": "200克",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "日式高汤",
+        "en": "Dashi broth",
+        "fr": "Bouillon dashi"
+      }
+    },
+    {
+      "id": "mirin",
+      "ingredient": "mirin",
+      "amount": {
+        "cn": "20克",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "味淋",
+        "en": "Mirin",
+        "fr": "Mirin"
+      }
+    },
+    {
+      "id": "white-sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "20克",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "白砂糖",
+        "en": "White sugar",
+        "fr": "Sucre blanc"
+      }
+    },
+    {
+      "id": "sake",
+      "ingredient": "sake",
+      "amount": {
+        "cn": "20克",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "清酒",
+        "en": "Sake",
+        "fr": "Saké"
+      }
+    },
+    {
+      "id": "soy-sauce",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "40克",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "酱油",
+        "en": "Soy sauce",
+        "fr": "Sauce soja"
+      }
+    },
+    {
+      "id": "water-onsen-egg",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "水（泡温泉蛋用）",
+        "en": "Water (for onsen egg)",
+        "fr": "Eau (pour l'œuf onsen)"
+      }
+    },
+    {
+      "id": "pasteurized-egg",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "可生食鸡蛋",
+        "en": "Raw-grade egg",
+        "fr": "Œuf consommable cru"
+      }
+    },
+    {
+      "id": "shichimi-togarashi",
+      "ingredient": "shichimi-togarashi",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "七味粉",
+        "en": "Shichimi togarashi",
+        "fr": "Shichimi togarashi"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "日式牛丼饭（肥牛饭）",
+      "steps": [
+        "将日式高汤、味淋、白砂糖、清酒和酱油混合煮开，放入白洋葱，中火煮10分钟。",
+        "将肥牛铺平放入锅中后关火，利用余温将肥牛焖熟，期间可捞出浮沫。",
+        "制作温泉蛋：准备80°C热水，关火后放入可生食鸡蛋，冷藏鸡蛋焖12分钟，常温鸡蛋焖10分钟。",
+        "装碗时铺上肥牛和洋葱，放上温泉蛋，撒上七味粉即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "制作温泉蛋时需用80°C热水关火焖制：冷藏可生食鸡蛋焖12分钟，常温鸡蛋焖10分钟。"
+      ]
+    },
+    "en": {
+      "title": "Japanese Gyudon (Beef Bowl)",
+      "steps": [
+        "Bring the dashi, mirin, white sugar, sake, and soy sauce to a boil, add the white onion, and simmer over medium heat for 10 minutes.",
+        "Lay the sliced fatty beef evenly into the pot, turn off the heat, and let the beef cook through gently in the hot broth, skimming off any scum.",
+        "Prepare the onsen egg: heat water to 80°C, turn off the heat, and steep a raw-grade egg for 12 minutes if refrigerated or 10 minutes if at room temperature.",
+        "Top with the beef, onion, and onsen egg, then sprinkle with shichimi togarashi to serve."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "For the onsen egg, steep in 80°C water off the heat for 12 minutes if refrigerated or 10 minutes if at room temperature."
+      ]
+    },
+    "fr": {
+      "title": "Gyudon japonais (bol de bœuf mijoté)",
+      "steps": [
+        "Portez à ébullition le dashi, le mirin, le sucre blanc, le saké et la sauce soja, ajoutez l'oignon blanc et laissez mijoter 10 minutes à feu moyen.",
+        "Disposez les tranches de bœuf à plat dans le bouillon, coupez le feu et laissez-les cuire doucement à couvert dans la chaleur résiduelle en écumant si nécessaire.",
+        "Préparez l'œuf onsen : chauffez de l'eau à 80 °C, coupez le feu et plongez-y un œuf consommable cru pendant 12 minutes s'il est réfrigéré ou 10 minutes s'il est à température ambiante.",
+        "Garnissez avec le bœuf, l'oignon et l'œuf onsen, puis saupoudrez de shichimi togarashi avant de servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Pour l'œuf onsen, faites-le infuser hors du feu dans une eau à 80 °C : 12 minutes s'il sort du réfrigérateur ou 10 minutes s'il est à température ambiante."
+      ]
+    }
+  }
+}

@@ -1,0 +1,509 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-henan-hulatang",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 4,
+  "videoLink": "https://www.youtube.com/watch?v=OCBk9RieosA",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "beef-bones-broth",
+      "ingredient": "beef-bones",
+      "amount": {
+        "cn": "1000克",
+        "en": "1000 g",
+        "fr": "1000 g"
+      }
+    },
+    {
+      "id": "beef-broth-and-soup",
+      "ingredient": "beef",
+      "amount": {
+        "cn": "500克",
+        "en": "500 g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "牛肉（熬汤后切块入汤）",
+        "en": "Beef (simmered in broth, then diced for soup)",
+        "fr": "Bœuf (mijoté dans le bouillon puis coupé en dés)"
+      }
+    },
+    {
+      "id": "star-anise-sachet",
+      "ingredient": "star-anise",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "cinnamon-bark-sachet",
+      "ingredient": "cinnamon-bark",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "tsaoko-sachet",
+      "ingredient": "tsaoko",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "dried-chili-sachet",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "干辣椒（香料包用）",
+        "en": "Dried chili peppers (for spice sachet)",
+        "fr": "Piments séchés (pour le sachet d'épices)"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-sachet",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "花椒（香料包用）",
+        "en": "Sichuan peppercorns (for spice sachet)",
+        "fr": "Poivre du Sichuan (pour le sachet d'épices)"
+      }
+    },
+    {
+      "id": "fennel-seeds-sachet",
+      "ingredient": "fennel-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "nutmeg-sachet",
+      "ingredient": "nutmeg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "angelica-dahurica-sachet",
+      "ingredient": "angelica-dahurica",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "cloves-sachet",
+      "ingredient": "cloves",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "galangal-sachet",
+      "ingredient": "galangal",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "良姜（香料包用）",
+        "en": "Galangal / lesser galangal (for spice sachet)",
+        "fr": "Galanga (pour le sachet d'épices)"
+      }
+    },
+    {
+      "id": "bay-leaf-sachet",
+      "ingredient": "bay-leaf",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "dried-tangerine-peel-sachet",
+      "ingredient": "dried-tangerine-peel",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "scallion-broth",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "40克",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "大葱（熬骨汤用）",
+        "en": "Scallion (for bone broth)",
+        "fr": "Ciboule (pour le bouillon d'os)"
+      }
+    },
+    {
+      "id": "ginger-broth",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "30克",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "生姜（熬骨汤用）",
+        "en": "Ginger (for bone broth)",
+        "fr": "Gingembre (pour le bouillon d'os)"
+      }
+    },
+    {
+      "id": "cooking-wine-broth",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "20克",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "料酒（熬骨汤用）",
+        "en": "Cooking wine (for bone broth)",
+        "fr": "Vin de cuisine (pour le bouillon d'os)"
+      }
+    },
+    {
+      "id": "water-dough",
+      "ingredient": "water",
+      "amount": {
+        "cn": "300克",
+        "en": "300 g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "水（和面用）",
+        "en": "Water (for dough)",
+        "fr": "Eau (pour la pâte)"
+      }
+    },
+    {
+      "id": "salt-dough",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "5克",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "盐（和面用）",
+        "en": "Salt (for dough)",
+        "fr": "Sel (pour la pâte)"
+      }
+    },
+    {
+      "id": "flour-gluten",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "500克",
+        "en": "500 g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "面粉（洗面筋用）",
+        "en": "Flour (for wheat gluten)",
+        "fr": "Farine (pour le gluten de blé)"
+      }
+    },
+    {
+      "id": "water-washing-gluten",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（醒面及洗面筋用）",
+        "en": "Water (for resting and washing dough)",
+        "fr": "Eau (pour reposer et laver la pâte)"
+      }
+    },
+    {
+      "id": "beef-bone-broth-soup",
+      "ingredient": "beef-bone-broth",
+      "amount": {
+        "cn": "600克（取自熬好的牛骨汤）",
+        "en": "600 g (from prepared beef bone broth)",
+        "fr": "600 g (du bouillon d'os préparé)"
+      },
+      "name": {
+        "cn": "熬好的牛骨汤",
+        "en": "Prepared beef bone broth",
+        "fr": "Bouillon d'os de bœuf préparé"
+      }
+    },
+    {
+      "id": "water-soup",
+      "ingredient": "water",
+      "amount": {
+        "cn": "600克",
+        "en": "600 g",
+        "fr": "600 g"
+      },
+      "name": {
+        "cn": "清水（煮胡辣汤用）",
+        "en": "Water (for soup)",
+        "fr": "Eau (pour la soupe)"
+      }
+    },
+    {
+      "id": "thirteen-spice-soup",
+      "ingredient": "thirteen-spice",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "white-pepper-soup",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白胡椒粉（煮汤用）",
+        "en": "White pepper powder (for soup)",
+        "fr": "Poivre blanc moulu (pour la soupe)"
+      }
+    },
+    {
+      "id": "black-pepper-soup",
+      "ingredient": "black-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "黑胡椒粉（煮汤用）",
+        "en": "Black pepper powder (for soup)",
+        "fr": "Poivre noir moulu (pour la soupe)"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-powder-soup",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "花椒粉（煮汤用）",
+        "en": "Ground Sichuan peppercorn (for soup)",
+        "fr": "Poivre du Sichuan moulu (pour la soupe)"
+      }
+    },
+    {
+      "id": "chili-powder-soup",
+      "ingredient": "chili-powder",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "light-soy-sauce-soup",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "15克",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "生抽",
+        "en": "Light soy sauce",
+        "fr": "Sauce soja claire"
+      }
+    },
+    {
+      "id": "dark-soy-sauce-soup",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "5克",
+        "en": "5 g",
+        "fr": "5 g"
+      }
+    },
+    {
+      "id": "peanuts-soup",
+      "ingredient": "peanuts",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "泡水花生",
+        "en": "Soaked peanuts",
+        "fr": "Cacahuètes trempées"
+      }
+    },
+    {
+      "id": "wood-ear-mushroom-soup",
+      "ingredient": "wood-ear-mushroom",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "dried-daylily-soup",
+      "ingredient": "dried-daylily",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "shiitake-mushroom-soup",
+      "ingredient": "shiitake-mushroom",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "glass-noodles-soup",
+      "ingredient": "glass-noodles",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "salt-soup",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（煮汤调味）",
+        "en": "Salt (for soup seasoning)",
+        "fr": "Sel (pour la soupe)"
+      }
+    },
+    {
+      "id": "flour-slurry-thickening",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "面粉水（勾芡用，或留用的沉淀面筋水）",
+        "en": "Flour slurry (or reserved settled starch water from washing gluten)",
+        "fr": "Délayé de farine (ou eau d'amidon réservée du lavage du gluten)"
+      }
+    },
+    {
+      "id": "scallion-garnish",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱花（出锅前撒入）",
+        "en": "Chopped scallions (garnish)",
+        "fr": "Ciboule ciselée (garniture)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "河南胡辣汤（附牛骨汤熬制）",
+      "steps": [
+        "牛棒骨 1000 克与牛肉 500 克先浸泡出血水。将牛棒骨冷水下锅煮开，撇去浮沫；放入装有八角、桂皮、草果、干辣椒、花椒、小茴香、肉豆蔻、白芷、丁香、良姜、香叶和陈皮的香料包，再加入大葱 40 克、生姜 30 克和料酒 20 克，煮 2 小时。",
+        "制作面筋：将 5 克盐溶于 300 克水中，分次倒入 500 克面粉里和成面团，放入盆中倒上清水醒发 30 分钟。",
+        "洗面筋：采用折叠带捏揉的方法在水中洗出面筋，中途更换清水，直至面筋表面没有白点；前两次洗出的面水保留在旁静置沉淀。待面筋水沉淀分层后，倒掉上层清水，留下底层面筋水备用。",
+        "牛骨汤熬足 2 小时后下入牛肉大火熬煮，再次撇去浮沫，继续煮 2 小时；捞出煮好的牛肉切块，并捞出汤中的香料包和骨头，剩余汤底放凉后可分装保存。",
+        "取熬好的牛骨汤 600 克，加入 600 克清水煮开，加入十三香、白胡椒粉、黑胡椒粉、花椒粉、辣椒粉、生抽 15 克和老抽 5 克。",
+        "加入泡水的花生、切好的牛肉、木耳、黄花菜、香菇和粉条，最后下入撕成小块的面筋，加盐调味后煮 5–6 分钟；淋入面粉水（或沉淀面筋水）勾芡至合适浓稠度，出锅前撒入葱花即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "熬好的牛骨汤会超出单锅胡辣汤所需的 600 克，捞出香料包与骨头并放凉后可分装保存。",
+        "洗面筋时前两次洗出的水需留置沉淀，倒掉上层清水后保留底层沉淀物（面筋水），也可用于勾芡。"
+      ]
+    },
+    "en": {
+      "title": "Henan Spicy Pepper Soup (Hulatang) with Beef Bone Broth",
+      "steps": [
+        "Soak 1000 g beef marrow bones and 500 g beef to draw out blood. Place the bones in cold water, bring to a boil, and skim off the foam. Add a spice sachet (star anise, cinnamon bark, tsaoko, dried chili, Sichuan peppercorns, fennel seeds, nutmeg, angelica dahurica, cloves, galangal, bay leaf, and dried tangerine peel) along with 40 g scallion, 30 g ginger, and 20 g cooking wine, and simmer for 2 hours.",
+        "Prepare the wheat gluten: dissolve 5 g salt in 300 g water, gradually mix into 500 g flour to form a dough, submerge in a bowl of water, and let rest for 30 minutes.",
+        "Wash the dough by folding and kneading in water—changing the water partway through—until no white starch spots remain on the gluten; save the water from the first two washes to settle. Once settled, pour off the clear water on top and keep the concentrated starch water at the bottom.",
+        "After the bone broth has simmered for 2 hours, add the beef, bring to a boil over high heat, skim off any foam, and cook for another 2 hours. Remove the beef and cut into cubes; remove the spice sachet and bones from the broth (cool and portion any extra broth for storage).",
+        "Combine 600 g prepared beef bone broth with 600 g water and bring to a boil. Stir in thirteen-spice, ground white pepper, ground black pepper, ground Sichuan peppercorn, chili powder, 15 g light soy sauce, and 5 g dark soy sauce.",
+        "Add soaked peanuts, diced beef, wood ear mushrooms, dried daylily buds, shiitake mushrooms, and glass noodles, then add the wheat gluten last. Season with salt and simmer for 5–6 minutes; stir in flour slurry (or the reserved settled starch water) to thicken to the desired consistency, and top with chopped scallions before serving."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "The bone broth yield exceeds the 600 g needed for one pot of soup; after straining out the bones and spice sachet and cooling, the extra broth can be portioned and stored.",
+        "Reserve the water from the first two dough washes to settle, pour off the clear top layer, and keep the settled starch water for thickening."
+      ]
+    },
+    "fr": {
+      "title": "Soupe épicée au poivre du Henan (Hulatang) et bouillon d'os de bœuf",
+      "steps": [
+        "Faites tremper 1000 g d'os à moelle de bœuf et 500 g de bœuf pour dégorger. Mettez les os dans de l'eau froide, portez à ébullition et écumez. Ajoutez un sachet d'épices (badiane, écorce de cannelle, tsaoko, piment séché, poivre du Sichuan, fenouil, muscade, angélique dahurica, clou de girofle, galanga, laurier et écorce de mandarine séchée) avec 40 g de ciboule, 30 g de gingembre et 20 g de vin de cuisine, puis laissez mijoter 2 heures.",
+        "Préparez le gluten de blé : dissolvez 5 g de sel dans 300 g d'eau, incorporez progressivement dans 500 g de farine pour former une pâte, couvrez d'eau dans un récipient et laissez reposer 30 minutes.",
+        "Lavez la pâte en la pliant et en la pétrissant dans l'eau (en renouvelant l'eau en cours de route) jusqu'à ce qu'il n'y ait plus de traces blanches sur le gluten ; conservez l'eau des deux premiers lavages pour la laisser décanter, puis videz l'eau claire du dessus en gardant le dépôt d'amidon.",
+        "Après 2 heures de cuisson du bouillon, ajoutez le bœuf, portez à grosse ébullition, écumez et poursuivez la cuisson 2 heures. Sortez le bœuf et coupez-le en dés ; retirez le sachet d'épices et les os du bouillon (laissez refroidir le reste pour le portionner).",
+        "Mélangez 600 g de bouillon d'os préparé avec 600 g d'eau et portez à ébullition. Ajoutez les treize-épices, le poivre blanc, le poivre noir, le poivre du Sichuan moulu, le piment en poudre, 15 g de sauce soja claire et 5 g de sauce soja foncée.",
+        "Ajoutez les cacahuètes trempées, les dés de bœuf, les champignons noirs, les boutons d'hémérocalle séchés, les shiitakés et les vermicelles de patate douce, puis terminez par le gluten. Salez, laissez mijoter 5 à 6 minutes, liez avec le délayé de farine (ou l'eau d'amidon réservée) jusqu'à la consistance souhaitée, puis parsemez de ciboule ciselée avant de servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La préparation produit plus que les 600 g de bouillon nécessaires à une casserole ; filtrez les os et le sachet d'épices, laissez refroidir et conservez le surplus en portions.",
+        "Conservez l'eau des deux premiers lavages du gluten pour la laisser décanter, jetez l'eau claire du dessus et gardez le dépôt d'amidon pour lier la soupe."
+      ]
+    }
+  }
+}

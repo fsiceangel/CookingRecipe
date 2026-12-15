@@ -1,0 +1,141 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-japanese-dashi",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 1.5,
+  "videoLink": "https://www.youtube.com/watch?v=LC_kzCUk-aI",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "kombu",
+      "ingredient": "kelp",
+      "amount": {
+        "cn": "10克",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "昆布",
+        "en": "Kombu (kelp)",
+        "fr": "Kombu (algue)"
+      }
+    },
+    {
+      "id": "water-ichiban",
+      "ingredient": "water",
+      "amount": {
+        "cn": "1000克",
+        "en": "1000 g",
+        "fr": "1000 g"
+      },
+      "name": {
+        "cn": "清水（一番高汤）",
+        "en": "Water (ichiban dashi)",
+        "fr": "Eau (ichiban dashi)"
+      }
+    },
+    {
+      "id": "bonito-flakes-ichiban",
+      "ingredient": "bonito-flakes",
+      "amount": {
+        "cn": "20克",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "柴鱼片（一番高汤）",
+        "en": "Bonito flakes (ichiban dashi)",
+        "fr": "Flocons de bonite (ichiban dashi)"
+      }
+    },
+    {
+      "id": "water-niban",
+      "ingredient": "water",
+      "amount": {
+        "cn": "1000克",
+        "en": "1000 g",
+        "fr": "1000 g"
+      },
+      "name": {
+        "cn": "清水（二番高汤）",
+        "en": "Water (niban dashi)",
+        "fr": "Eau (niban dashi)"
+      }
+    },
+    {
+      "id": "bonito-flakes-niban",
+      "ingredient": "bonito-flakes",
+      "amount": {
+        "cn": "15克",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "新鲜柴鱼片（二番高汤）",
+        "en": "Fresh bonito flakes (niban dashi)",
+        "fr": "Flocons de bonite frais (niban dashi)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "日式高汤（一番与二番出汁）",
+      "steps": [
+        "【一番高汤】轻轻擦拭10克昆布表面的污垢。",
+        "将昆布放入1000克清水中浸泡30分钟，中火煮至冒小泡（约70-80℃）时将昆布捞出。",
+        "继续加热将锅中的水烧开。",
+        "关火后放入20克柴鱼片泡在水中，等待2-3分钟让柴鱼片自然沉入锅底。",
+        "过滤出清汤即成一番高汤（捞出的昆布与柴鱼片保留备用）。",
+        "【二番高汤】将一番高汤用过的昆布和柴鱼片放入锅中，加入1000克清水，中火煮开。",
+        "转小火继续煮15分钟。",
+        "加入15克新鲜柴鱼片，再煮2-3分钟后等待其自然沉淀下去。",
+        "过滤汤汁即成二番高汤。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "一番高汤汤色更清澈，二番高汤汤色更浑浊。",
+        "高汤冷藏可保存3天，冷冻可保存更长时间；煮过的昆布海带还可以食用。"
+      ]
+    },
+    "en": {
+      "title": "Japanese Dashi Stock (Ichiban & Niban Dashi)",
+      "steps": [
+        "[Ichiban Dashi] Gently wipe any surface dirt off 10 g kombu.",
+        "Soak the kombu in 1000 g water for 30 minutes, then heat over medium heat until small bubbles appear (70–80°C) and lift out the kombu.",
+        "Continue heating until the water comes to a rolling boil.",
+        "Turn off the heat, add 20 g bonito flakes to the hot water, and steep for 2–3 minutes until the flakes sink on their own.",
+        "Strain to yield ichiban dashi, reserving the used kombu and bonito flakes for the second stock.",
+        "[Niban Dashi] Place the reserved kombu and bonito flakes from ichiban dashi into a pot with 1000 g water and bring to a boil over medium heat.",
+        "Reduce to low heat and simmer for 15 minutes.",
+        "Add 15 g fresh bonito flakes, simmer for 2–3 minutes, and let them settle naturally to the bottom.",
+        "Strain to yield niban dashi."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Ichiban dashi is clearer, whereas niban dashi is cloudier.",
+        "Store refrigerated for up to 3 days or freeze for longer storage. The simmered kombu is still edible."
+      ]
+    },
+    "fr": {
+      "title": "Bouillon dashi japonais (Ichiban et Niban Dashi)",
+      "steps": [
+        "[Ichiban Dashi] Essuyez délicatement les impuretés à la surface de 10 g de kombu.",
+        "Faites tremper le kombu dans 1000 g d'eau pendant 30 minutes, puis chauffez à feu moyen jusqu'à apparition de petites bulles (70–80 °C) et retirez le kombu.",
+        "Poursuivez la chauffe jusqu'à ébullition complète de l'eau.",
+        "Coupez le feu, ajoutez 20 g de flocons de bonite et laissez infuser 2 à 3 minutes jusqu'à ce qu'ils coulent d'eux-mêmes au fond.",
+        "Filtrez pour récupérer l'ichiban dashi, en conservant le kombu et la bonite pour le second bouillon.",
+        "[Niban Dashi] Mettez le kombu et les flocons de bonite de l'ichiban dashi dans la casserole avec 1000 g d'eau et portez à ébullition à feu moyen.",
+        "Baissez à feu doux et laissez mijoter pendant 15 minutes.",
+        "Ajoutez 15 g de flocons de bonite frais, faites cuire 2 à 3 minutes puis laissez-les se déposer naturellement au fond.",
+        "Filtrez pour récupérer le niban dashi."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "L'ichiban dashi est plus limpide, tandis que le niban dashi est plus trouble.",
+        "Se conserve 3 jours au réfrigérateur ou plus longtemps au congélateur ; le kombu utilisé reste comestible."
+      ]
+    }
+  }
+}

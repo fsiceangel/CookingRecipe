@@ -1,0 +1,329 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-chive-egg-pan-fried-buns",
+  "tags": [
+    "dish",
+    "bakery"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=NlDnZIHp1v4",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "flour-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "300克",
+        "en": "300 g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "中筋面粉（面团用）",
+        "en": "All-purpose flour (for dough)",
+        "fr": "Farine tout usage (pour la pâte)"
+      }
+    },
+    {
+      "id": "baking-powder-dough",
+      "ingredient": "baking-powder",
+      "amount": {
+        "cn": "3克",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "泡打粉（面团用）",
+        "en": "Baking powder (for dough)",
+        "fr": "Levure chimique (pour la pâte)"
+      }
+    },
+    {
+      "id": "warm-water-dough",
+      "ingredient": "warm-water",
+      "amount": {
+        "cn": "180克（35°C）",
+        "en": "180 g (at 35°C)",
+        "fr": "180 g (à 35 °C)"
+      },
+      "name": {
+        "cn": "温水（35°C，面团用）",
+        "en": "Warm water (35°C, for dough)",
+        "fr": "Eau tiède (35 °C, pour la pâte)"
+      }
+    },
+    {
+      "id": "yeast-dough",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "3克",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "酵母（面团用）",
+        "en": "Yeast (for dough)",
+        "fr": "Levure boulangère (pour la pâte)"
+      }
+    },
+    {
+      "id": "sugar-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "3克",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "糖（面团用）",
+        "en": "Sugar (for dough)",
+        "fr": "Sucre (pour la pâte)"
+      }
+    },
+    {
+      "id": "lard-dough",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "12克",
+        "en": "12 g",
+        "fr": "12 g"
+      },
+      "name": {
+        "cn": "猪油（面团用）",
+        "en": "Lard (for dough)",
+        "fr": "Saindoux (pour la pâte)"
+      }
+    },
+    {
+      "id": "chinese-chives-filling",
+      "ingredient": "chinese-chives",
+      "amount": {
+        "cn": "200克",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "韭菜（素馅用）",
+        "en": "Chinese chives (for vegetarian filling)",
+        "fr": "Ciboulette chinoise (pour la farce végétarienne)"
+      }
+    },
+    {
+      "id": "baking-soda-filling",
+      "ingredient": "baking-soda",
+      "amount": {
+        "cn": "1克",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "小苏打（素馅用，护色）",
+        "en": "Baking soda (for vegetarian filling)",
+        "fr": "Bicarbonate de soude (pour la farce végétarienne)"
+      }
+    },
+    {
+      "id": "spiced-oil-filling",
+      "ingredient": "spiced-oil",
+      "amount": {
+        "cn": "20克",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "香料油（素馅用）",
+        "en": "Spiced oil (for vegetarian filling)",
+        "fr": "Huile parfumée aux épices (pour la farce végétarienne)"
+      }
+    },
+    {
+      "id": "egg-filling",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "2个（提前炒好）",
+        "en": "2 (scrambled ahead of time)",
+        "fr": "2 (brouillés à l'avance)"
+      },
+      "name": {
+        "cn": "炒鸡蛋（素馅用）",
+        "en": "Scrambled eggs (for vegetarian filling)",
+        "fr": "Œufs brouillés (pour la farce végétarienne)"
+      }
+    },
+    {
+      "id": "glass-noodles-filling",
+      "ingredient": "glass-noodles",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "泡发剁碎的粉条（素馅用）",
+        "en": "Soaked and finely chopped glass noodles (for vegetarian filling)",
+        "fr": "Vermicelles trempés et hachés (pour la farce végétarienne)"
+      }
+    },
+    {
+      "id": "salt-filling",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "5克",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "盐（包前拌入素馅用）",
+        "en": "Salt (for vegetarian filling, added before wrapping)",
+        "fr": "Sel (pour la farce végétarienne, ajouté avant le pliage)"
+      }
+    },
+    {
+      "id": "flour-slurry",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "10克",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "中筋面粉（面水用）",
+        "en": "All-purpose flour (for crispy slurry)",
+        "fr": "Farine tout usage (pour l'eau farinée)"
+      }
+    },
+    {
+      "id": "cornstarch-slurry",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "10克",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "玉米淀粉（面水用）",
+        "en": "Cornstarch (for crispy slurry)",
+        "fr": "Fécule de maïs (pour l'eau farinée)"
+      }
+    },
+    {
+      "id": "oil-slurry",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "20克",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "油（面水用）",
+        "en": "Oil (for crispy slurry)",
+        "fr": "Huile (pour l'eau farinée)"
+      }
+    },
+    {
+      "id": "water-slurry",
+      "ingredient": "water",
+      "amount": {
+        "cn": "200克",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "清水（面水用）",
+        "en": "Water (for crispy slurry)",
+        "fr": "Eau (pour l'eau farinée)"
+      }
+    },
+    {
+      "id": "oil-pan-brushing",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（刷锅用）",
+        "en": "Oil (for brushing the pan)",
+        "fr": "Huile (pour badigeonner la poêle)"
+      }
+    },
+    {
+      "id": "scallion-garnish",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "小葱（出锅撒面用）",
+        "en": "Chopped scallions (for garnish)",
+        "fr": "Ciboule hachée (pour la garniture)"
+      }
+    },
+    {
+      "id": "black-sesame-garnish",
+      "ingredient": "black-sesame",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "黑芝麻（出锅撒面用）",
+        "en": "Black sesame seeds (for garnish)",
+        "fr": "Graines de sésame noir (pour la garniture)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "韭菜鸡蛋素馅水煎包",
+      "steps": [
+        "和面发酵：300克中筋面粉加入3克泡打粉拌匀；用180克35°C温水化开3克酵母和3克糖，分次倒入面粉中搅成面絮，再加入12克猪油揉成光滑面团，发酵1小时。",
+        "调素馅：200克韭菜中加入1克小苏打拌匀，加入20克香料油、2个炒好的鸡蛋以及泡好剁碎的粉条拌匀，包之前再加入5克盐拌匀。",
+        "分剂包制：将发好的面团排气搓长，分成20个剂子，擀成包子皮后包入韭菜素馅收口。",
+        "调制面水：将10克中筋面粉、10克玉米淀粉、20克油与200克清水充分化开搅匀备用。",
+        "煎制：锅底刷油烧至180°C时放入包子，先煎1分钟左右；倒入拌匀的冰花面水至铺平锅底即可，盖上锅盖转小火煎8分钟，最后撒上小葱花和黑芝麻即可出锅。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "面团配方可分出20个包子剂子；原视频同时展示了肉馅与素馅两种水煎包馅料。",
+        "韭菜先拌入小苏打与香料油再在包前加盐，有助于保持翠绿并减少出水。",
+        "冰花面水只需铺平锅底即可，无需全部漫过包子；倒入前需先搅匀防沉底。"
+      ]
+    },
+    "en": {
+      "title": "Chive and Egg Vegetarian Pan-Fried Buns (Shuijianbao)",
+      "steps": [
+        "Make and proof the dough: mix 300 g all-purpose flour with 3 g baking powder. Dissolve 3 g yeast and 3 g sugar in 180 g warm water (35°C), gradually pour into the flour to form shaggy curds, then add 12 g lard and knead into a dough. Proof for 1 hour.",
+        "Prepare the vegetarian filling: toss 200 g Chinese chives with 1 g baking soda until evenly coated, then mix in 20 g spiced oil, 2 scrambled eggs, and soaked, finely chopped glass noodles. Stir in 5 g salt just before wrapping.",
+        "Shape the buns: punch down the proofed dough, roll into a log, divide into 20 pieces, roll out into wrappers, and pleat around the chive filling.",
+        "Prepare the crispy skirt slurry: whisk together 10 g all-purpose flour, 10 g cornstarch, 20 g oil, and 200 g water until smooth.",
+        "Pan-fry: brush a pan with oil and heat to 180°C. Place the buns in the pan and sear for about 1 minute. Pour in enough slurry to just cover the bottom of the pan, cover with a lid, and cook over low heat for 8 minutes. Garnish with chopped scallions and black sesame seeds to serve."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "The dough yields 20 portions; the original video also demonstrates a pork filling with the same dough and pan-frying method.",
+        "Tossing the chives with baking soda and spiced oil first and adding salt right before wrapping helps keep them green and limits excess moisture.",
+        "Pour in only enough flour-water slurry to evenly coat the bottom of the pan, and stir well before pouring so the starch does not settle."
+      ]
+    },
+    "fr": {
+      "title": "Brioches poêlées végétariennes à la ciboulette chinoise et aux œufs",
+      "steps": [
+        "Préparer et faire lever la pâte : mélanger 300 g de farine tout usage avec 3 g de levure chimique. Dissoudre 3 g de levure boulangère et 3 g de sucre dans 180 g d'eau tiède (35 °C), verser progressivement dans la farine pour former des flocons, puis ajouter 12 g de saindoux et pétrir en boule. Laisser lever 1 heure.",
+        "Préparer la farce végétarienne : mélanger 200 g de ciboulette chinoise avec 1 g de bicarbonate de soude, puis incorporer 20 g d'huile parfumée aux épices, 2 œufs brouillés et les vermicelles trempés et hachés. Ajouter 5 g de sel juste avant de façonner.",
+        "Façonner les brioches : dégazer la pâte levée, la rouler en boudin, la diviser en 20 pâtons, les abaisser et les garnir de farce végétarienne.",
+        "Préparer l'eau farinée pour la dentelle croustillante : fouetter 10 g de farine tout usage, 10 g de fécule de maïs, 20 g d'huile et 200 g d'eau jusqu'à dissolution complète.",
+        "Cuire à la poêle : badigeonner la poêle d'huile et chauffer à 180 °C. Déposer les brioches et les faire dorer environ 1 minute. Verser l'eau farinée juste de quoi recouvrir le fond de la poêle, couvrir et cuire à feu doux pendant 8 minutes. Parsemer de ciboule hachée et de graines de sésame noir avant de servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La pâte permet de façonner 20 brioches ; la vidéo originale présente également une farce au porc avec la même pâte.",
+        "Mélanger d'abord la ciboulette chinoise avec le bicarbonate et l'huile parfumée puis saler juste avant le pliage préserve sa couleur verte et limite l'eau rendue.",
+        "Versez juste assez d'eau farinée pour recouvrir uniformément le fond de la poêle et remuez bien avant de verser pour éviter que l'amidon ne se dépose."
+      ]
+    }
+  }
+}

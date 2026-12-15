@@ -1,0 +1,188 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-whole-egg-swiss-roll",
+  "tags": [
+    "bakery"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=y1JnNY5H6_0",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "egg",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "250g",
+        "en": "250g",
+        "fr": "250 g"
+      },
+      "name": {
+        "cn": "全蛋液",
+        "en": "Beaten whole eggs",
+        "fr": "Œufs entiers battus"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "60g",
+        "en": "60g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine sugar",
+        "fr": "Sucre fin"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "盐",
+        "en": "Salt",
+        "fr": "Sel"
+      }
+    },
+    {
+      "id": "cake-flour",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "70g",
+        "en": "70g",
+        "fr": "70 g"
+      },
+      "name": {
+        "cn": "低筋面粉",
+        "en": "Cake flour",
+        "fr": "Farine à gâteau (faible en gluten)"
+      }
+    },
+    {
+      "id": "butter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "黄油",
+        "en": "Butter",
+        "fr": "Beurre"
+      }
+    },
+    {
+      "id": "corn-oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "玉米油",
+        "en": "Corn oil",
+        "fr": "Huile de maïs"
+      }
+    },
+    {
+      "id": "milk",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "牛奶",
+        "en": "Milk",
+        "fr": "Lait"
+      }
+    },
+    {
+      "id": "mayonnaise",
+      "ingredient": "mayonnaise",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "沙拉酱",
+        "en": "Mayonnaise",
+        "fr": "Mayonnaise"
+      }
+    },
+    {
+      "id": "meat-floss",
+      "ingredient": "meat-floss",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "肉松",
+        "en": "Meat floss",
+        "fr": "Rousong (viande effilochée séchée)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "全蛋瑞士卷",
+      "steps": [
+        "将黄油、玉米油和牛奶隔水融化拌匀，保温在50–60°C。",
+        "全蛋液中加入细砂糖与盐，高速打发约6分钟至画“Z”字缓慢消失，再转低速打发约3分钟（也可先隔水加热至38°C再打发）。",
+        "筛入低筋面粉，采用杰诺瓦士搅拌法（海绵蛋糕翻拌法）翻拌约30下至看不见干粉。",
+        "取一小部分面糊加入保温的黄油玉米油牛奶混合液中拌匀，再倒回剩余面糊里翻拌约40下至均匀。",
+        "从高处倒入28×28cm烤盘中，大致晃平后轻震两下。",
+        "放入烤箱中层，180°C烤约15分钟；出炉后从约10cm高度震盘两下。",
+        "放凉至温热后抹上沙拉酱，铺上肉松，卷起后冷藏定型1小时。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "适用28×28cm烤盘；全蛋液也可隔水加热至38°C再打发。"
+      ]
+    },
+    "en": {
+      "title": "Whole-Egg Swiss Roll (Mayonnaise & Meat Floss)",
+      "steps": [
+        "Melt and combine the butter, corn oil, and milk over a water bath, keeping the mixture warm at 50–60°C.",
+        "Add the fine sugar and salt to the beaten whole eggs; whip on high speed for about 6 minutes until a traced \"Z\" fades slowly, then whip on low speed for about 3 minutes (optionally warming to 38°C over a water bath first).",
+        "Sift in the cake flour and fold gently using the Génoise method (about 30 folds) until no dry flour remains.",
+        "Stir a small portion of the batter into the warm butter-oil-milk mixture until smooth, then pour it back into the remaining batter and fold about 40 times until homogeneous.",
+        "Pour from a height into a 28×28cm baking pan, tilt gently to level, and tap twice lightly to release large bubbles.",
+        "Bake on the middle rack at 180°C for about 15 minutes; upon removing from the oven, drop the pan twice from a height of about 10cm.",
+        "Cool until lukewarm, spread with mayonnaise, scatter with meat floss, roll up tightly, and refrigerate for 1 hour to set."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Uses a 28×28cm baking pan; whole eggs may also be warmed over a water bath to 38°C before whipping."
+      ]
+    },
+    "fr": {
+      "title": "Gâteau roulé aux œufs entiers (mayonnaise et rousong)",
+      "steps": [
+        "Faire fondre et mélanger le beurre, l'huile de maïs et le lait au bain-marie en maintenant le mélange entre 50 et 60 °C.",
+        "Ajouter le sucre fin et le sel aux œufs entiers battus ; fouetter à grande vitesse environ 6 minutes jusqu'à ce qu'un « Z » tracé s'efface lentement, puis fouetter à petite vitesse environ 3 minutes (il est aussi possible de tiédir d'abord à 38 °C au bain-marie).",
+        "Tamiser la farine à gâteau et incorporer délicatement selon la méthode génoise (environ 30 mouvements) jusqu'à disparition de la farine sèche.",
+        "Mélanger une petite part de pâte au mélange beurre-huile-lait tiède, puis reverser dans le reste de la pâte et incorporer en environ 40 mouvements jusqu'à homogénéité.",
+        "Verser de haut dans un moule de 28 × 28 cm, égaliser légèrement en inclinant le moule et tapoter deux fois.",
+        "Enfourner à mi-hauteur à 180 °C pendant environ 15 minutes ; à la sortie du four, lâcher le moule deux fois d'une hauteur d'environ 10 cm.",
+        "Laisser tiédir, étaler la mayonnaise, parsemer de rousong (viande effilochée séchée), rouler et réfrigérer 1 heure."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Prévu pour un moule carré de 28 × 28 cm ; les œufs entiers peuvent aussi être tiédis au bain-marie à 38 °C avant d'être fouettés."
+      ]
+    }
+  }
+}

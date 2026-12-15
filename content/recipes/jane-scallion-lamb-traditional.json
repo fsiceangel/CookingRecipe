@@ -1,0 +1,161 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-scallion-lamb-traditional",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=s1aE3OUe6z8",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "lamb",
+      "ingredient": "lamb",
+      "amount": {
+        "cn": "250g",
+        "en": "250g",
+        "fr": "250 g"
+      }
+    },
+    {
+      "id": "scallion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "125g",
+        "en": "125g",
+        "fr": "125 g"
+      },
+      "name": {
+        "cn": "葱白",
+        "en": "Scallion whites",
+        "fr": "Blancs de cébette"
+      }
+    },
+    {
+      "id": "garlic",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "蒜末",
+        "en": "Minced garlic",
+        "fr": "Ail haché"
+      }
+    },
+    {
+      "id": "oil-stir-fry",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "植物油（爆炒用）",
+        "en": "Vegetable oil (for stir-frying)",
+        "fr": "Huile végétale (pour la cuisson)"
+      }
+    },
+    {
+      "id": "cooking-wine",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      }
+    },
+    {
+      "id": "soy-sauce",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      }
+    },
+    {
+      "id": "msg",
+      "ingredient": "msg",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      }
+    },
+    {
+      "id": "aged-vinegar",
+      "ingredient": "aged-vinegar",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      }
+    },
+    {
+      "id": "sesame-oil",
+      "ingredient": "sesame-oil",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "葱爆羊肉（传统版）",
+      "steps": [
+        "羊肉切薄片，大葱葱白切滚刀块。",
+        "锅烧热至约300°C以上，倒入植物油，保持大火下入羊肉，煸炒至变色。",
+        "下入大葱一起煸炒至葱段断生。",
+        "烹入料酒翻炒两下，烹入酱油翻炒两下，再加入盐和味精翻炒两下。",
+        "下入蒜末，沿锅边淋入陈醋翻炒两下，关火后淋入香油翻拌均匀即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "传统不腌制做法，全程大火快炒，热锅约300°C以上。"
+      ]
+    },
+    "en": {
+      "title": "Stir-Fried Lamb with Scallions (Traditional Version)",
+      "steps": [
+        "Slice the lamb thinly and cut the scallion whites into diagonal roll-cut pieces.",
+        "Preheat a wok over 300°C, pour in vegetable oil, add the lamb over high heat, and stir-fry until it changes color.",
+        "Add the scallions and stir-fry together until just tender-crisp.",
+        "Splash in cooking wine and toss a couple of times, add soy sauce and toss, then season with salt and MSG and toss again.",
+        "Add the minced garlic, drizzle aged vinegar around the rim of the pan and toss briefly, then turn off the heat, drizzle with sesame oil, and mix evenly."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Traditional unmarinated method cooked over high heat in a wok preheated above 300°C."
+      ]
+    },
+    "fr": {
+      "title": "Agneau sauté aux cébettes (version traditionnelle)",
+      "steps": [
+        "Tranchez finement l'agneau et coupez les blancs de cébette en biseau.",
+        "Chauffez un wok à plus de 300 °C, versez l'huile végétale, ajoutez l'agneau à feu vif et faites sauter jusqu'à ce qu'il change de couleur.",
+        "Ajoutez les cébettes et faites sauter jusqu'à ce qu'elles soient juste tendres.",
+        "Versez le vin de cuisine et mélangez deux fois, ajoutez la sauce soja et mélangez, puis ajoutez le sel et le glutamate et faites sauter rapidement.",
+        "Ajoutez l'ail haché, versez le vinaigre vieilli sur le bord du wok et mélangez brièvement, coupez le feu, arrosez d'huile de sésame et mélangez."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Méthode traditionnelle sans marinade, sautée à feu vif dans un wok chauffé à plus de 300 °C."
+      ]
+    }
+  }
+}

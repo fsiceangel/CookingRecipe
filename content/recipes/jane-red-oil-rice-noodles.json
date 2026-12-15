@@ -1,0 +1,281 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-red-oil-rice-noodles",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=PMyvBcRHiEM",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "yanduxian-stock",
+      "ingredient": "yanduxian-stock",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "tomato",
+      "ingredient": "tomato",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "sugar-broth",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "砂糖（炒番茄汤底用）",
+        "en": "Sugar (for tomato broth)",
+        "fr": "Sucre (pour le bouillon à la tomate)"
+      }
+    },
+    {
+      "id": "soy-sauce-broth",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "酱油（炒番茄汤底用）",
+        "en": "Soy sauce (for tomato broth)",
+        "fr": "Sauce soja (pour le bouillon à la tomate)"
+      }
+    },
+    {
+      "id": "salt-broth",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（炒番茄汤底用）",
+        "en": "Salt (for tomato broth)",
+        "fr": "Sel (pour le bouillon à la tomate)"
+      }
+    },
+    {
+      "id": "chili-pepper-broth",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "青红椒圈",
+        "en": "Sliced green and red chili rings",
+        "fr": "Rondelles de piments verts et rouges"
+      }
+    },
+    {
+      "id": "rice-noodles",
+      "ingredient": "rice-noodles",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "kelp",
+      "ingredient": "kelp",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "海带丝",
+        "en": "Shredded kelp",
+        "fr": "Lamelles de kombu"
+      }
+    },
+    {
+      "id": "dried-tofu-shreds",
+      "ingredient": "dried-tofu",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "豆腐丝",
+        "en": "Shredded dried tofu",
+        "fr": "Tofu séché râpé"
+      }
+    },
+    {
+      "id": "mushroom",
+      "ingredient": "mushroom",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "quail-egg",
+      "ingredient": "quail-egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "leafy-greens",
+      "ingredient": "leafy-greens",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "white-pepper-noodles",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白胡椒粉（调味用）",
+        "en": "White pepper powder (seasoning)",
+        "fr": "Poivre blanc moulu (assaisonnement)"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-noodles",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "花椒粉（调味用）",
+        "en": "Sichuan peppercorn powder (seasoning)",
+        "fr": "Poudre de poivre du Sichuan (assaisonnement)"
+      }
+    },
+    {
+      "id": "salt-noodles",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（煮米线调味用）",
+        "en": "Salt (for noodles)",
+        "fr": "Sel (pour les vermicelles)"
+      }
+    },
+    {
+      "id": "peanuts",
+      "ingredient": "peanuts",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "pickled-mustard-tuber",
+      "ingredient": "pickled-mustard-tuber",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "cilantro",
+      "ingredient": "cilantro",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "dried-tofu-meat-sauce",
+      "ingredient": "dried-tofu-meat-sauce",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "chili-oil",
+      "ingredient": "chili-oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "红油米线（腌笃鲜版高汤）",
+      "steps": [
+        "制作腌笃鲜版高汤：西红柿去皮切丁，加入砂糖、酱油和盐煸炒出汁，倒入腌笃鲜汤底中，再加几个青红椒圈煮几分钟制成番茄高汤。",
+        "米线洗净后放入高汤中煮，快熟时加入海带丝、豆腐丝、蘑菇和鹌鹑蛋同煮。",
+        "出锅前下入青菜烫熟，加入白胡椒粉、花椒粉和盐调味。",
+        "将煮好的米线与配菜连汤盛入碗中，放上花生米、榨菜、香菜和豆干肉酱，最后浇上辣椒油即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "需提前备好腌笃鲜汤底或其他高汤（原视频说明附有另篇高汤教程链接），豆干肉酱做法见同批发布的《豆干肉酱》菜谱。",
+        "原料表中的米线、配菜、高汤与调味料在原视频说明中均未标注具体克数，按个人食量与口味调整即可。"
+      ]
+    },
+    "en": {
+      "title": "Red Oil Spicy Rice Noodles (Yanduxian-Style Broth)",
+      "steps": [
+        "Prepare the Yanduxian tomato broth: peel and dice tomatoes, stir-fry with sugar, soy sauce, and salt until juicy, then add to the Yanduxian stock along with sliced green and red chili rings and simmer for a few minutes.",
+        "Rinse the rice noodles and cook them in the broth; when nearly tender, add shredded kelp, shredded dried tofu, mushrooms, and quail eggs to cook together.",
+        "Just before removing from the heat, blanch the leafy greens in the pot and season with white pepper powder, Sichuan peppercorn powder, and salt.",
+        "Transfer the noodles, toppings, and broth into a bowl, top with peanuts, pickled mustard tuber, cilantro, and dried tofu meat sauce, and drizzle with chili oil."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Requires a pre-made Yanduxian stock or rich broth (the author links separate stock tutorials in the video description), plus the accompanying Dried Tofu and Pork Meat Sauce recipe.",
+        "No weights are specified in the description for the noodles, toppings, broth, or seasonings; adjust to taste and portion size."
+      ]
+    },
+    "fr": {
+      "title": "Vermicelles de riz à l'huile pimentée (bouillon Yanduxian)",
+      "steps": [
+        "Préparez le bouillon Yanduxian à la tomate : pelez et coupez les tomates en dés, faites-les revenir avec du sucre, de la sauce soja et du sel jusqu'à ce qu'elles rendent leur jus, versez dans le bouillon Yanduxian avec des rondelles de piments verts et rouges, puis laissez mijoter quelques minutes.",
+        "Lavez les vermicelles de riz et faites-les cuire dans le bouillon ; lorsqu'ils sont presque cuits, ajoutez les lamelles de kombu, le tofu séché râpé, les champignons et les œufs de caille.",
+        "Juste avant de retirer du feu, faites blanchir les légumes verts et assaisonnez de poivre blanc moulu, de poudre de poivre du Sichuan et de sel.",
+        "Versez les vermicelles, les garnitures et le bouillon dans un bol, garnissez de cacahuètes, de tige de moutarde marinée, de coriandre et de sauce au porc et tofu séché, puis arrosez d'huile pimentée."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Nécessite un bouillon Yanduxian (ou autre bouillon riche) préparé à l'avance, ainsi que la recette de sauce au porc et tofu séché qui l'accompagne.",
+        "Aucun poids n'est indiqué dans la description pour les vermicelles, garnitures, bouillon et assaisonnements ; ajustez selon les portions et les goûts."
+      ]
+    }
+  }
+}

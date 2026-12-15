@@ -1,0 +1,124 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-italian-meringue-buttercream",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=L9w08yZ98Sg",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "egg-white",
+      "ingredient": "egg-white",
+      "amount": {
+        "cn": "80g",
+        "en": "80g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "蛋白",
+        "en": "Egg whites",
+        "fr": "Blancs d'œufs"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine sugar",
+        "fr": "Sucre fin"
+      }
+    },
+    {
+      "id": "water",
+      "ingredient": "water",
+      "amount": {
+        "cn": "24g",
+        "en": "24g",
+        "fr": "24 g"
+      },
+      "name": {
+        "cn": "水",
+        "en": "Water",
+        "fr": "Eau"
+      }
+    },
+    {
+      "id": "butter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "黄油（室温软化）",
+        "en": "Butter (room-temperature softened)",
+        "fr": "Beurre (ramolli à température ambiante)"
+      }
+    },
+    {
+      "id": "rum",
+      "ingredient": "rum",
+      "amount": {
+        "cn": "10g（可选）",
+        "en": "10g (optional)",
+        "fr": "10 g (facultatif)"
+      },
+      "name": {
+        "cn": "朗姆酒",
+        "en": "Rum",
+        "fr": "Rhum"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "意式蛋白白脱奶油",
+      "steps": [
+        "小锅中加入细砂糖与清水，中火加热至117°C；同时将蛋白高速打发至硬性发泡。",
+        "将117°C糖水呈细流线型倒入蛋白中，同时继续高速搅打至硬性发泡状态，制成意式蛋白霜。",
+        "将室温软化的黄油用打蛋器打发，分次加入意式蛋白霜并打发均匀。",
+        "加入朗姆酒（可选），再次打发均匀即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "口感相对清新；可根据需要加入坚果酱、果泥、栗子泥、樱桃酒、咖啡、巧克力或色素调味配色。"
+      ]
+    },
+    "en": {
+      "title": "Italian Meringue Buttercream",
+      "steps": [
+        "Combine the fine sugar and water in a small saucepan and heat over medium heat to 117°C while whipping the egg whites on high speed to stiff peaks.",
+        "Pour the hot syrup into the egg whites in a thin, steady stream while whipping on high speed until stiff peaks form again.",
+        "Whip the room-temperature softened butter, then gradually add the Italian meringue in batches, beating until smooth and emulsified.",
+        "Add the rum (optional) and beat until evenly incorporated."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Lighter and fresher in flavor; can be flavored or colored with nut pastes, fruit or chestnut purées, kirsch, coffee, chocolate, or food coloring."
+      ]
+    },
+    "fr": {
+      "title": "Crème au beurre à la meringue italienne",
+      "steps": [
+        "Chauffer le sucre fin et l'eau à feu moyen jusqu'à 117 °C dans une petite casserole, tout en montant les blancs d'œufs à grande vitesse jusqu'à obtenir des pics fermes.",
+        "Verser le sirop en mince filet sur les blancs tout en continuant de fouetter à grande vitesse jusqu'à obtenir une meringue ferme.",
+        "Fouetter le beurre ramolli à température ambiante, puis incorporer la meringue italienne en plusieurs fois en fouettant jusqu'à homogénéité.",
+        "Ajouter le rhum (facultatif) et fouetter jusqu'à ce que le mélange soit bien lisse."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Texture plus légère et fraîche ; peut être aromatisée ou colorée avec du praliné, de la purée de fruits ou de marrons, du kirsch, du café, du chocolat ou du colorant."
+      ]
+    }
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-hagrid-birthday-cake",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=JtIHywC85es",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "chocolate-chiffon-sponge",
+      "ingredient": "sponge-cake",
+      "amount": {
+        "cn": "1个（6寸巧克力戚风，片成3片）",
+        "en": "1 (6-inch chocolate chiffon sponge, sliced into 3 layers)",
+        "fr": "1 (génoise mousseline au chocolat de 15 cm, coupée en 3 disques)"
+      },
+      "name": {
+        "cn": "6寸巧克力戚风蛋糕胚",
+        "en": "6-inch chocolate chiffon sponge",
+        "fr": "Génoise mousseline au chocolat (15 cm)"
+      }
+    },
+    {
+      "id": "oreo-powder",
+      "ingredient": "oreo-cookies",
+      "amount": {
+        "cn": "20g（去夹心后打成粉，用于奥利奥奶油）",
+        "en": "20g (creme removed and ground into powder, for Oreo cream)",
+        "fr": "20 g (sans fourrage, réduits en poudre pour la crème Oreo)"
+      },
+      "name": {
+        "cn": "奥利奥饼干粉",
+        "en": "Crushed Oreo cookie powder",
+        "fr": "Poudre de biscuits Oreo"
+      }
+    },
+    {
+      "id": "oreo-crumbs",
+      "ingredient": "oreo-cookies",
+      "amount": {
+        "cn": "适量（用于夹层）；原视频未标克数",
+        "en": "As needed (for filling layer); no weight specified in the video",
+        "fr": "Selon les besoins (pour le garnissage) ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "奥利奥碎",
+        "en": "Crushed Oreo pieces",
+        "fr": "Éclats de biscuits Oreo"
+      }
+    },
+    {
+      "id": "heavy-cream-oreo",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "200g（用于奥利奥奶油）",
+        "en": "200g (for Oreo cream)",
+        "fr": "200 g (pour la crème Oreo)"
+      },
+      "name": {
+        "cn": "淡奶油（奥利奥奶油用）",
+        "en": "Heavy cream (for Oreo cream)",
+        "fr": "Crème liquide entière (pour la crème Oreo)"
+      }
+    },
+    {
+      "id": "icing-sugar-oreo",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "12g（用于奥利奥奶油）",
+        "en": "12g (for Oreo cream)",
+        "fr": "12 g (pour la crème Oreo)"
+      },
+      "name": {
+        "cn": "糖粉（奥利奥奶油用）",
+        "en": "Icing sugar (for Oreo cream)",
+        "fr": "Sucre glace (pour la crème Oreo)"
+      }
+    },
+    {
+      "id": "salt-oreo",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "0.5g（用于奥利奥奶油）",
+        "en": "0.5g (for Oreo cream)",
+        "fr": "0,5 g (pour la crème Oreo)"
+      },
+      "name": {
+        "cn": "盐（奥利奥奶油用）",
+        "en": "Salt (for Oreo cream)",
+        "fr": "Sel (pour la crème Oreo)"
+      }
+    },
+    {
+      "id": "heavy-cream-raspberry",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "250g（用于树莓奶油）",
+        "en": "250g (for raspberry cream)",
+        "fr": "250 g (pour la crème à la framboise)"
+      },
+      "name": {
+        "cn": "淡奶油（树莓奶油用）",
+        "en": "Heavy cream (for raspberry cream)",
+        "fr": "Crème liquide entière (pour la crème à la framboise)"
+      }
+    },
+    {
+      "id": "icing-sugar-raspberry",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "15g（用于树莓奶油）",
+        "en": "15g (for raspberry cream)",
+        "fr": "15 g (pour la crème à la framboise)"
+      },
+      "name": {
+        "cn": "糖粉（树莓奶油用）",
+        "en": "Icing sugar (for raspberry cream)",
+        "fr": "Sucre glace (pour la crème à la framboise)"
+      }
+    },
+    {
+      "id": "raspberry-jam",
+      "ingredient": "raspberry-jam",
+      "amount": {
+        "cn": "75g",
+        "en": "75g",
+        "fr": "75 g"
+      }
+    },
+    {
+      "id": "dulcey-crispearls",
+      "ingredient": "chocolate-crispearls",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "法芙娜度思巧克力脆珠",
+        "en": "Valrhona Dulcey chocolate crispearls",
+        "fr": "Perles craquantes Dulcey Valrhona"
+      }
+    },
+    {
+      "id": "white-chocolate-piping",
+      "ingredient": "white-chocolate",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "白巧克力（写字用）",
+        "en": "White chocolate (for piping)",
+        "fr": "Chocolat blanc (pour l’écriture)"
+      }
+    },
+    {
+      "id": "coconut-oil-piping",
+      "ingredient": "coconut-oil",
+      "amount": {
+        "cn": "适量（可选）；原视频未标克数",
+        "en": "As needed (optional); no weight specified in the video",
+        "fr": "Selon les besoins (facultatif) ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "椰子油（融化白巧克力用，可选）",
+        "en": "Coconut oil (optional, for thinning white chocolate)",
+        "fr": "Huile de coco (facultative, pour fluidifier le chocolat blanc)"
+      }
+    },
+    {
+      "id": "green-food-coloring",
+      "ingredient": "food-coloring",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "绿色食用色素",
+        "en": "Green food coloring",
+        "fr": "Colorant alimentaire vert"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "复刻哈利波特海格蛋糕",
+      "steps": [
+        "将提前烤好的6寸巧克力戚风蛋糕胚横切成3片，每片高度约2cm。",
+        "制作奥利奥奶油：去掉奥利奥饼干夹心，将饼干打成粉末；取奥利奥粉20g，加入淡奶油200g、糖粉12g、盐0.5g，打发至硬性发泡。",
+        "制作树莓奶油：淡奶油250g加入糖粉15g和树莓酱75g，打发至硬性发泡。",
+        "组装蛋糕：盘子底部抹少许奥利奥奶油固定，放上第一片蛋糕胚，抹50g奥利奥奶油，均匀撒上奥利奥碎，再抹60g奥利奥奶油。",
+        "放上第二片蛋糕胚，抹50g奥利奥奶油，均匀撒上法芙娜度思巧克力脆珠，再抹60g奥利奥奶油。",
+        "盖上第三片蛋糕胚，抹120g树莓奶油，并用树莓奶油将整个蛋糕表面涂抹平整。",
+        "将20g白巧克力隔水融化（若过稠可加少许椰子油稀释，也可不加），调入适量绿色食用色素至合适浓稠度与颜色，装入裱花袋在蛋糕表面写字装饰；冷藏1–2小时后食用。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "组装完成后冷藏1–2小时再食用口感更佳。",
+        "巧克力脆珠内有膨化夹心，不同于实心的巧克力豆，注意区分。"
+      ]
+    },
+    "en": {
+      "title": "Harry Potter Hagrid’s Birthday Cake",
+      "steps": [
+        "Slice the pre-baked 6-inch chocolate chiffon sponge horizontally into 3 even layers, each 2cm thick.",
+        "Make the Oreo cream: remove the filling from Oreo cookies and grind the cookies into powder; whip 20g Oreo powder with 200g heavy cream, 12g icing sugar, and 0.5g salt to stiff peaks.",
+        "Make the raspberry cream: whip 250g heavy cream with 15g icing sugar and 75g raspberry jam to stiff peaks.",
+        "Assemble the first layer: spread a dab of Oreo cream on the serving plate, place the first sponge layer on top, spread 50g Oreo cream, sprinkle evenly with crushed Oreo pieces, and top with 60g Oreo cream.",
+        "Add the second sponge layer, spread 50g Oreo cream, sprinkle evenly with Valrhona Dulcey chocolate crispearls, and top with 60g Oreo cream.",
+        "Top with the third sponge layer, spread 120g raspberry cream, and use the raspberry cream to frost the entire cake.",
+        "Melt 20g white chocolate over hot water (thin with a little coconut oil if too thick, or omit), tint with green food coloring to the desired shade and consistency, transfer to a piping bag to write the message, and chill for 1–2 hours before serving."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Chill for 1–2 hours after assembly for better texture.",
+        "Chocolate crispearls have a puffed cereal center, unlike solid chocolate chips."
+      ]
+    },
+    "fr": {
+      "title": "Gâteau d’anniversaire d’Hagrid (Harry Potter)",
+      "steps": [
+        "Coupez horizontalement la génoise mousseline au chocolat de 15 cm (préalablement cuite) en 3 disques de 2 cm d’épaisseur chacun.",
+        "Préparez la crème Oreo : retirez le fourrage des biscuits Oreo et mixez-les en poudre ; montez 20 g de poudre d’Oreo avec 200 g de crème liquide entière, 12 g de sucre glace et 0,5 g de sel en chantilly ferme.",
+        "Préparez la crème à la framboise : montez 250 g de crème liquide entière avec 15 g de sucre glace et 75 g de confiture de framboises en chantilly ferme.",
+        "Montez le gâteau : étalez un peu de crème Oreo sur le plat de service, posez le premier disque de génoise, étalez 50 g de crème Oreo, parsemez d’éclats d’Oreo puis recouvrez de 60 g de crème Oreo.",
+        "Posez le deuxième disque de génoise, étalez 50 g de crème Oreo, parsemez de perles craquantes Dulcey Valrhona puis recouvrez de 60 g de crème Oreo.",
+        "Déposez le troisième disque de génoise, étalez 120 g de crème à la framboise et masquez l’ensemble du gâteau avec cette crème.",
+        "Faites fondre 20 g de chocolat blanc au bain-marie (ajoutez un peu d’huile de coco s’il est trop épais, ou omettez-la), teintez avec du colorant alimentaire vert, mettez en poche à douille pour écrire le décor, puis réfrigérez 1 à 2 heures avant de déguster."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Réfrigérez 1 à 2 heures après le montage pour une meilleure texture.",
+        "Les perles craquantes au chocolat contiennent un cœur soufflé croustillant, contrairement aux pépites de chocolat pleines."
+      ]
+    }
+  }
+}

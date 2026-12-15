@@ -1,0 +1,128 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-basque-cheesecake",
+  "tags": [
+    "dessert",
+    "bakery"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=CdUaQ6V4vYQ",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "cream-cheese",
+      "ingredient": "cream-cheese",
+      "amount": {
+        "cn": "250克",
+        "en": "250 g",
+        "fr": "250 g"
+      }
+    },
+    {
+      "id": "fine-sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "60克",
+        "en": "60 g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine granulated sugar",
+        "fr": "Sucre en poudre fin"
+      }
+    },
+    {
+      "id": "whole-egg",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "全蛋液",
+        "en": "Beaten whole egg",
+        "fr": "Œuf entier battu"
+      }
+    },
+    {
+      "id": "egg-yolk",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "15克",
+        "en": "15 g",
+        "fr": "15 g"
+      }
+    },
+    {
+      "id": "heavy-cream",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "120克",
+        "en": "120 g",
+        "fr": "120 g"
+      },
+      "name": {
+        "cn": "淡奶油",
+        "en": "Heavy cream",
+        "fr": "Crème liquide entière"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "8克",
+        "en": "8 g",
+        "fr": "8 g"
+      },
+      "name": {
+        "cn": "玉米淀粉",
+        "en": "Cornstarch",
+        "fr": "Fécule de maïs"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "巴斯克芝士蛋糕",
+      "steps": [
+        "将250克奶油奶酪和60克细砂糖隔水加热，用打蛋器搅打至顺滑无颗粒。",
+        "将100克全蛋液与15克蛋黄混合搅匀，分三次倒入奶酪糊中，每次都要打匀至充分融合后再加下一次。",
+        "一次性加入120克淡奶油和8克玉米淀粉，搅拌均匀。",
+        "模具内垫上油纸，将奶酪糊过筛倒入模具中，放入预热好的烤箱，220℃烘烤20分钟左右即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "原简介中“磨俱”即烤蛋糕用的模具，未标明模具具体尺寸；烤箱温度为220℃、烘烤约20分钟。"
+      ]
+    },
+    "en": {
+      "title": "Basque Burnt Cheesecake",
+      "steps": [
+        "Warm 250 g cream cheese and 60 g fine granulated sugar over a water bath and whisk until completely smooth.",
+        "Mix 100 g beaten whole egg with 15 g egg yolk until combined, then add to the cream cheese mixture in three additions, whisking thoroughly after each addition until fully incorporated.",
+        "Add 120 g heavy cream and 8 g cornstarch all at once and mix until smooth and homogeneous.",
+        "Line a baking pan with parchment paper, strain the batter into the pan, and bake at 220°C for about 20 minutes."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Pan diameter is not specified in the original description; baked at 220°C for about 20 minutes."
+      ]
+    },
+    "fr": {
+      "title": "Gâteau basque au fromage (Basque Cheesecake)",
+      "steps": [
+        "Chauffer au bain-marie 250 g de cream cheese et 60 g de sucre en poudre fin en fouettant jusqu'à obtenir une texture lisse.",
+        "Mélanger 100 g d'œuf entier battu avec 15 g de jaune d'œuf, puis incorporer en trois fois dans l'appareil au cream cheese en fouettant bien entre chaque ajout jusqu'à absorption complète.",
+        "Ajouter en une seule fois 120 g de crème liquide entière et 8 g de fécule de maïs, puis mélanger jusqu'à homogénéité.",
+        "Chemiser un moule de papier cuisson, passer la pâte au tamis dans le moule et enfourner à 220 °C pendant environ 20 minutes."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Le diamètre du moule n'est pas précisé dans la description d'origine ; cuisson à 220 °C pendant environ 20 minutes."
+      ]
+    }
+  }
+}

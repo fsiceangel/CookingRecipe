@@ -1,0 +1,319 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-emerald-cabbage-rolls",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=CkVum6bMVwM",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "napa-cabbage",
+      "ingredient": "napa-cabbage",
+      "amount": {
+        "cn": "10片",
+        "en": "10 leaves",
+        "fr": "10 feuilles"
+      }
+    },
+    {
+      "id": "ground-pork",
+      "ingredient": "minced-meat",
+      "amount": {
+        "cn": "200g（三肥七瘦）",
+        "en": "200g (30% fat, 70% lean)",
+        "fr": "200 g (30 % gras, 70 % maigre)"
+      },
+      "name": {
+        "cn": "猪肉（三肥七瘦）",
+        "en": "Ground pork (30% fat, 70% lean)",
+        "fr": "Porc haché (30 % gras, 70 % maigre)"
+      }
+    },
+    {
+      "id": "shiitake-mushroom",
+      "ingredient": "shiitake-mushroom",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      }
+    },
+    {
+      "id": "carrot-diced",
+      "ingredient": "carrot",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "胡萝卜粒",
+        "en": "Diced carrot",
+        "fr": "Dés de carotte"
+      }
+    },
+    {
+      "id": "corn-kernels",
+      "ingredient": "corn",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "玉米粒",
+        "en": "Corn kernels",
+        "fr": "Grains de maïs"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "white-pepper",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "0.5g",
+        "en": "0.5g",
+        "fr": "0,5 g"
+      },
+      "name": {
+        "cn": "白胡椒粉",
+        "en": "White pepper powder",
+        "fr": "Poivre blanc moulu"
+      }
+    },
+    {
+      "id": "soy-sauce-filling",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "酱油（拌馅用）",
+        "en": "Soy sauce (for filling)",
+        "fr": "Sauce soja (pour la farce)"
+      }
+    },
+    {
+      "id": "egg",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "半个",
+        "en": "1/2 egg",
+        "fr": "1/2 œuf"
+      }
+    },
+    {
+      "id": "spiced-oil",
+      "ingredient": "spiced-oil",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      }
+    },
+    {
+      "id": "scallion-infusion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "大葱（制葱姜水用）",
+        "en": "Scallion (for scallion-ginger water)",
+        "fr": "Ciboule (pour l'eau infusée)"
+      }
+    },
+    {
+      "id": "ginger-infusion",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "生姜（制葱姜水用）",
+        "en": "Ginger (for scallion-ginger water)",
+        "fr": "Gingembre (pour l'eau infusée)"
+      }
+    },
+    {
+      "id": "water-infusion",
+      "ingredient": "water",
+      "amount": {
+        "cn": "70g（搅打后过滤取50g葱姜水）",
+        "en": "70g (blend and strain to yield 50g scallion-ginger water)",
+        "fr": "70 g (mixer et filtrer pour obtenir 50 g d'eau infusée)"
+      },
+      "name": {
+        "cn": "清水（制葱姜水用）",
+        "en": "Water (for scallion-ginger water)",
+        "fr": "Eau (pour l'eau infusée)"
+      }
+    },
+    {
+      "id": "potato-starch-slurry",
+      "ingredient": "potato-starch",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "土豆淀粉（勾芡用）",
+        "en": "Potato starch (for slurry)",
+        "fr": "Fécule de pomme de terre (pour la liaison)"
+      }
+    },
+    {
+      "id": "water-slurry",
+      "ingredient": "water",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "清水（调水淀粉用）",
+        "en": "Water (for starch slurry)",
+        "fr": "Eau (pour délayer la fécule)"
+      }
+    },
+    {
+      "id": "soy-sauce-glaze",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "酱油（淋汁用）",
+        "en": "Soy sauce (for glaze)",
+        "fr": "Sauce soja (pour la sauce)"
+      }
+    },
+    {
+      "id": "oyster-sauce",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "sesame-oil",
+      "ingredient": "sesame-oil",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "goji-berry-garnish",
+      "ingredient": "goji-berry",
+      "amount": {
+        "cn": "适量（可选点缀）；原视频未标克数",
+        "en": "As needed (optional garnish); no weight specified in the video",
+        "fr": "Selon les besoins (garniture facultative) ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "枸杞（可选点缀）",
+        "en": "Goji berries (optional garnish)",
+        "fr": "Baies de goji (garniture facultative)"
+      }
+    },
+    {
+      "id": "scallion-garnish",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量（可选点缀）；原视频未标克数",
+        "en": "As needed (optional garnish); no weight specified in the video",
+        "fr": "Selon les besoins (garniture facultative) ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱丝（可选点缀）",
+        "en": "Shredded scallion (optional garnish)",
+        "fr": "Ciboule émincée (garniture facultative)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "翡翠白玉卷",
+      "steps": [
+        "将大葱15g、生姜10g和清水70g用料理机搅打并过滤出50g葱姜水；将葱姜水分次加入猪肉中搅打至吸收。",
+        "肉馅中加入盐、白胡椒粉、酱油（10g）和半个鸡蛋拌匀，再加入香料油拌匀。",
+        "加入香菇、胡萝卜粒和玉米粒搅拌均匀。",
+        "切去白菜叶根部，焯水至变软后捞出，立即过凉水并大致挤干水分。",
+        "取白菜叶包入肉馅卷起，整齐码放到盘中。",
+        "水开上汽后大火蒸10分钟，关火再焖2分钟。",
+        "倒出盘中蒸出的汤汁，加入酱油（5g）、蚝油和糖调味，倒入土豆淀粉和水调成的薄芡勾芡，最后淋入香油浇在白菜卷上，点缀枸杞或葱丝即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "葱姜水用量50g（由大葱15g、生姜10g、清水70g用料理机搅打并过滤取得）。",
+        "白菜叶焯软后需立即过凉水并大致挤干，再包馅蒸制。"
+      ]
+    },
+    "en": {
+      "title": "Jade Cabbage Rolls (Steamed Stuffed Napa Cabbage)",
+      "steps": [
+        "Blend 15g scallion, 10g ginger, and 70g water, then strain to yield 50g scallion-ginger water. Gradually mix it into the ground pork until fully absorbed.",
+        "Stir in the salt, white pepper powder, 10g soy sauce, and half an egg until smooth, then mix in the spiced oil.",
+        "Fold in the shiitake mushroom, diced carrot, and corn kernels until evenly combined.",
+        "Trim the tough base from the napa cabbage leaves, blanch until softened, immediately plunge into cold water, and gently squeeze dry.",
+        "Place a portion of filling onto each cabbage leaf, roll up neatly, and arrange on a steaming plate.",
+        "Steam over high heat once boiling for 10 minutes, then turn off the heat and let sit covered for 2 minutes.",
+        "Pour the steaming juices into a pan, season with 5g soy sauce, oyster sauce, and sugar, then thicken with the potato starch slurry. Finish with sesame oil, pour over the cabbage rolls, and garnish with goji berries or shredded scallion."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Requires 50g scallion-ginger water, prepared by blending 15g scallion, 10g ginger, and 70g water and straining.",
+        "Blanch the napa cabbage leaves until pliable, cool immediately in cold water, and squeeze dry before rolling."
+      ]
+    },
+    "fr": {
+      "title": "Rouleaux de chou chinois farcis à la vapeur (Jade et Émeraude)",
+      "steps": [
+        "Mixer 15 g de ciboule, 10 g de gingembre et 70 g d'eau puis filtrer pour récupérer 50 g d'eau infusée. L'incorporer progressivement au porc haché jusqu'à absorption complète.",
+        "Mélanger la farce avec le sel, le poivre blanc, 10 g de sauce soja et le demi-œuf, puis incorporer l'huile épicée.",
+        "Ajouter les champignons shiitakés, les dés de carotte et les grains de maïs et bien mélanger.",
+        "Couper la base dure des feuilles de chou chinois, les blanchir jusqu'à ce qu'elles ramollissent, les plonger aussitôt dans l'eau froide et les presser légèrement pour retirer l'excédent d'eau.",
+        "Déposer de la farce sur chaque feuille, rouler fermement et disposer sur une assiette allant à la vapeur.",
+        "Cuire à la vapeur à feu vif pendant 10 minutes dès l'ébullition, puis couper le feu et laisser reposer 2 minutes à couvert.",
+        "Récupérer le jus de cuisson, l'assaisonner avec 5 g de sauce soja, la sauce huître et le sucre, puis lier avec la fécule de pomme de terre délayée dans l'eau. Ajouter l'huile de sésame, napper les rouleaux de chou et décorer de baies de goji ou de ciboule émincée."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Nécessite 50 g d'eau de ciboule et gingembre, obtenue en mixant puis filtrant 15 g de ciboule, 10 g de gingembre et 70 g d'eau.",
+        "Blanchir les feuilles de chou chinois jusqu'à ce qu'elles soient souples, les rafraîchir aussitôt à l'eau froide et les essorer avant de les rouler."
+      ]
+    }
+  }
+}

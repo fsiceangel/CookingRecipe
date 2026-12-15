@@ -1,0 +1,252 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-xian-meatball-hulatang",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=tZ0rnKMoKdY",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "potato",
+      "ingredient": "potato",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "carrot",
+      "ingredient": "carrot",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "green-beans",
+      "ingredient": "green-beans",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "round-cabbage",
+      "ingredient": "round-cabbage",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "包菜",
+        "en": "Cabbage",
+        "fr": "Chou cabus"
+      }
+    },
+    {
+      "id": "zucchini",
+      "ingredient": "zucchini",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "cauliflower",
+      "ingredient": "cauliflower",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "beef-bone-broth",
+      "ingredient": "beef-bone-broth",
+      "amount": {
+        "cn": "适量（与清水1:1）；原视频未标克数",
+        "en": "As needed (1:1 with water); no weight specified in the video",
+        "fr": "Selon les besoins (ratio 1:1 avec l'eau) ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "water-broth",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量（与牛骨汤1:1）；原视频未标克数",
+        "en": "As needed (1:1 with beef bone broth); no weight specified in the video",
+        "fr": "Selon les besoins (ratio 1:1 avec le bouillon d'os de bœuf) ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（汤底用）",
+        "en": "Water (for broth)",
+        "fr": "Eau (pour le bouillon)"
+      }
+    },
+    {
+      "id": "beef-balls",
+      "ingredient": "beef-balls",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "牛肉丸",
+        "en": "Beef balls",
+        "fr": "Boulettes de bœuf"
+      }
+    },
+    {
+      "id": "soy-sauce",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      }
+    },
+    {
+      "id": "thirteen-spice",
+      "ingredient": "thirteen-spice",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      }
+    },
+    {
+      "id": "white-pepper",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "白胡椒粉",
+        "en": "White pepper powder",
+        "fr": "Poivre blanc moulu"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "花椒粉",
+        "en": "Ground Sichuan peppercorn",
+        "fr": "Poivre du Sichuan moulu"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "potato-starch-slurry",
+      "ingredient": "potato-starch",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "土豆淀粉（勾芡用）",
+        "en": "Potato starch (for slurry)",
+        "fr": "Fécule de pomme de terre (pour la liaison)"
+      }
+    },
+    {
+      "id": "water-slurry",
+      "ingredient": "water",
+      "amount": {
+        "cn": "80g",
+        "en": "80g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "清水（调水淀粉用）",
+        "en": "Water (for starch slurry)",
+        "fr": "Eau (pour délayer la fécule)"
+      }
+    },
+    {
+      "id": "chili-oil",
+      "ingredient": "chili-oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油泼辣子",
+        "en": "Chili oil (Youpo Lazi)",
+        "fr": "Huile pimentée (Youpo Lazi)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "西安肉丸胡辣汤",
+      "steps": [
+        "将包菜、土豆、胡萝卜、豆角、西葫芦切块备用。",
+        "锅中加入1:1比例的牛骨汤和清水煮开，加入十三香、白胡椒粉和花椒粉搅匀，再倒入酱油。",
+        "下入牛肉丸、土豆、胡萝卜和豆角煮约10分钟，加盐调味。",
+        "下入包菜和西葫芦煮2分钟，倒入调好的水淀粉勾芡。",
+        "出锅装碗后淋上油泼辣子即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "牛骨汤的熬制与保存可参考作者“河南胡辣汤”一期视频。",
+        "水淀粉由土豆淀粉40g与清水80g调匀制成；食材清单所列花菜在文字步骤中未写明下锅时间。"
+      ]
+    },
+    "en": {
+      "title": "Xi'an Meatball Hulatang (Beef Ball Pepper Soup)",
+      "steps": [
+        "Cut the cabbage, potato, carrot, green beans, and zucchini into chunks and set aside.",
+        "Combine beef bone broth and water in a 1:1 ratio in a pot and bring to a boil. Stir in the thirteen-spice, white pepper powder, and ground Sichuan peppercorn, then add the soy sauce.",
+        "Add the beef balls, potato, carrot, and green beans; simmer for about 10 minutes and season with salt.",
+        "Add the cabbage and zucchini and cook for 2 minutes, then stir in the potato starch slurry to thicken the soup.",
+        "Ladle into bowls and drizzle with chili oil (Youpo Lazi) to serve."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "For making and storing beef bone broth, the author refers to their Henan Hulatang video.",
+        "The thickening slurry is mixed from 40g potato starch and 80g water; cauliflower appears in the ingredient list, though its exact cutting and simmering step is not specified in the written description."
+      ]
+    },
+    "fr": {
+      "title": "Hulatang aux boulettes de bœuf de Xi'an",
+      "steps": [
+        "Couper le chou cabus, la pomme de terre, la carotte, les haricots verts et la courgette en morceaux et réserver.",
+        "Verser le bouillon d'os de bœuf et l'eau à parts égales (1:1) dans une casserole et porter à ébullition. Incorporer le mélange treize-épices, le poivre blanc et le poivre du Sichuan moulu, puis ajouter la sauce soja.",
+        "Ajouter les boulettes de bœuf, la pomme de terre, la carotte et les haricots verts, laisser cuire environ 10 minutes et saler.",
+        "Ajouter le chou cabus et la courgette, cuire 2 minutes, puis verser la fécule de pomme de terre délayée pour épaissir la soupe.",
+        "Servir chaud arrosé d'huile pimentée (Youpo Lazi)."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Pour la préparation et la conservation du bouillon d'os de bœuf, l'autrice renvoie à sa vidéo sur le Hulatang du Henan.",
+        "La liaison est préparée avec 40 g de fécule de pomme de terre et 80 g d'eau ; le chou-fleur figure dans la liste des ingrédients mais le moment exact de son ajout n'est pas précisé dans les étapes écrites."
+      ]
+    }
+  }
+}

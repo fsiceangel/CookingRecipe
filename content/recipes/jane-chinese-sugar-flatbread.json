@@ -1,0 +1,203 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-chinese-sugar-flatbread",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=C3ORms8qNSI",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "flour-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "200克",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "中筋面粉（面团用）",
+        "en": "All-purpose flour (for dough)",
+        "fr": "Farine tout usage (pour la pâte)"
+      }
+    },
+    {
+      "id": "warm-water-dough",
+      "ingredient": "warm-water",
+      "amount": {
+        "cn": "140克",
+        "en": "140 g",
+        "fr": "140 g"
+      },
+      "name": {
+        "cn": "温水（50–60°C，和面用）",
+        "en": "Warm water (50–60°C, for dough)",
+        "fr": "Eau tiède (50–60 °C, pour la pâte)"
+      }
+    },
+    {
+      "id": "lard-dough",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "10克",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "猪油（面团用）",
+        "en": "Lard (for dough)",
+        "fr": "Saindoux (pour la pâte)"
+      }
+    },
+    {
+      "id": "flour-oil-paste",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "20克",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "面粉（油酥用）",
+        "en": "Flour (for oil paste)",
+        "fr": "Farine (pour le roux feuilleté)"
+      }
+    },
+    {
+      "id": "lard-oil-paste",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "26克",
+        "en": "26 g",
+        "fr": "26 g"
+      },
+      "name": {
+        "cn": "猪油（烧开，油酥用）",
+        "en": "Lard (boiled, for oil paste)",
+        "fr": "Saindoux (porté à ébullition, pour le roux feuilleté)"
+      }
+    },
+    {
+      "id": "brown-sugar-filling",
+      "ingredient": "brown-sugar",
+      "amount": {
+        "cn": "30克",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "红糖（糖馅用）",
+        "en": "Brown sugar (for filling)",
+        "fr": "Sucre brun (pour la garniture)"
+      }
+    },
+    {
+      "id": "white-sugar-filling",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "15克",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "白糖（糖馅用）",
+        "en": "White sugar (for filling)",
+        "fr": "Sucre blanc (pour la garniture)"
+      }
+    },
+    {
+      "id": "toasted-sesame-filling",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "5克",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "熟白芝麻（糖馅用）",
+        "en": "Toasted white sesame seeds (for filling)",
+        "fr": "Graines de sésame blanc grillées (pour la garniture)"
+      }
+    },
+    {
+      "id": "flour-dusting",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "干面粉（案板防粘）",
+        "en": "Flour (for dusting)",
+        "fr": "Farine (pour fleurer)"
+      }
+    },
+    {
+      "id": "oil-frying",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（炸制用）",
+        "en": "Cooking oil (for frying)",
+        "fr": "Huile de cuisson (pour la friture)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "脆皮多层糖饼",
+      "steps": [
+        "将200克中筋面粉分次加入140克50–60°C温水和成面团，加入10克猪油大致揉匀后醒面。",
+        "制作油酥：将20克面粉与26克烧开的猪油混合拌匀；另将30克红糖、15克白糖和5克熟白芝麻混合成糖馅。",
+        "面团醒好后撒少许干粉取出，分成4个面剂，用保鲜膜封好防干。",
+        "取一个面剂擀成大圆片，抹上油酥，从中心往边缘拉一刀后卷起（同烙饼卷法），4个依次做好放一边醒一会儿。",
+        "取最先卷好的面剂，擀成边缘薄、中间厚的圆片，包入糖馅并用包包子的手法收口；4个全部包好后醒10分钟。",
+        "将包好馅的面剂依次擀成直径约15厘米的小圆饼。",
+        "锅中油温升至170–180°C时下饼，全程中小火炸制，1分钟后翻面，中途多翻面，炸至上色满意即可出锅。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "本配方可做4个直径约15厘米的糖饼；下锅油温为170–180°C，全程保持中小火并勤翻面。"
+      ]
+    },
+    "en": {
+      "title": "Crispy Layered Sugar Flatbread (Tang Bing)",
+      "steps": [
+        "Gradually mix 140 g of 50–60°C warm water into 200 g all-purpose flour to form a dough, add 10 g lard, knead briefly until combined, and let rest.",
+        "Prepare the oil paste by combining 20 g flour with 26 g boiled lard. In another bowl, mix 30 g brown sugar, 15 g white sugar, and 5 g toasted white sesame seeds for the filling.",
+        "Once rested, dust the surface lightly with flour, divide the dough into 4 portions, and cover with plastic wrap.",
+        "Roll one portion into a large round sheet, spread with oil paste, cut a single slit from the center to the edge, and roll up tightly into a cone. Repeat for all 4 and let rest briefly.",
+        "Starting with the first rolled portion, roll it into a disc with thinner edges and a thicker center, spoon in the sugar filling, and pleat to seal like a steamed bun. Rest all 4 filled buns for 10 minutes.",
+        "Gently roll each filled portion into a flatbread about 15 cm in diameter.",
+        "Fry in oil heated to 170–180°C over medium-low heat throughout; flip after 1 minute and continue flipping frequently until evenly golden brown."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Makes 4 flatbreads about 15 cm in diameter; fry at 170–180°C over medium-low heat, flipping frequently."
+      ]
+    },
+    "fr": {
+      "title": "Galettes feuilletées au sucre (Tang Bing)",
+      "steps": [
+        "Incorporez progressivement 140 g d'eau tiède (50–60 °C) à 200 g de farine tout usage pour former une pâte, ajoutez 10 g de saindoux, pétrissez brièvement et laissez reposer.",
+        "Préparez le roux feuilleté en mélangeant 20 g de farine avec 26 g de saindoux porté à ébullition. Dans un autre bol, mélangez 30 g de sucre brun, 15 g de sucre blanc et 5 g de sésame blanc grillé pour la garniture.",
+        "Après le repos, fleurez légèrement le plan de travail, divisez la pâte en 4 pâtons et couvrez-les de film alimentaire.",
+        "Étalez un pâton en un grand disque, badigeonnez de roux feuilleté, entaillez du centre vers le bord et roulez en cône. Répétez pour les 4 pâtons et laissez reposer un moment.",
+        "Reprenez le premier pâton feuilleté, étalez-le en un disque aux bords fins et au centre épais, garnissez de sucre et refermez en plissant comme un bao. Laissez reposer les 4 boules garnies pendant 10 minutes.",
+        "Étalez chaque boule garnie en une galette d'environ 15 cm de diamètre.",
+        "Faites frire dans une huile à 170–180 °C à feu moyen-doux tout du long ; retournez après 1 minute puis fréquemment en cours de cuisson jusqu'à obtenir une belle coloration dorée."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Donne 4 galettes d'environ 15 cm de diamètre ; faites frire à 170–180 °C à feu moyen-doux en retournant souvent."
+      ]
+    }
+  }
+}

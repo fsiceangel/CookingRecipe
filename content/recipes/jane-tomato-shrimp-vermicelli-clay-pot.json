@@ -1,0 +1,311 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-tomato-shrimp-vermicelli-clay-pot",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=rlIzW5qH4gA",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "shrimp-paste",
+      "ingredient": "shrimp",
+      "amount": {
+        "cn": "500g",
+        "en": "500 g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "虾仁（制虾滑）",
+        "en": "Peeled shrimp (for shrimp paste)",
+        "fr": "Crevettes décortiquées (pour pâte de crevettes)"
+      }
+    },
+    {
+      "id": "salt-paste",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "3g",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "盐（制虾滑）",
+        "en": "Salt (shrimp paste)",
+        "fr": "Sel (pâte de crevettes)"
+      }
+    },
+    {
+      "id": "white-pepper-paste",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "1g",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "白胡椒粉（制虾滑）",
+        "en": "White pepper powder (shrimp paste)",
+        "fr": "Poivre blanc moulu (pâte de crevettes)"
+      }
+    },
+    {
+      "id": "egg-white-paste",
+      "ingredient": "egg-white",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "蛋清（制虾滑）",
+        "en": "Egg white (shrimp paste)",
+        "fr": "Blanc d’œuf (pâte de crevettes)"
+      }
+    },
+    {
+      "id": "cornstarch-paste",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "玉米淀粉（制虾滑）",
+        "en": "Cornstarch (shrimp paste)",
+        "fr": "Fécule de maïs (pâte de crevettes)"
+      }
+    },
+    {
+      "id": "tomato-pot",
+      "ingredient": "tomato",
+      "amount": {
+        "cn": "2个（小）",
+        "en": "2 small",
+        "fr": "2 petites"
+      },
+      "name": {
+        "cn": "西红柿",
+        "en": "Tomatoes",
+        "fr": "Tomates"
+      }
+    },
+    {
+      "id": "scallion-saute",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "葱花（炝锅）",
+        "en": "Chopped scallions (for sautéing)",
+        "fr": "Cébette ciselée (pour faire revenir)"
+      }
+    },
+    {
+      "id": "ketchup-pot",
+      "ingredient": "ketchup",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "番茄酱",
+        "en": "Ketchup",
+        "fr": "Ketchup"
+      }
+    },
+    {
+      "id": "soy-sauce-pot",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "酱油",
+        "en": "Soy sauce",
+        "fr": "Sauce soja"
+      }
+    },
+    {
+      "id": "sugar-pot",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "6g",
+        "en": "6 g",
+        "fr": "6 g"
+      },
+      "name": {
+        "cn": "糖",
+        "en": "Sugar",
+        "fr": "Sucre"
+      }
+    },
+    {
+      "id": "glass-noodles-pot",
+      "ingredient": "glass-noodles",
+      "amount": {
+        "cn": "适量；原视频未标克数（干粉丝）",
+        "en": "As needed; no weight specified in the video (dried vermicelli)",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo (vermicelles secs)"
+      },
+      "name": {
+        "cn": "干粉丝",
+        "en": "Dried glass vermicelli",
+        "fr": "Vermicelles de haricot mungo secs"
+      }
+    },
+    {
+      "id": "white-pepper-pot",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白胡椒粉（汤底调味）",
+        "en": "White pepper powder (broth seasoning)",
+        "fr": "Poivre blanc moulu (bouillon)"
+      }
+    },
+    {
+      "id": "oil-pot",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（炒底料）",
+        "en": "Oil (for sautéing)",
+        "fr": "Huile (pour faire sauter)"
+      }
+    },
+    {
+      "id": "water-pot",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（汤底；另备淡盐水泡虾仁）",
+        "en": "Water (for broth, plus light salted water for soaking shrimp)",
+        "fr": "Eau (pour le bouillon, plus eau légèrement salée pour tremper les crevettes)"
+      }
+    },
+    {
+      "id": "salt-pot",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（汤底调味；另备少许调淡盐水）",
+        "en": "Salt (broth seasoning, plus a pinch for soaking water)",
+        "fr": "Sel (bouillon, plus une pincée pour l’eau de trempage)"
+      }
+    },
+    {
+      "id": "scallion-garnish",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱花（出锅撒面）",
+        "en": "Chopped scallions (garnish)",
+        "fr": "Cébette ciselée (finition)"
+      }
+    },
+    {
+      "id": "cilantro-garnish",
+      "ingredient": "cilantro",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "香菜（出锅撒面）",
+        "en": "Cilantro (garnish)",
+        "fr": "Coriandre fraîche (finition)"
+      }
+    },
+    {
+      "id": "sesame-oil-garnish",
+      "ingredient": "sesame-oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "香油（出锅淋面）",
+        "en": "Sesame oil (finishing drizzle)",
+        "fr": "Huile de sésame (filet final)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "虾滑番茄粉丝煲",
+      "steps": [
+        "处理虾仁：虾洗净剥壳、挑去虾线，用淡盐水浸泡5分钟后沥干水分，并用厨房纸擦干。",
+        "制虾滑：将虾仁用锤子锤扁再略剁几下（不要太烂，保持爽口颗粒感）；加入3g盐、1g白胡椒粉、30g蛋清和10g玉米淀粉，顺同一方向搅打至起胶，再摔打几十下。虎口挤出丸子，冷藏30分钟备用（也可装入裱花袋冷冻保存）。",
+        "炒番茄汤底：西红柿去皮切丁；起锅烧油，下10g葱花煸香，倒入西红柿煸炒，再加入番茄酱、酱油和糖翻炒出汁。",
+        "煮粉丝与虾滑：锅中加清水烧开，加盐和白胡椒粉调味；下入干粉丝煮开并打散，待水咕嘟沸腾时下入虾滑，煮至虾滑成熟、粉丝适口，约3–5分钟。",
+        "出锅调味：出锅撒上葱花和香菜，淋入香油即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "作者提示：若用500g虾肉配50g肥肉丁制作虾滑，口感会更油润爽口。",
+        "挤好的虾滑可装入裱花袋冷冻保存。"
+      ]
+    },
+    "en": {
+      "title": "Tomato and Shrimp Vermicelli Clay Pot",
+      "steps": [
+        "Prep the shrimp: wash, peel, and devein the shrimp, soak in lightly salted water for 5 minutes, drain, and pat dry with paper towels.",
+        "Make the shrimp paste: pound the shrimp flat with a mallet and roughly chop a few times (do not over-mince so the texture stays springy). Mix in 3 g salt, 1 g white pepper, 30 g egg white, and 10 g cornstarch, stirring in one direction until sticky, then slap the paste against the bowl dozens of times. Squeeze out meatballs through your thumb and forefinger and refrigerate 30 minutes (or transfer to a piping bag and freeze).",
+        "Build the tomato broth: peel and dice the tomatoes. Heat oil in a pot, sauté 10 g chopped scallions until fragrant, add tomatoes and stir-fry, then add ketchup, soy sauce, and sugar and cook until saucy.",
+        "Simmer vermicelli and shrimp balls: add water, bring to a boil, and season with salt and white pepper. Add the dried glass vermicelli, bring back to a boil, and loosen the strands. When the broth is simmering steadily, drop in the shrimp balls and cook 3–5 minutes until the shrimp balls are cooked through and the vermicelli is tender.",
+        "Finish and serve: garnish with chopped scallions and cilantro, and drizzle with sesame oil."
+      ],
+      "notes": [
+        "Source: Jane's Kitchen.",
+        "Author tip: combining 500 g shrimp meat with 50 g diced pork fat yields an even juicier, springier texture.",
+        "The shrimp paste can also be piped into a pastry bag and frozen for later use."
+      ]
+    },
+    "fr": {
+      "title": "Marmite de vermicelles aux tomates et boulettes de crevettes",
+      "steps": [
+        "Préparer les crevettes : laver, décortiquer et déveiner les crevettes, les faire tremper 5 minutes dans de l’eau légèrement salée, égoutter et sécher avec du papier absorbant.",
+        "Préparer la pâte de crevettes : aplatir les crevettes au maillet puis hacher grossièrement quelques coups (sans réduire en purée pour garder du croquant). Ajouter 3 g de sel, 1 g de poivre blanc, 30 g de blanc d’œuf et 10 g de fécule de maïs, mélanger toujours dans le même sens jusqu’à ce que la pâte devienne collante, puis la claquer contre le bol plusieurs dizaines de fois. Former des boulettes à la main et réfrigérer 30 minutes (ou mettre en poche à douille pour congeler).",
+        "Préparer le bouillon de tomate : peler et couper les tomates en dés. Chauffer l’huile dans un faitout ou une marmite en terre, faire revenir 10 g de cébette ciselée, ajouter les tomates et faire sauter, puis incorporer le ketchup, la sauce soja et le sucre jusqu’à obtenir du jus.",
+        "Cuire les vermicelles et les boulettes : verser de l’eau, porter à ébullition et assaisonner de sel et de poivre blanc. Ajouter les vermicelles secs, porter à ébullition et les démêler. À frémissement, déposer les boulettes de crevettes et cuire environ 3 à 5 minutes jusqu’à ce qu’elles soient cuites et les vermicelles tendres.",
+        "Finir et servir : parsemer de cébette ciselée et de coriandre, puis arroser d’un filet d’huile de sésame."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Astuce de l’auteure : associer 500 g de chair de crevettes à 50 g de gras de porc coupé en dés donne une texture encore plus moelleuse et juteuse.",
+        "La pâte de crevettes peut aussi être mise en poche à douille et congelée."
+      ]
+    }
+  }
+}

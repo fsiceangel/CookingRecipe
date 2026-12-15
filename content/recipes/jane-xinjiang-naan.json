@@ -1,0 +1,195 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-xinjiang-naan",
+  "tags": [
+    "bakery"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=YgOpjnQeA70",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "onion-for-oil",
+      "ingredient": "onion",
+      "amount": {
+        "cn": "50 g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "洋葱（熬洋葱油用）",
+        "en": "Onion (for onion oil)",
+        "fr": "Oignon (pour l'huile d'oignon)"
+      }
+    },
+    {
+      "id": "oil-for-onion-oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "60 g（熬好后取50 g洋葱油入面）",
+        "en": "60 g (use 50 g rendered onion oil for dough)",
+        "fr": "60 g (utiliser 50 g d'huile d'oignon obtenue pour la pâte)"
+      },
+      "name": {
+        "cn": "植物油（熬洋葱油用）",
+        "en": "Vegetable oil (for onion oil)",
+        "fr": "Huile végétale (pour l'huile d'oignon)"
+      }
+    },
+    {
+      "id": "flour-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "500 g",
+        "en": "500 g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "中筋面粉",
+        "en": "All-purpose flour",
+        "fr": "Farine tout usage"
+      }
+    },
+    {
+      "id": "yeast-dough",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "5 g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "干酵母",
+        "en": "Dry yeast",
+        "fr": "Levure sèche"
+      }
+    },
+    {
+      "id": "salt-dough",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "5 g",
+        "en": "5 g",
+        "fr": "5 g"
+      }
+    },
+    {
+      "id": "sugar-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "10 g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine sugar",
+        "fr": "Sucre fin"
+      }
+    },
+    {
+      "id": "egg-dough",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "100 g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "鸡蛋（面团用）",
+        "en": "Egg (for dough)",
+        "fr": "Œuf (pour la pâte)"
+      }
+    },
+    {
+      "id": "milk-dough",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "200 g",
+        "en": "200 g",
+        "fr": "200 g"
+      }
+    },
+    {
+      "id": "egg-wash",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蛋液（刷表面用）",
+        "en": "Egg wash (for brushing)",
+        "fr": "Dorure à l'œuf (pour badigeonner)"
+      }
+    },
+    {
+      "id": "white-sesame-topping",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白芝麻（撒表面用）",
+        "en": "White sesame seeds (for topping)",
+        "fr": "Graines de sésame blanc (pour parsemer)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "新疆馕",
+      "steps": [
+        "制作洋葱油：起锅烧60 g植物油，下入50 g洋葱小火炸至发黄后捞出洋葱，取50 g洋葱油备用。",
+        "在碗中加入牛奶、鸡蛋、干酵母、细砂糖、盐和50 g洋葱油混合均匀。",
+        "将混合液体倒入中筋面粉中揉成面团，醒面10分钟。",
+        "将面团大致揉光滑，常温醒发1小时。",
+        "面团分成4个剂子，排气揉圆，再醒面10分钟。",
+        "将剂子擀成圆形，四周按压出厚边，用叉子或馕饼针在中间扎孔。",
+        "表面刷一层蛋液，撒上白芝麻，放入实际温度200°C的烤箱中烤10–15分钟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "成品约4个馕；需用实际炉温200°C烘烤。",
+        "进阶做法（辣皮子馕、葡萄干馕、肉馕）：在步骤4分成4个剂子并醒面10分钟后，包入雪莲辣椒丝、葡萄干或肉馅（简介未标克数），按扁擀成圆形并扎孔，刷蛋液后以实际炉温200°C烤10–15分钟。"
+      ]
+    },
+    "en": {
+      "title": "Xinjiang Naan",
+      "steps": [
+        "Make the onion oil: heat 60 g vegetable oil in a pan, add 50 g onion, and fry over low heat until golden; strain out the onion and measure 50 g of the onion oil.",
+        "In a bowl, mix the milk, egg, dry yeast, fine sugar, salt, and 50 g onion oil until combined.",
+        "Pour the liquid mixture into the all-purpose flour, knead into a dough, and rest for 10 minutes.",
+        "Knead the dough until roughly smooth, then let it proof at room temperature for 1 hour.",
+        "Divide the dough into 4 portions, degas, shape into balls, and rest for 10 minutes.",
+        "Roll each ball into a round, press around the perimeter to form a raised rim, and dock the center with a fork or naan stamper.",
+        "Brush the surface with egg wash, sprinkle with white sesame seeds, and bake in a 200°C oven (actual temperature) for 10–15 minutes."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Yields 4 naan flatbreads; bake at an actual oven temperature of 200°C.",
+        "Stuffed variations (chili strip naan, raisin naan, meat naan): after dividing into 4 portions and resting for 10 minutes in step 5, enclose snow-lotus chili strips, raisins, or meat filling (amounts not specified in the description), flatten and roll into rounds, dock with holes, brush with egg wash, and bake at 200°C for 10–15 minutes."
+      ]
+    },
+    "fr": {
+      "title": "Naan du Xinjiang",
+      "steps": [
+        "Préparer l'huile d'oignon : chauffer 60 g d'huile végétale dans une poêle, ajouter 50 g d'oignon et faire frire à feu doux jusqu'à coloration dorée, retirer l'oignon et réserver 50 g d'huile d'oignon.",
+        "Dans un bol, mélanger le lait, l'œuf, la levure sèche, le sucre fin, le sel et 50 g d'huile d'oignon.",
+        "Verser le mélange liquide dans la farine tout usage, pétrir en pâte et laisser reposer 10 minutes.",
+        "Pétrir grossièrement jusqu'à obtenir une pâte lisse, puis laisser lever 1 heure à température ambiante.",
+        "Diviser la pâte en 4 pâtons, dégazer, bouler et laisser reposer 10 minutes.",
+        "Étaler chaque pâton en disque, presser le pourtour pour former un bord relevé et piquer le centre à la fourchette ou au tampon à naan.",
+        "Badigeonner de dorure à l'œuf, parsemer de graines de sésame blanc et cuire au four à 200 °C (température réelle) pendant 10 à 15 minutes."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Donne 4 pains naan ; cuire à une température réelle du four de 200 °C.",
+        "Variantes farcies (naan aux lanières de piment, aux raisins secs ou à la viande) : après avoir divisé en 4 pâtons et laissé reposer 10 minutes à l'étape 5, garnir de lanières de piment, de raisins secs ou de farce à la viande (quantités non précisées dans la description), aplatir et étaler en disques, piquer, badigeonner de dorure à l'œuf et cuire à 200 °C pendant 10 à 15 minutes."
+      ]
+    }
+  }
+}

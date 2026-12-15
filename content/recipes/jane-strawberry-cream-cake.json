@@ -1,0 +1,123 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-strawberry-cream-cake",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=GZHDntBS0jg",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "sponge-cake-layers",
+      "ingredient": "sponge-cake",
+      "amount": {
+        "cn": "1个（6寸蛋糕胚，分3片）",
+        "en": "1 (6-inch sponge cake, 3 layers)",
+        "fr": "1 (génoise de 15 cm, en 3 disques)"
+      }
+    },
+    {
+      "id": "heavy-cream",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "400g",
+        "en": "400 g",
+        "fr": "400 g"
+      },
+      "name": {
+        "cn": "蓝风车淡奶油",
+        "en": "Heavy whipping cream",
+        "fr": "Crème liquide entière à fouetter"
+      }
+    },
+    {
+      "id": "icing-sugar",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "24g",
+        "en": "24 g",
+        "fr": "24 g"
+      }
+    },
+    {
+      "id": "strawberry",
+      "ingredient": "strawberry",
+      "amount": {
+        "cn": "约500g",
+        "en": "Approx. 500 g",
+        "fr": "Env. 500 g"
+      }
+    },
+    {
+      "id": "water-syrup",
+      "ingredient": "water",
+      "amount": {
+        "cn": "50g（可选，糖酒液用）",
+        "en": "50 g (optional, for syrup)",
+        "fr": "50 g (facultatif, pour le sirop)"
+      },
+      "name": {
+        "cn": "凉开水（糖酒液用，可选）",
+        "en": "Cooled boiled water (for syrup, optional)",
+        "fr": "Eau bouillie refroidie (pour le sirop, facultatif)"
+      }
+    },
+    {
+      "id": "rum-or-cherry-liqueur",
+      "ingredient": "rum",
+      "amount": {
+        "cn": "2g（可选，糖酒液用）",
+        "en": "2 g (optional, for syrup)",
+        "fr": "2 g (facultatif, pour le sirop)"
+      },
+      "name": {
+        "cn": "樱桃酒或朗姆酒（糖酒液用，可选）",
+        "en": "Cherry liqueur or rum (for syrup, optional)",
+        "fr": "Liqueur de cerise ou rhum (pour le sirop, facultatif)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "草莓奶油蛋糕",
+      "steps": [
+        "将400g淡奶油与24g糖粉打发备用，草莓洗净切好片及留出装饰草莓；如需刷糖酒液，将50g凉开水与2g樱桃酒（或朗姆酒）混匀，每层刷20g。",
+        "第一层组装：铺上底层蛋糕胚，抹40g奶油，放上草莓片，再铺50g奶油。",
+        "第二层组装：叠上中层蛋糕胚，抹40g奶油，放上草莓片，再铺50g奶油。",
+        "顶层与抹面：盖上顶层蛋糕胚，先用100g奶油抹面并用草莓装饰顶部，最后用剩余奶油将蛋糕周围抹面整理平整。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "淡奶油与糖粉按糖比例0.06（400g配24g）打发用于夹心与抹面；本款海绵蛋糕配方主打不用刷糖酒液，如需刷糖酒液可用50g凉开水加2g樱桃酒或朗姆酒，每层每次刷20g。"
+      ]
+    },
+    "en": {
+      "title": "Strawberry Cream Cake",
+      "steps": [
+        "Whip 400 g heavy cream with 24 g icing sugar, and prepare sliced strawberries for filling plus whole/halved strawberries for topping. If using syrup, mix 50 g cooled boiled water with 2 g cherry liqueur or rum and brush 20 g onto each sponge layer.",
+        "First layer: place the bottom sponge layer, spread 40 g cream, arrange strawberry slices, and cover with 50 g cream.",
+        "Second layer: place the middle sponge layer, spread 40 g cream, arrange strawberry slices, and cover with 50 g cream.",
+        "Top and finish: place the top sponge layer, frost the top with 100 g cream, decorate with strawberries, and frost the sides evenly with the remaining cream."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Icing sugar is scaled at 6% of the heavy cream (24 g per 400 g). The sponge cake recipe is designed to work without syrup, but if brushing with syrup, mix 50 g cooled boiled water with 2 g cherry liqueur or rum and brush 20 g per layer."
+      ]
+    },
+    "fr": {
+      "title": "Gâteau à la crème et aux fraises",
+      "steps": [
+        "Montez les 400 g de crème liquide avec les 24 g de sucre glace ; tranchez une partie des fraises pour la garniture et réservez-en pour le décor. Si vous utilisez du sirop, mélangez 50 g d'eau bouillie refroidie avec 2 g de liqueur de cerise ou de rhum et badigeonnez 20 g par disque de génoise.",
+        "Première couche : posez le premier disque de génoise, étalez 40 g de crème, disposez des tranches de fraises puis recouvrez de 50 g de crème.",
+        "Deuxième couche : posez le deuxième disque de génoise, étalez 40 g de crème, disposez des tranches de fraises puis recouvrez de 50 g de crème.",
+        "Finition : posez le dernier disque de génoise, masquez le dessus avec 100 g de crème, décorez de fraises et lissez le pourtour avec le reste de crème."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Le sucre glace représente 6 % de la crème liquide (24 g pour 400 g). La génoise ne nécessite pas de sirop d'imbibage, mais si désiré, mélangez 50 g d'eau bouillie refroidie avec 2 g de liqueur de cerise ou de rhum et imbibez à raison de 20 g par couche."
+      ]
+    }
+  }
+}

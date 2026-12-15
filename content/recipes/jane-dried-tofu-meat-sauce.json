@@ -1,0 +1,279 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-dried-tofu-meat-sauce",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=PMyvBcRHiEM",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "minced-meat",
+      "ingredient": "minced-meat",
+      "amount": {
+        "cn": "300g",
+        "en": "300g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "猪肉末（3肥7瘦）",
+        "en": "Ground pork (30% fat, 70% lean)",
+        "fr": "Porc haché (30 % gras, 70 % maigre)"
+      }
+    },
+    {
+      "id": "xinjiang-dried-chili",
+      "ingredient": "xinjiang-dried-chili",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "干辣椒（新疆辣皮子）",
+        "en": "Dried chili peppers (Xinjiang lapizi)",
+        "fr": "Piments séchés (lapizi du Xinjiang)"
+      }
+    },
+    {
+      "id": "dried-tofu",
+      "ingredient": "dried-tofu",
+      "amount": {
+        "cn": "300g",
+        "en": "300g",
+        "fr": "300 g"
+      }
+    },
+    {
+      "id": "oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "菜籽油",
+        "en": "Rapeseed oil",
+        "fr": "Huile de colza"
+      }
+    },
+    {
+      "id": "onion",
+      "ingredient": "onion",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      }
+    },
+    {
+      "id": "scallion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "大葱",
+        "en": "Scallion (white/leek-style)",
+        "fr": "Ciboule / poireau chinois"
+      }
+    },
+    {
+      "id": "ginger",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      }
+    },
+    {
+      "id": "garlic",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      }
+    },
+    {
+      "id": "liuyang-fermented-soybeans",
+      "ingredient": "liuyang-fermented-soybeans",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "doubanjiang",
+      "ingredient": "doubanjiang",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      }
+    },
+    {
+      "id": "yellow-bean-paste",
+      "ingredient": "yellow-bean-paste",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      }
+    },
+    {
+      "id": "cooking-wine",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "light-soy-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "生抽",
+        "en": "Light soy sauce",
+        "fr": "Sauce soja claire"
+      }
+    },
+    {
+      "id": "oyster-sauce",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "ketchup",
+      "ingredient": "ketchup",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "砂糖",
+        "en": "Granulated sugar",
+        "fr": "Sucre cristallisé"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "花椒粉",
+        "en": "Sichuan peppercorn powder",
+        "fr": "Poudre de poivre du Sichuan"
+      }
+    },
+    {
+      "id": "white-pepper",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "白胡椒粉",
+        "en": "White pepper powder",
+        "fr": "Poivre blanc moulu"
+      }
+    },
+    {
+      "id": "thirteen-spice",
+      "ingredient": "thirteen-spice",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "water",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "豆干肉酱",
+      "steps": [
+        "干辣椒去籽洗净，煮20分钟后用料理机打碎，制成简易版糍粑辣椒。",
+        "起锅烧菜籽油，下入洋葱、大葱、生姜、大蒜小火炸至金黄后捞出。",
+        "油锅中下入豆干炸至金黄，接着下入猪肉末炒散炒香，再加入糍粑辣椒炒散炒香。",
+        "下入豆豉、豆瓣酱、黄豆酱，保持小火翻炒约2分钟。",
+        "加入料酒、生抽、蚝油、番茄酱、砂糖、花椒粉、白胡椒粉和十三香，小火炒至融合。",
+        "加入适量清水煮开，转小火煮约5分钟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "此豆干肉酱可作红油米线的浇头使用，也可单独拌面或佐餐。"
+      ]
+    },
+    "en": {
+      "title": "Dried Tofu and Pork Meat Sauce",
+      "steps": [
+        "Remove seeds from the dried chilies, rinse, boil for 20 minutes, and blend into a quick ciba chili paste.",
+        "Heat the rapeseed oil in a wok, add the onion, scallion, ginger, and garlic, fry gently over low heat until golden, then remove and discard the aromatics.",
+        "Add the pressed dried tofu and fry until golden, add the ground pork and stir-fry until broken up and fragrant, then stir in the ciba chili paste until aromatic.",
+        "Add the fermented black soybeans, doubanjiang, and yellow soybean paste, and stir-fry over low heat for about 2 minutes.",
+        "Stir in the cooking wine, light soy sauce, oyster sauce, ketchup, sugar, Sichuan peppercorn powder, white pepper powder, and thirteen-spice over low heat until well combined.",
+        "Add an appropriate amount of water, bring to a boil, then simmer over low heat for about 5 minutes."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Served as a topping for red oil spicy rice noodles or as an all-purpose savory meat sauce."
+      ]
+    },
+    "fr": {
+      "title": "Sauce au porc et tofu séché",
+      "steps": [
+        "Épépinez et lavez les piments séchés, faites-les bouillir 20 minutes, puis mixez-les pour obtenir une pâte de piment ciba express.",
+        "Chauffez l'huile de colza, faites frire l'oignon, la ciboule, le gingembre et l'ail à feu doux jusqu'à coloration dorée, puis retirez-les.",
+        "Faites dorer le tofu séché dans l'huile, ajoutez le porc haché et faites revenir jusqu'à ce qu'il soit émietté et parfumé, puis incorporez la pâte de piment ciba.",
+        "Ajoutez les haricots noirs fermentés, le doubanjiang et la pâte de soja jaune, puis faites revenir à feu doux environ 2 minutes.",
+        "Incorporez le vin de cuisson, la sauce soja claire, la sauce d'huître, le ketchup, le sucre, la poudre de poivre du Sichuan, le poivre blanc et le mélange treize-épices à feu doux jusqu'à homogénéité.",
+        "Ajoutez un peu d'eau, portez à ébullition, puis laissez mijoter à feu doux environ 5 minutes."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Sert de garniture aux vermicelles de riz à l'huile pimentée ou comme sauce savoureuse polyvalente."
+      ]
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-chocolate-mille-crepe-cake",
+  "tags": [
+    "dessert",
+    "bakery"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=S3n3wqi7V-s",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "egg-batter",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "112克",
+        "en": "112 g",
+        "fr": "112 g"
+      },
+      "name": {
+        "cn": "全蛋液（面糊用）",
+        "en": "Whole beaten egg (batter)",
+        "fr": "Œufs battus (pâte)"
+      }
+    },
+    {
+      "id": "sugar-batter",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "27克",
+        "en": "27 g",
+        "fr": "27 g"
+      },
+      "name": {
+        "cn": "细砂糖（面糊用）",
+        "en": "Granulated sugar (batter)",
+        "fr": "Sucre en poudre (pâte)"
+      }
+    },
+    {
+      "id": "butter-batter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "10克",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "黄油（面糊用）",
+        "en": "Butter (batter)",
+        "fr": "Beurre (pâte)"
+      }
+    },
+    {
+      "id": "milk-batter",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "172克",
+        "en": "172 g",
+        "fr": "172 g"
+      },
+      "name": {
+        "cn": "牛奶（面糊用）",
+        "en": "Milk (batter)",
+        "fr": "Lait (pâte)"
+      }
+    },
+    {
+      "id": "cake-flour-batter",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "49克",
+        "en": "49 g",
+        "fr": "49 g"
+      },
+      "name": {
+        "cn": "低筋面粉（面糊用）",
+        "en": "Cake flour (batter)",
+        "fr": "Farine à gâteau (pâte)"
+      }
+    },
+    {
+      "id": "cocoa-powder-batter",
+      "ingredient": "cocoa-powder",
+      "amount": {
+        "cn": "5克",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "可可粉（面糊用）",
+        "en": "Cocoa powder (batter)",
+        "fr": "Cacao en poudre (pâte)"
+      }
+    },
+    {
+      "id": "dark-chocolate-cream",
+      "ingredient": "dark-chocolate",
+      "amount": {
+        "cn": "80克",
+        "en": "80 g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "黑巧克力（巧克力奶油用）",
+        "en": "Dark chocolate (chocolate cream)",
+        "fr": "Chocolat noir (crème au chocolat)"
+      }
+    },
+    {
+      "id": "heavy-cream-filling",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "400克",
+        "en": "400 g",
+        "fr": "400 g"
+      },
+      "name": {
+        "cn": "淡奶油（巧克力奶油用）",
+        "en": "Heavy cream (chocolate cream)",
+        "fr": "Crème liquide entière (crème au chocolat)"
+      }
+    },
+    {
+      "id": "sugar-cream",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "24克",
+        "en": "24 g",
+        "fr": "24 g"
+      },
+      "name": {
+        "cn": "细砂糖（巧克力奶油用）",
+        "en": "Granulated sugar (chocolate cream)",
+        "fr": "Sucre en poudre (crème au chocolat)"
+      }
+    },
+    {
+      "id": "cocoa-powder-dusting",
+      "ingredient": "cocoa-powder",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "可可粉（表面筛粉装饰）",
+        "en": "Cocoa powder (dusting)",
+        "fr": "Cacao en poudre (saupoudrage)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "巧克力千层蛋糕",
+      "steps": [
+        "制作面糊：将全蛋液、砂糖、牛奶和低筋面粉搅匀，最后加入可可粉和黄油拌匀，过筛2-3遍。",
+        "煎制饼皮：中小火把锅加热，舀一勺面糊倒入锅中转一圈铺匀，倒出多余面糊并抖几下，继续中小火加热。",
+        "待饼皮煎至定型成熟后出锅划下，按此方法共煎好20张饼皮。",
+        "制作巧克力奶油：将淡奶油煮开后倒入黑巧克力和砂糖中静置5分钟，搅拌均匀后常温放凉，再冷藏一夜或冷冻2小时。",
+        "将冷藏透的巧克力奶油打发。",
+        "组装蛋糕：在裱花转盘上抹一点巧克力奶油固定，放一张饼皮，抹31克巧克力奶油并抹平，再铺一层饼皮，依次重复叠完所有饼皮。",
+        "表面筛上可可粉，冷藏3小时定型即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "原视频使用法芙娜加勒比黑巧克力、蓝风车淡奶油和太古砂糖；共煎20张饼皮，每层抹约31克巧克力奶油。",
+        "制作饼皮时最后加入可可粉和黄油。"
+      ]
+    },
+    "en": {
+      "title": "Chocolate Mille Crepe Cake",
+      "steps": [
+        "Prepare the batter: mix the whole beaten egg, sugar, milk, and cake flour, adding the cocoa powder and butter last until smooth, then strain 2–3 times.",
+        "Cook the crepes: heat a pan over medium-low heat, ladle in batter and swirl to coat, pour out excess, give the pan a few shakes, and continue cooking over medium-low heat.",
+        "Slide each cooked crepe out of the pan once set; repeat to make 20 crepes.",
+        "Make the chocolate cream: bring the heavy cream to a boil, pour over the dark chocolate and sugar, let sit for 5 minutes, stir until smooth, cool to room temperature, then chill overnight in the fridge or 2 hours in the freezer.",
+        "Whip the chilled chocolate cream until stiff enough to spread.",
+        "Assemble the cake: dab a little chocolate cream onto a turntable, lay down a crepe, spread 31 g of chocolate cream evenly, and repeat layering all 20 crepes.",
+        "Dust the top with cocoa powder and chill for 3 hours before slicing."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "The author uses Valrhona Caraïbe dark chocolate, Millac Gold cream, and Taikoo granulated sugar; yields 20 crepes with 31 g of chocolate cream spread per layer.",
+        "Add the cocoa powder and butter last when mixing the crepe batter."
+      ]
+    },
+    "fr": {
+      "title": "Gâteau Mille-Crêpes au Chocolat",
+      "steps": [
+        "Préparez la pâte : mélangez les œufs battus, le sucre, le lait et la farine à gâteau, puis ajoutez le cacao en poudre et le beurre en dernier ; filtrez 2 à 3 fois.",
+        "Faites cuire les crêpes : chauffez une poêle à feu moyen-doux, versez une louche de pâte en inclinant la poêle, reversez l'excédent, secouez légèrement et poursuivez la cuisson à feu moyen-doux.",
+        "Faites glisser chaque crêpe hors de la poêle dès qu'elle est prise ; renouvelez l'opération pour obtenir 20 crêpes.",
+        "Préparez la crème au chocolat : portez la crème entière à ébullition, versez-la sur le chocolat noir et le sucre, laissez reposer 5 minutes, mélangez jusqu'à obtenir une texture lisse, laissez refroidir à température ambiante puis réfrigérez une nuit (ou placez 2 heures au congélateur).",
+        "Montez la crème au chocolat bien froide au fouet.",
+        "Montez le gâteau : déposez une pointe de crème au chocolat sur un plateau tournant, posez une crêpe, étalez 31 g de crème uniformément, recouvrez d'une crêpe et répétez jusqu'à épuisement.",
+        "Saupoudrez le dessus de cacao en poudre et réfrigérez 3 heures avant de servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "L'auteure utilise du chocolat noir Valrhona Caraïbe, de la crème liquide Millac Gold et du sucre Taikoo ; donne 20 crêpes garnies de 31 g de crème au chocolat par couche.",
+        "Incorporez le cacao en poudre et le beurre en dernier dans la pâte à crêpes."
+      ]
+    }
+  }
+}

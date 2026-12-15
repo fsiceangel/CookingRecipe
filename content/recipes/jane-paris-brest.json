@@ -1,0 +1,377 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-paris-brest",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 4.5,
+  "videoLink": "https://www.youtube.com/watch?v=3dXPSasx0RY",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "water-choux",
+      "ingredient": "water",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "水（泡芙面糊）",
+        "en": "Water (choux pastry)",
+        "fr": "Eau (pâte à choux)"
+      }
+    },
+    {
+      "id": "milk-choux",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "牛奶（泡芙面糊）",
+        "en": "Milk (choux pastry)",
+        "fr": "Lait (pâte à choux)"
+      }
+    },
+    {
+      "id": "butter-choux",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "90g",
+        "en": "90g",
+        "fr": "90 g"
+      },
+      "name": {
+        "cn": "黄油（泡芙面糊）",
+        "en": "Butter (choux pastry)",
+        "fr": "Beurre (pâte à choux)"
+      }
+    },
+    {
+      "id": "salt-choux",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "盐（泡芙面糊）",
+        "en": "Salt (choux pastry)",
+        "fr": "Sel (pâte à choux)"
+      }
+    },
+    {
+      "id": "sugar-choux",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "糖（泡芙面糊）",
+        "en": "Sugar (choux pastry)",
+        "fr": "Sucre (pâte à choux)"
+      }
+    },
+    {
+      "id": "bread-flour-choux",
+      "ingredient": "bread-flour",
+      "amount": {
+        "cn": "120g",
+        "en": "120g",
+        "fr": "120 g"
+      },
+      "name": {
+        "cn": "高筋面粉（泡芙面糊）",
+        "en": "Bread flour (choux pastry)",
+        "fr": "Farine forte (pâte à choux)"
+      }
+    },
+    {
+      "id": "egg-choux",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "225g",
+        "en": "225g",
+        "fr": "225 g"
+      },
+      "name": {
+        "cn": "全蛋液（泡芙面糊）",
+        "en": "Beaten whole egg (choux pastry)",
+        "fr": "Œuf entier battu (pâte à choux)"
+      }
+    },
+    {
+      "id": "egg-yolk-custard",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "3个",
+        "en": "3",
+        "fr": "3"
+      },
+      "name": {
+        "cn": "蛋黄（卡仕达酱）",
+        "en": "Egg yolks (pastry cream)",
+        "fr": "Jaunes d'œufs (crème pâtissière)"
+      }
+    },
+    {
+      "id": "sugar-custard",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "45g",
+        "en": "45g",
+        "fr": "45 g"
+      },
+      "name": {
+        "cn": "细砂糖（卡仕达酱）",
+        "en": "Fine sugar (pastry cream)",
+        "fr": "Sucre fin (crème pâtissière)"
+      }
+    },
+    {
+      "id": "milk-custard",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "262g",
+        "en": "262g",
+        "fr": "262 g"
+      },
+      "name": {
+        "cn": "牛奶（卡仕达酱）",
+        "en": "Milk (pastry cream)",
+        "fr": "Lait (crème pâtissière)"
+      }
+    },
+    {
+      "id": "cornstarch-custard",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "玉米淀粉（卡仕达酱）",
+        "en": "Cornstarch (pastry cream)",
+        "fr": "Maïzena (crème pâtissière)"
+      }
+    },
+    {
+      "id": "butter-custard",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "26g",
+        "en": "26g",
+        "fr": "26 g"
+      },
+      "name": {
+        "cn": "黄油（卡仕达酱）",
+        "en": "Butter (pastry cream)",
+        "fr": "Beurre (crème pâtissière)"
+      }
+    },
+    {
+      "id": "vanilla-bean-custard",
+      "ingredient": "vanilla-bean",
+      "amount": {
+        "cn": "半根",
+        "en": "1/2 pod",
+        "fr": "1/2 gousse"
+      },
+      "name": {
+        "cn": "香草荚（取籽，卡仕达酱）",
+        "en": "Vanilla bean (seeds, pastry cream)",
+        "fr": "Gousse de vanille (graines, crème pâtissière)"
+      }
+    },
+    {
+      "id": "hazelnut-praline",
+      "ingredient": "hazelnut",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "榛子仁（榛子帕林内）",
+        "en": "Hazelnuts (praline paste)",
+        "fr": "Noisettes (praliné)"
+      }
+    },
+    {
+      "id": "sugar-praline",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "砂糖（榛子帕林内）",
+        "en": "Sugar (praline paste)",
+        "fr": "Sucre (praliné)"
+      }
+    },
+    {
+      "id": "water-praline",
+      "ingredient": "water",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "清水（榛子帕林内）",
+        "en": "Water (praline paste)",
+        "fr": "Eau (praliné)"
+      }
+    },
+    {
+      "id": "butter-mousseline",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "85g",
+        "en": "85g",
+        "fr": "85 g"
+      },
+      "name": {
+        "cn": "黄油（穆斯林奶油，配170g卡仕达酱）",
+        "en": "Butter (mousseline cream, with 170g pastry cream)",
+        "fr": "Beurre (crème mousseline, avec 170 g de crème pâtissière)"
+      }
+    },
+    {
+      "id": "chocolate-hazelnut-mousseline",
+      "ingredient": "chocolate-hazelnut-paste",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "法芙娜巧克力榛子酱（穆斯林奶油）",
+        "en": "Valrhona chocolate hazelnut paste (mousseline cream)",
+        "fr": "Pâte chocolat-noisette Valrhona (crème mousseline)"
+      }
+    },
+    {
+      "id": "heavy-cream-diplomat",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "170g",
+        "en": "170g",
+        "fr": "170 g"
+      },
+      "name": {
+        "cn": "淡奶油（外交官奶油，配170g卡仕达酱）",
+        "en": "Heavy cream (diplomat cream, with 170g pastry cream)",
+        "fr": "Crème liquide entière (crème diplomate, avec 170 g de crème pâtissière)"
+      }
+    },
+    {
+      "id": "rum-diplomat",
+      "ingredient": "rum",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "朗姆酒（外交官奶油）",
+        "en": "Rum (diplomat cream)",
+        "fr": "Rhum (crème diplomate)"
+      }
+    },
+    {
+      "id": "strawberry-garnish",
+      "ingredient": "strawberry",
+      "amount": {
+        "cn": "适量（花环泡芙用）；原视频未标克数",
+        "en": "As needed (for wreath version); no weight specified in the video",
+        "fr": "Selon les besoins (version couronne) ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "草莓（花环泡芙组装）",
+        "en": "Strawberries (wreath assembly)",
+        "fr": "Fraises (montage couronne)"
+      }
+    },
+    {
+      "id": "icing-sugar-dusting",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "防潮糖粉（表面筛撒）",
+        "en": "Non-melting powdered sugar (dusting)",
+        "fr": "Sucre glace décor (saupoudrage)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "巴黎布雷斯特泡芙（车轮泡芙 / 花环泡芙）",
+      "steps": [
+        "煮泡芙糊：将100g水、100g牛奶、2g盐、2g糖和90g黄油入锅，中小火煮至黄油融化后转大火煮开；沸腾即将溢出前立刻关火，一次性倒入120g高筋粉拌至顺滑无干粉，再开小火按压翻炒约半分钟至面团抱团、锅底出现一层薄膜后关火。",
+        "拌蛋液与挤制：面糊倒入碗中，先加入一半全蛋液（总计225g）用打蛋器搅打融合，其余分两次加入，直至刮刀上的面糊呈约4cm光滑无锯齿倒三角且缓慢下落。烤盘画直径10cm圆圈，先沿外圈挤一圈、内圈挤一圈，再在两圈中间挤一圈。",
+        "烘烤泡芙：表面喷水，放入烤箱中层以170°C烤40分钟，关火后继续焖20分钟。",
+        "熬卡仕达酱：厚底锅中加入262g牛奶、45g细砂糖、3个蛋黄、15g玉米淀粉和半根香草荚的香草籽拌匀；中小火加热至微稠，转小火煮至浓稠冒泡后继续小火加热约1分钟。离火加入26g黄油拌至融化，过筛后隔冰水降温（或倒入浅盘贴面盖保鲜膜冷却）。",
+        "做榛子帕林内：100g生榛子160°C烤约10分钟（或用熟榛子）。锅中加50g砂糖和20g清水，中火熬至焦糖色，倒入烤熟榛子拌匀并继续加热至深焦糖色；离火倒在油纸上铺平，彻底冷却后用破壁机搅打成细腻酱状或糊状。",
+        "打穆斯林奶油：85g黄油室温软化打顺滑；取170g与黄油温度接近的卡仕达酱加入20g法芙娜巧克力榛子酱打匀，再分次加入软化黄油中搅打顺滑，装入裱花袋。",
+        "打外交官奶油：170g淡奶油加5g朗姆酒打至硬发，再加入170g冷却卡仕达酱搅打顺滑，装入裱花袋。",
+        "两种组装：车轮泡芙从顶部三分之一处切开，挤入榛子帕林内和穆斯林奶油，盖上顶部并筛防潮糖粉；花环泡芙从顶部三分之一处切开，挤外交官奶油并摆上草莓，再挤一层外交官奶油后盖上顶部，表面再挤外交官奶油、摆草莓并筛防潮糖粉。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "本配方提供两种组装款：车轮泡芙（榛子帕林内+穆斯林奶油）和花环泡芙（外交官奶油+草莓），均各取用170g做好的卡仕达酱。",
+        "泡芙烘烤：烤箱中层170°C烤40分钟后关火焖20分钟。"
+      ]
+    },
+    "en": {
+      "title": "Paris-Brest (Wheel & Wreath Choux)",
+      "steps": [
+        "Cook the choux paste: Combine 100g water, 100g milk, 2g salt, 2g sugar, and 90g butter in a pot. Heat over medium-low until the butter melts, then bring to a boil over high heat. Just before boiling over, turn off the heat, dump in 120g bread flour all at once, and stir until smooth. Turn the heat back to low and press-stir the dough for about 30 seconds until it pulls together and leaves a thin film on the pot bottom.",
+        "Incorporate eggs and pipe: Transfer the paste to a bowl. Beat in half of the 225g beaten whole egg, then add the remainder in two batches until the batter forms a smooth, non-jagged 4cm inverted triangle falling slowly from a spatula. Trace 10cm circles on a baking sheet; pipe an outer ring, an inner ring, and a third ring centered between them.",
+        "Bake: Mist the piped choux with water and bake on the middle rack at 170°C for 40 minutes; turn off the oven and leave inside for 20 minutes.",
+        "Make pastry cream: Whisk 262g milk, 45g sugar, 3 egg yolks, 15g cornstarch, and seeds from 1/2 vanilla bean in a heavy-bottomed pot. Cook over medium-low heat until slightly thickened, reduce to low until thick and bubbling, and cook 1 minute more. Remove from heat, stir in 26g butter until melted, strain, and cool over an ice bath or in a shallow pan covered directly with plastic wrap.",
+        "Make hazelnut praline paste: Roast 100g raw hazelnuts at 160°C for about 10 minutes (or use pre-roasted hazelnuts). Cook 50g sugar and 20g water over medium heat to caramel, stir in the roasted hazelnuts, and continue cooking to a deep caramel. Pour onto parchment to flatten and cool completely, then blend in a high-speed blender into a smooth paste.",
+        "Make mousseline cream: Whip 85g softened room-temperature butter until smooth. Beat 20g Valrhona chocolate hazelnut paste into 170g pastry cream (at a similar temperature to the butter), then gradually beat into the butter until smooth; transfer to a piping bag.",
+        "Make diplomat cream: Whip 170g heavy cream with 5g rum to stiff peaks, then beat in 170g cooled pastry cream until smooth; transfer to a piping bag.",
+        "Assemble: For the wheel version, slice off the top third of the choux ring, pipe in hazelnut praline and mousseline cream, replace the top, and dust with non-melting powdered sugar. For the wreath version, slice off the top third, pipe diplomat cream, arrange strawberries, pipe more diplomat cream, replace the top, pipe diplomat cream on top with more strawberries, and dust with non-melting powdered sugar."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Includes two assembly styles sharing the choux and pastry cream base: Classic Wheel (praline + mousseline cream, using 170g pastry cream) and Wreath (diplomat cream + strawberries, using 170g pastry cream).",
+        "Bake choux shells on the middle rack at 170°C for 40 minutes, then leave in the turned-off oven for 20 minutes."
+      ]
+    },
+    "fr": {
+      "title": "Paris-Brest (couronne et roue)",
+      "steps": [
+        "Préparer la panade : porter 100 g d'eau, 100 g de lait, 2 g de sel, 2 g de sucre et 90 g de beurre à ébullition après fonte du beurre. Hors du feu juste avant débordement, verser d'un coup 120 g de farine forte et lisser. Dessécher sur feu doux environ 30 secondes en écrasant la pâte jusqu'à ce qu'elle se détache et forme une fine pellicule au fond.",
+        "Incorporer les œufs et pocher : transférer dans un bol, incorporer la moitié des 225 g d'œuf battu au fouet, puis le reste en deux fois jusqu'à obtenir un ruban en triangle lisse de 4 cm sans dents tombant lentement de la spatule. Tracer des cercles de 10 cm : pocher un anneau extérieur, un anneau intérieur, puis un troisième par-dessus entre les deux.",
+        "Cuire : vaporiser d'eau et enfourner au milieu à 170 °C pendant 40 minutes, puis laisser reposer 20 minutes four éteint.",
+        "Préparer la crème pâtissière : mélanger 262 g de lait, 45 g de sucre, 3 jaunes d'œufs, 15 g de maïzena et les graines d'1/2 gousse de vanille dans une casserole à fond épais. Cuire à feu moyen-doux jusqu'à léger épaississement, puis à feu doux 1 minute après ébullition. Hors du feu, incorporer 26 g de beurre, passer au tamis et refroidir sur bain de glace ou filmée au contact.",
+        "Préparer le praliné noisette : torréfier 100 g de noisettes à 160 °C environ 10 minutes. Cuire 50 g de sucre et 20 g d'eau à feu moyen jusqu'au caramel, ajouter les noisettes et poursuivre jusqu'à un caramel foncé. Étaler sur papier sulfurisé, laisser refroidir complètement puis mixer finement en pâte lisse.",
+        "Préparer la crème mousseline : crémer 85 g de beurre pommade. Détendre 170 g de crème pâtissière (à température proche du beurre) avec 20 g de pâte chocolat-noisette Valrhona, puis l'incorporer progressivement au beurre jusqu'à consistance lisse et mettre en poche.",
+        "Préparer la crème diplomate : monter 170 g de crème liquide entière avec 5 g de rhum en chantilly ferme, puis incorporer 170 g de crème pâtissière refroidie et mettre en poche.",
+        "Monter : pour la roue, couper le tiers supérieur du chou, garnir de praliné noisette et de crème mousseline, reposer le chapeau et saupoudrer de sucre glace décor. Pour la couronne, couper le tiers supérieur, pocher la crème diplomate, disposer des fraises, pocher de nouveau, reposer le chapeau, décorer de crème diplomate, de fraises et de sucre glace décor."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Propose deux montages partageant la même pâte à choux et crème pâtissière : version classique en roue (praliné + crème mousseline, 170 g de crème pâtissière) et version couronne (crème diplomate + fraises, 170 g de crème pâtissière).",
+        "Cuisson des choux : grille du milieu à 170 °C pendant 40 minutes, puis laisser 20 minutes four éteint."
+      ]
+    }
+  }
+}

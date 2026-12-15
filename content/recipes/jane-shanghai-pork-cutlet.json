@@ -1,0 +1,213 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-shanghai-pork-cutlet",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=JYCjzXUOq80",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "pork-cutlet-meat",
+      "ingredient": "pork-loin",
+      "amount": {
+        "cn": "200-300克（切约0.5厘米厚）",
+        "en": "200-300 g (sliced ~0.5 cm thick)",
+        "fr": "200-300 g (tranché à ~0,5 cm d'épaisseur)"
+      },
+      "name": {
+        "cn": "通脊肉或梅花肉",
+        "en": "Pork loin or pork shoulder",
+        "fr": "Longe ou échine de porc"
+      }
+    },
+    {
+      "id": "salt-marinade",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "1克",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "盐（腌制用）",
+        "en": "Salt (for marinade)",
+        "fr": "Sel (pour la marinade)"
+      }
+    },
+    {
+      "id": "cooking-wine-marinade",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "10克",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "料酒（腌制用）",
+        "en": "Cooking wine (for marinade)",
+        "fr": "Vin de cuisine (pour la marinade)"
+      }
+    },
+    {
+      "id": "white-pepper-marinade",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "0.5克",
+        "en": "0.5 g",
+        "fr": "0,5 g"
+      },
+      "name": {
+        "cn": "白胡椒粉（腌制用）",
+        "en": "Ground white pepper (for marinade)",
+        "fr": "Poivre blanc moulu (pour la marinade)"
+      }
+    },
+    {
+      "id": "egg-white-marinade",
+      "ingredient": "egg-white",
+      "amount": {
+        "cn": "半个",
+        "en": "1/2 egg white",
+        "fr": "1/2 blanc d'œuf"
+      },
+      "name": {
+        "cn": "蛋清（腌制用）",
+        "en": "Egg white (for marinade)",
+        "fr": "Blanc d'œuf (pour la marinade)"
+      }
+    },
+    {
+      "id": "flour-breading",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "面粉（裹粉用）",
+        "en": "Flour (for breading)",
+        "fr": "Farine (pour paner)"
+      }
+    },
+    {
+      "id": "egg-breading",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蛋液（裹粉用）",
+        "en": "Beaten egg (for breading)",
+        "fr": "Œuf battu (pour paner)"
+      }
+    },
+    {
+      "id": "panko-breading",
+      "ingredient": "panko",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "面包糠（裹粉用）",
+        "en": "Panko breadcrumbs (for breading)",
+        "fr": "Chapelure panko (pour paner)"
+      }
+    },
+    {
+      "id": "oil-frying",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（油炸用）",
+        "en": "Cooking oil (for deep-frying)",
+        "fr": "Huile de cuisson (pour frire)"
+      }
+    },
+    {
+      "id": "worcestershire-sauce-dip",
+      "ingredient": "worcestershire-sauce",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "伍斯特酱油（猪排酱用）",
+        "en": "Worcestershire sauce (for cutlet sauce)",
+        "fr": "Sauce Worcestershire (pour la sauce)"
+      }
+    },
+    {
+      "id": "cornstarch-slurry-sauce",
+      "ingredient": "cornstarch-slurry",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "水淀粉（猪排酱勾芡用）",
+        "en": "Cornstarch slurry (for cutlet sauce)",
+        "fr": "Délayé de fécule de maïs (pour la sauce)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "老上海炸猪排",
+      "steps": [
+        "将通脊肉或梅花肉切至 0.5 厘米厚，在瘦肉与肥肉交界处切几刀切断肉筋，再用肉锤或刀背捶扁以松弛肌理。",
+        "加入盐 1 克、料酒 10 克、白胡椒粉 0.5 克和半个蛋清抓拌均匀，腌制 20 分钟。",
+        "腌好的猪排依次蘸裹一层面粉、一层蛋液和一层面包糠，静置 10 分钟。",
+        "锅中倒油烧至 150°C 后转小火下锅炸，待猪排定型后翻面，2 分钟后开大火炸至金黄捞出。",
+        "将 100 克伍斯特酱油倒入锅中，加入水淀粉熬煮至浓稠成猪排酱，搭配炸猪排食用。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "老上海炸猪排切约 0.5 厘米厚，裹粉后静置 10 分钟能让外壳炸制时更不易脱粉。",
+        "伍斯特酱油加水淀粉熬稠即成配套猪排酱。"
+      ]
+    },
+    "en": {
+      "title": "Old Shanghai Deep-Fried Pork Cutlet",
+      "steps": [
+        "Slice the pork loin or pork shoulder to 0.5 cm thickness, score the seam between lean meat and fat to sever sinew, and pound flat to tenderize and relax the fibers.",
+        "Toss evenly with 1 g salt, 10 g cooking wine, 0.5 g ground white pepper, and half an egg white, then marinate for 20 minutes.",
+        "Coat the marinated cutlets sequentially in flour, beaten egg, and panko breadcrumbs, then let rest for 10 minutes.",
+        "Heat oil to 150°C, reduce to low heat, and fry the cutlets; flip once set, then after 2 minutes raise to high heat and fry until golden brown before draining.",
+        "In a saucepan, simmer 100 g Worcestershire sauce with cornstarch slurry until thickened for the dipping sauce, and serve alongside the cutlets."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Cut the pork to 0.5 cm thick for Old Shanghai-style pork cutlets; resting for 10 minutes after breading helps the coating adhere.",
+        "Simmer Worcestershire sauce with cornstarch slurry until thickened to make the accompanying cutlet sauce."
+      ]
+    },
+    "fr": {
+      "title": "Escalope de porc panée à la mode du vieux Shanghai",
+      "steps": [
+        "Tranchez la longe ou l'échine de porc à 0,5 cm d'épaisseur, incisez la jonction entre le gras et le maigre pour couper les nerfs, puis aplatissez au maillet pour attendrir les fibres.",
+        "Mélangez la viande avec 1 g de sel, 10 g de vin de cuisine, 0,5 g de poivre blanc moulu et un demi-blanc d'œuf, puis laissez mariner 20 minutes.",
+        "Enrobez successivement les escalopes de farine, d'œuf battu et de chapelure panko, puis laissez reposer 10 minutes.",
+        "Chauffez l'huile à 150 °C, baissez à feu doux et faites frire les escalopes ; retournez-les une fois figées, puis au bout de 2 minutes passez à feu vif pour les dorer avant de les égoutter.",
+        "Faites chauffer 100 g de sauce Worcestershire avec du délayé de fécule de maïs jusqu'à épaississement, puis servez cette sauce avec les escalopes panées."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Coupez la viande à 0,5 cm d'épaisseur pour la version vieux Shanghai ; laisser reposer 10 minutes après l'avoir panée permet à la panure de bien adhérer.",
+        "Faites épaissir la sauce Worcestershire avec le délayé de fécule pour obtenir la sauce d'accompagnement."
+      ]
+    }
+  }
+}

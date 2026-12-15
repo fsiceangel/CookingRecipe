@@ -1,0 +1,237 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-apple-pie",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=ImxOS7XDffU",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "cake-flour-pastry",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "低筋面粉（甜酥皮用）",
+        "en": "Cake flour (for sweet pastry)",
+        "fr": "Farine à gâteau (pour la pâte sucrée)"
+      }
+    },
+    {
+      "id": "butter-pastry",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "70克",
+        "en": "70 g",
+        "fr": "70 g"
+      },
+      "name": {
+        "cn": "黄油（甜酥皮用）",
+        "en": "Butter (for sweet pastry)",
+        "fr": "Beurre (pour la pâte sucrée)"
+      }
+    },
+    {
+      "id": "sugar-pastry",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "15克",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "细砂糖（甜酥皮用）",
+        "en": "Fine sugar (for sweet pastry)",
+        "fr": "Sucre fin (pour la pâte sucrée)"
+      }
+    },
+    {
+      "id": "egg-yolk-pastry",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "25克",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "蛋黄液（甜酥皮用）",
+        "en": "Beaten egg yolk (for sweet pastry)",
+        "fr": "Jaune d'œuf battu (pour la pâte sucrée)"
+      }
+    },
+    {
+      "id": "apple-filling",
+      "ingredient": "apple",
+      "amount": {
+        "cn": "1个（大）",
+        "en": "1 large",
+        "fr": "1 grosse"
+      },
+      "name": {
+        "cn": "大苹果（去皮切丁）",
+        "en": "Large apple (peeled and diced)",
+        "fr": "Grosse pomme (pelée et coupée en dés)"
+      }
+    },
+    {
+      "id": "lemon-juice-filling",
+      "ingredient": "lemon-juice",
+      "amount": {
+        "cn": "10克",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "柠檬汁（馅料用）",
+        "en": "Lemon juice (for filling)",
+        "fr": "Jus de citron (pour la garniture)"
+      }
+    },
+    {
+      "id": "sugar-filling",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "25克",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "砂糖（馅料用）",
+        "en": "Sugar (for filling)",
+        "fr": "Sucre (pour la garniture)"
+      }
+    },
+    {
+      "id": "salt-filling",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "1克",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "盐（馅料用）",
+        "en": "Salt (for filling)",
+        "fr": "Sel (pour la garniture)"
+      }
+    },
+    {
+      "id": "butter-filling",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "25克",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "黄油（馅料用）",
+        "en": "Butter (for filling)",
+        "fr": "Beurre (pour la garniture)"
+      }
+    },
+    {
+      "id": "water-slurry",
+      "ingredient": "water",
+      "amount": {
+        "cn": "20克",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "清水（水淀粉用）",
+        "en": "Water (for cornstarch slurry)",
+        "fr": "Eau (pour la fécule délayée)"
+      }
+    },
+    {
+      "id": "cornstarch-slurry",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "5克",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "玉米淀粉（水淀粉用）",
+        "en": "Cornstarch (for slurry)",
+        "fr": "Fécule de maïs (pour la fécule délayée)"
+      }
+    },
+    {
+      "id": "egg-wash",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蛋液（刷表面用）",
+        "en": "Beaten egg (for egg wash)",
+        "fr": "Œuf battu (pour dorer)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "苹果派（甜酥皮）",
+      "steps": [
+        "制作甜酥皮：将100克低筋面粉、70克黄油和15克细砂糖放入料理机打碎，加入25克蛋黄液拌匀后略微搅打。",
+        "将面团倒出整理成团（切勿过度揉面），放入冰箱冷藏1小时。",
+        "制作苹果馅：1个大苹果去皮切丁倒入锅中，加入10克柠檬汁、25克砂糖、1克盐和25克黄油，中火熬煮至黄油融化后转小火煮一会。",
+        "将20克清水与5克玉米淀粉调成水淀粉倒入锅中，煮至馅料粘稠后立刻关火，倒出放凉备用（如需加肉桂粉或肉豆蔻粉，在煮苹果时加入）。",
+        "取出冷藏醒好的面团分成两份，一份占1/3，另一份占2/3；将小份继续放回冰箱冷藏，大份擀成面饼状铺入派盘中压平，用叉子或牙签扎孔后放回冰箱冷藏。",
+        "将剩下的1/3面团同样擀成面饼状，切成长条备用。",
+        "组装与烘烤：将放凉的苹果馅倒入派盘，将长条面坯编织或铺摆在表面，刷上一层蛋液。放入预热至200°C的烤箱烤30分钟，中途可加盖锡纸。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "面团不可过度揉面，保持冷藏状态更易操作且口感酥松。",
+        "煮苹果馅时如喜欢香料风味，可适量加入肉桂粉或肉豆蔻粉同煮。",
+        "烘烤温度为200°C，烤30分钟；中途视上色情况可加盖锡纸防烤焦。"
+      ]
+    },
+    "en": {
+      "title": "Apple Pie (Sweet Shortcrust Pastry)",
+      "steps": [
+        "Make the sweet shortcrust pastry: pulse 100 g cake flour, 70 g butter, and 15 g fine sugar in a food processor until crumbly, add 25 g beaten egg yolk, mix to combine, and pulse briefly.",
+        "Turn the dough out and gently gather into a ball without over-kneading. Refrigerate for 1 hour.",
+        "Prepare the filling: peel and dice 1 large apple into a pot, add 10 g lemon juice, 25 g sugar, 1 g salt, and 25 g butter. Cook over medium heat until the butter melts, then reduce to low heat and simmer briefly.",
+        "Mix 20 g water with 5 g cornstarch to form a slurry, pour into the pot, and cook until thickened. Immediately remove from heat and transfer to cool completely (add cinnamon or nutmeg while simmering the apples if using).",
+        "Divide the chilled dough into two portions (1/3 and 2/3). Return the smaller portion to the fridge; roll the larger portion into a round, fit it evenly into a pie pan, prick holes in the base, and refrigerate.",
+        "Roll the remaining 1/3 dough into a sheet and cut into long strips.",
+        "Assemble and bake: pour the cooled apple filling into the chilled crust, arrange the dough strips on top, and brush with beaten egg. Bake at 200°C for 30 minutes, covering with foil partway through if needed."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Do not overwork the pastry dough; keeping it chilled ensures easier handling and a flaky texture.",
+        "If desired, cinnamon powder or nutmeg powder can be added while cooking the apple filling.",
+        "Bake at 200°C for 30 minutes; cover loosely with aluminum foil partway through if the top browns too quickly."
+      ]
+    },
+    "fr": {
+      "title": "Tarte aux pommes (pâte sucrée)",
+      "steps": [
+        "Préparer la pâte sucrée : mixer 100 g de farine à gâteau, 70 g de beurre et 15 g de sucre fin au robot jusqu'à obtenir une texture sableuse, puis ajouter 25 g de jaune d'œuf battu, mélanger et donner une brève impulsion.",
+        "Sortir la pâte et la rassembler délicatement en boule sans trop la travailler. Réfrigérer pendant 1 heure.",
+        "Préparer la garniture : peler et couper 1 grosse pomme en dés dans une casserole, ajouter 10 g de jus de citron, 25 g de sucre, 1 g de sel et 25 g de beurre. Cuire à feu moyen jusqu'à ce que le beurre fonde, puis baisser à feu doux et laisser mijoter un moment.",
+        "Délayer 5 g de fécule de maïs dans 20 g d'eau, verser dans la casserole et cuire jusqu'à épaississement. Couper aussitôt le feu et laisser refroidir complètement (ajouter la cannelle ou la muscade pendant la cuisson des pommes si désiré).",
+        "Diviser la pâte reposée en deux parts (1/3 et 2/3). Remettre la plus petite au frais ; étaler la plus grande en disque, foncer un moule à tarte, piquer le fond et réfrigérer.",
+        "Étaler le tiers restant de pâte et le découper en longues bandes.",
+        "Monter et cuire : verser la compotée de pommes refroidie sur le fond de tarte, disposer les bandes de pâte par-dessus et badigeonner d'œuf battu. Enfourner à 200 °C pour 30 minutes, en couvrant d'aluminium à mi-cuisson si nécessaire."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Ne pas trop pétrir la pâte ; la garder bien froide facilite le façonnage et garantit un résultat friable.",
+        "Vous pouvez ajouter de la cannelle ou de la muscade en poudre pendant la cuisson des pommes selon vos goûts.",
+        "Cuire à 200 °C pendant 30 minutes ; couvrir d'une feuille d'aluminium en cours de cuisson si le dessus dore trop vite."
+      ]
+    }
+  }
+}

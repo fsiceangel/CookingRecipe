@@ -1,0 +1,150 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-hand-kneaded-baguette",
+  "tags": [
+    "bakery"
+  ],
+  "difficulty": 4,
+  "videoLink": "https://www.youtube.com/watch?v=7xd0Z1zRRBg",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "bread-flour",
+      "ingredient": "bread-flour",
+      "amount": {
+        "cn": "200g（国产新良或日本日清山茶花；若用法国T55/T65则直接用400g并省略低筋粉）",
+        "en": "200g (Chinese Xinliang or Japanese Camellia; if using French T55/T65, use 400g total and omit cake flour)",
+        "fr": "200 g (farine forte ; si vous utilisez de la T55/T65 française, utilisez 400 g et omettez la farine faible)"
+      },
+      "name": {
+        "cn": "高筋面粉（国产/日清山茶花；或法国T55/T65替代全部面粉）",
+        "en": "Bread flour (or French T55/T65 for full 400g)",
+        "fr": "Farine de force (ou T55/T65 française pour 400 g au total)"
+      }
+    },
+    {
+      "id": "cake-flour",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "200g（国产新良或日本日清紫罗兰；用法国T55/T65时省略）",
+        "en": "200g (Chinese Xinliang or Japanese Violet; omit when using French T55/T65)",
+        "fr": "200 g (farine faible ; à omettre avec la T55/T65 française)"
+      },
+      "name": {
+        "cn": "低筋面粉（国产/日清紫罗兰）",
+        "en": "Cake flour (omitted for T55/T65)",
+        "fr": "Farine faible (omise pour T55/T65)"
+      }
+    },
+    {
+      "id": "yeast",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "干酵母",
+        "en": "Dry yeast",
+        "fr": "Levure sèche"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "6g",
+        "en": "6g",
+        "fr": "6 g"
+      }
+    },
+    {
+      "id": "water-dough",
+      "ingredient": "water",
+      "amount": {
+        "cn": "300g（国产粉75%含水量；法国T55/T65用260–280g；日本粉用320g）",
+        "en": "300g (75% hydration for Chinese flour; 260–280g for French T55/T65; 320g for Japanese flour)",
+        "fr": "300 g (75 % hydratation pour farine chinoise ; 260–280 g pour T55/T65 ; 320 g pour farine japonaise)"
+      },
+      "name": {
+        "cn": "水（和面用）",
+        "en": "Water (for dough)",
+        "fr": "Eau (pour la pâte)"
+      }
+    },
+    {
+      "id": "water-steam",
+      "ingredient": "water",
+      "amount": {
+        "cn": "150g（石子蒸汽法可选）",
+        "en": "150g (optional, for lava-stone steam method)",
+        "fr": "150 g (facultatif, pour la vapeur sur pierres)"
+      },
+      "name": {
+        "cn": "热水（石子蒸汽用，可选）",
+        "en": "Hot water (for stone steam, optional)",
+        "fr": "Eau chaude (pour vapeur sur pierres, facultatif)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "直接法手揉法国面包（短法棍）",
+      "steps": [
+        "盆中加入面粉、干酵母、盐和水拌匀，静置20分钟后折叠一次：扯起部分面团拉伸至断裂临界点再折向顶部，直至面筋变强。",
+        "约28°C室温下继续醒发20分钟后再折叠一次，共折叠3次，每次间隔20分钟。",
+        "最后一次折叠后在容器内壁喷水，面团沾水放入容器并整成枕头状，发酵60分钟。",
+        "面团表面与烘焙布撒粉，倒出面团切分成4份（每份约170–180g），整圆后醒发20分钟。",
+        "整形成长约25cm的橄榄型短法棍，间隔排放在撒粉油纸上，继续醒发30分钟。",
+        "表面筛一层薄面粉，每个面坯划1道刀口割包。",
+        "滑入烤箱中层或中下层的披萨石板上，配合蒸汽（如喷蒸汽3–5秒、向旁侧石子浇150g热水并倒扣烤盘，或提前10分钟用湿热毛巾预热造蒸汽）。",
+        "250°C烤约20分钟（或220°C烤25–30分钟），入炉10分钟后取出上层倒扣烤盘和蒸汽石子。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "直接法手揉全程约3小时，共提供三种面粉配方：1）国产粉：新良高筋200g + 新良低筋200g + 水300g（含水量75%）；2）法国粉：T55/T65面粉400g + 水260–280g（含水量65%–70%）；3）日本粉：日清山茶花高筋200g + 日清紫罗兰低筋200g + 水320g（含水量80%）；以上均配干酵母2g、盐6g。",
+        "提供三种造蒸汽方式：直接喷打3–5秒蒸汽；烘焙石板旁放石子并浇150g热水，上层倒扣烤盘；或模具内放毛巾、烘烤前10分钟倒入没过毛巾的热水并预热10分钟。",
+        "如需分两批烘烤，第二批发酵完成后先放入冷藏，入炉前再割包。"
+      ]
+    },
+    "en": {
+      "title": "Direct Hand-Kneaded French Demi-Baguettes",
+      "steps": [
+        "Mix flour, dry yeast, salt, and water in a bowl until combined, rest 20 minutes, then perform one set of stretch-and-folds (pull a section of dough to its tearing threshold and fold to the top until gluten strengthens).",
+        "Rest 20 minutes and fold again at roughly 28°C ambient temperature, completing 3 folds total at 20-minute intervals.",
+        "After the final fold, mist a container with water, moisten the dough slightly, shape into a pillow, and bulk ferment for 60 minutes.",
+        "Dust the dough and a couche with flour, turn out the dough, divide into 4 pieces (about 170–180g each), round into balls, and bench rest for 20 minutes.",
+        "Shape into 25 cm torpedo-shaped demi-baguettes, space apart on floured parchment paper, and proof for 30 minutes.",
+        "Dust lightly with flour through a sieve and score each loaf with 1 slash.",
+        "Slide onto a pizza stone on the middle or lower-middle rack and introduce steam (3–5 seconds steam injection, 150g hot water poured over stones with an inverted tray above, or a hot-water-soaked towel pan preheated 10 minutes ahead).",
+        "Bake at 250°C for about 20 minutes (or 220°C for 25–30 minutes), removing the inverted upper tray and steam stones after the first 10 minutes."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Total time for this direct hand-kneaded method is about 3 hours. Three flour-and-hydration options are provided (all with 2g dry yeast and 6g salt): (1) Chinese flour: 200g Xinliang bread flour + 200g Xinliang cake flour + 300g water (75% hydration); (2) French flour: 400g T55/T65 + 260–280g water (65–70% hydration); (3) Japanese flour: 200g Nisshin Camellia bread flour + 200g Nisshin Violet cake flour + 320g water (80% hydration).",
+        "Three steam options: 3–5 seconds of oven steam; pour 150g hot water over baking stones beside the pizza stone with an inverted baking tray above; or place a towel in a pan and pour hot water to submerge it 10 minutes before baking while preheating.",
+        "If baking in two batches, refrigerate the proofed second batch and score just before baking."
+      ]
+    },
+    "fr": {
+      "title": "Demi-baguettes françaises pétries à la main (méthode directe)",
+      "steps": [
+        "Mélangez farine, levure sèche, sel et eau dans un saladier, laissez reposer 20 minutes, puis effectuez un rabat en étirant la pâte jusqu'au point de rupture avant de la rabattre sur le dessus pour développer le gluten.",
+        "Laissez reposer 20 minutes et répétez l'opération à environ 28 °C ambiants, pour un total de 3 rabats espacés de 20 minutes.",
+        "Après le dernier rabat, vaporisez un récipient d'eau, humidifiez légèrement la pâte, façonnez-la en coussin et laissez pointer 60 minutes.",
+        "Farinez la pâte et une toile de boulanger, déposez le pâton, divisez-le en 4 morceaux d'environ 170–180 g, boulez et laissez détendre 20 minutes.",
+        "Façonnez en demi-baguettes fuselées de 25 cm, disposez-les espacées sur du papier cuisson fariné et laissez lever 30 minutes.",
+        "Tamisez un voile de farine et scarifiez chaque pâton d'une entaille.",
+        "Faites glisser sur une pierre à pizza placée au niveau moyen ou moyen-bas avec de la vapeur (3 à 5 s de vapeur, 150 g d'eau chaude sur pierres avec plaque retournée au-dessus, ou bac avec serviette chaude préchauffé 10 minutes).",
+        "Cuisez à 250 °C environ 20 minutes (ou à 220 °C pendant 25 à 30 minutes), en retirant la plaque supérieure retournée et les pierres à vapeur après 10 minutes."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Durée totale d'environ 3 heures pour cette méthode directe pétrie à la main. Trois options de farines (toutes avec 2 g de levure sèche et 6 g de sel) : farine chinoise (200 g forte + 200 g faible + 300 g d'eau, 75 %), farine française T55/T65 (400 g + 260 à 280 g d'eau, 65–70 %), farine japonaise (200 g Camellia + 200 g Violet + 320 g d'eau, 80 %).",
+        "Trois options vapeur : injection de vapeur 3 à 5 s ; 150 g d'eau chaude sur des pierres à côté de la pierre à pizza avec une plaque retournée au-dessus ; ou serviette immergée d'eau chaude dans un moule préchauffé 10 minutes avant cuisson.",
+        "En cas de cuisson en deux fournées, réfrigérez la seconde fournée après l'apprêt et scarifiez juste avant d'enfourner."
+      ]
+    }
+  }
+}

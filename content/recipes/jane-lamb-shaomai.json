@@ -1,0 +1,319 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-lamb-shaomai",
+  "tags": [
+    "dish",
+    "bakery"
+  ],
+  "difficulty": 4,
+  "videoLink": "https://www.youtube.com/watch?v=UX7_DnUgYg8",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "lamb-hind-leg-filling",
+      "ingredient": "lamb-hind-leg",
+      "amount": {
+        "cn": "500克（二肥八瘦，尽量不带筋膜）",
+        "en": "500 g (20% fat, 80% lean, trimmed of sinew as much as possible)",
+        "fr": "500 g (20 % gras, 80 % maigre, paré au maximum des nerfs)"
+      },
+      "name": {
+        "cn": "羊后腿肉（肉馅）",
+        "en": "Lamb hind leg (filling)",
+        "fr": "Gigot d'agneau (farce)"
+      }
+    },
+    {
+      "id": "water-filling",
+      "ingredient": "water",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "清水（肉馅）",
+        "en": "Water (filling)",
+        "fr": "Eau (farce)"
+      }
+    },
+    {
+      "id": "scallion-white-filling",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "250克",
+        "en": "250 g",
+        "fr": "250 g"
+      },
+      "name": {
+        "cn": "葱白 / 葱花（肉馅）",
+        "en": "Scallion whites / chopped scallion (filling)",
+        "fr": "Blanc de ciboule / ciboule ciselée (farce)"
+      }
+    },
+    {
+      "id": "minced-ginger-filling",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "60克（姜蓉，或改用花椒水）",
+        "en": "60 g minced ginger (or substitute Sichuan peppercorn water)",
+        "fr": "60 g de gingembre râpé (ou remplacer par de l'eau de poivre du Sichuan)"
+      },
+      "name": {
+        "cn": "姜蓉（或花椒水，肉馅）",
+        "en": "Minced ginger (or Sichuan peppercorn water, filling)",
+        "fr": "Gingembre râpé (ou eau de poivre du Sichuan, farce)"
+      }
+    },
+    {
+      "id": "salt-filling",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "10克",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "盐（肉馅）",
+        "en": "Salt (filling)",
+        "fr": "Sel (farce)"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-powder-filling",
+      "ingredient": "sichuan-peppercorn-powder",
+      "amount": {
+        "cn": "2克",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "花椒粉（肉馅）",
+        "en": "Sichuan peppercorn powder (filling)",
+        "fr": "Poivre du Sichuan moulu (farce)"
+      }
+    },
+    {
+      "id": "dried-ginger-powder-filling",
+      "ingredient": "dried-ginger-powder",
+      "amount": {
+        "cn": "4克",
+        "en": "4 g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "干姜粉（肉馅）",
+        "en": "Dried ginger powder (filling)",
+        "fr": "Gingembre moulu (farce)"
+      }
+    },
+    {
+      "id": "egg-filling",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "50克",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "鸡蛋（肉馅）",
+        "en": "Egg (filling)",
+        "fr": "Œuf (farce)"
+      }
+    },
+    {
+      "id": "sesame-oil-filling",
+      "ingredient": "sesame-oil",
+      "amount": {
+        "cn": "10克",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "香油（肉馅）",
+        "en": "Sesame oil (filling)",
+        "fr": "Huile de sésame (farce)"
+      }
+    },
+    {
+      "id": "spiced-oil-filling",
+      "ingredient": "spiced-oil",
+      "amount": {
+        "cn": "50克（香料油或胡麻油）",
+        "en": "50 g (spiced oil or flaxseed oil)",
+        "fr": "50 g (huile parfumée ou huile de lin)"
+      },
+      "name": {
+        "cn": "香料油（或胡麻油，肉馅）",
+        "en": "Spiced oil (or flaxseed oil, filling)",
+        "fr": "Huile parfumée (ou huile de lin, farce)"
+      }
+    },
+    {
+      "id": "flour-wrapper",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "200克",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "高筋或中筋面粉（面皮）",
+        "en": "Bread or all-purpose flour (wrappers)",
+        "fr": "Farine de force ou farine tout usage (pâte)"
+      }
+    },
+    {
+      "id": "wheat-starch-wrapper",
+      "ingredient": "wheat-starch",
+      "amount": {
+        "cn": "50克",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "澄面（面皮）",
+        "en": "Wheat starch (wrappers)",
+        "fr": "Amidon de blé (pâte)"
+      }
+    },
+    {
+      "id": "salt-wrapper",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2.5克",
+        "en": "2.5 g",
+        "fr": "2.5 g"
+      },
+      "name": {
+        "cn": "盐（面皮）",
+        "en": "Salt (wrappers)",
+        "fr": "Sel (pâte)"
+      }
+    },
+    {
+      "id": "warm-water-wrapper",
+      "ingredient": "warm-water",
+      "amount": {
+        "cn": "120克（50–60℃）",
+        "en": "120 g (50–60°C)",
+        "fr": "120 g (50–60 °C)"
+      },
+      "name": {
+        "cn": "温水（50–60℃，面皮）",
+        "en": "Warm water (50–60°C, wrappers)",
+        "fr": "Eau tiède (50–60 °C, pâte)"
+      }
+    },
+    {
+      "id": "lard-wrapper",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "15克",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "猪油（面皮）",
+        "en": "Lard (wrappers)",
+        "fr": "Saindoux (pâte)"
+      }
+    },
+    {
+      "id": "cornstarch-dusting",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "玉米淀粉（擀皮防粘用）",
+        "en": "Cornstarch (for dusting and rolling)",
+        "fr": "Fécule de maïs (pour fleurer et étaler)"
+      }
+    },
+    {
+      "id": "water-steaming-spray",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（蒸制前喷洒用）",
+        "en": "Water (for misting before steaming)",
+        "fr": "Eau (pour vaporiser avant la cuisson vapeur)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "羊肉烧卖（附烧卖皮做法）",
+      "steps": [
+        "将500克羊后腿肉先放入冷冻。",
+        "取出冻硬的羊肉，切成0.5–1厘米见方的羊肉丁。",
+        "将羊肉丁与清水、姜蓉（或花椒水）、盐、花椒粉、干姜粉、鸡蛋、香油、香料油（或胡麻油）等肉馅材料混合搅拌均匀。",
+        "在肉馅表面蒙上一层保鲜膜，放入冰箱冷藏20分钟。",
+        "取出冷藏好的肉馅，加入葱花拌匀备用。",
+        "制作烧卖皮：将高/中筋面粉、澄面、盐、50–60℃温水和猪油混合搅匀，揉成面团后醒面10分钟，再揉面一次并继续醒面10分钟。",
+        "在案板上撒上玉米淀粉防粘，将面团搓成长条，均分成21个剂子（每个18克）。",
+        "将每个剂子揉圆按扁，先擀成饺子皮大小，两面撒上玉米淀粉，再用枣核擀面杖擀出花边，最终擀成直径约18厘米的烧卖皮。",
+        "每张烧卖皮包入30克肉馅，收口包成烧卖。",
+        "将烧卖放入蒸锅，表面喷上清水。",
+        "待水烧开上汽后，用大火蒸8分钟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "成品参考分量为21个烧卖，每个面剂18克、包入30克肉馅。",
+        "工具需准备枣核擀面杖（原简介写作“枣糊擀面杖”）用于擀出烧卖花边。",
+        "擀皮防粘用玉米淀粉及上锅前喷洒用的清水在原视频简介中未标注克数。"
+      ]
+    },
+    "en": {
+      "title": "Lamb Shaomai with Homemade Wrappers",
+      "steps": [
+        "Freeze 500 g lamb hind leg until firm enough to dice cleanly.",
+        "Cut the lamb into 0.5–1 cm cubes.",
+        "Combine the diced lamb with water, minced ginger (or Sichuan peppercorn water), salt, Sichuan peppercorn powder, dried ginger powder, egg, sesame oil, and spiced oil (or flaxseed oil), and mix thoroughly.",
+        "Cover the filling tightly with plastic wrap and refrigerate for 20 minutes.",
+        "Fold the chopped scallions into the chilled meat filling until evenly combined.",
+        "For the wrappers, combine bread or all-purpose flour, wheat starch, salt, 50–60°C warm water, and lard. Knead into a dough, rest for 10 minutes, knead again, and rest for another 10 minutes.",
+        "Dust the work surface with cornstarch, roll the dough into a log, and divide into 21 equal pieces (18 g each).",
+        "Roll each piece into a ball, flatten, and roll into a dumpling wrapper; dust both sides with cornstarch and flute the edges with a tapered rolling pin until the wrapper reaches 18 cm in diameter.",
+        "Fill each wrapper with 30 g of meat filling and pleat into shaomai.",
+        "Arrange the shaomai in a steamer and mist lightly with water.",
+        "Once the water boils and steady steam rises, steam over high heat for 8 minutes."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Yields 21 shaomai (18 g dough portions with 30 g filling each).",
+        "Requires a tapered jujube-pit rolling pin (written as '枣糊擀面杖' in the original description) to flute the wrapper edges.",
+        "Cornstarch for dusting and water for misting before steaming have no weights specified in the original description."
+      ]
+    },
+    "fr": {
+      "title": "Shaomai à l'agneau et pâte maison",
+      "steps": [
+        "Placer 500 g de gigot d'agneau au congélateur pour raffermir la viande.",
+        "Tailler l'agneau en dés de 0,5 à 1 cm.",
+        "Mélanger les dés d'agneau avec l'eau, le gingembre râpé (ou l'eau de poivre du Sichuan), le sel, le poivre du Sichuan moulu, le gingembre moulu, l'œuf, l'huile de sésame et l'huile parfumée (ou huile de lin) jusqu'à obtenir une farce homogène.",
+        "Couvrir la farce de film alimentaire au contact et réfrigérer pendant 20 minutes.",
+        "Incorporer la ciboule ciselée dans la farce réfrigérée et bien mélanger.",
+        "Pour la pâte, mélanger la farine, l'amidon de blé, le sel, l'eau tiède à 50–60 °C et le saindoux. Pétrir, laisser reposer 10 minutes, pétrir de nouveau et laisser reposer encore 10 minutes.",
+        "Fleurer le plan de travail avec de la fécule de maïs, façonner la pâte en boudin et la diviser en 21 pâtons de 18 g chacun.",
+        "Bouler et aplatir chaque pâton, l'étaler comme une feuille à ravioli, fleurer les deux faces avec de la fécule de maïs, puis froncer les bords au rouleau fuseau jusqu'à atteindre 18 cm de diamètre.",
+        "Déposer 30 g de farce au centre de chaque feuille et refermer en formant les shaomai.",
+        "Disposer les shaomai dans le cuiseur vapeur et vaporiser un peu d'eau sur la surface.",
+        "Lorsque l'eau bout et que la vapeur monte, cuire à feu vif pendant 8 minutes."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Rendement : 21 shaomai (pâtons de 18 g garnis de 30 g de farce chacun).",
+        "Nécessite un rouleau à pâtisserie fuseau (dit « rouleau noyau de jujube ») pour froncer les bords des feuilles de pâte.",
+        "La fécule de maïs pour fleurer et l'eau vaporisée avant la cuisson vapeur ne comportent pas de poids précisé dans la description d'origine."
+      ]
+    }
+  }
+}

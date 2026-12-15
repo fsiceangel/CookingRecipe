@@ -1,0 +1,130 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-rose-petal-jam-raw",
+  "tags": [
+    "dessert",
+    "bakery"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=HB8NjM4FjnE",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "rose-petals-raw",
+      "ingredient": "rose-petals",
+      "amount": {
+        "cn": "500g",
+        "en": "500g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "滇红玫瑰花瓣",
+        "en": "Dianhong edible rose petals",
+        "fr": "Pétales de rose comestible Dianhong"
+      }
+    },
+    {
+      "id": "sugar-raw",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "1000g（或1500g）",
+        "en": "1000g (or 1500g)",
+        "fr": "1000 g (ou 1500 g)"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine granulated sugar",
+        "fr": "Sucre en poudre fin"
+      }
+    },
+    {
+      "id": "honey-seal",
+      "ingredient": "honey",
+      "amount": {
+        "cn": "50–100g",
+        "en": "50–100g",
+        "fr": "50 à 100 g"
+      },
+      "name": {
+        "cn": "蜂蜜（封口用）",
+        "en": "Honey (for sealing)",
+        "fr": "Miel (pour sceller)"
+      }
+    },
+    {
+      "id": "salt-wash-optional",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量（如需清洗花瓣用）；原视频未标克数",
+        "en": "As needed (optional, for brine wash); no weight specified in the video",
+        "fr": "Selon les besoins (facultatif, pour le lavage) ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（可选清洗用淡盐水）",
+        "en": "Salt (optional, for light brine wash)",
+        "fr": "Sel (facultatif, pour bain d'eau salée)"
+      }
+    },
+    {
+      "id": "water-wash-optional",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量（如需清洗花瓣用）；原视频未标克数",
+        "en": "As needed (optional, for washing); no weight specified in the video",
+        "fr": "Selon les besoins (facultatif, pour le lavage) ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（可选清洗用）",
+        "en": "Water (optional, for washing/rinsing)",
+        "fr": "Eau (facultatif, pour laver et rincer)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "玫瑰花酱（生腌法）",
+      "steps": [
+        "提前将玻璃罐消毒备用（水煮10分钟、蒸10分钟或100°C烤箱烤10分钟）。",
+        "将新鲜可食用滇红玫瑰摘下花瓣；如无明显灰尘无需清洗；如需清洗，可用淡盐水浸泡2小时后用清水洗净，再用厨房纸擦干水分并摊开风干。",
+        "盆中放入玫瑰花瓣和细砂糖拌匀，反复揉搓至出汁粘稠。",
+        "装入消毒后的玻璃瓶至约2/3满，表面倒入蜂蜜密封（约1cm深）。",
+        "置于避光阴凉处存放熟化（1个月后可食，3–6个月风味更佳）。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "罐子消毒方法：开水煮10分钟，或蒸10分钟，或烤箱100°C烤10分钟。",
+        "发酵熟化：避光阴凉处存放1个月后可食用，3个月后口感更佳，6个月后完全成熟、酱香更浓；若采用1:3花糖比例（1500g砂糖），建议存放6个月后再使用。"
+      ]
+    },
+    "en": {
+      "title": "Rose Petal Jam (Raw Macerated Method)",
+      "steps": [
+        "Sterilize the glass jars beforehand by boiling for 10 minutes, steaming for 10 minutes, or baking at 100°C for 10 minutes.",
+        "Pick the fresh edible Dianhong rose petals. Skip washing if there is no visible dust; if washing is needed, soak in light salted water for 2 hours, rinse with clean water, pat dry with paper towels, and spread out to air-dry completely.",
+        "Combine the rose petals and fine sugar in a bowl and rub/knead repeatedly until syrupy and sticky.",
+        "Pack into sterilized jars to about two-thirds full, then pour honey over the top (about 1 cm deep) to seal.",
+        "Store in a cool, dark place to mature (ready after 1 month, peaking at 3–6 months)."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Jar sterilization: boil in water for 10 minutes, steam for 10 minutes, or bake at 100°C for 10 minutes.",
+        "Aging: store in a cool, dark place; edible after 1 month, better after 3 months, and fully matured with richer aroma after 6 months (if using the 1:3 petal-to-sugar ratio of 1500g sugar, aging for 6 months before use is recommended)."
+      ]
+    },
+    "fr": {
+      "title": "Confiture de pétales de rose (macération à cru)",
+      "steps": [
+        "Stérilisez les bocaux en verre (ébullition 10 min, vapeur 10 min ou four à 100 °C pendant 10 min).",
+        "Détachez les pétales de rose Dianhong comestibles frais. Ne les lavez pas s'ils sont propres ; sinon, faites-les tremper 2 heures dans une eau légèrement salée, rincez à l'eau claire, épongez au papier absorbant et laissez sécher à l'air libre.",
+        "Mélangez les pétales de rose et le sucre fin dans un récipient et malaxez longuement jusqu'à obtenir une texture sirupeuse et collante.",
+        "Remplissez les bocaux stérilisés aux deux tiers, puis versez le miel sur le dessus (environ 1 cm d'épaisseur) pour sceller.",
+        "Laissez maturer dans un endroit frais et sombre (1 mois minimum, idéal après 3 à 6 mois)."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Stérilisation des bocaux : faire bouillir 10 minutes, cuire à la vapeur 10 minutes ou passer au four à 100 °C pendant 10 minutes.",
+        "Maturation : conserver à l'abri de la lumière dans un endroit frais ; consommable après 1 mois, meilleur après 3 mois et pleinement mûri après 6 mois (avec le ratio 1:3 de 1500 g de sucre, attendre 6 mois de préférence)."
+      ]
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-salted-egg-yolk-pumpkin",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=s8uYa_ei2SA",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "mature-pumpkin",
+      "ingredient": "pumpkin",
+      "amount": {
+        "cn": "300克",
+        "en": "300 g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "老南瓜",
+        "en": "Mature pumpkin",
+        "fr": "Potiron mûr"
+      }
+    },
+    {
+      "id": "salt-marinade",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "3克",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "盐（腌南瓜用）",
+        "en": "Salt (for marinating pumpkin)",
+        "fr": "Sel (pour mariner le potiron)"
+      }
+    },
+    {
+      "id": "cornstarch-coating",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "玉米淀粉",
+        "en": "Cornstarch",
+        "fr": "Fécule de maïs"
+      }
+    },
+    {
+      "id": "salted-egg-yolk",
+      "ingredient": "salted-egg-yolk",
+      "amount": {
+        "cn": "50克（4–5个熟咸鸭蛋取蛋黄）",
+        "en": "50 g (from 4–5 cooked salted duck eggs)",
+        "fr": "50 g (prélevés sur 4 à 5 œufs de cane salés cuits)"
+      },
+      "name": {
+        "cn": "熟咸鸭蛋黄",
+        "en": "Cooked salted duck egg yolks",
+        "fr": "Jaunes d'œufs de cane salés cuits"
+      }
+    },
+    {
+      "id": "oil-frying",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（炸南瓜用）",
+        "en": "Cooking oil (for deep-frying)",
+        "fr": "Huile de cuisson (pour frire)"
+      }
+    },
+    {
+      "id": "oil-sauce",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（炒咸蛋黄用）",
+        "en": "Cooking oil (for cooking salted egg yolk)",
+        "fr": "Huile de cuisson (pour le jaune d'œuf salé)"
+      }
+    },
+    {
+      "id": "salt-seasoning",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（出锅调味用）",
+        "en": "Salt (for final seasoning)",
+        "fr": "Sel (pour l'assaisonnement final)"
+      }
+    },
+    {
+      "id": "sugar-seasoning",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "糖（出锅调味用）",
+        "en": "Sugar (for final seasoning)",
+        "fr": "Sucre (pour l'assaisonnement final)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "咸蛋黄焗南瓜（金沙南瓜）",
+      "steps": [
+        "将老南瓜去皮、去籽后切块或切条，加入3克盐拌匀，腌制10分钟使其出水。",
+        "沥干南瓜水分，均匀裹上玉米淀粉。",
+        "从4–5个市面上售卖的熟咸鸭蛋中取出50克蛋黄，挑出硬心后碾压成膏状。",
+        "锅中烧油至180°C，转小火下入南瓜，先不要翻动以利外壳定型。",
+        "待外壳定型后打散，炸约5分钟捞出；待油温再次升高至180°C，重新下入南瓜复炸30秒捞出。",
+        "另起锅加入少许油，下入咸蛋黄转小火画圈搅匀，炒至蛋黄起泡时立即关火。",
+        "倒入炸好的南瓜翻拌均匀，最后撒盐、加糖调味即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "碾压咸蛋黄时需挑出中间的硬心，炒制时蛋黄起泡即可关火，避免炒糊。"
+      ]
+    },
+    "en": {
+      "title": "Salted Egg Yolk Pumpkin (Golden Sand Pumpkin)",
+      "steps": [
+        "Peel and seed the mature pumpkin, cut into chunks or strips, toss with 3 g salt, and marinate for 10 minutes to draw out moisture.",
+        "Drain the excess liquid from the pumpkin and coat evenly with cornstarch.",
+        "Extract 50 g of yolks from 4–5 store-bought cooked salted duck eggs, remove any hard centers, and mash into a smooth paste.",
+        "Heat oil to 180°C, reduce to low heat, and add the pumpkin without stirring at first so the coating sets.",
+        "Once the crust has set, separate the pieces and fry for about 5 minutes before removing. Reheat the oil to 180°C and double-fry the pumpkin for 30 seconds, then drain.",
+        "In a separate pan, add a little oil and the mashed salted egg yolk, stir in circles over low heat, and turn off the heat as soon as the yolk starts to foam.",
+        "Toss the fried pumpkin in the foaming egg yolk until evenly coated, then season with salt and sugar to taste."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Remove any hard cores when mashing the salted egg yolks, and turn off the heat as soon as the yolk foams in the pan."
+      ]
+    },
+    "fr": {
+      "title": "Potiron doré au jaune d'œuf salé",
+      "steps": [
+        "Épluchez et épépinez le potiron mûr, coupez-le en morceaux ou en bâtonnets, mélangez avec 3 g de sel et laissez dégorger 10 minutes.",
+        "Égouttez bien le potiron puis enrobez-le uniformément de fécule de maïs.",
+        "Prélevez 50 g de jaunes sur 4 à 5 œufs de cane salés cuits, retirez les parties dures et écrasez-les en pâte lisse.",
+        "Faites chauffer l'huile à 180 °C, baissez à feu doux et plongez le potiron sans le remuer au début afin que la croûte se forme.",
+        "Une fois la croûte figée, séparez les morceaux et faites frire environ 5 minutes avant d'égoutter. Remontez l'huile à 180 °C, puis faites frire une seconde fois pendant 30 secondes et égouttez.",
+        "Dans une autre poêle avec un peu d'huile, faites revenir la pâte de jaune d'œuf salé à feu doux en remuant en cercles, puis coupez le feu dès qu'elle commence à mousser.",
+        "Ajoutez le potiron frit et enrobez-le uniformément de sauce, puis assaisonnez de sel et de sucre selon votre goût."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Retirez les cœurs durs en écrasant les jaunes d'œufs salés, et coupez le feu dès que le jaune mousse dans la poêle."
+      ]
+    }
+  }
+}

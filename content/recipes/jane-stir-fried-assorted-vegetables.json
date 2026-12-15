@@ -1,0 +1,266 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-stir-fried-assorted-vegetables",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=_PXCEG7RO9I",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "bean-sprouts",
+      "ingredient": "bean-sprouts",
+      "amount": {
+        "cn": "150g",
+        "en": "150g",
+        "fr": "150 g"
+      },
+      "name": {
+        "cn": "绿豆芽",
+        "en": "Mung bean sprouts",
+        "fr": "Pousses de soja mungo"
+      }
+    },
+    {
+      "id": "chinese-chives",
+      "ingredient": "chinese-chives",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "韭菜",
+        "en": "Chinese chives",
+        "fr": "Ciboulette chinoise"
+      }
+    },
+    {
+      "id": "egg",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "2个",
+        "en": "2",
+        "fr": "2"
+      },
+      "name": {
+        "cn": "鸡蛋",
+        "en": "Eggs",
+        "fr": "Œufs"
+      }
+    },
+    {
+      "id": "glass-noodles",
+      "ingredient": "glass-noodles",
+      "amount": {
+        "cn": "30g（干）",
+        "en": "30g (dried)",
+        "fr": "30 g (secs)"
+      },
+      "name": {
+        "cn": "红薯粉条（干）",
+        "en": "Dried sweet potato glass noodles",
+        "fr": "Vermicelles de patate douce secs"
+      }
+    },
+    {
+      "id": "wood-ear-mushroom",
+      "ingredient": "wood-ear-mushroom",
+      "amount": {
+        "cn": "5g（干）",
+        "en": "5g (dried)",
+        "fr": "5 g (secs)"
+      },
+      "name": {
+        "cn": "黑木耳（干）",
+        "en": "Dried wood ear mushrooms",
+        "fr": "Champignons noirs secs"
+      }
+    },
+    {
+      "id": "chili-pepper",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "干辣椒",
+        "en": "Dried chili",
+        "fr": "Piment séché"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "花椒",
+        "en": "Sichuan peppercorns",
+        "fr": "Poivre du Sichuan"
+      }
+    },
+    {
+      "id": "scallion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "葱花",
+        "en": "Chopped scallion",
+        "fr": "Ciboule ciselée"
+      }
+    },
+    {
+      "id": "ginger",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "姜末",
+        "en": "Minced ginger",
+        "fr": "Gingembre haché"
+      }
+    },
+    {
+      "id": "garlic",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "蒜末",
+        "en": "Minced garlic",
+        "fr": "Ail haché"
+      }
+    },
+    {
+      "id": "light-soy-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "生抽",
+        "en": "Light soy sauce",
+        "fr": "Sauce soja claire"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "盐",
+        "en": "Salt",
+        "fr": "Sel"
+      }
+    },
+    {
+      "id": "oil-noodles",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（拌粉条用）",
+        "en": "Oil (for tossing noodles)",
+        "fr": "Huile (pour enrober les vermicelles)"
+      }
+    },
+    {
+      "id": "dark-soy-sauce",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "老抽（拌粉条用）",
+        "en": "Dark soy sauce (for tossing noodles)",
+        "fr": "Sauce soja foncée (pour colorer les vermicelles)"
+      }
+    },
+    {
+      "id": "oil-cooking",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（炒制用）",
+        "en": "Oil (for stir-frying)",
+        "fr": "Huile (pour la cuisson au wok)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "炒合菜",
+      "steps": [
+        "韭菜切段，鸡蛋打散，黑木耳提前泡发；红薯粉条提前泡发后加入少许油和老抽拌匀。",
+        "起锅烧油，倒入蛋液大火炒至定型后盛出。",
+        "锅留底油，下入干辣椒和花椒炸香后捞出。",
+        "下入葱花、姜末、蒜末煸香，接着放入绿豆芽和木耳大火翻炒至断生。",
+        "倒入粉条、炒好的鸡蛋和韭菜翻炒均匀，加入生抽10g和盐2g调味翻炒均匀即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "拌粉条所用的油、老抽以及炒制用油的克数未在原视频简介中标明。"
+      ]
+    },
+    "en": {
+      "title": "Stir-Fried Assorted Vegetables with Glass Noodles (Chao He Cai)",
+      "steps": [
+        "Cut the Chinese chives into segments and beat the eggs. Soak the wood ear mushrooms in advance; soak the sweet potato glass noodles in advance, then toss them with a little oil and dark soy sauce.",
+        "Heat oil in a wok, pour in the beaten eggs, stir-fry over high heat until set, and remove.",
+        "In the remaining oil, fry the dried chili and Sichuan peppercorns until fragrant, then remove and discard them.",
+        "Sauté the chopped scallion, minced ginger, and minced garlic until aromatic, then add the mung bean sprouts and wood ear mushrooms and stir-fry over high heat until just tender-crisp.",
+        "Add the glass noodles, cooked eggs, and Chinese chives, toss evenly, and season with 10g light soy sauce and 2g salt before stir-frying to combine."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Exact amounts for the oil and dark soy sauce used on the noodles and the stir-frying oil are not specified in the description."
+      ]
+    },
+    "fr": {
+      "title": "Poêlée de légumes, œufs et vermicelles (Chao He Cai)",
+      "steps": [
+        "Couper la ciboulette chinoise en tronçons et battre les œufs. Faire tremper les champignons noirs à l'avance ; faire tremper les vermicelles de patate douce à l'avance, puis les enrober d'un peu d'huile et de sauce soja foncée.",
+        "Chauffer de l'huile dans un wok, verser les œufs battus, faire sauter à feu vif jusqu'à prise et réserver.",
+        "Dans l'huile restante, faire frire le piment séché et le poivre du Sichuan jusqu'à ce qu'ils parfument l'huile, puis les retirer.",
+        "Faire revenir la ciboule, le gingembre et l'ail jusqu'à ce qu'ils soient parfumés, puis ajouter les pousses de soja et les champignons noirs et sauter à feu vif jusqu'à ce qu'ils soient juste tendres.",
+        "Ajouter les vermicelles, les œufs et la ciboulette chinoise, mélanger, assaisonner avec 10 g de sauce soja claire et 2 g de sel, puis faire sauter pour bien enrober."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Les quantités exactes d'huile et de sauce soja foncée pour les vermicelles ainsi que l'huile de cuisson ne sont pas précisées dans la description."
+      ]
+    }
+  }
+}

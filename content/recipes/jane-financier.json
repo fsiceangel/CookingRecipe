@@ -1,0 +1,178 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-financier",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=j-2AdMPis1w",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "butter-mold",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "软化黄油（刷模具用）",
+        "en": "Softened butter (for greasing molds)",
+        "fr": "Beurre pommade (pour graisser les moules)"
+      }
+    },
+    {
+      "id": "butter-browned",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "120g（过滤出焦化黄油100g）",
+        "en": "120 g (yields 100 g strained brown butter)",
+        "fr": "120 g (donne 100 g de beurre noisette filtré)"
+      },
+      "name": {
+        "cn": "黄油（熬焦化黄油用）",
+        "en": "Butter (for brown butter)",
+        "fr": "Beurre (pour le beurre noisette)"
+      }
+    },
+    {
+      "id": "egg-white-batter",
+      "ingredient": "egg-white",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "蛋清",
+        "en": "Egg whites",
+        "fr": "Blancs d'œufs"
+      }
+    },
+    {
+      "id": "cake-flour-batter",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "45g",
+        "en": "45 g",
+        "fr": "45 g"
+      },
+      "name": {
+        "cn": "低筋面粉",
+        "en": "Cake flour",
+        "fr": "Farine à gâteau (T45)"
+      }
+    },
+    {
+      "id": "almond-flour-batter",
+      "ingredient": "almond-flour",
+      "amount": {
+        "cn": "45g",
+        "en": "45 g",
+        "fr": "45 g"
+      },
+      "name": {
+        "cn": "杏仁粉",
+        "en": "Almond flour",
+        "fr": "Poudre d'amande"
+      }
+    },
+    {
+      "id": "sugar-batter",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "60g",
+        "en": "60 g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine sugar",
+        "fr": "Sucre fin"
+      }
+    },
+    {
+      "id": "honey-batter",
+      "ingredient": "honey",
+      "amount": {
+        "cn": "1g",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "蜂蜜",
+        "en": "Honey",
+        "fr": "Miel"
+      }
+    },
+    {
+      "id": "salt-batter",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "1g",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "盐",
+        "en": "Salt",
+        "fr": "Sel"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "费南雪",
+      "steps": [
+        "费南雪模具内壁涂抹一层软化黄油备用。",
+        "将120克黄油加热至深琥珀色且底部出现黑色焦渣，过滤得到约100克焦化黄油，保温在50°C–60°C之间。",
+        "盆中筛入45克低筋面粉和45克杏仁粉，加入60克细砂糖和1克盐拌匀。",
+        "加入1克蜂蜜和100克蛋清，用“一”字搅拌法搅打至呈顺滑液体状。",
+        "加入温热的焦化黄油，转圈搅拌至面糊像蜂蜜一样拉丝顺滑。",
+        "装入裱花袋并挤入模具，轻震两下排出大气泡。",
+        "放入200°C烤箱烘烤10–15分钟，至边缘焦黄后脱模晾凉。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "成品数量：10个。",
+        "焦化黄油过滤后约得100克，加入面糊前需保温在50°C–60°C之间。"
+      ]
+    },
+    "en": {
+      "title": "Financiers",
+      "steps": [
+        "Brush the financier molds lightly with softened butter.",
+        "Heat 120 g butter until deep amber with dark toasted specks, strain to obtain 100 g brown butter, and keep warm at 50°C–60°C.",
+        "Sift 45 g cake flour and 45 g almond flour into a bowl, then stir in 60 g fine sugar and 1 g salt.",
+        "Add 1 g honey and 100 g egg whites, and whisk back-and-forth in straight lines until smooth and fluid.",
+        "Pour in the warm brown butter and stir in circular motions until the batter is glossy and falls in smooth ribbons like honey.",
+        "Transfer to a piping bag, pipe into the prepared molds, and tap the pan twice to release air bubbles.",
+        "Bake at 200°C for 10–15 minutes until the edges are golden brown, then unmold and cool on a rack."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Yield: 10 financiers.",
+        "120 g butter yields 100 g strained brown butter; keep it warm between 50°C and 60°C before mixing in."
+      ]
+    },
+    "fr": {
+      "title": "Financiers",
+      "steps": [
+        "Graisser les moules à financiers avec un peu de beurre pommade.",
+        "Chauffer 120 g de beurre jusqu'à une couleur ambrée foncée avec de petits dépôts noirs, filtrer pour obtenir 100 g de beurre noisette et maintenir entre 50 °C et 60 °C.",
+        "Tamiser 45 g de farine à gâteau et 45 g de poudre d'amande dans un bol, puis mélanger avec 60 g de sucre fin et 1 g de sel.",
+        "Ajouter 1 g de miel et 100 g de blancs d'œufs, et fouetter en mouvements de va-et-vient jusqu'à obtenir un mélange liquide homogène.",
+        "Incorporer le beurre noisette tiède en remuant en cercles jusqu'à ce que la pâte soit lisse et fasse le ruban comme du miel.",
+        "Mettre en poche, pocher dans les moules et tapoter deux fois pour chasser les bulles d'air.",
+        "Cuire à 200 °C pendant 10 à 15 minutes jusqu'à ce que les bords soient bien dorés, puis démouler et laisser refroidir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Rendement : 10 financiers.",
+        "120 g de beurre donnent environ 100 g de beurre noisette filtré ; le maintenir entre 50 °C et 60 °C avant de l'incorporer."
+      ]
+    }
+  }
+}

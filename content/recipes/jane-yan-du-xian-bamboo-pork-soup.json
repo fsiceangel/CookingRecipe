@@ -1,0 +1,137 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-yan-du-xian-bamboo-pork-soup",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=vEawpH6oBhw",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "bamboo-shoot-soup",
+      "ingredient": "bamboo-shoot",
+      "amount": {
+        "cn": "250g",
+        "en": "250 g",
+        "fr": "250 g"
+      },
+      "name": {
+        "cn": "春笋",
+        "en": "Spring bamboo shoots",
+        "fr": "Pousses de bambou de printemps"
+      }
+    },
+    {
+      "id": "cured-pork-soup",
+      "ingredient": "cured-pork",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "咸肉",
+        "en": "Chinese cured pork",
+        "fr": "Porc salé chinois"
+      }
+    },
+    {
+      "id": "pork-belly-soup",
+      "ingredient": "pork-belly",
+      "amount": {
+        "cn": "200g",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "带皮五花肉",
+        "en": "Skin-on pork belly",
+        "fr": "Poitrine de porc avec couenne"
+      }
+    },
+    {
+      "id": "pork-ribs-soup",
+      "ingredient": "pork-ribs",
+      "amount": {
+        "cn": "200g",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "排骨",
+        "en": "Pork ribs",
+        "fr": "Travers de porc"
+      }
+    },
+    {
+      "id": "water-soup",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（及调咸淡用开水）",
+        "en": "Cold water (plus boiling water to adjust saltiness if needed)",
+        "fr": "Eau froide (et eau bouillante pour ajuster le sel si besoin)"
+      }
+    },
+    {
+      "id": "salt-finishing",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（出锅按需调味）",
+        "en": "Salt (to taste at the end)",
+        "fr": "Sel (selon le goût en fin de cuisson)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "腌笃鲜",
+      "steps": [
+        "春笋切滚刀块，咸肉和带皮五花肉分别切厚片，排骨切段。",
+        "将咸肉、五花肉、排骨和春笋一同凉水下锅，煮开后持续撇去浮沫，约5分钟至撇净。",
+        "浮沫撇净后加盖，转小火炖煮1小时。",
+        "出锅前尝味，按需加盐调味，或加适量开水调节咸度即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "咸肉本身有咸度，出锅前先尝味再决定加盐或加开水调节咸淡。"
+      ]
+    },
+    "en": {
+      "title": "Yan Du Xian (Bamboo Shoot & Cured Pork Soup)",
+      "steps": [
+        "Cut the spring bamboo shoots into rolling-cut chunks, slice the cured pork and skin-on pork belly into thick slices, and cut the pork ribs into pieces.",
+        "Place the cured pork, pork belly, pork ribs, and bamboo shoots into a pot of cold water, bring to a boil, and skim off the scum for about 5 minutes until clear.",
+        "Cover the pot, reduce to low heat, and simmer for 1 hour.",
+        "Taste before serving and adjust with salt or boiling water as needed."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Taste before seasoning at the end, as cured pork adds saltiness; adjust with salt or boiling water as needed."
+      ]
+    },
+    "fr": {
+      "title": "Yan Du Xian (Soupe aux pousses de bambou et porc salé)",
+      "steps": [
+        "Couper les pousses de bambou en morceaux en biais, trancher le porc salé et la poitrine de porc en tranches épaisses et couper les travers en morceaux.",
+        "Mettre le porc salé, la poitrine de porc, les travers et les pousses de bambou dans l'eau froide, porter à ébullition et écumer pendant environ 5 minutes jusqu'à ce que le bouillon soit net.",
+        "Couvrir, baisser à feu doux et laisser mijoter 1 heure.",
+        "Goûter en fin de cuisson et rectifier avec du sel ou de l'eau bouillante si nécessaire."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Goûter avant d'ajuster l'assaisonnement : le porc salé apporte déjà du sel, compléter avec du sel ou de l'eau bouillante selon le goût."
+      ]
+    }
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-golden-custard-buns",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=wsHpNfjpXk0",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "yeast-dough",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "3g",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "干酵母（面团）",
+        "en": "Active dry yeast (dough)",
+        "fr": "Levure sèche (pâte)"
+      }
+    },
+    {
+      "id": "warm-water-dough",
+      "ingredient": "warm-water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "温水（化酵母）",
+        "en": "Warm water (for dissolving yeast)",
+        "fr": "Eau tiède (pour diluer la levure)"
+      }
+    },
+    {
+      "id": "sugar-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "细砂糖（面团）",
+        "en": "Granulated sugar (dough)",
+        "fr": "Sucre fin (pâte)"
+      }
+    },
+    {
+      "id": "flour-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "300g",
+        "en": "300 g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "中筋面粉（面团）",
+        "en": "All-purpose flour (dough)",
+        "fr": "Farine tout usage (pâte)"
+      }
+    },
+    {
+      "id": "baking-powder-dough",
+      "ingredient": "baking-powder",
+      "amount": {
+        "cn": "3g",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "泡打粉（面团）",
+        "en": "Baking powder (dough)",
+        "fr": "Levure chimique (pâte)"
+      }
+    },
+    {
+      "id": "lard-dough",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "12g",
+        "en": "12 g",
+        "fr": "12 g"
+      },
+      "name": {
+        "cn": "猪油（面团）",
+        "en": "Lard (dough)",
+        "fr": "Saindoux (pâte)"
+      }
+    },
+    {
+      "id": "salted-egg-yolk-filling",
+      "ingredient": "salted-egg-yolk",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "生咸蛋黄（烤熟打粉过筛后取100g）",
+        "en": "Salted egg yolks (100 g after baking, grinding, and sifting)",
+        "fr": "Jaunes d'œufs salés (100 g après cuisson, broyage et tamisage)"
+      }
+    },
+    {
+      "id": "white-liquor-yolk",
+      "ingredient": "white-liquor",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白酒（喷咸蛋黄）",
+        "en": "Chinese white liquor (for misting yolks)",
+        "fr": "Alcool blanc chinois (pour vaporiser les jaunes)"
+      }
+    },
+    {
+      "id": "butter-filling",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "融化黄油（金沙奶黄馅）",
+        "en": "Melted butter (golden custard filling)",
+        "fr": "Beurre fondu (crème dorée)"
+      }
+    },
+    {
+      "id": "sugar-filling",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "40g",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "细砂糖（金沙奶黄馅）",
+        "en": "Granulated sugar (golden custard filling)",
+        "fr": "Sucre fin (crème dorée)"
+      }
+    },
+    {
+      "id": "egg-filling",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "全蛋液（金沙奶黄馅）",
+        "en": "Beaten whole egg (golden custard filling)",
+        "fr": "Œuf entier battu (crème dorée)"
+      }
+    },
+    {
+      "id": "heavy-cream-filling",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "淡奶油（金沙奶黄馅）",
+        "en": "Heavy cream (golden custard filling)",
+        "fr": "Crème liquide entière (crème dorée)"
+      }
+    },
+    {
+      "id": "cornstarch-filling",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "玉米淀粉（金沙奶黄馅）",
+        "en": "Cornstarch (golden custard filling)",
+        "fr": "Fécule de maïs (crème dorée)"
+      }
+    },
+    {
+      "id": "milk-powder-filling",
+      "ingredient": "milk-powder",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "奶粉（金沙奶黄馅）",
+        "en": "Milk powder (golden custard filling)",
+        "fr": "Lait en poudre (crème dorée)"
+      }
+    },
+    {
+      "id": "custard-powder-filling",
+      "ingredient": "custard-powder",
+      "amount": {
+        "cn": "4g",
+        "en": "4 g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "吉士粉（金沙奶黄馅）",
+        "en": "Custard powder (golden custard filling)",
+        "fr": "Poudre à crème anglaise (crème dorée)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "金沙奶黄包",
+      "steps": [
+        "准备面团：将3克干酵母用温水化开，再加入25克细砂糖融化。",
+        "取300克中筋面粉加入3克泡打粉，分次倒入酵母水搅成面絮，加入12克猪油揉成团；醒面10分钟后揉至光滑，发酵至两倍大。",
+        "准备咸蛋黄：生咸蛋黄表面喷白酒，170°C烤8–10分钟，打成粉末后过筛一遍，称取100克备用。",
+        "制作金沙奶黄馅：将25克融化黄油、40克细砂糖、100克全蛋液和100克淡奶油拌匀，再加入20克玉米淀粉、30克奶粉和4克吉士粉拌匀；倒入不粘锅炒成团后倒出，加入100克咸蛋黄粉抓匀，分成35克一个的剂子。",
+        "包制：发酵好的面团分成45克一个的剂子，揉圆排气后松弛10分钟，擀成包子皮，包入金沙奶黄馅收口。",
+        "醒发与蒸制：包好后盖上盖子再醒发20分钟，水开后上锅蒸8分钟，关火焖2分钟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "面团分割为45克一个，金沙奶黄馅分割为35克一个。",
+        "原视频同时包含流沙包与金沙奶黄包两种馅料做法，本条为金沙奶黄包配方。"
+      ]
+    },
+    "en": {
+      "title": "Golden Salted Egg Yolk Custard Buns (Nai Huang Bao)",
+      "steps": [
+        "Prepare the yeast mixture: dissolve 3 g active dry yeast in warm water, then stir in 25 g granulated sugar until dissolved.",
+        "Mix 300 g all-purpose flour with 3 g baking powder, gradually pour in the yeast water to form shaggy dough, and knead in 12 g lard until a dough forms. Rest for 10 minutes, knead until smooth, and proof until doubled in size.",
+        "Prepare the salted egg yolks: mist raw salted egg yolks with Chinese white liquor, bake at 170°C for 8–10 minutes, grind into powder, sift once, and measure 100 g.",
+        "Make the golden custard filling: mix 25 g melted butter, 40 g granulated sugar, 100 g beaten whole egg, and 100 g heavy cream until combined, then stir in 20 g cornstarch, 30 g milk powder, and 4 g custard powder. Cook in a nonstick pan until it forms a cohesive mass, transfer out, knead in 100 g sifted salted egg yolk powder evenly, and divide into 35 g portions.",
+        "Shape the buns: divide the proofed dough into 45 g pieces, roll into balls to degas, rest for 10 minutes, roll into wrappers, and enclose the golden custard filling.",
+        "Proof and steam: cover and proof the filled buns for 20 minutes. Place over boiling water, steam for 8 minutes, then keep covered with heat off for 2 minutes before serving."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Portion the dough into 45 g pieces and the golden custard filling into 35 g balls.",
+        "The source video covers both Lava Buns and Golden Custard Buns using the same bun dough; this entry is for the Golden Custard Buns."
+      ]
+    },
+    "fr": {
+      "title": "Brioches vapeur à la crème dorée au jaune d'œuf salé (Nai Huang Bao)",
+      "steps": [
+        "Préparer le levain : diluer 3 g de levure sèche dans de l'eau tiède, puis ajouter 25 g de sucre fin et dissoudre.",
+        "Mélanger 300 g de farine tout usage et 3 g de levure chimique, incorporer l'eau de levure en plusieurs fois pour former des flocons de pâte, puis ajouter 12 g de saindoux et pétrir en boule. Laisser reposer 10 minutes, pétrir jusqu'à obtenir une pâte lisse, puis laisser lever jusqu'à ce qu'elle double de volume.",
+        "Préparer les jaunes d'œufs salés : vaporiser les jaunes crus d'alcool blanc chinois, cuire au four à 170 °C pendant 8 à 10 minutes, réduire en poudre, tamiser une fois et peser 100 g.",
+        "Préparer la crème dorée : mélanger 25 g de beurre fondu, 40 g de sucre fin, 100 g d'œuf entier battu et 100 g de crème liquide entière, puis incorporer 20 g de fécule de maïs, 30 g de lait en poudre et 4 g de poudre à crème anglaise. Cuire dans une poêle antiadhésive jusqu'à obtenir une masse compacte, débarrasser, incorporer 100 g de poudre de jaune d'œuf salé de façon homogène et diviser en portions de 35 g.",
+        "Façonner : diviser la pâte levée en pâtons de 45 g, bouler pour dégazer, laisser détendre 10 minutes, étaler en disques et enfermer la garniture.",
+        "Pousser et cuire à la vapeur : couvrir les brioches façonnées et laisser lever 20 minutes. Cuire à la vapeur au-dessus d'une eau bouillante pendant 8 minutes, puis laisser reposer couvercle fermé 2 minutes hors du feu."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Diviser la pâte en pâtons de 45 g et la garniture à la crème dorée en portions de 35 g.",
+        "La vidéo d'origine présente deux garnitures avec la même pâte à brioche ; cette fiche correspond aux brioches à la crème dorée (Nai Huang Bao)."
+      ]
+    }
+  }
+}

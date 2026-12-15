@@ -1,0 +1,374 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-baked-sweet-potato-mont-blanc",
+  "tags": [
+    "dessert",
+    "bakery"
+  ],
+  "difficulty": 4,
+  "videoLink": "https://www.youtube.com/watch?v=DKTUn3_BcTM",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "sweet-potato-puree",
+      "ingredient": "sweet-potato",
+      "amount": {
+        "cn": "500g",
+        "en": "500g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "烤好的红薯（红薯酱用）",
+        "en": "Baked sweet potato (for sweet potato cream)",
+        "fr": "Patate douce rôtie (pour la crème de patate douce)"
+      }
+    },
+    {
+      "id": "milk-puree",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "250g",
+        "en": "250g",
+        "fr": "250 g"
+      },
+      "name": {
+        "cn": "牛奶（红薯酱用，煮开）",
+        "en": "Milk (for sweet potato cream, boiled)",
+        "fr": "Lait (pour la crème de patate douce, bouilli)"
+      }
+    },
+    {
+      "id": "butter-puree",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "25g",
+        "en": "25g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "黄油（红薯酱用）",
+        "en": "Butter (for sweet potato cream)",
+        "fr": "Beurre (pour la crème de patate douce)"
+      }
+    },
+    {
+      "id": "salt-puree",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "盐（红薯酱用）",
+        "en": "Salt (for sweet potato cream)",
+        "fr": "Sel (pour la crème de patate douce)"
+      }
+    },
+    {
+      "id": "sugar-puree",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "35g",
+        "en": "35g",
+        "fr": "35 g"
+      },
+      "name": {
+        "cn": "糖（红薯酱用）",
+        "en": "Sugar (for sweet potato cream)",
+        "fr": "Sucre (pour la crème de patate douce)"
+      }
+    },
+    {
+      "id": "egg-yolk-crust",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "4g",
+        "en": "4g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "蛋黄（塔底用）",
+        "en": "Egg yolk (for tart crust)",
+        "fr": "Jaune d'œuf (pour le fond de tarte)"
+      }
+    },
+    {
+      "id": "salt-crust",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "盐（塔底用）",
+        "en": "Salt (for tart crust)",
+        "fr": "Sel (pour le fond de tarte)"
+      }
+    },
+    {
+      "id": "water-crust",
+      "ingredient": "water",
+      "amount": {
+        "cn": "18g",
+        "en": "18g",
+        "fr": "18 g"
+      },
+      "name": {
+        "cn": "水（塔底用）",
+        "en": "Water (for tart crust)",
+        "fr": "Eau (pour le fond de tarte)"
+      }
+    },
+    {
+      "id": "sugar-crust",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "糖（塔底用）",
+        "en": "Sugar (for tart crust)",
+        "fr": "Sucre (pour le fond de tarte)"
+      }
+    },
+    {
+      "id": "butter-crust",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "70g",
+        "en": "70g",
+        "fr": "70 g"
+      },
+      "name": {
+        "cn": "切碎的黄油（塔底用）",
+        "en": "Chopped butter (for tart crust)",
+        "fr": "Beurre coupé en morceaux (pour le fond de tarte)"
+      }
+    },
+    {
+      "id": "cake-flour-crust",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "105g",
+        "en": "105g",
+        "fr": "105 g"
+      },
+      "name": {
+        "cn": "低筋面粉（塔底用）",
+        "en": "Cake flour (for tart crust)",
+        "fr": "Farine à gâteau (pour le fond de tarte)"
+      }
+    },
+    {
+      "id": "almond-flour-dacquoise",
+      "ingredient": "almond-flour",
+      "amount": {
+        "cn": "60g",
+        "en": "60g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "杏仁粉（达克瓦兹夹层用）",
+        "en": "Almond flour (for dacquoise layer)",
+        "fr": "Poudre d'amandes (pour la dacquoise)"
+      }
+    },
+    {
+      "id": "icing-sugar-dacquoise",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "糖粉（达克瓦兹夹层用）",
+        "en": "Icing sugar (for dacquoise layer)",
+        "fr": "Sucre glace (pour la dacquoise)"
+      }
+    },
+    {
+      "id": "cake-flour-dacquoise",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "12g",
+        "en": "12g",
+        "fr": "12 g"
+      },
+      "name": {
+        "cn": "低筋面粉（达克瓦兹夹层用）",
+        "en": "Cake flour (for dacquoise layer)",
+        "fr": "Farine à gâteau (pour la dacquoise)"
+      }
+    },
+    {
+      "id": "egg-white-dacquoise",
+      "ingredient": "egg-white",
+      "amount": {
+        "cn": "96g",
+        "en": "96g",
+        "fr": "96 g"
+      },
+      "name": {
+        "cn": "蛋白（达克瓦兹夹层用）",
+        "en": "Egg white (for dacquoise layer)",
+        "fr": "Blanc d'œuf (pour la dacquoise)"
+      }
+    },
+    {
+      "id": "vinegar-dacquoise",
+      "ingredient": "vinegar",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "白醋（达克瓦兹夹层用）",
+        "en": "White vinegar (for dacquoise layer)",
+        "fr": "Vinaigre blanc (pour la dacquoise)"
+      }
+    },
+    {
+      "id": "sugar-dacquoise",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "砂糖（达克瓦兹蛋白霜用）",
+        "en": "Granulated sugar (for dacquoise meringue)",
+        "fr": "Sucre en poudre (pour la meringue de la dacquoise)"
+      }
+    },
+    {
+      "id": "heavy-cream-rum",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "淡奶油（朗姆奶油用）",
+        "en": "Heavy cream (for rum whipped cream)",
+        "fr": "Crème liquide entière (pour la crème au rhum)"
+      }
+    },
+    {
+      "id": "icing-sugar-rum",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "12g",
+        "en": "12g",
+        "fr": "12 g"
+      },
+      "name": {
+        "cn": "糖粉（朗姆奶油用）",
+        "en": "Icing sugar (for rum whipped cream)",
+        "fr": "Sucre glace (pour la crème au rhum)"
+      }
+    },
+    {
+      "id": "rum-cream",
+      "ingredient": "rum",
+      "amount": {
+        "cn": "8g",
+        "en": "8g",
+        "fr": "8 g"
+      },
+      "name": {
+        "cn": "朗姆酒（朗姆奶油用）",
+        "en": "Rum (for rum whipped cream)",
+        "fr": "Rhum (pour la crème au rhum)"
+      }
+    },
+    {
+      "id": "raspberry-jam-assembly",
+      "ingredient": "raspberry-jam",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "树莓酱（组装用）",
+        "en": "Raspberry jam (for assembly)",
+        "fr": "Confiture de framboises (pour le montage)"
+      }
+    },
+    {
+      "id": "icing-sugar-dusting",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "糖粉（表面装饰用）",
+        "en": "Icing sugar (for dusting)",
+        "fr": "Sucre glace (pour saupoudrer)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "烤红薯蒙布朗",
+      "steps": [
+        "制作红薯酱：将500g烤好的红薯、250g煮开的牛奶、25g黄油、3g盐和35g糖放入料理机搅打顺滑，过筛一次后装入裱花袋备用。",
+        "制作塔底面团：将4g蛋黄、1g盐、18g水和2g糖混合冷藏片刻；70g切碎的黄油加入105g低筋面粉拌匀，再加入冷藏好的液体拌匀并整理成面团，冷藏一夜备用。",
+        "烘烤塔底：将冷藏好的面团擀成薄片，垫保鲜膜放入模具压平，用叉子扎孔后冷冻5小时；烤前盖油纸并铺烘焙石，200°C烤20分钟后撤去油纸和烘焙石，继续200°C烤15分钟。",
+        "制作达克瓦兹夹层面糊：将60g杏仁粉、30g糖粉、12g低筋面粉混合备用；96g蛋白加1g白醋，分三次加入30g砂糖打发至提起呈小尖角，再加入混合粉类翻拌均匀。",
+        "烘烤达克瓦兹夹层：将面糊倒入6寸模具抹平，160°C烤15分钟，放凉后脱模。",
+        "打发朗姆奶油：200g淡奶油加入12g糖粉和8g朗姆酒，打发至硬性发泡状态。",
+        "组装：在烤好的塔底上挤50g树莓酱抹平，放上一片达克瓦兹蛋糕夹层，铺入全部朗姆奶油抹平，再挤上300g红薯酱，最后撒糖粉装饰。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "第1步制作整份红薯酱，组装时取300g挤在奶油表面，其余可保留备用。",
+        "达克瓦兹蛋糕夹层使用6寸模具烘烤，烤好放凉后再脱模。"
+      ]
+    },
+    "en": {
+      "title": "Baked Sweet Potato Mont Blanc",
+      "steps": [
+        "Make the sweet potato cream: blend 500g baked sweet potato, 250g boiled milk, 25g butter, 3g salt, and 35g sugar in a food processor until smooth, pass through a sieve once, and transfer to a piping bag.",
+        "Make the tart dough: mix 4g egg yolk, 1g salt, 18g water, and 2g sugar and chill briefly. Toss 70g chopped butter with 105g cake flour, add the chilled liquid, mix just until combined, shape into a dough, and refrigerate overnight.",
+        "Blind-bake the tart shell: roll the dough into a thin sheet, line the tart mold with plastic wrap to press flat, dock with a fork, and freeze for 5 hours. Top with parchment paper and baking weights, bake at 200°C for 20 minutes, remove parchment and weights, then bake another 15 minutes at 200°C.",
+        "Make the dacquoise batter: combine 60g almond flour, 30g icing sugar, and 12g cake flour. Whip 96g egg whites with 1g white vinegar while adding 30g granulated sugar in three additions until stiff small peaks form, then fold in the dry ingredients evenly.",
+        "Bake the dacquoise layer: pour the batter into a 6-inch mold, smooth the surface, bake at 160°C for 15 minutes, and unmold after cooling.",
+        "Make the rum whipped cream: whip 200g heavy cream with 12g icing sugar and 8g rum until stiff peaks form.",
+        "Assemble: spread 50g raspberry jam evenly over the baked tart shell, place the dacquoise sponge layer on top, spread all of the rum whipped cream smoothly over it, pipe 300g sweet potato cream on top, and finish with a dusting of icing sugar."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Step 1 makes a full batch of sweet potato cream; 300g is piped onto the dessert during assembly.",
+        "The dacquoise sponge layer is baked in a 6-inch mold and unmolded after cooling."
+      ]
+    },
+    "fr": {
+      "title": "Mont-Blanc à la patate douce rôtie",
+      "steps": [
+        "Préparer la crème de patate douce : mixer 500 g de patate douce rôtie, 250 g de lait bouilli, 25 g de beurre, 3 g de sel et 35 g de sucre au robot, passer une fois au tamis et mettre en poche à douille.",
+        "Préparer la pâte à tarte : mélanger 4 g de jaune d'œuf, 1 g de sel, 18 g d'eau et 2 g de sucre puis réfrigérer brièvement. Mélanger 70 g de beurre coupé en morceaux avec 105 g de farine à gâteau, incorporer le liquide froid sans trop travailler, former une boule et réfrigérer toute une nuit.",
+        "Cuire le fond de tarte à blanc : étaler la pâte finement, foncer le moule en tassant à l'aide d'un film alimentaire, piquer à la fourchette et congeler 5 heures. Couvrir de papier cuisson et de billes de cuisson, enfourner à 200 °C pendant 20 minutes, retirer le papier et les billes, puis cuire encore 15 minutes à 200 °C.",
+        "Préparer l'appareil à dacquoise : mélanger 60 g de poudre d'amandes, 30 g de sucre glace et 12 g de farine à gâteau. Monter 96 g de blancs d'œufs avec 1 g de vinaigre blanc en ajoutant 30 g de sucre en trois fois jusqu'à obtenir un bec ferme, puis incorporer délicatement les poudres à la maryse.",
+        "Cuire la dacquoise : verser l'appareil dans un moule de 6 pouces, lisser la surface, cuire 15 minutes à 160 °C et démouler après refroidissement.",
+        "Monter la crème au rhum : fouetter 200 g de crème liquide entière avec 12 g de sucre glace et 8 g de rhum jusqu'à consistance ferme.",
+        "Monter l'entremets : étaler 50 g de confiture de framboises sur le fond de tarte, déposer le disque de dacquoise, recouvrir de toute la crème au rhum bien lissée, pocher 300 g de crème de patate douce par-dessus et saupoudrer de sucre glace."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "L'étape 1 prépare une quantité complète de crème de patate douce ; 300 g sont pochés lors du montage.",
+        "Le biscuit dacquoise est cuit dans un moule de 6 pouces puis démoulé après refroidissement."
+      ]
+    }
+  }
+}

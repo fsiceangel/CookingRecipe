@@ -1,0 +1,163 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-maxim-style-egg-rolls",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=4NPSbu9dCXg",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "cake-flour",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "80克",
+        "en": "80 g",
+        "fr": "80 g"
+      }
+    },
+    {
+      "id": "almond-flour",
+      "ingredient": "almond-flour",
+      "amount": {
+        "cn": "20克",
+        "en": "20 g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "custard-powder",
+      "ingredient": "custard-powder",
+      "amount": {
+        "cn": "10克",
+        "en": "10 g",
+        "fr": "10 g"
+      }
+    },
+    {
+      "id": "baking-soda",
+      "ingredient": "baking-soda",
+      "amount": {
+        "cn": "1.5克",
+        "en": "1.5 g",
+        "fr": "1,5 g"
+      }
+    },
+    {
+      "id": "whole-egg",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "全蛋液",
+        "en": "Beaten whole egg",
+        "fr": "Œuf entier battu"
+      }
+    },
+    {
+      "id": "egg-yolk",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "50克",
+        "en": "50 g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "butter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "黄油（室温）",
+        "en": "Butter (room temperature)",
+        "fr": "Beurre (température ambiante)"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "1克",
+        "en": "1 g",
+        "fr": "1 g"
+      }
+    },
+    {
+      "id": "icing-sugar",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "90克",
+        "en": "90 g",
+        "fr": "90 g"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "美心风味蛋卷",
+      "steps": [
+        "将80克低筋面粉、20克杏仁粉、10克吉士粉和1.5克小苏打混合拌匀备用。",
+        "准备100克全蛋液和50克蛋黄液。",
+        "将100克室温黄油加入1克盐和90克糖粉，搅打发白蓬松。",
+        "将全蛋液和蛋黄分3次加入打发的黄油中，用打蛋器搅打均匀。",
+        "倒入预先拌匀的干粉类，搅拌至无干粉的顺滑面糊。",
+        "将面糊装入裱花袋，前端剪一个小口。",
+        "预热蛋卷机，往烤盘上撒几滴水测试温度，待水滴滚成水珠状即可。",
+        "挤出约15克面糊，合上蛋卷机，先煎15-20秒，翻面后再煎15-20秒。",
+        "趁热用卷筒工具将蛋卷卷起，放在一旁晾凉即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "原简介第3步写作“黄油100克，室温发酵”（通常为室温软化或使用室温发酵黄油）。",
+        "每次挤入约15克面糊，趁热用工具卷起后放在一旁彻底晾凉定型。"
+      ]
+    },
+    "en": {
+      "title": "Maxim's-Style Crispy Egg Rolls",
+      "steps": [
+        "Mix 80 g cake flour, 20 g almond flour, 10 g custard powder, and 1.5 g baking soda together and set aside.",
+        "Measure out 100 g beaten whole egg and 50 g egg yolk.",
+        "Beat 100 g room-temperature butter with 1 g salt and 90 g icing sugar until light and fluffy.",
+        "Add the whole egg and egg yolk in 3 additions, beating well with a mixer after each addition.",
+        "Add the dry flour mixture and stir until smooth and well combined.",
+        "Transfer the batter to a piping bag and snip a small opening at the tip.",
+        "Preheat the egg roll maker and sprinkle a few drops of water onto the plate; when they bead up and roll around, it is hot enough.",
+        "Pipe about 15 g of batter onto the plate, close the lid, and cook for 15–20 seconds, then flip and cook the other side for 15–20 seconds.",
+        "Roll up immediately using a rolling tool while hot, then set aside to cool completely."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Note: Step 3 of the original description reads '室温发酵' for the butter (likely softened room-temperature butter or cultured butter at room temperature).",
+        "Pipe about 15 g of batter per roll, roll up immediately while hot, and let cool completely to crisp up."
+      ]
+    },
+    "fr": {
+      "title": "Rouleaux aux œufs croustillants façon Maxim's",
+      "steps": [
+        "Mélangez 80 g de farine à gâteau, 20 g de poudre d'amandes, 10 g de poudre à crème (custard) et 1,5 g de bicarbonate de soude, puis réservez.",
+        "Préparez 100 g d'œuf entier battu et 50 g de jaunes d'œufs.",
+        "Fouettez 100 g de beurre à température ambiante avec 1 g de sel et 90 g de sucre glace jusqu'à ce que le mélange blanchisse et devienne aérien.",
+        "Incorporez les œufs en 3 fois en fouettant bien au batteur électrique après chaque ajout.",
+        "Ajoutez le mélange de poudres et mélangez jusqu'à obtenir une pâte lisse et homogène.",
+        "Mettez la pâte dans une poche à douille et coupez une petite ouverture à l'extrémité.",
+        "Préchauffez le gaufrier à rouleaux et projetez quelques gouttes d'eau sur la plaque : lorsqu'elles roulent en billes, la température est prête.",
+        "Pochez environ 15 g de pâte, refermez l'appareil, faites cuire 15 à 20 secondes, puis retournez et cuisez encore 15 à 20 secondes de l'autre côté.",
+        "Enroulez aussitôt à chaud à l'aide d'un outil adapté, puis laissez refroidir complètement à côté."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Remarque : l'étape 3 de la description originale mentionne « 室温发酵 » pour le beurre (il s'agit vraisemblablement de beurre ramolli à température ambiante ou de beurre fermenté à température ambiante).",
+        "Pochez environ 15 g de pâte par rouleau, enroulez-les aussitôt à chaud et laissez refroidir complètement pour qu'ils deviennent croustillants."
+      ]
+    }
+  }
+}
