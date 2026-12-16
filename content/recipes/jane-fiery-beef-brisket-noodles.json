@@ -1,0 +1,291 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-fiery-beef-brisket-noodles",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=zzXaN0bEl-8",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "beef-brisket",
+      "ingredient": "beef-brisket",
+      "amount": {
+        "cn": "约250g（半斤）",
+        "en": "Approx. 250g (1/2 jin)",
+        "fr": "Env. 250 g (1/2 jin)"
+      }
+    },
+    {
+      "id": "water-blanching",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "冷水（焯水用）",
+        "en": "Cold water (for blanching)",
+        "fr": "Eau froide (pour blanchir)"
+      }
+    },
+    {
+      "id": "oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "scallion-aromatics",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱（爆香用）",
+        "en": "Scallion (for aromatics)",
+        "fr": "Ciboule (pour faire revenir)"
+      }
+    },
+    {
+      "id": "ginger",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "garlic",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "doubanjiang",
+      "ingredient": "doubanjiang",
+      "amount": {
+        "cn": "1勺",
+        "en": "1 tbsp",
+        "fr": "1 c. à soupe"
+      },
+      "name": {
+        "cn": "郫县红油豆瓣酱",
+        "en": "Pixian red oil doubanjiang",
+        "fr": "Pâte de haricots fermentés au piment rouge (Pixian)"
+      }
+    },
+    {
+      "id": "cooking-wine",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "soy-sauce",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "water-braising",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "开水或焯肉原汤",
+        "en": "Boiling water or beef blanching liquid",
+        "fr": "Eau bouillante ou bouillon de blanchiment du bœuf"
+      }
+    },
+    {
+      "id": "white-radish",
+      "ingredient": "white-radish",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "dark-soy-sauce",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "rock-sugar",
+      "ingredient": "rock-sugar",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "mixed-spices",
+      "ingredient": "mixed-spices",
+      "amount": {
+        "cn": "1包",
+        "en": "1 packet",
+        "fr": "1 sachet"
+      },
+      "name": {
+        "cn": "炖肉料包",
+        "en": "Meat-stewing spice packet",
+        "fr": "Sachet d'épices pour viande mijotée"
+      }
+    },
+    {
+      "id": "chili-pepper",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "半碗",
+        "en": "1/2 bowl",
+        "fr": "1/2 bol"
+      },
+      "name": {
+        "cn": "小米辣",
+        "en": "Bird's eye chili",
+        "fr": "Piment oiseau"
+      }
+    },
+    {
+      "id": "potato",
+      "ingredient": "potato",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "scallion-garnish",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱花（装饰用）",
+        "en": "Chopped scallion (for garnish)",
+        "fr": "Ciboule ciselée (pour garnir)"
+      }
+    },
+    {
+      "id": "cilantro",
+      "ingredient": "cilantro",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "noodles",
+      "ingredient": "noodles",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "手擀面",
+        "en": "Hand-rolled noodles",
+        "fr": "Nouilles fraîches faites à la main"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "爆辣牛腩面",
+      "steps": [
+        "牛腩切成大块，冷水下锅，煮开后撇去浮沫捞出备用。",
+        "起锅烧油，下入葱、姜、蒜煸炒出香，加入牛腩大火煸炒。",
+        "依次加入1勺郫县红油豆瓣酱、料酒和酱油，每次加入后都大火翻炒均匀。",
+        "加入刚才焯牛肉的原汤（或开水），放入白萝卜块、老抽调色、冰糖平衡味道，再加入1个炖肉料包和半碗小米辣。",
+        "盖上锅盖转小火炖1～2小时至牛腩软烂（若肉量只有约半斤，炖约半小时后可先挑出料包，以免香料味过重）。",
+        "在快熟前30分钟加入切小块的土豆炖至部分融化以浓稠汤汁（若想保留大块土豆口感，则在熟前20分钟加入）。",
+        "试味后加盐调味，炖至汤汁浓郁时出锅前撒入葱花和香菜。",
+        "另起锅煮熟手擀面，捞出盛碗并浇上爆辣牛腩与浓汤即可享用。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "牛腩用量约半斤时，炖肉料包煮约半小时即可先挑出，避免炖煮两小时后香料味过重。",
+        "土豆切小块并在出锅前30分钟下锅，可炖化使汤汁更浓稠；喜欢大块完整口感则在出锅前20分钟下锅。",
+        "半碗小米辣辣度极高，不能吃辣请酌情减量。"
+      ]
+    },
+    "en": {
+      "title": "Fiery Spicy Braised Beef Brisket Noodles",
+      "steps": [
+        "Cut the beef brisket into large chunks, place into cold water, bring to a boil, skim off the scum, and remove.",
+        "Heat oil in a wok or pot, stir-fry the scallion, ginger, and garlic until fragrant, then add the beef brisket and sear over high heat.",
+        "Add 1 tbsp Pixian red oil doubanjiang, cooking wine, and soy sauce, stir-frying over high heat after each addition.",
+        "Pour in the reserved beef blanching liquid (or boiling water), then add white radish, dark soy sauce for color, rock sugar to balance the flavor, 1 meat-stewing spice packet, and half a bowl of bird's eye chilies.",
+        "Cover and simmer over low heat for 1–2 hours until tender (for a small ~250g batch, remove the spice packet after ~30 minutes to prevent an overpowering spice aroma).",
+        "Add small-diced potato 30 minutes before finishing so it breaks down to thicken the sauce (or add larger chunks 20 minutes before finishing to keep them intact).",
+        "Taste and season with salt, continue simmering until rich and thick, then sprinkle with chopped scallion and cilantro before taking off the heat.",
+        "Cook the hand-rolled noodles separately, transfer to a bowl, and ladle the fiery braised beef brisket and rich gravy on top."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "For a small ~250g batch of beef brisket, remove the stewing spice packet after about 30 minutes so the spice flavor does not overpower the broth.",
+        "Cut the potatoes small and add them 30 minutes before finishing so they break down and thicken the gravy; for intact chunks, add larger pieces 20 minutes before finishing.",
+        "Using half a bowl of bird's eye chilies makes this dish extremely spicy—reduce to taste if sensitive to heat."
+      ]
+    },
+    "fr": {
+      "title": "Nouilles au bœuf braisé ultra-piquant",
+      "steps": [
+        "Coupez la poitrine de bœuf en gros morceaux, plongez-les dans l'eau froide, portez à ébullition, écumez puis égouttez.",
+        "Chauffez l'huile dans un wok, faites revenir la ciboule, le gingembre et l'ail, puis ajoutez le bœuf et saisissez à feu vif.",
+        "Ajoutez 1 c. à soupe de doubanjiang à l'huile rouge de Pixian, du vin de cuisine et de la sauce soja, en faisant sauter à feu vif entre chaque ajout.",
+        "Versez le bouillon de blanchiment (ou de l'eau bouillante), puis ajoutez le radis blanc, la sauce soja foncée pour colorer, le sucre candi, 1 sachet d'épices pour viande mijotée et le demi-bol de piments oiseaux.",
+        "Couvrez et laissez mijoter à feu doux 1 à 2 heures jusqu'à ce que la viande soit tendre (pour environ 250 g de viande, retirez le sachet d'épices après 30 minutes).",
+        "Ajoutez les pommes de terre coupées finement 30 minutes avant la fin pour qu'elles fondent et épaississent la sauce (ou de plus gros morceaux 20 minutes avant la fin pour les garder entiers).",
+        "Goûtez et rectifiez l'assaisonnement avec du sel ; quand la sauce est bien riche et nappante, parsemez de ciboule ciselée et de coriandre hors du feu.",
+        "Faites cuire les nouilles faites à la main séparément, disposez-les dans un bol et nappez de bœuf braisé piquant et de sa sauce."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Pour une petite quantité de poitrine de bœuf (environ 250 g), retirez le sachet d'épices après environ 30 minutes afin d'éviter un parfum trop prononcé.",
+        "Coupez les pommes de terre en petits morceaux et ajoutez-les 30 minutes avant la fin pour épaissir la sauce ; pour des morceaux entiers, ajoutez de plus gros cubes 20 minutes avant la fin.",
+        "Un demi-bol de piments oiseaux rend ce plat extrêmement piquant : adaptez la quantité selon votre tolérance."
+      ]
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-brownie-2-0",
+  "tags": [
+    "dessert",
+    "bakery"
+  ],
+  "difficulty": 1.5,
+  "videoLink": "https://www.youtube.com/watch?v=bL_8_S68K9Q",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "butter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "80g",
+        "en": "80 g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "总统发酵黄油",
+        "en": "Président cultured butter",
+        "fr": "Beurre fermenté Président"
+      }
+    },
+    {
+      "id": "dark-chocolate",
+      "ingredient": "dark-chocolate",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "法芙娜加勒比黑巧克力",
+        "en": "Valrhona Caraïbe dark chocolate",
+        "fr": "Chocolat noir Valrhona Caraïbe"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "60g",
+        "en": "60 g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine granulated sugar",
+        "fr": "Sucre en poudre fin"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "1g",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "食盐",
+        "en": "Salt",
+        "fr": "Sel"
+      }
+    },
+    {
+      "id": "egg",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "全蛋液",
+        "en": "Beaten whole egg",
+        "fr": "Œuf entier battu"
+      }
+    },
+    {
+      "id": "cake-flour",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "60g",
+        "en": "60 g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "低筋面粉",
+        "en": "Cake flour",
+        "fr": "Farine faible en gluten (T45)"
+      }
+    },
+    {
+      "id": "walnuts",
+      "ingredient": "walnuts",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "熟核桃碎",
+        "en": "Chopped roasted walnuts",
+        "fr": "Noix grillées hachées"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "布朗尼 2.0（减糖减油版）",
+      "steps": [
+        "生核桃入烤箱以160–170°C烘烤7–8分钟，取出尽量去皮后切小备用（取熟核桃碎30g）；低筋面粉60g提前过筛。",
+        "盆中加入80g发酵黄油和100g黑巧克力，隔热水彻底融化成液态后立即取出。",
+        "加入60g细砂糖、1g食盐和100g全蛋液，搅匀至略显浓稠的状态。",
+        "筛入60g低筋面粉拌匀至看不见干粉，再倒入30g熟核桃碎拌匀。",
+        "倒入6寸方形模具（可使用6寸方形慕斯圈或6寸方形活底模具），送入实际温度180°C的烤箱烘烤约15分钟（表面略微鼓包属正常现象）。",
+        "烤好后用刀沿模具四周划一圈脱模，切成标准九宫格（9块）即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "减油减糖要点：相比1.0版减少约1/3黄油（减至80g）与近一半糖，直接将黄油融化而不打发以减少空气感，配合缩短烘烤时间，让布朗尼在低油低糖下依然外脆内润。",
+        "烘烤提示：180°C必须以烤箱实际温度为准；若烤后内部不够湿润说明实际炉温偏高。喜欢更偏干口感的可烤约20分钟，但15分钟全蛋液凝结最嫩、湿润度最清爽。",
+        "用料说明：核桃过多易割裂巧克力蛋糕的连贯口感，故减至30g；在黑巧克力用量大且减糖的情况下未加可可粉，以避免后味残留微苦。"
+      ]
+    },
+    "en": {
+      "title": "Brownie 2.0 (Reduced-Sugar & Butter)",
+      "steps": [
+        "Roast raw walnuts in the oven at 160–170°C for 7–8 minutes, peel as much skin as possible, and chop into small pieces (measure 30 g). Sift 60 g cake flour ahead of time.",
+        "Place 80 g cultured butter and 100 g dark chocolate in a bowl and melt over a hot water bath until completely liquid, then remove immediately.",
+        "Add 60 g fine granulated sugar, 1 g salt, and 100 g beaten whole egg; whisk until smooth and slightly thickened.",
+        "Sift in 60 g cake flour and fold until no dry flour remains, then fold in 30 g chopped roasted walnuts.",
+        "Pour the batter into a 6-inch square pan (a 6-inch square mousse ring or removable-bottom square pan both work) and bake at an actual oven temperature of 180°C for about 15 minutes (slight doming on top is normal).",
+        "Run a knife around the edges to unmold, then slice into a 3×3 grid (9 squares)."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Sugar & butter reduction: Compared to v1.0, butter is reduced by roughly one-third (to 80 g) and sugar by nearly half. Melting the butter rather than whipping it minimizes air pockets, preserving a moist crumb with less fat and sugar.",
+        "Baking temperature & time: 180°C refers to actual oven temperature; a dry center indicates the oven runs hot. Bake 20 minutes if you prefer a drier texture, though 15 minutes sets the eggs gently for the best crisp-top, moist-center balance.",
+        "Ingredient notes: Walnuts are kept to 30 g so they punctuate the brownie without breaking up the rich chocolate bite. Cocoa powder is omitted here to avoid a lingering bitter aftertaste in a reduced-sugar, chocolate-heavy batter."
+      ]
+    },
+    "fr": {
+      "title": "Brownie 2.0 (allégé en sucre et en beurre)",
+      "steps": [
+        "Torréfier les noix crues au four à 160–170 °C pendant 7 à 8 minutes, retirer un maximum de peau et hacher finement (peser 30 g). Tamiser 60 g de farine à l’avance.",
+        "Mettre 80 g de beurre fermenté et 100 g de chocolat noir dans un bol, faire fondre au bain-marie jusqu’à ce que le mélange soit complètement liquide, puis retirer aussitôt du bain-marie.",
+        "Ajouter 60 g de sucre fin, 1 g de sel et 100 g d’œuf entier battu, puis mélanger jusqu’à obtenir une préparation légèrement épaissie.",
+        "Tamiser 60 g de farine dans la préparation et mélanger jusqu’à disparition des traces sèches, puis incorporer 30 g de noix grillées hachées.",
+        "Verser la pâte dans un moule carré de 6 pouces (cercle à mousse carré ou moule à fond amovible de 6 pouces) et enfourner à 180 °C réels pendant environ 15 minutes (un léger dôme en surface est normal).",
+        "Passer la lame d’un couteau tout autour pour démouler, puis découper en grille de 3×3 (9 parts)."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Allégement en sucre et en beurre : par rapport à la version 1.0, le beurre est réduit d’environ un tiers (à 80 g) et le sucre de près de moitié. Faire fondre le beurre sans le fouetter limite l’incorporation d’air et préserve le moelleux malgré la réduction de gras et de sucre.",
+        "Cuisson : 180 °C correspond à la température réelle du four ; un cœur sec indique un four trop chaud. Pour une texture plus sèche, cuisez 20 minutes, mais 15 minutes permettent aux œufs de prendre doucement tout en gardant une croûte fine et un cœur fondant.",
+        "Remarques sur les ingrédients : les noix sont limitées à 30 g pour apporter des touches croquantes sans fragmenter la mâche chocolatée. Le cacao en poudre est omis pour éviter une amertume résiduelle dans une pâte riche en chocolat noir et allégée en sucre."
+      ]
+    }
+  }
+}

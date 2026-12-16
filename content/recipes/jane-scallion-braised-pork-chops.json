@@ -1,0 +1,192 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-scallion-braised-pork-chops",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=Nmea5ybLV74",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "pork-chop",
+      "ingredient": "pork-chop",
+      "amount": {
+        "cn": "500g",
+        "en": "500g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "猪大排（或猪通脊）",
+        "en": "Pork chops (or pork loin)",
+        "fr": "Côtes de porc (ou longe de porc)"
+      }
+    },
+    {
+      "id": "scallion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "小葱",
+        "en": "Scallions",
+        "fr": "Ciboules"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "玉米淀粉",
+        "en": "Cornstarch",
+        "fr": "Fécule de maïs"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      }
+    },
+    {
+      "id": "white-pepper",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "1g",
+        "en": "1g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "白胡椒粉",
+        "en": "Ground white pepper",
+        "fr": "Poivre blanc moulu"
+      }
+    },
+    {
+      "id": "cooking-wine",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      }
+    },
+    {
+      "id": "light-soy-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "生抽",
+        "en": "Light soy sauce",
+        "fr": "Sauce soja claire"
+      }
+    },
+    {
+      "id": "dark-soy-sauce",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      }
+    },
+    {
+      "id": "egg",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "1个",
+        "en": "1 whole",
+        "fr": "1 pièce"
+      }
+    },
+    {
+      "id": "oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "葱烧大排（葱㸆大排）",
+      "steps": [
+        "猪大排洗净擦干（约1厘米厚），用刀背横竖剁松两面，并将肥膘边缘剪/切开几刀但不切断，防止煎制时卷曲；若用猪通脊切成1厘米厚片，同样用刀背两面拍松即可。",
+        "碗中加入盐2g、糖10g、白胡椒粉1g、料酒10g、生抽10g、老抽5g和1个鸡蛋混合成腌料，倒入大排中抓揉均匀，腌制2小时使其充分入味。",
+        "腌好后加入20g玉米淀粉抓匀，使大排表面裹上一层薄糊；将小葱洗净切成三段（葱白一段、葱绿两段）。",
+        "起锅烧油（油量盖住锅底即可），油温升至200℃时下入猪大排，每面约煎20秒至上色后翻面，两面均上色即捞出，避免煎太久。",
+        "倒出多余热油仅留底油，先下葱白，再在上面铺上葱绿，中小火煎至小葱变软、散发出葱香。",
+        "将煎好的猪大排铺在葱上，盖上锅盖转小火焖煎2分钟，翻面后继续盖盖小火焖煎2分钟即可出锅。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "首选带骨且带一圈肥膘的猪大排；若不易买到，可用猪通脊（外脊）切成1厘米厚片代替（不用猪里脊，因其过小）。",
+        "糖量按偏咸鲜的北方口味调制，喜甜可多加10g糖。",
+        "玉米淀粉也可用土豆淀粉代替，直接加入腌好的肉中拌匀呈薄糊，不要另裹厚粉，以免煎后表皮过厚发硬。",
+        "不要省略煎定型这一步，也不宜炖煮过久（如10分钟会导致肉质发柴）；小葱量多，靠葱香与葱自身水分焖熟即可，无需额外加水或调味。"
+      ]
+    },
+    "en": {
+      "title": "Scallion-Braised Pork Chops",
+      "steps": [
+        "Rinse and pat dry the pork chops (about 1 cm thick). Lightly pound both sides crosswise and lengthwise with the back of a knife to tenderize, and score the fatty edge without cutting through so the chops do not curl while searing. (If using pork loin sliced 1 cm thick, simply pound both sides.)",
+        "In a bowl, whisk together 2g salt, 10g sugar, 1g white pepper, 10g cooking wine, 10g light soy sauce, 5g dark soy sauce, and 1 egg. Pour over the pork chops, massage evenly, and marinate for 2 hours.",
+        "Once marinated, add 20g cornstarch and toss evenly to coat the chops in a thin batter. Cut the scallions into three sections (one white section, two green sections).",
+        "Heat enough oil to cover the bottom of the pan to 200°C. Sear the pork chops for about 20 seconds per side just until browned, then remove immediately without overcooking.",
+        "Pour off excess oil, leaving a thin coating in the pan. Add the scallion whites first, top with the scallion greens, and sauté over medium-low heat until softened and fragrant.",
+        "Lay the seared pork chops over the scallions, cover, and cook over low heat for 2 minutes. Flip the chops, cover again, and cook over low heat for another 2 minutes before serving."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Best made with bone-in pork chops with a rim of fat; if unavailable, slice pork loin (outer loin, not tenderloin which is too small) to 1 cm thickness.",
+        "The sugar level follows a savory northern palate; add 10g more sugar if you prefer a sweeter glaze.",
+        "Potato starch may substitute for cornstarch. Mix the starch directly into the marinated chops to form a thin coating rather than dredging thickly, which turns tough and lumpy when fried.",
+        "Do not skip the initial sear, and do not braise too long (10 minutes dries out the meat). The generous amount of scallions provides enough aroma and moisture—no extra water or seasoning is needed."
+      ]
+    },
+    "fr": {
+      "title": "Côtes de porc braisées aux ciboules",
+      "steps": [
+        "Rincez et séchez les côtes de porc (environ 1 cm d'épaisseur). Attendrissez les deux faces en tapotant en quadrillage avec le dos du couteau, et entaillez légèrement la bordure de gras sans couper à travers pour éviter qu'elles ne se recroquevillent à la cuisson. (Avec de la longe en tranches de 1 cm, attendrissez simplement les deux faces.)",
+        "Dans un bol, mélangez 2 g de sel, 10 g de sucre, 1 g de poivre blanc moulu, 10 g de vin de cuisine, 10 g de sauce soja claire, 5 g de sauce soja foncée et 1 œuf. Versez sur le porc, massez bien et laissez mariner 2 heures.",
+        "Après la marinade, incorporez 20 g de fécule de maïs pour enrober légèrement la viande. Coupez les ciboules en trois tronçons (un pour le blanc, deux pour le vert).",
+        "Faites chauffer juste assez d'huile pour couvrir le fond de la poêle jusqu'à 200 °C. Saisissez les côtes environ 20 secondes de chaque côté juste pour les dorer, puis retirez-les sans trop les cuire.",
+        "Retirez l'excédent d'huile en laissant un léger fond. Déposez d'abord les blancs de ciboule, puis les verts par-dessus, et faites revenir à feu moyen-doux jusqu'à ce qu'ils soient tendres et parfumés.",
+        "Disposez les côtes saisies sur les ciboules, couvrez et laissez cuire à feu doux 2 minutes. Retournez la viande, couvrez à nouveau et poursuivez la cuisson à feu doux 2 minutes avant de servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Privilégiez des côtes de porc avec os et une bordure de gras ; à défaut, utilisez de la longe de porc tranchée à 1 cm d'épaisseur (évitez le filet mignon, trop petit).",
+        "La quantité de sucre est dosée pour un goût plutôt salé-umami ; ajoutez 10 g de sucre supplémentaires si vous préférez une note plus sucrée.",
+        "La fécule de pomme de terre peut remplacer la fécule de maïs. Mélangez-la directement à la viande marinée pour obtenir une fine pellicule plutôt que de paner épais, ce qui durcirait à la cuisson.",
+        "Ne sautez pas l'étape du saisissage et ne laissez pas mijoter trop longtemps (10 minutes rendraient la viande sèche). La grande quantité de ciboules apporte assez d'humidité et de parfum sans ajout d'eau ni d'assaisonnement supplémentaire."
+      ]
+    }
+  }
+}

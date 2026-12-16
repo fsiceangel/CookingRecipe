@@ -1,0 +1,270 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-durian-puffs",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=E7q1-5Glcq4",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "cake-flour-water-oil-dough",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "125g",
+        "en": "125 g",
+        "fr": "125 g"
+      },
+      "name": {
+        "cn": "低筋面粉（水油皮）",
+        "en": "Cake flour (water-oil dough)",
+        "fr": "Farine à gâteau (pâte à l'eau)"
+      }
+    },
+    {
+      "id": "egg-water-oil-dough",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "蛋液（水油皮）",
+        "en": "Beaten egg (water-oil dough)",
+        "fr": "Œuf battu (pâte à l'eau)"
+      }
+    },
+    {
+      "id": "sugar-water-oil-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "细砂糖（水油皮）",
+        "en": "Fine granulated sugar (water-oil dough)",
+        "fr": "Sucre fin (pâte à l'eau)"
+      }
+    },
+    {
+      "id": "lard-water-oil-dough",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "猪油（水油皮）",
+        "en": "Lard (water-oil dough)",
+        "fr": "Saindoux (pâte à l'eau)"
+      }
+    },
+    {
+      "id": "water-water-oil-dough",
+      "ingredient": "water",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "清水（水油皮）",
+        "en": "Water (water-oil dough)",
+        "fr": "Eau (pâte à l'eau)"
+      }
+    },
+    {
+      "id": "cake-flour-oil-pastry",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "120g",
+        "en": "120 g",
+        "fr": "120 g"
+      },
+      "name": {
+        "cn": "低筋面粉（油酥）",
+        "en": "Cake flour (oil pastry)",
+        "fr": "Farine à gâteau (détrempe grasse / yousu)"
+      }
+    },
+    {
+      "id": "lard-oil-pastry",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "90g",
+        "en": "90 g",
+        "fr": "90 g"
+      },
+      "name": {
+        "cn": "猪油（油酥）",
+        "en": "Lard (oil pastry)",
+        "fr": "Saindoux (détrempe grasse / yousu)"
+      }
+    },
+    {
+      "id": "butter-oil-pastry",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "90g",
+        "en": "90 g",
+        "fr": "90 g"
+      },
+      "name": {
+        "cn": "软化黄油（油酥）",
+        "en": "Softened butter (oil pastry)",
+        "fr": "Beurre ramolli (détrempe grasse / yousu)"
+      }
+    },
+    {
+      "id": "flour-dusting",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "干面粉（防粘手粉）",
+        "en": "Dry flour (for dusting)",
+        "fr": "Farine sèche (pour fleurer)"
+      }
+    },
+    {
+      "id": "durian-filling",
+      "ingredient": "durian",
+      "amount": {
+        "cn": "300g",
+        "en": "300 g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "榴莲肉（馅料）",
+        "en": "Durian flesh (filling)",
+        "fr": "Chair de durian (garniture)"
+      }
+    },
+    {
+      "id": "butter-filling",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "黄油（榴莲馅）",
+        "en": "Butter (durian filling)",
+        "fr": "Beurre (garniture au durian)"
+      }
+    },
+    {
+      "id": "cornstarch-filling",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "玉米淀粉（淀粉水）",
+        "en": "Cornstarch (slurry)",
+        "fr": "Fécule de maïs (délayée)"
+      }
+    },
+    {
+      "id": "water-filling",
+      "ingredient": "water",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "清水（淀粉水）",
+        "en": "Water (slurry)",
+        "fr": "Eau (pour la fécule)"
+      }
+    },
+    {
+      "id": "egg-yolk-wash",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蛋黄液（刷表面）",
+        "en": "Egg yolk wash (for brushing)",
+        "fr": "Jaune d'œuf (dorure)"
+      }
+    },
+    {
+      "id": "black-sesame-topping",
+      "ingredient": "black-sesame",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "黑芝麻（装饰）",
+        "en": "Black sesame seeds (garnish)",
+        "fr": "Graines de sésame noir (décor)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "酥皮榴莲酥（优化版馅料）",
+      "steps": [
+        "制作酥皮：按照水油皮（低筋面粉125g、细砂糖20g、猪油20g、蛋液25g、清水50g）与油酥（低筋面粉120g、猪油90g、软化黄油90g）分别和面冷冻30分钟，再包酥并两次四折（每次擀至约0.8厘米厚、扫粉喷水后折四层），冷冻20分钟后擀成约0.5厘米厚面片并压出圆形酥皮（视频中为蛋挞皮边角料冷冻20分钟后两次三折复擀所得的4片酥皮，压好后略微擀薄）。",
+        "炒制榴莲馅：将300g榴莲肉砸成泥放入锅中，加入15g黄油小火翻炒至黄油完全融化。",
+        "勾芡定型：将15g玉米淀粉与15g清水搅匀成淀粉水，倒入榴莲锅中继续翻炒至冒泡浓稠即熟，盛出晾凉备用。",
+        "包馅整形：在圆形酥皮中间放上足量榴莲馅，将饼皮对折盖住馅料，注意上层饼皮要留得比下层略长（烘烤时上层会回缩，避免露馅或翻起）。",
+        "刷蛋液烘烤：表面刷一层蛋黄液，撒上黑芝麻，放入烤箱中下层180℃烘烤约25分钟至表面金黄酥脆即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "视频中使用广式蛋挞酥皮边角料复擀压出的4个直径9厘米酥皮来包制榴莲酥；若整份酥皮全做榴莲酥亦可直接按本配方制作。",
+        "成熟度好的榴莲肉本身够甜，本版优化配方去掉了额外白砂糖；若榴莲不够甜可酌情少量加糖。改用湿淀粉水而非干淀粉，馅料更顺滑不易结块。"
+      ]
+    },
+    "en": {
+      "title": "Crispy Durian Puffs (Updated Filling)",
+      "steps": [
+        "Prepare the Chinese puff pastry: Make the water-oil dough (125 g cake flour, 20 g fine sugar, 20 g lard, 25 g beaten egg, 50 g water) and oil pastry (120 g cake flour, 90 g lard, 90 g softened butter), freeze both 30 minutes, wrap, perform two four-folds at 0.8 cm thickness (brushing off flour and misting lightly with water before folding), freeze 20 minutes, and roll to 0.5 cm thick to cut rounds (or freeze scraps 20 minutes, fold in thirds twice, and roll slightly thinner as shown in the video).",
+        "Cook the durian filling: Mash 300 g durian flesh in a pan, add 15 g butter, and cook over gentle heat until the butter melts into the durian.",
+        "Thicken with slurry: Mix 15 g cornstarch with 15 g water into a slurry, pour into the durian mixture, and stir until bubbling and thickened. Let cool before filling.",
+        "Fold and seal: Spoon generous durian filling onto each pastry round and fold over to enclose, leaving the top flap slightly longer than the bottom edge so it does not pull back and expose the filling as it shrinks in the oven.",
+        "Glaze and bake: Brush the tops with egg yolk wash, sprinkle with black sesame seeds, and bake on the lower-middle rack at 180°C for about 25 minutes until golden and crisp."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "In the video, the author uses 4 pastry rounds (9 cm) re-rolled from the Cantonese egg tart pastry scraps; the same pastry dough batch can also be used entirely for durian puffs.",
+        "This updated filling omits extra sugar when using ripe, sweet durian and uses a wet cornstarch slurry instead of dry starch to prevent clumping."
+      ]
+    },
+    "fr": {
+      "title": "Feuilletés croustillants au durian (garniture améliorée)",
+      "steps": [
+        "Préparer la pâte feuilletée chinoise : réaliser la pâte à l'eau (125 g de farine à gâteau, 20 g de sucre fin, 20 g de saindoux, 25 g d'œuf battu, 50 g d'eau) et la détrempe grasse (120 g de farine à gâteau, 90 g de saindoux, 90 g de beurre ramolli), congeler 30 minutes, envelopper, effectuer deux tours en 4 à 0,8 cm d'épaisseur (en brossant l'excédent de farine et en vaporisant un peu d'eau), congeler 20 minutes puis abaisser à 0,5 cm pour découper des disques (ou réutiliser les chutes congelées 20 minutes, pliées deux fois en 3 et abaissées finement comme dans la vidéo).",
+        "Cuire la purée de durian : écraser 300 g de chair de durian dans une casserole, ajouter 15 g de beurre et cuire doucement jusqu'à ce que le beurre soit complètement fondu.",
+        "Épaissir la garniture : délayer 15 g de fécule de maïs dans 15 g d'eau, verser dans la casserole et remuer jusqu'à ébullition et épaississement. Laisser refroidir.",
+        "Façonner les feuilletés : déposer une belle portion de garniture au durian sur chaque disque de pâte et replier en demi-lune en laissant le rabat supérieur un peu plus long que le bord inférieur pour compenser la rétraction à la cuisson.",
+        "Dorer et cuire : badigeonner de jaune d'œuf, parsemer de graines de sésame noir et enfourner sur la grille inférieure à 180 °C pendant environ 25 minutes jusqu'à coloration dorée et texture feuilletée."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Dans la vidéo, les 4 disques de pâte proviennent des chutes de pâte feuilletée des tartelettes aux œufs repliées et abaissées ; toute la fournée de pâte peut également servir directement à réaliser des feuilletés au durian.",
+        "Cette version améliorée de la garniture supprime le sucre ajouté lorsque le durian est bien mûr et utilise de la fécule délayée dans l'eau pour éviter les grumeaux."
+      ]
+    }
+  }
+}

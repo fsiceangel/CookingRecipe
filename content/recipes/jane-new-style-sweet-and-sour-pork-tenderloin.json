@@ -1,0 +1,356 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-new-style-sweet-and-sour-pork-tenderloin",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=LSoNkGmYq6k",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "pork-loin-main",
+      "ingredient": "pork-loin",
+      "amount": {
+        "cn": "200g（猪里脊或猪通脊）",
+        "en": "200 g (pork tenderloin or loin)",
+        "fr": "200 g (filet mignon ou longe de porc)"
+      },
+      "name": {
+        "cn": "猪里脊（去筋膜切条）",
+        "en": "Pork tenderloin (silver skin removed, cut into strips)",
+        "fr": "Filet mignon de porc (paré et coupé en lanières)"
+      }
+    },
+    {
+      "id": "salt-marinade",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "1g",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "盐（腌肉）",
+        "en": "Salt (pork marinade)",
+        "fr": "Sel (marinade du porc)"
+      }
+    },
+    {
+      "id": "white-pepper-marinade",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "0.5g",
+        "en": "0.5 g",
+        "fr": "0,5 g"
+      },
+      "name": {
+        "cn": "白胡椒粉（腌肉）",
+        "en": "White pepper powder (pork marinade)",
+        "fr": "Poivre blanc moulu (marinade du porc)"
+      }
+    },
+    {
+      "id": "light-soy-sauce-marinade",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "生抽（腌肉）",
+        "en": "Light soy sauce (pork marinade)",
+        "fr": "Sauce soja claire (marinade du porc)"
+      }
+    },
+    {
+      "id": "cooking-wine-marinade",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "料酒（腌肉）",
+        "en": "Cooking wine (pork marinade)",
+        "fr": "Vin de cuisine chinois (marinade du porc)"
+      }
+    },
+    {
+      "id": "bread-flour-batter",
+      "ingredient": "bread-flour",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "高筋面粉（脆炸糊）",
+        "en": "Bread flour (crispy batter)",
+        "fr": "Farine forte (pâte à frire croustillante)"
+      }
+    },
+    {
+      "id": "wheat-starch-batter",
+      "ingredient": "wheat-starch",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "澄面 / 小麦淀粉（脆炸糊）",
+        "en": "Wheat starch / cheng flour (crispy batter)",
+        "fr": "Amidon de blé (pâte à frire croustillante)"
+      }
+    },
+    {
+      "id": "yeast-batter",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "干酵母（脆炸糊）",
+        "en": "Dry yeast (crispy batter)",
+        "fr": "Levure sèche (pâte à frire croustillante)"
+      }
+    },
+    {
+      "id": "water-batter",
+      "ingredient": "water",
+      "amount": {
+        "cn": "90g",
+        "en": "90 g",
+        "fr": "90 g"
+      },
+      "name": {
+        "cn": "清水（脆炸糊，可按吸水性微调）",
+        "en": "Water (crispy batter, adjust slightly for absorption)",
+        "fr": "Eau (pâte à frire, ajuster selon l’absorption)"
+      }
+    },
+    {
+      "id": "oil-batter",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "植物油（脆炸糊）",
+        "en": "Vegetable oil (crispy batter)",
+        "fr": "Huile végétale (pâte à frire)"
+      }
+    },
+    {
+      "id": "ketchup-sauce",
+      "ingredient": "ketchup",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "番茄酱（新式糖醋汁）",
+        "en": "Ketchup (new-style sauce)",
+        "fr": "Ketchup (sauce moderne)"
+      }
+    },
+    {
+      "id": "sugar-sauce",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "白糖（新式糖醋汁）",
+        "en": "White sugar (new-style sauce)",
+        "fr": "Sucre blanc (sauce moderne)"
+      }
+    },
+    {
+      "id": "rice-vinegar-sauce",
+      "ingredient": "rice-vinegar",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "白米醋（新式糖醋汁；买不到可用白醋替代）",
+        "en": "White rice vinegar (new-style sauce; white vinegar works as a substitute)",
+        "fr": "Vinaigre de riz blanc (sauce moderne ; ou vinaigre blanc)"
+      }
+    },
+    {
+      "id": "salt-sauce",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "盐（新式糖醋汁）",
+        "en": "Salt (new-style sauce)",
+        "fr": "Sel (sauce moderne)"
+      }
+    },
+    {
+      "id": "potato-starch-slurry",
+      "ingredient": "potato-starch",
+      "amount": {
+        "cn": "5g（按此比例调成水淀粉，下锅勾芡用约10g）",
+        "en": "5 g (mix with water for slurry; use ~10 g of slurry in the pan)",
+        "fr": "5 g (délayé dans l’eau ; utiliser env. 10 g de mélange pour lier)"
+      },
+      "name": {
+        "cn": "土豆淀粉（水淀粉）",
+        "en": "Potato starch (slurry)",
+        "fr": "Fécule de pomme de terre (liaison)"
+      }
+    },
+    {
+      "id": "water-slurry",
+      "ingredient": "water",
+      "amount": {
+        "cn": "10g（与5g土豆淀粉调匀，下锅勾芡取约10g）",
+        "en": "10 g (mix with 5 g potato starch; use ~10 g of slurry)",
+        "fr": "10 g (mélanger aux 5 g de fécule ; utiliser env. 10 g de liaison)"
+      },
+      "name": {
+        "cn": "清水（水淀粉）",
+        "en": "Water (slurry)",
+        "fr": "Eau (liaison)"
+      }
+    },
+    {
+      "id": "scallion-aromatics",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "葱花（爆香）",
+        "en": "Chopped scallion (aromatics)",
+        "fr": "Ciboule ciselée (aromatiques)"
+      }
+    },
+    {
+      "id": "ginger-aromatics",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "姜末（爆香）",
+        "en": "Minced ginger (aromatics)",
+        "fr": "Gingembre haché (aromatiques)"
+      }
+    },
+    {
+      "id": "garlic-aromatics",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "蒜末（爆香）",
+        "en": "Minced garlic (aromatics)",
+        "fr": "Ail haché (aromatiques)"
+      }
+    },
+    {
+      "id": "oil-cooking",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（炸肉及炒锅底油）",
+        "en": "Cooking oil (for deep-frying and stir-frying)",
+        "fr": "Huile de cuisson (friture et poêle)"
+      }
+    },
+    {
+      "id": "sesame-seeds-garnish",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白芝麻（出锅撒面）",
+        "en": "White sesame seeds (garnish)",
+        "fr": "Graines de sésame blanc (finition)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "新式糖醋里脊",
+      "steps": [
+        "处理与腌制猪里脊（00:07–00:33）：将200g去筋膜的猪里脊切片再切条，清水淘洗去血水后沥干；加1g盐、0.5g白胡椒粉、5g生抽和5g料酒抓匀至吸收，盖保鲜膜腌15分钟。",
+        "调制并醒发脆炸糊（00:34–01:09）：将50g高筋粉、15g澄面（小麦淀粉）、2g干酵母与90g清水拌匀，再加15g植物油上手拌匀去疙瘩，至流线型酸奶状后盖保鲜膜醒面20分钟。",
+        "调新式糖醋汁与水淀粉（01:20–02:15）：将50g番茄酱、50g白糖、50g白米醋与2g盐拌匀备用；另用5g土豆淀粉加10g清水调成水淀粉。",
+        "初炸与复炸里脊（02:16–03:06）：肉条裹匀脆炸糊，150°C中火逐条下锅炸至微黄捞出（注意及时打散防粘，维持约150–160°C）；再升至210°C大火全部复炸约30秒，炸至带火红色后捞出。",
+        "炒汁挂糊出锅（03:40–04:04）：锅留底油爆香5g葱花、5g姜末、5g蒜末，倒入新式糖醋汁以中火或中小火翻炒约2分钟至粘稠；加约10g水淀粉勾芡至完全熟透糊化，下炸好的里脊翻炒裹匀，撒白芝麻出锅。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "主推视频内演示的酵母澄面脆炸糊；备用脆炸糊配方见简介（中筋粉50g、土豆淀粉40g、玉米淀粉10g、糯米粉5g、泡打粉2.5g、清水100g、植物油15g）。",
+        "番茄酱指平时蘸食用的甜味番茄酱（番茄沙司）；白米醋为粮食酿造醋，酸味更醇和，2g盐用于调和糖醋风味、突出醇厚底味。",
+        "因酱汁含番茄酱，新式糖醋里脊的酥脆维持时间比老式短，建议趁热食用；放凉后偏软也别具风味。"
+      ]
+    },
+    "en": {
+      "title": "New-Style Sweet and Sour Pork Tenderloin",
+      "steps": [
+        "Prep and marinate the pork (00:07–00:33): Slice 200 g trimmed pork tenderloin into strips, rinse briefly in water to remove blood, and drain. Mix with 1 g salt, 0.5 g white pepper powder, 5 g light soy sauce, and 5 g cooking wine until absorbed, cover, and marinate for 15 minutes.",
+        "Make and rest the crispy batter (00:34–01:09): Mix 50 g bread flour, 15 g wheat starch, 2 g dry yeast, and 90 g water, then add 15 g vegetable oil and mix by hand until smooth like pourable yogurt. Cover and rest for 20 minutes.",
+        "Mix the new-style sauce and starch slurry (01:20–02:15): Stir together 50 g ketchup, 50 g sugar, 50 g white rice vinegar, and 2 g salt. Separately, mix 5 g potato starch with 10 g water for the slurry.",
+        "Double-fry the pork (02:16–03:06): Toss the marinated pork in the batter. Deep-fry over medium heat at 150°C (separating pieces so they do not stick, keeping oil around 150–160°C) until light golden, then drain. Heat the oil to 210°C over high heat and refry all strips together for ~30 seconds until reddish-golden.",
+        "Glaze and serve (03:40–04:04): Sauté 5 g scallion, 5 g minced ginger, and 5 g minced garlic in a little oil. Add the new-style sauce and cook over medium or medium-low heat for ~2 minutes until thickened. Stir in ~10 g of starch slurry until fully cooked and glossy, toss in the fried pork to coat evenly, sprinkle with white sesame seeds, and serve hot."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Uses the video’s primary yeast-and-wheat-starch batter. The video description also lists a backup batter: 50 g all-purpose flour, 40 g potato starch, 10 g cornstarch, 5 g glutinous rice flour, 2.5 g baking powder, 100 g water, and 15 g vegetable oil.",
+        "Use sweetened dipping ketchup (not unsweetened tomato paste) and grain-brewed white rice vinegar for a milder tang; the 2 g of salt balances the sweetness and acidity.",
+        "Because the sauce contains ketchup, this new-style version softens faster than the old-style version—serve hot for maximum crunch."
+      ]
+    },
+    "fr": {
+      "title": "Porc aigre-doux façon moderne",
+      "steps": [
+        "Préparer et mariner le porc (00:07–00:33) : Coupez 200 g de filet mignon de porc paré en lanières, rincez-les à l’eau claire et égouttez. Massez avec 1 g de sel, 0,5 g de poivre blanc, 5 g de sauce soja claire et 5 g de vin de cuisine jusqu’à absorption, couvrez et laissez mariner 15 minutes.",
+        "Préparer et reposer la pâte à frire (00:34–01:09) : Mélangez 50 g de farine forte, 15 g d’amidon de blé, 2 g de levure sèche et 90 g d’eau, puis ajoutez 15 g d’huile végétale et lissez à la main jusqu’à une texture de yaourt coulant. Couvrez et reposez 20 minutes.",
+        "Préparer la sauce moderne et la liaison (01:20–02:15) : Mélangez 50 g de ketchup, 50 g de sucre blanc, 50 g de vinaigre de riz blanc et 2 g de sel. À part, délayez 5 g de fécule de pomme de terre dans 10 g d’eau.",
+        "Double friture du porc (02:16–03:06) : Enrobez le porc dans la pâte. Faites frire à feu moyen à 150 °C (en séparant les lanières, autour de 150–160 °C) jusqu’à dorure claire, puis égouttez. Montez l’huile à 210 °C à feu vif et faites frire de nouveau d’un seul coup environ 30 secondes jusqu’à coloration dorée-rougeâtre.",
+        "Napper et servir (03:40–04:04) : Faites revenir 5 g de ciboule, 5 g de gingembre et 5 g d’ail dans un peu d’huile. Ajoutez la sauce moderne et faites réduire à feu moyen ou moyen-doux environ 2 minutes jusqu’à épaississement. Incorporez environ 10 g de liaison à la fécule jusqu’à cuisson complète, ajoutez le porc frit pour bien l’enrober, parsemez de sésame blanc et servez chaud."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Utilise la pâte principale à la levure et à l’amidon de blé présentée dans la vidéo. La description indique une pâte de secours : 50 g de farine T55, 40 g de fécule de pomme de terre, 10 g de maïzena, 5 g de farine de riz gluant, 2,5 g de levure chimique, 100 g d’eau et 15 g d’huile végétale.",
+        "Utilisez du ketchup sucré (et non du concentré de tomate) et du vinaigre de riz blanc fermenté pour une acidité plus douce ; les 2 g de sel équilibrent le sucré-acidulé.",
+        "En raison du ketchup, la croûte ramollit plus vite que dans la version à l’ancienne : servez bien chaud pour profiter du croustillant."
+      ]
+    }
+  }
+}

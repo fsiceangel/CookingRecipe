@@ -1,0 +1,228 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-danish-bread",
+  "tags": [
+    "bakery"
+  ],
+  "difficulty": 4,
+  "videoLink": "https://www.youtube.com/watch?v=Y9LWqzm3O44",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "bread-flour",
+      "ingredient": "bread-flour",
+      "amount": {
+        "cn": "175 克",
+        "en": "175 g",
+        "fr": "175 g"
+      },
+      "name": {
+        "cn": "高筋面粉",
+        "en": "Bread flour",
+        "fr": "Farine de force (T45/gruau)"
+      }
+    },
+    {
+      "id": "cake-flour",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "75 克",
+        "en": "75 g",
+        "fr": "75 g"
+      },
+      "name": {
+        "cn": "低筋面粉",
+        "en": "Cake flour",
+        "fr": "Farine pâtissière (T45)"
+      }
+    },
+    {
+      "id": "yeast",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "6 克（耐高糖干酵母，或鲜酵母 12 克）",
+        "en": "6 g (high-sugar instant dry yeast, or 12 g fresh yeast)",
+        "fr": "6 g (levure sèche pour pâte sucrée, ou 12 g de levure fraîche)"
+      },
+      "name": {
+        "cn": "耐高糖干酵母",
+        "en": "High-sugar instant dry yeast",
+        "fr": "Levure sèche instantanée pour pâte sucrée"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "3 克",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "盐",
+        "en": "Salt",
+        "fr": "Sel"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "40 克",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine granulated sugar",
+        "fr": "Sucre fin"
+      }
+    },
+    {
+      "id": "butter-dough",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "25 克",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "面团用发酵黄油",
+        "en": "Cultured butter (for dough)",
+        "fr": "Beurre de baratte (pour la pâte)"
+      }
+    },
+    {
+      "id": "egg-dough",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "25 克",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "面团用鸡蛋",
+        "en": "Egg (for dough)",
+        "fr": "Œuf (pour la pâte)"
+      }
+    },
+    {
+      "id": "milk",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "140 克",
+        "en": "140 g",
+        "fr": "140 g"
+      },
+      "name": {
+        "cn": "牛奶",
+        "en": "Milk",
+        "fr": "Lait"
+      }
+    },
+    {
+      "id": "butter-laminating",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "150 克",
+        "en": "150 g",
+        "fr": "150 g"
+      },
+      "name": {
+        "cn": "裹入用发酵黄油",
+        "en": "Cultured butter (for laminating)",
+        "fr": "Beurre de tourage (beurre de baratte)"
+      }
+    },
+    {
+      "id": "egg-wash",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "刷面用蛋液（手撕面包款）",
+        "en": "Egg wash (for brushing loaf)",
+        "fr": "Dorure à l'œuf (pour le pain tressé)"
+      }
+    },
+    {
+      "id": "sliced-almonds",
+      "ingredient": "sliced-almonds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "杏仁片（手撕面包款表面装饰）",
+        "en": "Sliced almonds (for loaf topping)",
+        "fr": "Amandes effilées (pour le pain tressé)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "丹麦面包（附丹麦唱片双造型）",
+      "steps": [
+        "打面与松弛：除黄油外的所有面团食材放入厨师机，揉至扩展阶段（参考3档3分钟、5档5分钟），再加入25克发酵黄油揉出手套膜（参考3档3分钟、5档10–15分钟）；滚圆后室温松弛30分钟。",
+        "准备裹入黄油：将150克发酵黄油切块铺在油纸上包好，擀成约12×18厘米的方形薄片，放入冰箱冷藏备用。",
+        "冷冻面团与包油：将松弛好的面团擀成约黄油片两倍大的长方形，装入保鲜袋冷冻40分钟。裹入黄油提前10分钟取出回温至约15°C（轻按略有凹痕即可），面团取出稍微擀匀后包入黄油，用筷子在面团接缝两侧压出棱角并捏紧包裹，接缝朝上。",
+        "开酥（四三折）：撒少许干粉防粘，顺长方向擀至约0.5厘米厚，扫去干粉、轻喷少量水雾后四折，用刮刀割开四个边角；换垂直方向再次擀至约0.5厘米厚，扫粉喷水后三折，同样割开四角，装入保鲜袋冷冻20分钟再转冷藏40分钟。",
+        "造型一（6寸手撕丹麦面包）：取出面团擀成长约25厘米、宽20厘米、厚约1厘米的长方形并修齐四边，切成4条长25厘米、宽5厘米的面片。取两条交叉放入提前涂油的6寸蛋糕模具中（边缘与面团之间留出膨胀空隙），于28°C、湿度75%环境下发酵约2小时（可在烤箱内喷水保湿）。",
+        "烘烤造型一：发酵完成后表面刷蛋液、撒杏仁片，放入预热至实际温度180°C的烤箱烘烤约25分钟，出炉轻震后脱模。",
+        "造型二（10×4厘米丹麦唱片）：或将开酥面团擀成长约21厘米、宽30厘米、厚约1厘米的长方形并修齐四边，切出6条宽3.5厘米、长30厘米的面片，松松卷起放入10×4厘米圆模中，使圈层之间与模具周边均留有空隙；同样28°C喷水保湿发酵约2小时。",
+        "烘烤造型二：无需刷蛋液，表面盖一张油纸并压一个烤盘，180°C烘烤约25分钟后揭去烤盘和油纸检查上色，按需补烤几分钟，出炉轻震脱模。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "同一份丹麦面团可整成两种造型：6寸圆模手撕丹麦面包，或10×4厘米圆模压烤的丹麦唱片；本配方也可做丹麦吐司，若做带盖平顶吐司需酌减面团量。",
+        "开酥后剩余的边角料可冷冻保存，下次打面时作为老面使用。",
+        "不同烤箱温差和受热不同，需根据上色情况灵活调整烤层（手撕面包款建议底层或中下层，丹麦唱片款建议中下层）。",
+        "丹麦唱片出炉后也可在中间挖洞挤入奶油或榴莲等馅料，或外层淋巧克力、撒坚果碎装饰。"
+      ]
+    },
+    "en": {
+      "title": "Danish Bread (Loaf & Pressed Disc Shapes)",
+      "steps": [
+        "Mix and rest the dough: Combine all dough ingredients except butter in a stand mixer and knead to the window-extension stage (about 3 min at speed 3, then 5 min at speed 5). Add the 25 g cultured butter and knead to a thin gluten membrane (about 3 min at speed 3, then 10–15 min at speed 5). Shape into a ball and rest at room temperature for 30 minutes.",
+        "Prepare the butter block: Cut the 150 g cultured butter into pieces, fold inside parchment paper, and roll into roughly a 12×18 cm rectangle. Chill in the refrigerator.",
+        "Chill and encase butter: Roll the rested dough into a rectangle roughly twice the size of the butter block, place in a bag, and freeze for 40 minutes. Take the butter out 10 minutes ahead so it softens slightly to about 15°C (pliable with gentle finger pressure). Roll the dough slightly even, place the butter inside, press creases along both sides with a chopstick, and seal tightly around the butter with the seam facing up.",
+        "Laminate (4-fold + 3-fold): Lightly dust with flour and roll lengthwise to about 0.5 cm thick. Brush off excess flour, mist lightly with water, fold into four layers (book fold), and slit the four corner edges with a scraper. Turn 90 degrees, roll again to 0.5 cm thick, brush off flour, mist with water, and fold into three layers (letter fold). Slit the corners, bag, freeze for 20 minutes, then refrigerate for 40 minutes.",
+        "Shaping option 1 (6-inch Danish loaf): Roll the chilled dough into a 25×20 cm rectangle about 1 cm thick, trimming the edges cleanly, and cut into 4 strips (25×5 cm each). Cross two strips and place into a buttered 6-inch round cake pan, leaving space between the dough and pan walls for expansion. Proof at 28°C and 75% humidity (or mist with water inside the oven) for about 2 hours.",
+        "Bake option 1: Brush the proofed dough with egg wash, scatter sliced almonds on top, and bake at a true oven temperature of 180°C for about 25 minutes. Tap the pan lightly when done and unmold.",
+        "Shaping option 2 (10×4 cm Danish discs): Alternatively, roll the dough into a 21×30 cm rectangle about 1 cm thick, trim edges, and cut into 6 strips (3.5×30 cm). Roll each loosely into a spiral inside a 10×4 cm ring mold, leaving small gaps between coils and the mold wall. Proof at 28°C with light water misting for about 2 hours.",
+        "Bake option 2: Without brushing egg wash, cover the molds with parchment paper and weigh down with a baking sheet on top. Bake at 180°C for about 25 minutes, then remove the top tray and parchment to check browning and bake a few extra minutes if needed. Tap lightly and unmold."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "This single batch of laminated Danish dough supports two shaping methods: a 6-inch pull-apart loaf and 10×4 cm ring-molded Danish pastry discs (Danish wheels). It can also be shaped into Danish Pullman bread if you reduce the dough weight for a lidded pan.",
+        "Freeze any trimmed dough scraps to reuse as old dough (pâte fermentée) in your next batch.",
+        "Adjust oven rack position according to your oven's heat distribution (lower or lower-middle rack for the 6-inch loaf; lower-middle rack for the pressed Danish discs).",
+        "Once baked, the Danish discs can be eaten plain or hollowed in the center and piped with whipped cream, durian filling, or coated with chocolate and chopped nuts."
+      ]
+    },
+    "fr": {
+      "title": "Pain danois feuilleté (moule rond & disques pressés)",
+      "steps": [
+        "Pétrissage et détente : Placez tous les ingrédients de la pâte sauf le beurre dans le bol du robot et pétrissez jusqu'au stade d'extension (environ 3 min à vitesse 3 puis 5 min à vitesse 5). Ajoutez les 25 g de beurre de baratte et pétrissez jusqu'à obtenir un voile de gluten fin (environ 3 min à vitesse 3 puis 10–15 min à vitesse 5). Boulez et laissez détendre 30 minutes à température ambiante.",
+        "Préparation du beurre de tourage : Coupez les 150 g de beurre de baratte, enfermez-les dans du papier cuisson et étalez en un rectangle d'environ 12×18 cm. Réservez au réfrigérateur.",
+        "Refroidissement et enchâssement : Étalez la pâte détendue en un rectangle d'environ deux fois la taille du beurre, placez-la dans un sac et congelez 40 minutes. Sortez le beurre 10 minutes avant pour qu'il atteigne environ 15°C (souple sous une légère pression du doigt). Étalez légèrement la pâte, posez le beurre au centre, marquez les côtés avec une baguette et refermez hermétiquement, soudure vers le haut.",
+        "Tourage (tour double puis tour simple) : Farinez légèrement pour éviter que cela ne colle et abaissez en longueur jusqu'à environ 0,5 cm d'épaisseur. Brossez l'excédent de farine, brumisez un peu d'eau, pliez en quatre (tour double) et incisez les quatre coins au coupe-pâte. Tournez d'un quart de tour, abaissez à nouveau à 0,5 cm d'épaisseur, brossez, brumisez et pliez en trois (tour simple). Incisez les coins, emballez, placez 20 minutes au congélateur puis 40 minutes au réfrigérateur.",
+        "Façonnage 1 (pain danois en moule de 15 cm) : Étalez la pâte en un rectangle paré d'environ 25×20 cm sur 1 cm d'épaisseur et détaillez 4 bandes de 25×5 cm. Croisez deux bandes dans un moule rond de 6 pouces (15 cm) beurré en laissant de l'espace sur les bords pour la pousse. Laissez pousser environ 2 heures à 28°C et 75 % d'humidité (ou en vaporisant un peu d'eau dans le four).",
+        "Cuisson 1 : Badigeonnez la pâte poussée de dorure à l'œuf, parsemez d'amandes effilées et enfournez à 180°C réels pendant environ 25 minutes. Tapotez légèrement le moule à la sortie et démoulez.",
+        "Façonnage 2 (disques danois en cercles de 10×4 cm) : Sinon, abaissez la pâte en un rectangle paré de 21×30 cm sur 1 cm d'épaisseur et coupez 6 bandes de 3,5×30 cm. Enroulez-les souplement en spirale dans des cercles de 10×4 cm en laissant des interstices entre les spires et les parois. Faites pousser environ 2 heures à 28°C avec un peu de brume d'eau.",
+        "Cuisson 2 : Sans dorer à l'œuf, recouvrez d'une feuille de papier cuisson puis lestez avec une plaque de cuisson. Enfournez à 180°C pendant environ 25 minutes, puis retirez la plaque et le papier pour vérifier la coloration et prolongez de quelques minutes si nécessaire. Tapotez et démoulez."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Une même pâte feuilletée levée permet deux façonnages : un pain danois à effeuiller en moule de 6 pouces (15 cm) ou des disques danois cuits sous plaque en cercles de 10×4 cm. Elle convient aussi pour un pain de mie danois (réduire légèrement le poids si le moule est fermé).",
+        "Congelez les parures de pâte pour les réutiliser comme pâte fermentée lors du prochain pétrissage.",
+        "Adaptez la hauteur de grille selon votre four (grille basse ou mi-basse pour le pain en moule, mi-basse pour les disques pressés).",
+        "Après cuisson, les disques danois peuvent être dégustés nature ou évidés au centre pour être garnis de crème, de crème au durian ou nappés de chocolat et de fruits secs concassés."
+      ]
+    }
+  }
+}

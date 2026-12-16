@@ -1,0 +1,189 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-american-giant-chocolate-cookies",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 1.5,
+  "videoLink": "https://www.youtube.com/watch?v=j2PO8qoqflU",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "butter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "100g",
+        "en": "100g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "发酵黄油",
+        "en": "Cultured butter",
+        "fr": "Beurre de baratte"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "40g",
+        "en": "40g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine granulated sugar",
+        "fr": "Sucre en poudre fin"
+      }
+    },
+    {
+      "id": "brown-sugar",
+      "ingredient": "brown-sugar",
+      "amount": {
+        "cn": "20g",
+        "en": "20g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2g",
+        "en": "2g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "egg",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "全蛋液",
+        "en": "Beaten whole egg",
+        "fr": "Œuf entier battu"
+      }
+    },
+    {
+      "id": "cake-flour",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "150g",
+        "en": "150g",
+        "fr": "150 g"
+      },
+      "name": {
+        "cn": "低筋粉",
+        "en": "Cake flour",
+        "fr": "Farine à gâteau (T45)"
+      }
+    },
+    {
+      "id": "baking-powder",
+      "ingredient": "baking-powder",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      }
+    },
+    {
+      "id": "dark-chocolate",
+      "ingredient": "dark-chocolate",
+      "amount": {
+        "cn": "150g",
+        "en": "150g",
+        "fr": "150 g"
+      }
+    },
+    {
+      "id": "walnuts",
+      "ingredient": "walnuts",
+      "amount": {
+        "cn": "75g",
+        "en": "75g",
+        "fr": "75 g"
+      },
+      "name": {
+        "cn": "熟核桃碎",
+        "en": "Toasted chopped walnuts",
+        "fr": "Noix concassées torréfiées"
+      }
+    },
+    {
+      "id": "dried-cranberry",
+      "ingredient": "dried-cranberry",
+      "amount": {
+        "cn": "50g",
+        "en": "50g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "蔓越莓",
+        "en": "Dried cranberries",
+        "fr": "Canneberges séchées"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "美式大曲奇",
+      "steps": [
+        "发酵黄油提前室温软化；核桃放入烤箱170℃烤6–7分钟至熟，取出掰成与巧克力差不多大小的碎块；低筋粉150g与泡打粉3g混合备用。",
+        "软化的发酵黄油100g中加入细砂糖40g、红糖20g和盐2g，打发至略微蓬松即可（保留部分砂糖颗粒感）。",
+        "分次加入约25℃的全蛋液50g（避免油水分离），每加一次都要搅打均匀。",
+        "倒入混合好的低筋粉与泡打粉，用刮刀翻拌均匀至无干粉。",
+        "加入黑巧克力150g、熟核桃碎75g和蔓越莓50g，戴上手套直接用手抓揉均匀，使大量巧克力均匀分布。",
+        "将面团平均分成6个剂子（每个约103g），搓圆后间隔摆上烤盘，放入预热好的烤箱中层，实际温度180℃烘烤约25分钟即可出炉。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "黑巧克力推荐可可百利70%黑巧克力币（大小适合直接夹心），也可用法芙娜加勒比等块状黑巧切小块代替。",
+        "用细砂糖配红糖（不要用糖粉）且无需打发到糖粒完全融化，烤出的曲奇才外酥内软，不会变成入口即化的面感。",
+        "作者实测对比过用蜂蜜替代红糖，结果红糖版本的表皮更酥脆、整体香气也更足；蔓越莓干可按需省略。",
+        "此配方可分出6个约103g的大曲奇；成品甜度适中、巧克力烤后绵软，但不会呈现大面积爆浆流心状态。"
+      ]
+    },
+    "en": {
+      "title": "Giant American Chocolate Walnut Cookies",
+      "steps": [
+        "Soften the cultured butter at room temperature. Bake the walnuts at 170°C for 6–7 minutes until toasted, then break into pieces roughly the size of the chocolate. Whisk 150g cake flour and 3g baking powder together and set aside.",
+        "Cream 100g softened cultured butter with 40g fine granulated sugar, 20g brown sugar, and 2g salt until slightly fluffy (sugar crystals do not need to dissolve completely).",
+        "Add 50g beaten whole egg (around 25°C to prevent splitting) in batches, beating until smooth after each addition.",
+        "Add the flour and baking powder mixture and fold evenly with a spatula.",
+        "Add 150g dark chocolate, 75g toasted chopped walnuts, and 50g dried cranberries. Put on gloves and mix by hand to distribute the heavy mix-ins evenly throughout the dough.",
+        "Divide the dough into 6 portions (about 103g each), roll into balls, arrange on a baking sheet, and bake on the middle rack at an actual oven temperature of 180°C for about 25 minutes."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "The creator uses Cacao Barry 70% dark chocolate pistoles for convenient sizing; block chocolate such as Valrhona Caraïbe also works if chopped into chunks.",
+        "Granulated sugar plus brown sugar (rather than powdered sugar) should be creamed without fully dissolving the crystals so the cookies bake crisp on the outside and soft inside rather than powdery/melt-in-the-mouth.",
+        "The creator tested honey in place of brown sugar and found brown sugar yields a crisper crust and better overall aroma. Dried cranberries are optional if you don't have them.",
+        "Yields 6 large cookies (about 103g each). The chocolate bakes up soft and melty inside without excessive molten oozing, and the sweetness is well balanced."
+      ]
+    },
+    "fr": {
+      "title": "Cookies américains géants au chocolat noir, noix et canneberges",
+      "steps": [
+        "Laissez ramollir le beurre de baratte à température ambiante. Torréfiez les noix à 170 °C pendant 6 à 7 minutes, puis cassez-les en morceaux de la taille du chocolat. Mélangez 150 g de farine à gâteau et 3 g de levure chimique et réservez.",
+        "Fouettez 100 g de beurre ramolli avec 40 g de sucre en poudre fin, 20 g de sucre brun et 2 g de sel jusqu'à ce que le mélange devienne légèrement mousseux (sans dissoudre totalement les grains de sucre).",
+        "Incorporez 50 g d'œuf entier battu (à environ 25 °C pour éviter que l'appareil ne tranche) en plusieurs fois, en fouettant bien après chaque ajout.",
+        "Ajoutez le mélange farine et levure chimique et incorporez à la maryse jusqu'à obtenir une pâte homogène.",
+        "Ajoutez 150 g de chocolat noir, 75 g de noix torréfiées concassées et 50 g de canneberges séchées. Enfilez des gants et malaxez à la main pour répartir uniformément les garnitures.",
+        "Divisez la pâte en 6 boules d'environ 103 g chacune, façonnez-les en boules sur une plaque de cuisson et enfournez à mi-hauteur à 180 °C (température réelle du four) pendant environ 25 minutes."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La créatrice utilise des pistoles de chocolat noir Cacao Barry 70 % ; du chocolat en tablette (comme du Valrhona Caraïbe) convient aussi une fois concassé en morceaux.",
+        "Utilisez du sucre fin et de la cassonade/sucre brun (et non du sucre glace) sans chercher à dissoudre tous les cristaux : cela donne un cookie croustillant à l'extérieur et moelleux à cœur, plutôt qu'une texture sablée fondante.",
+        "Lors de ses tests, l'autrice a constaté que le sucre brun donne une croûte plus croustillante et un meilleur arôme que le miel. Les canneberges séchées sont facultatives.",
+        "La recette donne 6 gros cookies d'environ 103 g chacun, peu sucrés et garnis de chocolat fondant à la dégustation (sans effet coulissant excessif)."
+      ]
+    }
+  }
+}

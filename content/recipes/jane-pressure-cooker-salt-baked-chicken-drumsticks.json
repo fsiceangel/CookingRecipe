@@ -1,0 +1,143 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-pressure-cooker-salt-baked-chicken-drumsticks",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 1.5,
+  "videoLink": "https://www.youtube.com/watch?v=Squ-JlgZcrM",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "chicken-drumstick",
+      "ingredient": "chicken-drumstick",
+      "amount": {
+        "cn": "约1000克（2只）",
+        "en": "Approx. 1000 g (2 pieces)",
+        "fr": "Env. 1000 g (2 pièces)"
+      },
+      "name": {
+        "cn": "大鸡腿",
+        "en": "Large chicken drumsticks",
+        "fr": "Grands pilons de poulet"
+      }
+    },
+    {
+      "id": "salt-baked-chicken-powder",
+      "ingredient": "salt-baked-chicken-powder",
+      "amount": {
+        "cn": "1袋；原视频未标克数",
+        "en": "1 sachet; no gram weight specified in the video",
+        "fr": "1 sachet ; poids en grammes non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐焗鸡粉（致美斋）",
+        "en": "Salt-baked chicken seasoning powder (Zhimeizhai)",
+        "fr": "Assaisonnement pour poulet cuit au sel (Zhimeizhai)"
+      }
+    },
+    {
+      "id": "oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "30克",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "植物油",
+        "en": "Vegetable oil",
+        "fr": "Huile végétale"
+      }
+    },
+    {
+      "id": "ginger",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "姜片",
+        "en": "Sliced ginger",
+        "fr": "Tranches de gingembre"
+      }
+    },
+    {
+      "id": "scallion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "小葱",
+        "en": "Scallions",
+        "fr": "Cébette"
+      }
+    },
+    {
+      "id": "water",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "开水（烫皮用）",
+        "en": "Boiling water (for scalding skin)",
+        "fr": "Eau bouillante (pour ébouillanter la peau)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "电压力锅版盐焗鸡腿（手撕鸡）",
+      "steps": [
+        "大鸡腿冲洗干净，用开水烫一下鸡皮。",
+        "碗中将1袋致美斋盐焗鸡粉与30克植物油混合，均匀涂抹在鸡腿上，冷藏腌制一夜。",
+        "电压力锅底铺上姜片和小葱，鸡皮朝上放入腌好的鸡腿，并倒入剩余腌料。",
+        "选择鸡鸭肉模式压约40分钟，时间到后先排气再开盖。",
+        "可直接整只食用，或将鸡肉撕碎，浇上锅中鸡汁（也可加少许油泼辣子与葱花拌匀）享用。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "致美斋盐焗鸡粉不含姜黄粉，成色较素但沙姜风味浓郁；直接用整袋腌制省去二次拌料，已足够入味。",
+        "日常食用推荐电压力锅做大鸡腿，比电压力锅整鸡的鸡胸部位更嫩滑入味，且不会因高压造成整鸡外皮破损。撕鸡后可淋入原锅鸡汤，按喜好加少许油泼辣子和小葱花拌匀作手撕鸡。"
+      ]
+    },
+    "en": {
+      "title": "Electric Pressure Cooker Salt-Baked Chicken Drumsticks",
+      "steps": [
+        "Rinse the large chicken drumsticks and scald the skin with boiling water.",
+        "Mix 1 sachet Zhimeizhai salt-baked chicken powder with 30 g vegetable oil, coat the drumsticks evenly, and refrigerate overnight to marinate.",
+        "Line the bottom of an electric pressure cooker with sliced ginger and scallions, place the drumsticks skin-side up, and pour in any remaining marinade.",
+        "Cook on the poultry/chicken-duck setting for about 40 minutes, then release the pressure before opening.",
+        "Serve whole, or shred the meat and spoon over the cooking juices (optionally tossing with chili oil and chopped scallions)."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Zhimeizhai salt-baked chicken powder contains no turmeric, so the color is milder while its sand-ginger aroma is prominent; using a full sachet directly seasons the chicken well without extra mixing.",
+        "For everyday meals, drumsticks in an electric pressure cooker are more tender and flavorful than a whole chicken (whose breast meat is drier and skin can split under pressure). Optionally toss shredded meat with cooking juices, chili oil, and chopped scallions."
+      ]
+    },
+    "fr": {
+      "title": "Pilons de poulet façon cuit au sel à l’autocuiseur électrique",
+      "steps": [
+        "Rincez les grands pilons de poulet et ébouillantez la peau à l’eau bouillante.",
+        "Mélangez 1 sachet d’assaisonnement Zhimeizhai pour poulet cuit au sel avec 30 g d’huile végétale, enduisez-en les pilons et laissez mariner une nuit au réfrigérateur.",
+        "Tapissez le fond de l’autocuiseur électrique de tranches de gingembre et de cébette, déposez les pilons peau vers le haut et versez le reste de marinade.",
+        "Lancez le programme volaille pendant environ 40 minutes, puis relâchez la pression avant d’ouvrir.",
+        "Servez tels quels ou effilochés, arrosés de jus de cuisson (avec, en option, un peu d’huile pimentée et de cébette ciselée)."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "L’assaisonnement Zhimeizhai ne contient pas de curcuma : la couleur est plus discrète mais le parfum de gingembre des sables est bien marqué ; utiliser un sachet entier assaisonne suffisamment la viande sans sauce d’appoint.",
+        "Au quotidien, les pilons à l’autocuiseur électrique sont plus tendres et savoureux qu’un poulet entier (dont le blanc reste plus sec et dont la peau peut se fendre sous pression). Vous pouvez effilocher la chair avec le jus, de l’huile pimentée et de la cébette."
+      ]
+    }
+  }
+}

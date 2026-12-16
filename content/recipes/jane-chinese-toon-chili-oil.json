@@ -1,0 +1,114 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-chinese-toon-chili-oil",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 1.5,
+  "videoLink": "https://www.youtube.com/watch?v=76KKdQ921BU",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "chinese-toon",
+      "ingredient": "chinese-toon",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "water-blanch",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（焯水及过凉用）",
+        "en": "Water (for blanching and cooling)",
+        "fr": "Eau (pour blanchir et refroidir)"
+      }
+    },
+    {
+      "id": "chili-powder",
+      "ingredient": "chili-powder",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "辣椒面（粗细搭配）",
+        "en": "Chili powder (coarse and fine mix)",
+        "fr": "Piment en poudre (mélange gros et fin)"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "香椿辣子",
+      "steps": [
+        "将香椿后端的硬梗切掉一点，清洗干净。",
+        "锅中烧开水，下入香椿焯水约半分钟，待叶片变绿后捞出，去除部分亚硝酸盐并激发浓郁香味。",
+        "将焯好水的香椿放入凉水中过凉，随后捞出沥干，切碎或用料理机打成小碎末。",
+        "碗中放入香椿碎，加入粗细搭配的辣椒面和少许盐。",
+        "另起小锅烧热油至210℃左右，泼入碗中并拌匀，即成香椿辣子。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "香椿焯水可去除部分亚硝酸盐，同时能激发出更浓郁的香椿香气。",
+        "百搭调味酱，特别适合拌面或夹热蒸馍食用。"
+      ]
+    },
+    "en": {
+      "title": "Chinese Toon Chili Oil",
+      "steps": [
+        "Trim off the tough woody ends of the Chinese toon stems and wash thoroughly.",
+        "Bring a pot of water to a boil, blanch the Chinese toon for about 30 seconds until it turns bright green, then remove to reduce nitrites and intensify its aroma.",
+        "Plunge the blanched Chinese toon into cold water to cool, drain well, and finely chop by hand or pulse in a food processor into small bits.",
+        "Place the chopped Chinese toon in a heatproof bowl and add a mix of coarse and fine chili powder along with a little salt.",
+        "Heat cooking oil in a small pan to around 210°C, pour the hot oil over the mixture, and stir well to combine."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Blanching the Chinese toon removes part of the nitrites and brings out a stronger aroma.",
+        "Very versatile condiment—especially good tossed with noodles or tucked into hot steamed buns."
+      ]
+    },
+    "fr": {
+      "title": "Huile pimentée aux pousses de cédrèle de Chine",
+      "steps": [
+        "Couper légèrement les tiges dures à la base des pousses de cédrèle de Chine et bien les laver.",
+        "Porter une casserole d’eau à ébullition, blanchir les pousses environ 30 secondes jusqu’à ce qu’elles deviennent vert vif, puis les retirer pour réduire les nitrites et exalter leur arôme.",
+        "Les rafraîchir dans de l’eau froide, bien les égoutter puis les hacher finement au couteau ou au mixeur.",
+        "Mettre les pousses hachées dans un bol résistant à la chaleur avec un mélange de piment en poudre gros et fin et un peu de sel.",
+        "Faire chauffer l’huile dans une petite casserole à environ 210 °C, la verser sur la préparation et bien mélanger."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Blanchir les pousses de cédrèle de Chine réduit une partie des nitrites tout en révélant davantage leur parfum.",
+        "Un condiment très polyvalent, idéal avec des nouilles ou garni dans des petits pains vapeur bien chauds."
+      ]
+    }
+  }
+}

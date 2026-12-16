@@ -1,0 +1,296 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-suancai-braised-noodles",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=PT6Aq1BZq8A",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "pickled-cabbage",
+      "ingredient": "pickled-mustard-greens",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "榆园酸菜（攥干后）",
+        "en": "Chinese pickled cabbage (squeezed dry)",
+        "fr": "Chou chinois fermenté (essoré)"
+      }
+    },
+    {
+      "id": "pork-belly",
+      "ingredient": "pork-belly",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "去皮五花肉（偏肥，切丝）",
+        "en": "Skinless pork belly (fattier cut, shredded)",
+        "fr": "Poitrine de porc sans couenne (assez grasse, émincée)"
+      }
+    },
+    {
+      "id": "noodles",
+      "ingredient": "noodles",
+      "amount": {
+        "cn": "300g",
+        "en": "300g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "手擀面（湿面条）",
+        "en": "Fresh hand-rolled noodles",
+        "fr": "Nouilles fraîches faites à la main"
+      }
+    },
+    {
+      "id": "scallion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "大葱",
+        "en": "Scallion",
+        "fr": "Ciboule"
+      }
+    },
+    {
+      "id": "ginger",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "生姜",
+        "en": "Fresh ginger",
+        "fr": "Gingembre frais"
+      }
+    },
+    {
+      "id": "garlic-aromatics",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "大蒜（爆香用）",
+        "en": "Garlic (for aromatics)",
+        "fr": "Ail (pour faire revenir)"
+      }
+    },
+    {
+      "id": "dried-chili",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "干辣椒",
+        "en": "Dried chili peppers",
+        "fr": "Piments séchés"
+      }
+    },
+    {
+      "id": "garlic-garnish",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "蒜末（出锅用）",
+        "en": "Minced garlic (for finishing)",
+        "fr": "Ail haché (pour la finition)"
+      }
+    },
+    {
+      "id": "cilantro",
+      "ingredient": "cilantro",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "cooking-wine",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "料酒（料汁用）",
+        "en": "Cooking wine (for sauce)",
+        "fr": "Vin de cuisine (pour la sauce)"
+      }
+    },
+    {
+      "id": "light-soy-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "15g",
+        "en": "15g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "生抽（料汁用）",
+        "en": "Light soy sauce (for sauce)",
+        "fr": "Sauce soja claire (pour la sauce)"
+      }
+    },
+    {
+      "id": "dark-soy-sauce",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "老抽（料汁用）",
+        "en": "Dark soy sauce (for sauce)",
+        "fr": "Sauce soja foncée (pour la sauce)"
+      }
+    },
+    {
+      "id": "oyster-sauce",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "蚝油（料汁用）",
+        "en": "Oyster sauce (for sauce)",
+        "fr": "Sauce huître (pour la sauce)"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "3g",
+        "en": "3g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "糖（料汁用）",
+        "en": "Sugar (for sauce)",
+        "fr": "Sucre (pour la sauce)"
+      }
+    },
+    {
+      "id": "oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（稍微多一些）",
+        "en": "Cooking oil (generous amount)",
+        "fr": "Huile de cuisson (en quantité généreuse)"
+      }
+    },
+    {
+      "id": "water",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（没过肉菜即可）",
+        "en": "Water (just enough to cover meat and cabbage)",
+        "fr": "Eau (juste assez pour couvrir la viande et le chou)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "酸菜焖面",
+      "steps": [
+        "去皮五花肉（选偏肥的）切丝；酸菜稍微攥干水分（若特别酸可先淘洗再攥干）；大葱、生姜、大蒜和干辣椒备好，另将蒜末和香菜切碎；将料酒、生抽、老抽、蚝油和糖调成料汁备用。",
+        "起锅烧油，油量稍微多一些（酸菜吃油），下入大葱、生姜、大蒜和干辣椒爆香。",
+        "加入五花肉丝大火煸炒，使肉与香料充分融合，炒至边缘微焦、肥油基本煸出。",
+        "倒入酸菜继续大火煸炒，用煸出的猪油把酸菜炒至将油完全吸收、表面微干。",
+        "淋入调好的料汁（并按需加盐调味），大火煸炒几下后，倒入刚好没过肉和酸菜的清水，大火烧开。",
+        "为防粘锅或干烧，先盛出一小碗汤汁备用；将手擀面均匀铺在菜肉上方，周围留出空隙以便观察水量，转小火盖盖焖煮10分钟，中途如汤汁不足可沿锅边补入预留汤汁。",
+        "时间到后关火，将面条与底下的酸菜、五花肉拌匀，撒上蒜末和香菜再次拌匀即可出锅。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "酸菜如果特别酸，可以先淘洗一下再攥干；调料汁和酸菜本身都有咸度，盐按口味适量调节。",
+        "焖制过程中注意锅边水量，水太少容易糊底，水太多（尤其是圆面条）容易发粘；水量合适成品干香不糊。",
+        "当天吃不完的话，第二天上锅蒸热再吃口感依然很好。"
+      ]
+    },
+    "en": {
+      "title": "Braised Noodles with Pickled Cabbage and Pork Belly",
+      "steps": [
+        "Remove the skin from a fattier cut of pork belly and slice it into shreds. Squeeze excess liquid from the pickled cabbage (rinse first if overly sour, then squeeze dry). Prep the scallion, ginger, whole garlic cloves, and dried chilies; mince the finishing garlic and chop the cilantro. Stir together the cooking wine, light soy sauce, dark soy sauce, oyster sauce, and sugar to make the sauce.",
+        "Heat a generous amount of cooking oil in a wok or pot (pickled cabbage absorbs plenty of oil). Add the scallion, ginger, garlic cloves, and dried chilies and stir-fry until fragrant.",
+        "Add the shredded pork belly and stir-fry over high heat so the flavors infuse, cooking until the edges lightly brown and the fat renders out.",
+        "Add the squeezed-dry pickled cabbage and continue stir-frying over high heat in the rendered pork fat until the cabbage absorbs all the oil and turns slightly dry.",
+        "Pour in the prepared sauce (and season with salt to taste) and toss briefly over high heat. Add just enough water to submerge the pork and pickled cabbage, and bring to a boil over high heat.",
+        "Ladle out a small portion of broth to keep in reserve. Spread the fresh hand-rolled noodles evenly over the meat and cabbage, leaving a small gap around the edges to prevent sticking and monitor the liquid level. Cover, reduce to low heat, and braise for 10 minutes, adding reserved broth along the edge midway if needed.",
+        "Turn off the heat when time is up. Toss the noodles thoroughly with the pickled cabbage and pork belly underneath, then scatter in the minced garlic and cilantro, toss once more, and serve."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "If the pickled cabbage is very sour, rinse it lightly with water and squeeze dry again before cooking; adjust salt carefully since the pickled cabbage, soy sauces, and oyster sauce already add salinity.",
+        "Watch the liquid level around the edges while braising: unlike green beans, pickled cabbage softens down and can scorch if too dry, while excess water makes the noodles gummy—especially round noodles.",
+        "Leftovers reheat very well by steaming the next day."
+      ]
+    },
+    "fr": {
+      "title": "Nouilles braisées au chou fermenté et à la poitrine de porc",
+      "steps": [
+        "Retirez la couenne d’une poitrine de porc assez grasse et émincez-la en filaments. Essorez bien le chou chinois fermenté (rincez-le d’abord s’il est très acide, puis essorez-le). Préparez la ciboule, le gingembre, les gousses d’ail et les piments séchés ; hachez finement l’ail de finition et ciselez la coriandre. Mélangez le vin de cuisine, la sauce soja claire, la sauce soja foncée, la sauce huître et le sucre pour préparer la sauce.",
+        "Faites chauffer une quantité généreuse d’huile dans un wok (le chou fermenté absorbe beaucoup d’huile). Ajoutez la ciboule, le gingembre, les gousses d’ail et les piments séchés, et faites revenir jusqu’à ce qu’ils soient parfumés.",
+        "Ajoutez la poitrine de porc émincée et faites sauter à feu vif pour bien imprégner les arômes, jusqu’à ce que les bords dorent légèrement et que le gras fonde.",
+        "Incorporez le chou fermenté essoré et poursuivez la cuisson à feu vif dans la graisse de porc fondue jusqu’à ce que le chou ait absorbé toute l’huile et paraisse légèrement sec.",
+        "Versez la sauce préparée (ajustez en sel si besoin) et faites sauter brièvement à feu vif. Ajoutez juste assez d’eau pour couvrir la viande et le chou, puis portez à ébullition à feu vif.",
+        "Prélevez une petite louche de bouillon en réserve par précaution. Répartissez les nouilles fraîches par-dessus en laissant un léger espace sur les bords pour éviter qu’elles n’attachent et pour surveiller le niveau de liquide. Couvrez, baissez à feu doux et laissez mijoter 10 minutes, en ajoutant un peu de bouillon réservé sur les bords à mi-cuisson si nécessaire.",
+        "Coupez le feu en fin de cuisson. Mélangez bien les nouilles avec le chou fermenté et le porc en dessous, parsemez d’ail haché et de coriandre, mélangez de nouveau et servez."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Si le chou fermenté est très acide, rincez-le légèrement à l’eau puis essorez-le de nouveau ; dosez le sel avec modération car le chou fermenté, les sauces soja et la sauce huître apportent déjà du sel.",
+        "Surveillez bien le niveau de liquide sur les bords pendant la cuisson à l’étouffée : s’il n’y a pas assez d’eau, le fond accroche, et s’il y en a trop (surtout avec des nouilles rondes), le plat devient pâteux.",
+        "Les restes se réchauffent très bien à la vapeur le lendemain."
+      ]
+    }
+  }
+}

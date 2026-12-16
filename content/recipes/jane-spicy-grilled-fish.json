@@ -1,0 +1,580 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-spicy-grilled-fish",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=PcbkHU2KU2M",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "snakehead-fish",
+      "ingredient": "snakehead-fish",
+      "amount": {
+        "cn": "1条",
+        "en": "1 whole fish",
+        "fr": "1 poisson entier"
+      }
+    },
+    {
+      "id": "scallion-marinade",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "葱（葱姜汁腌鱼用）",
+        "en": "Scallion (for scallion-ginger marinade juice)",
+        "fr": "Ciboule (pour le jus de marinade)"
+      }
+    },
+    {
+      "id": "ginger-marinade",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "生姜（葱姜汁腌鱼用）",
+        "en": "Ginger (for scallion-ginger marinade juice)",
+        "fr": "Gingembre (pour le jus de marinade)"
+      }
+    },
+    {
+      "id": "water-marinade",
+      "ingredient": "water",
+      "amount": {
+        "cn": "200g",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "清水（葱姜汁腌鱼用）",
+        "en": "Water (for scallion-ginger marinade juice)",
+        "fr": "Eau (pour le jus de marinade)"
+      }
+    },
+    {
+      "id": "cooking-wine-marinade",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "料酒（腌鱼用）",
+        "en": "Cooking wine (for marinating fish)",
+        "fr": "Vin de cuisine (pour mariner le poisson)"
+      }
+    },
+    {
+      "id": "salt-marinade",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "盐（腌鱼用）",
+        "en": "Salt (for marinating fish)",
+        "fr": "Sel (pour mariner le poisson)"
+      }
+    },
+    {
+      "id": "flour-coating",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "面粉（拍粉煎鱼用）",
+        "en": "Flour (for dusting fish before frying)",
+        "fr": "Farine (pour fariner le poisson avant friture)"
+      }
+    },
+    {
+      "id": "oil-frying",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（煎炸鱼用）",
+        "en": "Oil (for pan-frying fish)",
+        "fr": "Huile (pour frire le poisson)"
+      }
+    },
+    {
+      "id": "gongcai",
+      "ingredient": "gongcai",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "potato",
+      "ingredient": "potato",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "bamboo-shoot",
+      "ingredient": "bamboo-shoot",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "春笋",
+        "en": "Spring bamboo shoots",
+        "fr": "Pousses de bambou de printemps"
+      }
+    },
+    {
+      "id": "tofu-skin",
+      "ingredient": "tofu-skin",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "豆腐皮",
+        "en": "Tofu skin",
+        "fr": "Feuille de tofu"
+      }
+    },
+    {
+      "id": "quail-egg",
+      "ingredient": "quail-egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "wood-ear-mushroom",
+      "ingredient": "wood-ear-mushroom",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "konjac-noodles",
+      "ingredient": "konjac-noodles",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "oil-base",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（炒底料用）",
+        "en": "Oil (for stir-frying soup base)",
+        "fr": "Huile (pour faire revenir la base)"
+      }
+    },
+    {
+      "id": "scallion-base",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "葱（炒底料用）",
+        "en": "Scallion (for soup base)",
+        "fr": "Ciboule (pour la base du bouillon)"
+      }
+    },
+    {
+      "id": "ginger-base",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "姜（炒底料用）",
+        "en": "Ginger (for soup base)",
+        "fr": "Gingembre (pour la base du bouillon)"
+      }
+    },
+    {
+      "id": "garlic-base",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "蒜（炒底料用）",
+        "en": "Garlic (for soup base)",
+        "fr": "Ail (pour la base du bouillon)"
+      }
+    },
+    {
+      "id": "doubanjiang",
+      "ingredient": "doubanjiang",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "yellow-bean-paste",
+      "ingredient": "yellow-bean-paste",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "beer",
+      "ingredient": "beer",
+      "amount": {
+        "cn": "1罐（约300多克）",
+        "en": "1 can (approx. 300+ g)",
+        "fr": "1 canette (environ 300+ g)"
+      }
+    },
+    {
+      "id": "water-broth",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（汤底用）",
+        "en": "Water (for broth)",
+        "fr": "Eau (pour le bouillon)"
+      }
+    },
+    {
+      "id": "cooking-wine-base",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "料酒（汤底调味用）",
+        "en": "Cooking wine (for soup base)",
+        "fr": "Vin de cuisine (pour le bouillon)"
+      }
+    },
+    {
+      "id": "soy-sauce",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      }
+    },
+    {
+      "id": "oyster-sauce",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "白糖",
+        "en": "White sugar",
+        "fr": "Sucre blanc"
+      }
+    },
+    {
+      "id": "white-pepper",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "3g",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "白胡椒粉",
+        "en": "White pepper powder",
+        "fr": "Poivre blanc moulu"
+      }
+    },
+    {
+      "id": "cumin",
+      "ingredient": "cumin",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "孜然粉",
+        "en": "Ground cumin",
+        "fr": "Cumin moulu"
+      }
+    },
+    {
+      "id": "chili-powder",
+      "ingredient": "chili-powder",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "细辣椒面",
+        "en": "Fine chili powder",
+        "fr": "Piment fin en poudre"
+      }
+    },
+    {
+      "id": "pickled-chili",
+      "ingredient": "pickled-chili",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      }
+    },
+    {
+      "id": "msg",
+      "ingredient": "msg",
+      "amount": {
+        "cn": "4g",
+        "en": "4 g",
+        "fr": "4 g"
+      }
+    },
+    {
+      "id": "onion",
+      "ingredient": "onion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "celery",
+      "ingredient": "celery",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "西芹",
+        "en": "Celery",
+        "fr": "Céleri branche"
+      }
+    },
+    {
+      "id": "sesame-seeds",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白芝麻",
+        "en": "White sesame seeds",
+        "fr": "Graines de sésame blanc"
+      }
+    },
+    {
+      "id": "cilantro",
+      "ingredient": "cilantro",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "oil-topping",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "油（最后泼油用）",
+        "en": "Oil (for final hot-oil pour)",
+        "fr": "Huile (pour l’arrosage final)"
+      }
+    },
+    {
+      "id": "green-chili-pepper",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "2根",
+        "en": "2 whole",
+        "fr": "2 pièces"
+      },
+      "name": {
+        "cn": "青线椒",
+        "en": "Green finger chilies",
+        "fr": "Piments verts longs"
+      }
+    },
+    {
+      "id": "red-chili-pepper",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "2根",
+        "en": "2 whole",
+        "fr": "2 pièces"
+      },
+      "name": {
+        "cn": "红线椒",
+        "en": "Red finger chilies",
+        "fr": "Piments rouges longs"
+      }
+    },
+    {
+      "id": "dried-chili-segments",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "干辣椒段",
+        "en": "Dried chili segments",
+        "fr": "Piments secs en tronçons"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      }
+    },
+    {
+      "id": "green-sichuan-peppercorn",
+      "ingredient": "green-sichuan-peppercorn",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "香辣烤鱼",
+      "steps": [
+        "将黑鱼剖成三段（若鱼不大也可整条片开），在鱼肉两面打上一字花刀。",
+        "葱50g、生姜30g与清水200g放入料理机打碎后过滤出葱姜汁；用葱姜汁、料酒30g和盐5g抹匀鱼肉，放入冰箱腌制1小时（中途可翻面）。",
+        "腌好的鱼肉取出用厨房纸吸干表面水分，再拍上一层薄面粉。",
+        "锅中烧油至六成热（约180℃），下入鱼肉大火煎炸；待需翻面时先转最小火再翻面，煎至两面金黄后捞出备用。",
+        "另起锅烧油，下入葱30g、姜20g、蒜30g煸炒至微黄出香，转小火加入豆瓣酱50g和黄豆酱50g炒出红油（约2分钟）。",
+        "倒入1罐啤酒并加适量清水，大火烧开后加入料酒30g、酱油30g、蚝油20g、白糖10g、白胡椒粉3g、孜然粉5g、细辣椒面10g、泡椒50g及味精4g（可选）调味。",
+        "煮开尝味后，放入贡菜、土豆、春笋、豆腐皮、鹌鹑蛋、木耳、魔芋丝等配菜（可根据耐煮程度先后下锅），再放入煎好的鱼块；若汤汁不够可补加适量开水。",
+        "再次烧开后依鱼的大小转小火炖煮15–20分钟至熟透入味，撒入洋葱和西芹再煮1–2分钟，最后撒上白芝麻与香菜。",
+        "另起锅烧油，下入青线椒和红线椒煸炒出香味，待油温升至180℃时关火，迅速下入干辣椒段20g、花椒10g和麻椒10g炸至变色，立刻连油带料泼在鱼身上即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "黑鱼肉较厚时冰箱腌制1小时，中途可翻面；若鱼肉较薄可腌半小时。盐可提前入底味，不可省略。",
+        "啤酒最多加1罐（约300多克），加多会使汤底发苦；没有啤酒也可直接用清水代替。",
+        "配菜也可按喜好加入莲藕、金针菇或宽粉等；需要焯水的配菜可提前焯一下再入锅。",
+        "此做法为无烤鱼锅的改良版；若家中有烤鱼锅，可在煮配菜和鱼时转入烤鱼锅中小火加热，最后同时泼上热油即可。"
+      ]
+    },
+    "en": {
+      "title": "Spicy Grilled Fish (Kaoyu)",
+      "steps": [
+        "Cut the cleaned snakehead fish into 3 large pieces (or butterfly the whole fish if smaller), then score both sides with parallel cuts.",
+        "Blend 50 g scallion, 30 g ginger, and 200 g water, then strain to get scallion-ginger juice. Rub evenly over the fish with 30 g cooking wine and 5 g salt, and refrigerate to marinate for 1 hour, flipping halfway.",
+        "Remove the marinated fish, pat thoroughly dry with paper towels, and dust lightly with a thin coat of flour.",
+        "Heat oil in a pan to 180°C and pan-fry the fish over high heat; lower the heat to minimum before flipping so it doesn’t splatter, and fry until golden brown on both sides. Drain and set aside.",
+        "In a clean wok or pot, heat oil and sauté 30 g scallion, 20 g ginger, and 30 g garlic until lightly golden and fragrant. Lower the heat, add 50 g doubanjiang and 50 g yellow bean paste, and stir-fry for about 2 minutes until red oil separates.",
+        "Pour in 1 can of beer and add water as needed. Bring to a boil over high heat, then season with 30 g cooking wine, 30 g soy sauce, 20 g oyster sauce, 10 g white sugar, 3 g white pepper powder, 5 g ground cumin, 10 g fine chili powder, 50 g pickled chilies, and 4 g MSG (optional).",
+        "Bring to a boil and taste the broth, then add the gongcai, potato, spring bamboo shoots, tofu skin, quail eggs, wood ear mushrooms, and konjac noodles (staggering by cooking time if desired). Nest in the fried fish, topping up with boiling water if needed.",
+        "Bring back to a boil, reduce to low heat, and simmer for 15–20 minutes depending on fish thickness. Scatter in onion and celery, simmer 1–2 minutes more, and finish with white sesame seeds and cilantro.",
+        "In a small pan, heat oil and sauté the green and red finger chilies until fragrant. Once the oil reaches 180°C, turn off the heat, add 20 g dried chili segments, 10 g red Sichuan peppercorns, and 10 g green Sichuan peppercorns until fragrant and darkened slightly, then immediately pour sizzling over the fish."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Marinate thicker fish for 1 hour in the fridge (flipping halfway), or 30 minutes for thinner fillets; the salt in the marinade is essential for base seasoning.",
+        "Use at most 1 can of beer (approx. 300+ g)—adding too much will turn the broth bitter. Water can substitute if you don’t have beer.",
+        "Optional vegetables such as lotus root, enoki mushrooms, or wide glass noodles work well too; pre-blanch any vegetables that require it.",
+        "This version is adapted for cooking without a tabletop grilled-fish pan. If you have a heated grilled-fish pan, simmer the vegetables and fish directly in it and finish with the sizzling chili oil."
+      ]
+    },
+    "fr": {
+      "title": "Poisson grillé épicé à la sichuanaise (Kaoyu)",
+      "steps": [
+        "Couper le poisson tête-de-serpent vidé en trois tronçons (ou l’ouvrir en portefeuille s’il est plus petit), puis inciser les deux faces en entailles parallèles.",
+        "Mixer 50 g de ciboule, 30 g de gingembre et 200 g d’eau puis filtrer. Badigeonner le poisson de ce jus avec 30 g de vin de cuisine et 5 g de sel, et laisser mariner 1 heure au réfrigérateur en le retournant à mi-parcours.",
+        "Sortir le poisson, bien l’éponger avec du papier absorbant et le fariner légèrement.",
+        "Chauffer de l’huile à 180 °C et saisir le poisson à feu vif ; baisser le feu au minimum au moment de retourner pour éviter les projections, et dorer les deux faces. Réserver.",
+        "Dans un wok propre avec un peu d’huile, faire revenir 30 g de ciboule, 20 g de gingembre et 30 g d’ail jusqu’à légère coloration. Baisser le feu, ajouter 50 g de doubanjiang et 50 g de pâte de soja jaune, et faire revenir environ 2 minutes jusqu’à ce que l’huile rouge ressorte.",
+        "Verser 1 canette de bière et compléter avec de l’eau. Porter à ébullition à feu vif puis assaisonner avec 30 g de vin de cuisine, 30 g de sauce soja, 20 g de sauce huître, 10 g de sucre blanc, 3 g de poivre blanc moulu, 5 g de cumin moulu, 10 g de piment fin en poudre, 50 g de piments marinés et 4 g de glutamate (facultatif).",
+        "Goûter le bouillon, ajouter les garnitures (gongcai, pomme de terre, pousses de bambou, feuille de tofu, œufs de caille, champignons noirs, vermicelles de konjac) selon leur temps de cuisson, puis déposer le poisson frit ; rajouter un peu d’eau bouillante si nécessaire.",
+        "Reporter à ébullition, baisser à feu doux et laisser mijoter 15 à 20 minutes. Ajouter l’oignon et le céleri, cuire encore 1 à 2 minutes, puis parsemer de graines de sésame blanc et de coriandre.",
+        "Dans une petite poêle, faire revenir les piments verts et rouges longs dans de l’huile. À 180 °C, couper le feu, jeter 20 g de piments secs en tronçons, 10 g de poivre du Sichuan rouge et 10 g de poivre du Sichuan vert jusqu’à ce qu’ils brunissent légèrement, puis arroser aussitôt le poisson avec cette huile brûlante."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Faire mariner le poisson 1 heure au réfrigérateur en le retournant à mi-temps (30 minutes s’il est fin) ; le sel dans la marinade est indispensable pour assaisonner la chair à cœur.",
+        "Ne pas dépasser 1 canette de bière (environ 300+ g), sans quoi le bouillon deviendrait amer ; on peut la remplacer simplement par de l’eau.",
+        "On peut également ajouter des rondelles de racine de lotus, des champignons enoki ou des nouilles larges ; blanchir au préalable les légumes qui le nécessitent.",
+        "Recette adaptée sans plat chauffant spécial poisson grillé. Si vous disposez d’un plat chauffant à kaoyu, poursuivez le mijotage directement dedans avant de verser l’huile pimentée."
+      ]
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-butter-longjing-spiral-pastry",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 4,
+  "videoLink": "https://www.youtube.com/watch?v=UDefmb2TBnA",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "salted-egg-yolk-filling",
+      "ingredient": "salted-egg-yolk",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "生咸鸭蛋黄（去白膜，每份配方需 10 个）",
+        "en": "Raw salted duck egg yolks (membrane removed; 10 yolks per batch)",
+        "fr": "Jaunes d'œufs de cane salés crus (membrane retirée ; 10 pièces par fournée)"
+      }
+    },
+    {
+      "id": "white-liquor-filling",
+      "ingredient": "white-liquor",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "高度白酒（喷洒蛋黄去腥）",
+        "en": "High-proof baijiu (sprayed on yolks to remove odor)",
+        "fr": "Baijiu fort (vaporisé sur les jaunes)"
+      }
+    },
+    {
+      "id": "lotus-paste-filling",
+      "ingredient": "white-bean-lotus-paste",
+      "amount": {
+        "cn": "500 g",
+        "en": "500 g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "低糖白莲蓉馅（制龙井茶馅）",
+        "en": "Low-sugar white lotus seed paste (for Longjing tea filling)",
+        "fr": "Pâte de lotus blanche allégée en sucre (pour garniture au thé Longjing)"
+      }
+    },
+    {
+      "id": "longjing-tea-powder-filling",
+      "ingredient": "longjing-tea-powder",
+      "amount": {
+        "cn": "10 g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "龙井茶粉（制龙井茶馅）",
+        "en": "Longjing tea powder (for Longjing tea filling)",
+        "fr": "Poudre de thé Longjing (pour garniture)"
+      }
+    },
+    {
+      "id": "flour-water-oil-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "110 g",
+        "en": "110 g",
+        "fr": "110 g"
+      },
+      "name": {
+        "cn": "中筋面粉（水油皮）",
+        "en": "All-purpose flour (water-oil dough)",
+        "fr": "Farine T55 (pâte détrempée)"
+      }
+    },
+    {
+      "id": "sugar-water-oil-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "20 g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "细砂糖（水油皮）",
+        "en": "Caster sugar (water-oil dough)",
+        "fr": "Sucre fin (pâte détrempée)"
+      }
+    },
+    {
+      "id": "butter-water-oil-dough",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "48 g",
+        "en": "48 g",
+        "fr": "48 g"
+      },
+      "name": {
+        "cn": "黄油（水油皮，软化）",
+        "en": "Butter (water-oil dough, softened)",
+        "fr": "Beurre (pâte détrempée, ramolli)"
+      }
+    },
+    {
+      "id": "water-water-oil-dough",
+      "ingredient": "water",
+      "amount": {
+        "cn": "45 g",
+        "en": "45 g",
+        "fr": "45 g"
+      },
+      "name": {
+        "cn": "开水（水油皮）",
+        "en": "Boiling water (water-oil dough)",
+        "fr": "Eau bouillante (pâte détrempée)"
+      }
+    },
+    {
+      "id": "cake-flour-oil-pastry",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "90 g",
+        "en": "90 g",
+        "fr": "90 g"
+      },
+      "name": {
+        "cn": "低筋面粉（油酥）",
+        "en": "Cake flour (oil pastry)",
+        "fr": "Farine T45 (pâte à l'huile / beurre manié)"
+      }
+    },
+    {
+      "id": "butter-oil-pastry",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "60 g",
+        "en": "60 g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "黄油（油酥，软化）",
+        "en": "Butter (oil pastry, softened)",
+        "fr": "Beurre (pâte à l'huile, ramolli)"
+      }
+    },
+    {
+      "id": "longjing-tea-powder-oil-pastry",
+      "ingredient": "longjing-tea-powder",
+      "amount": {
+        "cn": "10 g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "龙井茶粉（油酥，或抹茶粉等其他色粉）",
+        "en": "Longjing tea powder (oil pastry, or matcha/other natural coloring powder)",
+        "fr": "Poudre de thé Longjing (pâte à l'huile, ou matcha/autre poudre colorante)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "黄油大包酥版龙井茶螺旋酥",
+      "steps": [
+        "准备内馅与蛋黄（00:07–01:22）：生咸鸭蛋黄去除白膜，喷高度白酒，实际温度 150°C 烤 8 分钟去腥；将 500 g 低糖白莲蓉与 10 g 龙井茶粉揉匀成龙井茶馅，取馅包入蛋黄团圆，使单颗“茶馅 + 蛋黄”总重为 45 g，准备 10 份。",
+        "制作水油皮与茶味油酥（01:39–02:12，05:37–06:00）：水油皮同蛋黄酥做法，将中筋面粉 110 g、细砂糖 20 g、软化黄油 48 g 与开水 45 g 揉成团，饧面 20 分钟。油酥则将低筋面粉 90 g、软化黄油 60 g 与龙井茶粉 10 g 混合揉成团（手温可辅助搓软至与水油皮软硬度一致）。",
+        "大包酥“四三折”开酥（06:01–07:21）：水油皮擀开包入油酥并捏紧收口，顺着长度方向擀长后先折一个四折；将四个折角划开，沿垂直反方向继续擀长，再折一个三折。再次划开四个折角，沿垂直反方向擀成长 40 cm、宽 20 cm 的面片，从上往下卷紧，滚匀成 40 cm 长条后均切成 10 个约 4 cm 宽的剂子。",
+        "螺旋整形与包馅（07:22–07:42）：将切好的剂子直接按横截面朝下压扁，擀成圆形面片。观察两面螺旋纹路，将纹路较差的一面朝上放入 45 g 龙井茶蛋黄馅，包拢收口，使纹路漂亮的一面留在外侧顶部。",
+        "烘烤（07:43–07:47）：无需刷蛋液，直接放入实际温度 180°C 的烤箱中烘烤约 30 分钟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "螺旋酥油酥因添加了 10 g 龙井茶粉（亦可替换为抹茶粉、紫苏粉等），黄油量需从原蛋黄酥的 54 g 增至 60 g 以防油酥偏干。",
+        "与蛋黄酥仅开一次三折不同，螺旋酥必须采用“先四折、再三折”的开酥方式，酥层才会细腻不发硬。",
+        "本配方可制作 10 个螺旋酥；500 g 莲蓉配 10 g 龙井茶粉制成的内馅分量充足，可与蛋黄酥共用或冷冻保存。每个内馅（莲蓉茶馅 + 蛋黄）总重约 45 g。"
+      ]
+    },
+    "en": {
+      "title": "Butter Longjing Tea Spiral Pastry",
+      "steps": [
+        "Prepare yolks and Longjing tea filling (00:07–01:22): Remove the white membrane from raw salted duck egg yolks, mist with high-proof baijiu, and bake at 150°C (actual temperature) for 8 minutes to deodorize. Knead 500 g low-sugar white lotus seed paste with 10 g Longjing tea powder until uniform, then wrap each salted yolk so each filled ball weighs 45 g (prepare 10 portions).",
+        "Make water-oil dough and tea oil pastry (01:39–02:12, 05:37–06:00): Make the water-oil dough by combining 110 g all-purpose flour, 20 g caster sugar, 48 g softened butter, and 45 g boiling water; rest covered for 20 minutes. For the oil pastry, mix 90 g cake flour, 60 g softened butter, and 10 g Longjing tea powder into a smooth dough (warm briefly with your hands if firm so its consistency matches the water-oil dough).",
+        "Laminate with a 4-fold + 3-fold (06:01–07:21): Roll out the water-oil dough, enclose the tea oil pastry inside, seal the edges, and roll lengthwise. Fold into quarters (a 4-fold), slit open the four folded corners, rotate 90 degrees, roll out again, and fold into thirds (a 3-fold). Slit the corners again, rotate 90 degrees, and roll into a 40 cm × 20 cm sheet. Roll up tightly from top to bottom into a 40 cm log and slice into 10 pieces (4 cm each).",
+        "Shape spirals and wrap (07:22–07:42): Place each cut cylinder upright on its cross-section, press flat, and roll into a round disc showing the spiral rings. Place a 45 g filling ball onto the less neat side and gather/seal the dough around it so the prettier spiral face stays on the outside top.",
+        "Bake (07:43–07:47): Without brushing any egg wash, bake at an actual oven temperature of 180°C for about 30 minutes until crisp and flaky."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Because 10 g of Longjing tea powder (or matcha/perilla powder) dries out the oil pastry, the softened butter in the oil pastry is increased from 54 g to 60 g.",
+        "Unlike the regular egg yolk pastry (which uses a single three-fold), the spiral pastry requires a four-fold followed by a three-fold so the exposed spiral layers bake up delicate instead of tough.",
+        "Yields 10 spiral pastries. The 500 g lotus paste + 10 g tea powder filling batch yields extra and can be shared with the egg yolk pastry recipe or frozen; aim for 45 g per wrapped yolk."
+      ]
+    },
+    "fr": {
+      "title": "Feuilletés spirales au beurre et thé Longjing",
+      "steps": [
+        "Préparer les jaunes et la garniture au thé Longjing (00:07–01:22) : Ôtez la membrane blanche des jaunes d'œufs de cane salés crus, vaporisez de baijiu fort et faites cuire 8 minutes à 150 °C réels. Malaxez 500 g de pâte de lotus blanche allégée avec 10 g de poudre de thé Longjing, puis enveloppez chaque jaune pour obtenir 10 boules de 45 g.",
+        "Préparer la pâte détrempée et la pâte à l'huile au thé (01:39–02:12, 05:37–06:00) : Préparez la pâte détrempée avec 110 g de farine T55, 20 g de sucre fin, 48 g de beurre ramolli et 45 g d'eau bouillante, puis laissez reposer 20 minutes. Mélangez 90 g de farine T45, 60 g de beurre ramolli et 10 g de poudre de thé Longjing pour la pâte à l'huile (assouplissez-la à la main si besoin pour égaler la texture de la pâte détrempée).",
+        "Feuilleter en pliage 4 + 3 (06:01–07:21) : Enfermez la pâte à l'huile dans la pâte détrempée étalée, soudez bien et allongez au rouleau. Réalisez d'abord un pliage en 4, incisez les quatre coins pliés, tournez d'un quart de tour, allongez à nouveau et effectuez un pliage en 3. Incisez les coins, tournez d'un quart de tour et étalez en un rectangle de 40 cm × 20 cm. Roulez serré en un boudin de 40 cm et détaillez en 10 tronçons de 4 cm.",
+        "Façonner en spirale et garnir (07:22–07:42) : Posez chaque tronçon à la verticale sur sa coupe, aplatissez et étalez au rouleau en disque pour révéler la spirale. Déposez une boule de garniture de 45 g sur la face la moins régulière et refermez de sorte que la plus belle spirale reste à l'extérieur.",
+        "Cuire (07:43–07:47) : Sans dorer à l'œuf, enfournez directement à 180 °C réels pendant environ 30 minutes jusqu'à ce que la pâte soit bien feuilletée."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "L'ajout de 10 g de poudre de thé Longjing (remplaçable par du matcha ou une autre poudre colorante) asséchant la pâte à l'huile, la quantité de beurre ramolli y est augmentée de 54 g à 60 g.",
+        "Contrairement au feuilleté classique (pliage en 3 unique), la version spirale nécessite un pliage en 4 suivi d'un pliage en 3 afin d'obtenir des strates fines et fondantes plutôt que dures.",
+        "Cette fournée donne 10 feuilletés spirales. Les 500 g de pâte de lotus avec 10 g de thé Longjing suffisent pour plus de 10 pièces et peuvent être partagés avec les feuilletés classiques ou congelés (visez 45 g par boule garnie)."
+      ]
+    }
+  }
+}

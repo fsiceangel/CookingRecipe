@@ -1,0 +1,253 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-steamed-beef-dumplings",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=2ukiW_OXEjE",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "flour-wrappers",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "200 克",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "蒸饺皮用中筋面粉",
+        "en": "All-purpose flour (for wrappers)",
+        "fr": "Farine tout usage (pour la pâte)"
+      }
+    },
+    {
+      "id": "salt-wrappers",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2 克",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "蒸饺皮用盐",
+        "en": "Salt (for wrappers)",
+        "fr": "Sel (pour la pâte)"
+      }
+    },
+    {
+      "id": "boiling-water-wrappers",
+      "ingredient": "water",
+      "amount": {
+        "cn": "110 克",
+        "en": "110 g",
+        "fr": "110 g"
+      },
+      "name": {
+        "cn": "蒸饺皮用开水",
+        "en": "Boiling water (for wrappers)",
+        "fr": "Eau bouillante (pour la pâte)"
+      }
+    },
+    {
+      "id": "beef-tenderloin",
+      "ingredient": "beef",
+      "amount": {
+        "cn": "250 克",
+        "en": "250 g",
+        "fr": "250 g"
+      },
+      "name": {
+        "cn": "牛里脊（带少许肥肉，绞成馅）",
+        "en": "Beef tenderloin (with a little fat, minced)",
+        "fr": "Filet de bœuf (avec un peu de gras, haché)"
+      }
+    },
+    {
+      "id": "salt-filling",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "3 克",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "肉馅用盐",
+        "en": "Salt (for filling)",
+        "fr": "Sel (pour la farce)"
+      }
+    },
+    {
+      "id": "sugar-filling",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "2 克",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "肉馅用糖",
+        "en": "Sugar (for filling)",
+        "fr": "Sucre (pour la farce)"
+      }
+    },
+    {
+      "id": "light-soy-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "10 克",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "生抽",
+        "en": "Light soy sauce",
+        "fr": "Sauce soja claire"
+      }
+    },
+    {
+      "id": "dark-soy-sauce",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "4 克",
+        "en": "4 g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "老抽",
+        "en": "Dark soy sauce",
+        "fr": "Sauce soja foncée"
+      }
+    },
+    {
+      "id": "sesame-oil",
+      "ingredient": "sesame-oil",
+      "amount": {
+        "cn": "5 克",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "香油",
+        "en": "Sesame oil",
+        "fr": "Huile de sésame"
+      }
+    },
+    {
+      "id": "spiced-oil-meat",
+      "ingredient": "spiced-oil",
+      "amount": {
+        "cn": "20 克",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "肉馅用香料油",
+        "en": "Spiced oil (for beef filling)",
+        "fr": "Huile parfumée aux épices (pour la farce à la viande)"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-water",
+      "ingredient": "sichuan-peppercorn-water",
+      "amount": {
+        "cn": "125 克",
+        "en": "125 g",
+        "fr": "125 g"
+      },
+      "name": {
+        "cn": "花椒水（花椒3克+开水150克泡5分钟晾凉取125克）",
+        "en": "Sichuan peppercorn water (3 g peppercorns steeped 5 min in 150 g boiling water, cooled, 125 g used)",
+        "fr": "Eau de poivre du Sichuan (3 g infusés 5 min dans 150 g d'eau bouillante, refroidie, 125 g utilisés)"
+      }
+    },
+    {
+      "id": "onion",
+      "ingredient": "onion",
+      "amount": {
+        "cn": "125 克",
+        "en": "125 g",
+        "fr": "125 g"
+      },
+      "name": {
+        "cn": "洋葱（切小丁）",
+        "en": "Onion (finely diced)",
+        "fr": "Oignon (en petits dés)"
+      }
+    },
+    {
+      "id": "spiced-oil-onion",
+      "ingredient": "spiced-oil",
+      "amount": {
+        "cn": "10 克",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "拌洋葱用香料油",
+        "en": "Spiced oil (for diced onion)",
+        "fr": "Huile parfumée aux épices (pour les oignons)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "牛肉蒸饺",
+      "steps": [
+        "制作全烫面蒸饺皮：200克中筋面粉中加入2克盐和110克开水（水量可根据面粉吸水性微调，以偏软不干为准），搅成面絮后揉成团，盖上保鲜膜醒面10分钟。",
+        "三次醒揉：取出面团简单揉几下使其表面较光滑，继续盖保鲜膜醒面10分钟；再揉一次后盖好醒面20分钟（或备馅期间一直醒着）。",
+        "准备花椒水：3克花椒洗净后用150克开水浸泡约5分钟，完全晾凉后滤出125克花椒水备用。",
+        "调制牛肉馅：250克带少许肥肉的牛里脊绞成肉馅，加入3克盐、2克糖、10克生抽、4克老抽搅打至调味吸收，再适当摔打使肉馅略微上劲。",
+        "分次打水锁汁：分多次少量加入125克花椒水，每次都搅打至完全吸收后再加下一次；水全部打入后加入5克香油和20克香料油搅打均匀，蒙上保鲜膜冷藏30分钟入味。",
+        "拌入洋葱：125克洋葱切成小丁，先用10克香料油拌匀锁水，在包制前再加入冷藏好的牛肉馅中拌匀。",
+        "下剂擀皮包制：醒好的面团搓成长约45厘米的长条，平均分成15个剂子（每个长约3厘米、重约20克），其余剂子盖保鲜膜防干；取一个剂子按扁擀成直径12–13厘米、中间厚边缘略薄的圆皮，包入适量牛肉馅捏紧收口。",
+        "大火蒸熟：水开后上锅，上汽后大火蒸约10分钟即可出锅。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "本配方可做约15个牛肉蒸饺（每个剂子约20克）。",
+        "牛肉吃水性不如猪肉，包制过程中若肉馅轻微返水属于正常现象，随时搅匀再包即可；馅料也不要塞得过多，避免油脂流出导致收口不易捏合。",
+        "不吃洋葱可替换为其他多汁蔬菜，做法相同。"
+      ]
+    },
+    "en": {
+      "title": "Steamed Beef Dumplings",
+      "steps": [
+        "Make the scalded dough: Combine 200 g all-purpose flour, 2 g salt, and 110 g boiling water (adjusting slightly so the dough is soft and not dry). Stir into shaggy flakes, knead into a dough ball, cover with plastic wrap, and rest for 10 minutes.",
+        "Rest and knead in stages: Knead the dough briefly until smoother, cover and rest 10 minutes; knead once more, cover, and rest 20 minutes (or keep resting while preparing the filling).",
+        "Steep Sichuan peppercorn water: Rinse 3 g Sichuan peppercorns, steep in 150 g boiling water for about 5 minutes, let cool completely, and measure out 125 g of the infused water.",
+        "Season the beef: Mince 250 g beef tenderloin (ideally with a little fat). Mix in 3 g salt, 2 g sugar, 10 g light soy sauce, and 4 g dark soy sauce until absorbed, then slap/knead the mixture briefly until slightly tacky.",
+        "Emulsify water and oils: Add the 125 g cooled Sichuan peppercorn water in small additions, beating until fully absorbed after each addition. Beat in 5 g sesame oil and 20 g spiced oil until completely absorbed, cover with plastic wrap, and chill in the refrigerator for 30 minutes.",
+        "Fold in the onion: Finely dice 125 g onion and toss with 10 g spiced oil to coat. Stir into the chilled beef filling right before wrapping.",
+        "Roll wrappers and pleat: Roll the rested dough into a ~45 cm rope and cut into 15 pieces (each ~3 cm long, ~20 g). Keep covered with plastic wrap. Flatten one piece at a time and roll into a 12–13 cm round wrapper (thicker in the center, thinner at the edges), add beef filling, and pleat to seal tightly.",
+        "Steam: Place over boiling water; once steam rises, steam over high heat for about 10 minutes until cooked through."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Yields about 15 steamed beef dumplings (about 20 g dough per wrapper).",
+        "Beef holds moisture less tightly than pork, so if the filling weeps slightly during wrapping, simply stir it back together before scooping; avoid overfilling so oil does not prevent the seam from sealing.",
+        "If you prefer not to use onion, substitute another juicy vegetable using the same method."
+      ]
+    },
+    "fr": {
+      "title": "Raviolis vapeur au bœuf",
+      "steps": [
+        "Préparer la pâte ébouillantée : Mélangez 200 g de farine tout usage, 2 g de sel et 110 g d'eau bouillante (ajustez légèrement pour obtenir une pâte souple et non sèche). Formez des flocons puis pétrissez en boule, filmez et laissez reposer 10 minutes.",
+        "Repos et pétrissages successifs : Pétrissez rapidement pour lisser, filmez et laissez reposer 10 minutes ; pétrissez encore une fois, filmez et laissez reposer 20 minutes (ou le temps de préparer la farce).",
+        "Infuser l'eau au poivre du Sichuan : Rincez 3 g de poivre du Sichuan, faites infuser 5 minutes dans 150 g d'eau bouillante, laissez refroidir complètement et prélevez 125 g d'eau infusée.",
+        "Assaisonner le bœuf : Hachez 250 g de filet de bœuf (avec un peu de gras). Incorporez 3 g de sel, 2 g de sucre, 10 g de sauce soja claire et 4 g de sauce soja foncée en mélangeant bien, puis battez légèrement la farce contre le bol pour lui donner du liant.",
+        "Incorporer l'eau et les huiles : Ajoutez les 125 g d'eau de poivre du Sichuan refroidie en plusieurs fois, en fouettant jusqu'à absorption complète à chaque ajout. Incorporez ensuite 5 g d'huile de sésame et 20 g d'huile parfumée aux épices jusqu'à absorption totale, filmez et réfrigérez 30 minutes.",
+        "Ajouter l'oignon : Coupez 125 g d'oignon en petits dés et enrobez-les avec 10 g d'huile parfumée aux épices. Mélangez à la farce de bœuf juste avant le façonnage.",
+        "Étaler et plier les raviolis : Roulez la pâte reposée en un boudin d'environ 45 cm et divisez en 15 pâtons (environ 3 cm et 20 g chacun), en les gardant couverts de film alimentaire. Aplatissez et étalez chaque pâton en un disque de 12–13 cm (centre plus épais, bords plus fins), garnissez de farce et plissez pour bien souder.",
+        "Cuire à la vapeur : Déposez au-dessus d'une eau bouillante et faites cuire à la vapeur à feu vif pendant environ 10 minutes à partir de la reprise de la vapeur."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Donne environ 15 raviolis vapeur au bœuf (environ 20 g de pâte par pièce).",
+        "Le bœuf retient moins l'eau que le porc : si la farce rend un peu de jus pendant le façonnage, mélangez-la simplement à nouveau avant de garnir. Évitez de trop remplir pour ne pas gêner la soudure de la pâte.",
+        "Vous pouvez remplacer l'oignon par un autre légume juteux selon la même méthode."
+      ]
+    }
+  }
+}

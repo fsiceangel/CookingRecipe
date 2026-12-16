@@ -1,0 +1,152 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-fried-chinese-toon",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=76KKdQ921BU",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "chinese-toon",
+      "ingredient": "chinese-toon",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "crispy-batter-mix",
+      "ingredient": "crispy-batter-mix",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "water-batter",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（调脆炸糊用）",
+        "en": "Water (for batter)",
+        "fr": "Eau (pour la pâte à frire)"
+      }
+    },
+    {
+      "id": "oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-powder",
+      "ingredient": "sichuan-peppercorn-powder",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "花椒面",
+        "en": "Ground Sichuan peppercorn",
+        "fr": "Poivre du Sichuan moulu"
+      }
+    },
+    {
+      "id": "chili-powder",
+      "ingredient": "chili-powder",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "cumin",
+      "ingredient": "cumin",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "孜然粉",
+        "en": "Ground cumin",
+        "fr": "Cumin moulu"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "炸香椿鱼",
+      "steps": [
+        "将香椿根部硬梗略微修剪，注意保留根部连接处使其保持一簇一簇的完整状态；焯水后沥干水分备用。",
+        "取小酥肉粉加入清水，搅拌调成流畅的酸奶状脆炸糊。",
+        "将香椿裹上脆炸糊，并在碗边轻轻抖掉多余面糊，避免挂糊过厚。",
+        "锅中烧油至160℃后转小火，下入裹好糊的香椿炸约3分钟至基本定型并略微变色。",
+        "转大火复炸约2分钟至表面金黄酥脆，捞出沥油。",
+        "趁热撒上盐、花椒面、辣椒面和孜然粉（或直接撒椒盐）拌匀即可食用。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "修剪香椿硬根时不要切掉太多，否则整簇香椿会散开，不易成束裹糊炸制。",
+        "作者实测对比了焯水与不焯水的香椿，炸出来酥脆度几乎没有区别，建议放心先焯水再炸。",
+        "出锅后也可直接撒椒盐代替盐、花椒面、辣椒面和孜然粉。"
+      ]
+    },
+    "en": {
+      "title": "Crispy Fried Chinese Toon Shoots",
+      "steps": [
+        "Lightly trim the woody base of the Chinese toon shoots without cutting off the intact cluster joint; blanch briefly, cool, and drain dry.",
+        "Whisk crispy frying batter mix with water until it reaches a smooth, pourable yogurt-like consistency.",
+        "Dip the Chinese toon clusters into the batter and shake gently against the rim of the bowl to remove excess batter so the coating stays thin.",
+        "Heat oil to 160°C, turn to low heat, and fry the battered shoots for about 3 minutes until set and slightly colored.",
+        "Raise to high heat and fry for another 2 minutes until golden and crisp, then remove and drain excess oil.",
+        "While hot, toss with salt, ground Sichuan peppercorn, chili powder, and ground cumin (or Sichuan pepper salt) and serve."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Do not trim too much off the base of the Chinese toon stems, or the shoots will fall apart instead of staying in neat clusters.",
+        "The author tested blanched versus unblanched Chinese toon and found virtually no difference in crispiness, so blanching beforehand is safe and recommended.",
+        "Alternatively, season the fried shoots with Sichuan pepper salt (jiaoyan) instead of separate salt, Sichuan peppercorn powder, chili powder, and cumin."
+      ]
+    },
+    "fr": {
+      "title": "Beignets croustillants de pousses de cédrèle de Chine",
+      "steps": [
+        "Parer légèrement la base dure des pousses de cédrèle de Chine en veillant à garder les bouquets attachés ; les blanchir brièvement, rafraîchir et bien sécher.",
+        "Délayer la préparation pour pâte à frire croustillante avec de l’eau jusqu’à obtenir une pâte fluide de la consistance d’un yaourt à boire.",
+        "Enrober les bouquets de cédrèle dans la pâte puis tapoter légèrement sur le bord du bol pour retirer l’excédent.",
+        "Faire chauffer l’huile à 160 °C, baisser à feu doux et frire les pousses environ 3 minutes jusqu’à ce que la pâte fige et prenne une légère couleur.",
+        "Monter à feu vif et frire encore 2 minutes jusqu’à ce qu’elles soient dorées et bien croustillantes, puis égoutter sur une grille.",
+        "Saupoudrer aussitôt de sel, poivre du Sichuan moulu, piment en poudre et cumin moulu, mélanger et servir chaud."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Ne pas trop couper la base des pousses de cédrèle de Chine afin que les bouquets restent entiers pendant la friture.",
+        "L’auteure a comparé les pousses blanchies et non blanchies sans constater de différence de croustillant ; il est donc conseillé de les blanchir au préalable.",
+        "On peut aussi remplacer le mélange de sel, poivre du Sichuan, piment et cumin par du sel au poivre du Sichuan (jiaoyan)."
+      ]
+    }
+  }
+}

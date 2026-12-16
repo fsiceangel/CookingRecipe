@@ -1,0 +1,205 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-strawberry-raspberry-macadamia-soft-candy",
+  "tags": [
+    "dessert"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=RNFqMSRNnxc",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "strawberry",
+      "ingredient": "strawberry",
+      "amount": {
+        "cn": "300g",
+        "en": "300 g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "草莓",
+        "en": "Strawberries",
+        "fr": "Fraises"
+      }
+    },
+    {
+      "id": "raspberry",
+      "ingredient": "raspberry",
+      "amount": {
+        "cn": "200g",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "树莓",
+        "en": "Raspberries",
+        "fr": "Framboises"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine granulated sugar",
+        "fr": "Sucre fin"
+      }
+    },
+    {
+      "id": "corn-syrup",
+      "ingredient": "corn-syrup",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "玉米糖浆",
+        "en": "Corn syrup",
+        "fr": "Sirop de maïs"
+      }
+    },
+    {
+      "id": "lemon-juice",
+      "ingredient": "lemon-juice",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "柠檬汁",
+        "en": "Lemon juice",
+        "fr": "Jus de citron"
+      }
+    },
+    {
+      "id": "tapioca-starch",
+      "ingredient": "tapioca-starch",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "木薯淀粉（淀粉水）",
+        "en": "Tapioca starch (for slurry)",
+        "fr": "Fécule de tapioca (liant)"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "玉米淀粉（淀粉水）",
+        "en": "Cornstarch (for slurry)",
+        "fr": "Fécule de maïs (liant)"
+      }
+    },
+    {
+      "id": "water",
+      "ingredient": "water",
+      "amount": {
+        "cn": "60g",
+        "en": "60 g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "水（淀粉水）",
+        "en": "Water (for slurry)",
+        "fr": "Eau (pour le liant)"
+      }
+    },
+    {
+      "id": "butter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "黄油",
+        "en": "Butter",
+        "fr": "Beurre"
+      }
+    },
+    {
+      "id": "macadamia-nuts",
+      "ingredient": "macadamia-nuts",
+      "amount": {
+        "cn": "120g",
+        "en": "120 g",
+        "fr": "120 g"
+      },
+      "name": {
+        "cn": "夏威夷果",
+        "en": "Macadamia nuts",
+        "fr": "Noix de macadamia"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "草莓树莓夏威夷软糖",
+      "steps": [
+        "草莓切块；树莓碾碎后过筛去籽，与草莓块一起放入破壁机（或料理机）打成细腻果浆。木薯淀粉、玉米淀粉与水提前拌匀成淀粉水。",
+        "将草莓树莓果浆、柠檬汁、细砂糖、玉米糖浆、拌匀的淀粉水与黄油一并放入不粘锅中，开大火一边不断搅拌一边炒制。",
+        "炒至浓稠并开始冒泡后转小火继续翻炒，其间不断将锅边刮向中间防止边缘过厚结块。",
+        "持续炒至软糖完全抱团、表面出现发白的网格状纹路后，再继续翻炒约 2 分钟即可关火（全程约 40 分钟）。",
+        "趁热倒入夏威夷果翻拌均匀后出锅，倒入垫有油纸的模具中借助油纸整平定型。",
+        "完全晾凉后揭下油纸，切成约 4 厘米 × 1 厘米的小条，按喜好包糯米纸或裹椰蓉防粘，冰箱冷藏数小时或过夜后食用风味最佳。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "本配方为少糖免测温版，突出水果酸甜平衡；木薯淀粉与玉米淀粉各半混合，兼顾 Q 弹嚼劲与柔软化口性。黄油用量极少，仅起防粘作用且不抢果香，也可换为清淡无味的植物油。",
+        "切面略微粘手属正常现象，如需防粘可裹椰蓉或包糯米纸（口感优于熟糯米粉），不建议裹细砂糖（过甜）或糖粉（冷藏易融化）。",
+        "冰箱冷藏保存，建议冷藏数小时或过夜后再吃，水果风味熟成后更浓郁、更有嚼劲。"
+      ]
+    },
+    "en": {
+      "title": "Strawberry Raspberry Macadamia Soft Candy",
+      "steps": [
+        "Cut the strawberries into chunks; mash the raspberries and strain out the seeds, then blend both together in a high-speed blender or food processor until smooth. Whisk the tapioca starch, cornstarch, and water into a slurry.",
+        "Combine the berry puree, lemon juice, fine sugar, corn syrup, starch slurry, and butter in a non-stick pan. Cook over high heat while stirring constantly.",
+        "Once thickened and bubbling, reduce to low heat and keep stirring, scraping the edges toward the center so the perimeter does not overcook or thicken unevenly.",
+        "Continue cooking until the mixture pulls together into a cohesive mass and develops whitish web-like streaks on the surface, then cook for about 2 minutes more and turn off the heat (about 40 minutes total).",
+        "Fold in the macadamia nuts while hot until evenly distributed, transfer into a parchment-lined mold, and press flat using a sheet of parchment paper.",
+        "Once completely cool, peel off the parchment and slice into strips (about 4 cm × 1 cm). Optionally wrap in edible wafer paper or toss in desiccated coconut, then refrigerate for several hours or overnight for peak flavor and chew."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "This low-sugar version requires no candy thermometer and emphasizes a bright sweet-tart balance. Equal parts tapioca starch and cornstarch balance chewiness and tenderness; the small amount of butter prevents sticking without overpowering the fruit (neutral vegetable oil can be substituted).",
+        "Slightly tacky cut edges are normal. For an anti-stick finish, wrap in edible wafer paper or coat with desiccated coconut (both taste better than toasted glutinous rice flour); avoid coating in granulated sugar (too sweet) or powdered sugar (melts in the fridge).",
+        "Store refrigerated. Let the candy chill for several hours or overnight before eating so the fruit aroma matures and the texture becomes pleasantly chewy."
+      ]
+    },
+    "fr": {
+      "title": "Pâte de Fruits Tendre Fraise-Framboise aux Noix de Macadamia",
+      "steps": [
+        "Coupez les fraises en morceaux ; écrasez les framboises et passez-les au tamis pour retirer les pépins, puis mixez les deux fruits ensemble en purée fine. Délayez la fécule de tapioca et la fécule de maïs dans l'eau.",
+        "Versez la purée de fruits, le jus de citron, le sucre fin, le sirop de maïs, le mélange de fécules et le beurre dans une poêle antiadhésive. Faites cuire à feu vif en remuant sans cesse.",
+        "Lorsque le mélange épaissit et bout, baissez à feu doux et continuez de remuer en raclant régulièrement les bords vers le centre.",
+        "Poursuivez la cuisson jusqu'à ce que la pâte se détache en boule et forme des marbrures blanchâtres en filet, puis cuisez encore environ 2 minutes avant de couper le feu (environ 40 minutes au total).",
+        "Incorporez aussitôt les noix de macadamia, versez dans un moule chemisé de papier cuisson et tassez bien à l'aide d'une feuille de papier cuisson.",
+        "Une fois complètement refroidi, retirez le papier et découpez en bâtonnets (environ 4 cm × 1 cm). Enveloppez éventuellement dans du papier azyme ou de la noix de coco râpée, puis réfrigérez quelques heures ou toute une nuit avant de déguster."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Cette version allégée en sucre ne nécessite pas de thermomètre et met l'accent sur l'équilibre acidulé. Le mélange moitié fécule de tapioca, moitié fécule de maïs donne une texture à la fois souple et mâchue. Le peu de beurre empêche d'attacher sans masquer le fruit (remplaçable par une huile neutre).",
+        "Les faces coupées restent légèrement collantes : pour éviter qu'elles n'adhèrent, enveloppez dans du papier azyme ou roulez dans de la noix de coco râpée (meilleur que la farine de riz gluant torréfiée) ; évitez le sucre fin (trop sucré) ou le sucre glace (fond au frais).",
+        "Conservez au réfrigérateur. Laissez reposer plusieurs heures ou une nuit au frais avant dégustation afin que les arômes fruités s'épanouissent et que la mâche soit optimale."
+      ]
+    }
+  }
+}

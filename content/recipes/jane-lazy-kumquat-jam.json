@@ -1,0 +1,115 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-lazy-kumquat-jam",
+  "tags": [
+    "dessert"
+  ],
+  "difficulty": 1,
+  "videoLink": "https://www.youtube.com/watch?v=FLtkjLoengE",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "kumquat",
+      "ingredient": "kumquat",
+      "amount": {
+        "cn": "500 克（1 斤）",
+        "en": "500 g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "金桔",
+        "en": "Kumquat",
+        "fr": "Kumquat"
+      }
+    },
+    {
+      "id": "lemon",
+      "ingredient": "lemon",
+      "amount": {
+        "cn": "1 个",
+        "en": "1",
+        "fr": "1"
+      },
+      "name": {
+        "cn": "柠檬（取皮屑和柠檬汁）",
+        "en": "Lemon (zest and juice)",
+        "fr": "Citron (zeste et jus)"
+      }
+    },
+    {
+      "id": "rock-sugar",
+      "ingredient": "rock-sugar",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "冰糖",
+        "en": "Rock sugar",
+        "fr": "Sucre candi"
+      }
+    },
+    {
+      "id": "salt-soaking",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（泡洗用）",
+        "en": "Salt (for soaking water)",
+        "fr": "Sel (pour le trempage)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "懒人金桔酱",
+      "steps": [
+        "[00:06–00:18] 金桔用淡盐水浸泡 10 分钟（果蒂去留均可），洗净沥干后对半切开并去掉果籽。",
+        "[00:19–00:23] 擦出 1 个柠檬的表皮屑（避开白色苦膜），再挤出柠檬汁并剔除柠檬籽。",
+        "[00:24–00:36] 将金桔、柠檬皮屑、柠檬汁和冰糖一起倒入电压力锅（无需额外加水），选择“鸡鸭肉”键压约 40 分钟，时间到后按压排气。",
+        "[00:37–00:45, 01:37–01:50] 压好的金桔酱汤汁清亮、果肉软糯，通常无需再收汁；若偏爱更浓稠的口感，可开盖收汁或转入锅中大火收汁约 5 分钟（不宜过久，放凉后会进一步变稠）。",
+        "[00:52–01:22] 装入干净玻璃罐冷藏保存，可直接食用，也可取适量冲泡温水饮用。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "去苦要点（02:02–02:53）：金桔籽、柠檬籽以及柠檬白色部分都会发苦，切勿将整片柠檬放入熬煮，仅取柠檬皮屑与柠檬汁并去籽。",
+        "成品量说明（00:52、01:35）：1 斤（500 克）金桔约可做半罐，视频中展示的大罐为双倍用量。因用糖较少，需冰箱冷藏并尽快食用。"
+      ]
+    },
+    "en": {
+      "title": "Lazy Kumquat Jam",
+      "steps": [
+        "[00:06–00:18] Soak the kumquats in salted water for 10 minutes (stems optional), rinse and drain well, halve them, and remove the seeds.",
+        "[00:19–00:23] Grate the outer zest of 1 lemon (avoiding the bitter white pith) and squeeze out the juice, discarding any seeds.",
+        "[00:24–00:36] Place the kumquats, lemon zest, lemon juice, and rock sugar into an electric pressure cooker (no added water needed). Cook on the poultry/meat setting for about 40 minutes, then manually release the pressure.",
+        "[00:37–00:45, 01:37–01:50] The jam is ready as-is with a clear syrup and tender fruit. For a thicker consistency, use the open-lid reduction function or simmer over high heat for about 5 minutes (avoid over-reducing, as it thickens considerably as it cools).",
+        "[00:52–01:22] Transfer to a clean jar. Enjoy straight from the jar or steep in water; refrigerate and consume soon."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Bitterness prevention (02:02–02:53): Kumquat seeds, lemon seeds, and the white lemon pith all add bitterness. Use only the outer zest and strained juice rather than whole lemon slices.",
+        "Yield & storage (00:52, 01:35): 500 g of kumquats yields about half a jar; the full jar shown later in the video is a double batch. Because less sugar is used, keep refrigerated and finish promptly."
+      ]
+    },
+    "fr": {
+      "title": "Confiture de kumquat facile",
+      "steps": [
+        "[00:06–00:18] Faites tremper les kumquats dans de l’eau salée pendant 10 minutes (avec ou sans pédoncule), rincez, égouttez, coupez-les en deux et retirez les pépins.",
+        "[00:19–00:23] Râpez le zeste d’un citron (sans entamer la peau blanche amère) et pressez le jus en retirant les pépins.",
+        "[00:24–00:36] Versez les kumquats, le zeste, le jus de citron et le sucre candi dans un autocuiseur électrique (sans ajouter d’eau). Lancez le programme volaille/viande pendant environ 40 minutes, puis relâchez la pression manuellement.",
+        "[00:37–00:45, 01:37–01:50] La confiture est prête telle quelle, avec un sirop limpide et des fruits fondants. Pour une texture plus épaisse, faites réduire à découvert ou à feu vif pendant environ 5 minutes (sans excès, car elle épaissit beaucoup en refroidissant).",
+        "[00:52–01:22] Mettez en bocal propre. Dégustez directement ou dilué dans de l’eau ; conservez au réfrigérateur."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Astuce anti-amertume (02:02–02:53) : les pépins de kumquat, les pépins de citron et la partie blanche du citron apportent de l’amertume. N’ajoutez pas de rondelles de citron entières : utilisez uniquement le zeste fin et le jus sans pépins.",
+        "Rendement et conservation (00:52, 01:35) : 500 g de kumquats donnent environ un demi-bocal (le grand bocal montré ensuite correspond à une double portion). Comme la recette est peu sucrée, conservez au réfrigérateur et consommez rapidement."
+      ]
+    }
+  }
+}

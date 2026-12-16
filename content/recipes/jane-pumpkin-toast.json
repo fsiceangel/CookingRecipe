@@ -1,0 +1,261 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-pumpkin-toast",
+  "tags": [
+    "bakery"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=4aUbAmZNf6w",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "pumpkin-filling",
+      "ingredient": "pumpkin",
+      "amount": {
+        "cn": "300 g",
+        "en": "300 g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "南瓜泥（夹馅，蒸熟捣泥）",
+        "en": "Pumpkin puree (filling, steamed & mashed)",
+        "fr": "Purée de potiron (garniture, cuite à la vapeur et écrasée)"
+      }
+    },
+    {
+      "id": "butter-filling",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "15 g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "黄油（夹馅）",
+        "en": "Butter (filling)",
+        "fr": "Beurre (garniture)"
+      }
+    },
+    {
+      "id": "cornstarch-filling",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "10 g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "玉米淀粉（夹馅水淀粉）",
+        "en": "Cornstarch (filling slurry)",
+        "fr": "Fécule de maïs (liant de la garniture)"
+      }
+    },
+    {
+      "id": "water-filling",
+      "ingredient": "water",
+      "amount": {
+        "cn": "10 g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "清水（夹馅水淀粉）",
+        "en": "Water (filling slurry)",
+        "fr": "Eau (liant de la garniture)"
+      }
+    },
+    {
+      "id": "bread-flour-dough",
+      "ingredient": "bread-flour",
+      "amount": {
+        "cn": "250 g",
+        "en": "250 g",
+        "fr": "250 g"
+      },
+      "name": {
+        "cn": "高筋面粉（面团）",
+        "en": "Bread flour (dough)",
+        "fr": "Farine de force (pâte)"
+      }
+    },
+    {
+      "id": "milk-powder-dough",
+      "ingredient": "milk-powder",
+      "amount": {
+        "cn": "10 g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "奶粉（面团）",
+        "en": "Milk powder (dough)",
+        "fr": "Lait en poudre (pâte)"
+      }
+    },
+    {
+      "id": "yeast-dough",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "3 g",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "耐高糖干酵母（面团）",
+        "en": "Osmotolerant instant dry yeast (dough)",
+        "fr": "Levure sèche instantanée pour pâtes sucrées (pâte)"
+      }
+    },
+    {
+      "id": "salt-dough",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "3 g",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "盐（面团）",
+        "en": "Salt (dough)",
+        "fr": "Sel (pâte)"
+      }
+    },
+    {
+      "id": "sugar-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "40 g",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "细砂糖（面团）",
+        "en": "Caster sugar (dough)",
+        "fr": "Sucre fin (pâte)"
+      }
+    },
+    {
+      "id": "pumpkin-dough",
+      "ingredient": "pumpkin",
+      "amount": {
+        "cn": "140 g",
+        "en": "140 g",
+        "fr": "140 g"
+      },
+      "name": {
+        "cn": "南瓜泥（面团，蒸熟捣泥）",
+        "en": "Pumpkin puree (dough, steamed & mashed)",
+        "fr": "Purée de potiron (pâte, cuite à la vapeur et écrasée)"
+      }
+    },
+    {
+      "id": "egg-dough",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "50 g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "鸡蛋（面团）",
+        "en": "Egg (dough)",
+        "fr": "Œuf (pâte)"
+      }
+    },
+    {
+      "id": "butter-dough",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "25 g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "黄油（面团）",
+        "en": "Butter (dough)",
+        "fr": "Beurre (pâte)"
+      }
+    },
+    {
+      "id": "egg-glaze",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蛋液（刷表面）",
+        "en": "Egg wash (for brushing)",
+        "fr": "Dorure à l'œuf"
+      }
+    },
+    {
+      "id": "pumpkin-seeds-topping",
+      "ingredient": "pumpkin-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "南瓜籽（表面装饰）",
+        "en": "Pumpkin seeds (topping)",
+        "fr": "Graines de courge (décoration)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "南瓜吐司",
+      "steps": [
+        "准备南瓜泥与夹馅（00:10–01:00）：将处理前约 500 g 的老南瓜去皮切大块，上汽后蒸 20 分钟至软烂，捣成南瓜泥并分成两份（300 g 用于夹馅，140 g 用于面团）。将 300 g 南瓜泥倒入锅中，加入 15 g 黄油炒至融化（不另加糖），随后倒入提前调匀的水淀粉（玉米淀粉 10 g + 清水 10 g），快速翻炒 2–3 分钟至粘稠冒泡即可盛出，彻底放凉备用。",
+        "揉面与一次发酵（01:01–02:18）：厨师机中加入高筋面粉 250 g、奶粉 10 g、耐高糖干酵母 3 g、盐 3 g、细砂糖 40 g、鸡蛋 50 g 和南瓜泥 140 g，先 3 档揉 3 分钟，再转 5 档揉 5 分钟至扩展阶段（厚膜）。加入软化黄油 25 g，3 档揉 3 分钟，再 5 档揉约 10 分钟至揉出手套膜（最佳面温约 26°C，可按面团状态微调时长）。整圆后在 28–30°C、湿度 75% 环境下发酵至两倍大（约 1–1.5 小时，视频中 30°C 发酵 1 小时）。",
+        "擀卷整形（02:19–03:31）：取出发酵好的面团，擀成约 40 cm × 20 cm 的长方形大片。将彻底放凉的南瓜馅均匀抹在其中一半面皮上，再将另一半面皮盖上并稍微整理边缘。用刮刀或剪刀将面片平均分成 8 条，顶部相连不要切断；每条侧面翻开后轻扭约 4 下，稍微聚拢整理，从上往下卷起，放入 450 g 低糖吐司盒中，注意中间不要过度挤压以免烤后中间低、两边高。",
+        "二次发酵（03:32–03:58）：将吐司盒放入 35–38°C、湿度 75%（可在烤箱内喷水保湿）的环境中发酵至接近满模（视频中 38°C 发酵了约 1 小时 10 分钟）。发好后表面刷一层蛋液，撒上少许南瓜籽点缀。",
+        "烘烤与晾凉（03:59–05:34）：放入已预热好的烤箱下层，上火 160°C、下火 180°C，低糖吐司盒烘烤约 30 分钟（普通吐司盒约 40 分钟）；烘烤 15 分钟后及时加盖锡纸以防顶部上色过深。出炉后从约 10 cm 高度轻震一下排出热气，倒扣在晾网上再扶正晾凉。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "处理前约 500 g 老南瓜去皮切块蒸熟后，即可得到制作夹馅（300 g）和面团（140 g）所需的南瓜泥。",
+        "炒南瓜馅时不要直接倒入干淀粉以免结块，需提前调成玉米淀粉 10 g + 清水 10 g 的水淀粉；不建议额外加糖，否则成品偏甜。",
+        "如果南瓜泥本身较干，打面时可适当补少量牛奶；打面目标面温约 26°C 为佳。",
+        "烤制 15 分钟后需加盖锡纸防止顶部上色过重；完全晾凉后可包保鲜膜冷藏回油一晚，风味更浓郁且更易切片。"
+      ]
+    },
+    "en": {
+      "title": "Pumpkin Toast Loaf",
+      "steps": [
+        "Prepare pumpkin puree and filling (00:10–01:00): Peel and cut about 500 g of mature pumpkin into large chunks, steam for 20 minutes after steam rises until very tender, and mash into a smooth puree. Reserve 140 g for the dough and transfer 300 g to a pan. Add 15 g butter and cook until melted (do not add sugar). Stir in the premixed cornstarch slurry (10 g cornstarch + 10 g water) and cook for 2–3 minutes until thick and bubbling, then remove and let cool completely.",
+        "Knead dough and first proof (01:01–02:18): In a stand mixer bowl, combine 250 g bread flour, 10 g milk powder, 3 g osmotolerant instant dry yeast, 3 g salt, 40 g caster sugar, 50 g egg, and 140 g pumpkin puree. Knead on speed 3 for 3 minutes, then speed 5 for 5 minutes until a thick membrane forms. Add 25 g softened butter, knead on speed 3 for 3 minutes, then speed 5 for about 10 minutes until reaching the windowpane stage (ideal dough temperature 26°C; adjust mixing time if needed). Shape into a ball and proof at 28–30°C and 75% humidity until doubled (1–1.5 hours; 1 hour at 30°C in the video).",
+        "Fill, twist, and shape (02:19–03:31): Roll the proofed dough into a 40 cm × 20 cm rectangle. Spread the completely cooled pumpkin filling over one half of the dough, fold the other half over to cover, and neaten the edges. Cut into 8 equal strips, leaving the top edge uncut and attached. Twist each strip about 4 times, gently gather them together, and roll up from top to bottom into a cylinder. Place into a 450 g low-sugar pullman loaf pan without compressing the center too tightly (to avoid a sunken middle after baking).",
+        "Second proof and glaze (03:32–03:58): Proof at 35–38°C and 75% humidity (such as misting the oven interior with water) until nearly filling the pan (about 1 hour 10 minutes at 38°C in the video). Brush the top with egg wash and garnish with pumpkin seeds.",
+        "Bake and cool (03:59–05:34): Bake on the lower rack of a preheated oven at 160°C top heat / 180°C bottom heat for about 30 minutes in a low-sugar loaf pan (or about 40 minutes in a standard loaf pan), tenting loosely with foil after 15 minutes to prevent excessive browning. Once baked, drop the pan gently from a height of 10 cm to release hot steam, unmold upside down onto a wire rack, then turn upright to cool completely."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "About 500 g of raw pumpkin (before peeling and seeding) yields enough steamed puree for both the filling (300 g) and the dough (140 g).",
+        "Do not add dry cornstarch directly into the hot pumpkin puree, or it will clump; premix 10 g cornstarch with 10 g water into a slurry. No sugar is added to the filling so the loaf stays gently sweet.",
+        "If your pumpkin puree is particularly dry, add a splash of milk while kneading. Ideal final dough temperature is around 26°C.",
+        "Tent the loaf with aluminum foil after 15 minutes of baking to prevent over-browning on top. For best texture and cleaner slicing, wrap the cooled loaf tightly and chill overnight to let the crumb soften and flavors meld."
+      ]
+    },
+    "fr": {
+      "title": "Pain de mie au potiron",
+      "steps": [
+        "Préparer la purée et la garniture au potiron (00:10–01:00) : Épluchez et coupez environ 500 g de potiron mûr en gros morceaux, faites cuire à la vapeur 20 minutes à partir de l'ébullition jusqu'à ce qu'il soit bien tendre, puis écrasez-le en purée. Prélevez 140 g pour la pâte et mettez 300 g dans une poêle. Ajoutez 15 g de beurre et faites chauffer jusqu'à ce qu'il fonde (sans sucre). Versez le mélange délayé de fécule de maïs (10 g) et d'eau (10 g), puis faites cuire 2 à 3 minutes en remuant jusqu'à épaississement et formation de bulles. Laissez refroidir complètement.",
+        "Pétrir la pâte et première pousse (01:01–02:18) : Dans le bol du robot, réunissez 250 g de farine de force, 10 g de lait en poudre, 3 g de levure sèche instantanée pour pâtes sucrées, 3 g de sel, 40 g de sucre fin, 50 g d'œuf et 140 g de purée de potiron. Pétrissez 3 minutes à vitesse 3, puis 5 minutes à vitesse 5 jusqu'au stade d'extension (voile épais). Ajoutez 25 g de beurre ramolli, pétrissez 3 minutes à vitesse 3 puis environ 10 minutes à vitesse 5 jusqu'à obtenir le voile fin (température optimale de la pâte : 26 °C). Formez une boule et laissez pousser à 28–30 °C avec 75 % d'humidité jusqu'à ce qu'elle double de volume (1 à 1 h 30 ; 1 heure à 30 °C dans la vidéo).",
+        "Garnir, torsader et façonner (02:19–03:31) : Étalez la pâte en un rectangle de 40 cm × 20 cm. Répartissez la garniture de potiron complètement refroidie sur une moitié, repliez l'autre moitié par-dessus et égalisez les bords. Découpez 8 bandes égales en laissant le haut attaché. Torsadez chaque bande environ 4 fois, rapprochez-les délicatement et roulez l'ensemble du haut vers le bas. Déposez dans un moule à pain de mie de 450 g (type basse teneur en sucre) sans trop comprimer le centre afin d'éviter qu'il ne s'affaisse à la cuisson.",
+        "Deuxième pousse et dorure (03:32–03:58) : Laissez pousser à 35–38 °C avec 75 % d'humidité (par exemple en vaporisant de l'eau dans le four) jusqu'à ce que la pâte atteigne presque le bord du moule (environ 1 h 10 à 38 °C dans la vidéo). Badigeonnez le dessus d'œuf battu et parsemez de quelques graines de courge.",
+        "Cuire et refroidir (03:59–05:34) : Enfournez sur la grille inférieure du four préchauffé à 160 °C en voûte et 180 °C en sole pendant environ 30 minutes dans un moule à revêtement sombre (ou 40 minutes dans un moule standard), en couvrant de papier aluminium après 15 minutes. À la sortie du four, laissez tomber le moule d'environ 10 cm pour chasser la vapeur, démoulez à l'envers sur une grille puis remettez le pain à l'endroit pour le laisser refroidir complètement."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Environ 500 g de potiron cru (avant épluchage et cuisson) permettent d'obtenir la purée nécessaire pour la garniture (300 g) et pour la pâte (140 g).",
+        "Ne versez pas la fécule sèche directement dans la purée chaude sous peine de former des grumeaux : diluez-la au préalable dans l'eau (10 g de fécule + 10 g d'eau). Il est inutile de sucrer la garniture pour garder une douceur équilibrée.",
+        "Si la purée de potiron est un peu sèche, ajoutez un filet de lait lors du pétrissage. La température idéale de la pâte en fin de pétrissage est d'environ 26 °C.",
+        "Couvrez d'une feuille d'aluminium après 15 minutes de cuisson pour éviter que le dessus ne colore trop. Une fois refroidi, enveloppez le pain dans du film alimentaire et laissez-le reposer une nuit au réfrigérateur pour une mie plus moelleuse et plus facile à trancher."
+      ]
+    }
+  }
+}

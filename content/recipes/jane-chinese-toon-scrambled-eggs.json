@@ -1,0 +1,94 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-chinese-toon-scrambled-eggs",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 1,
+  "videoLink": "https://www.youtube.com/watch?v=76KKdQ921BU",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "chinese-toon",
+      "ingredient": "chinese-toon",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "香椿（焯水切碎）",
+        "en": "Chinese toon (blanched and finely chopped)",
+        "fr": "Pousses de cédrèle de Chine (blanchies et hachées)"
+      }
+    },
+    {
+      "id": "egg",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "香椿炒鸡蛋",
+      "steps": [
+        "香椿去硬根洗净后，沸水焯烫约半分钟变绿捞出，过凉水沥干并切碎（可提前一次多焯些备用）。",
+        "碗中放入香椿碎，打入数个鸡蛋，加少许盐搅拌均匀。",
+        "起锅烧油，油温升至约200℃以上时倒入蛋液，快速翻炒至蛋液熟透定型。",
+        "盛出装盘即可食用。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "可配合热蒸馍与香椿辣子一同食用。"
+      ]
+    },
+    "en": {
+      "title": "Scrambled Eggs with Chinese Toon",
+      "steps": [
+        "Trim the tough ends from the Chinese toon, blanch in boiling water for about 30 seconds until bright green, cool in cold water, drain, and finely chop.",
+        "Put the chopped Chinese toon in a bowl, crack in several eggs, add a pinch of salt, and beat together thoroughly.",
+        "Heat oil in a wok or skillet to over 200°C, pour in the egg mixture, and stir-fry until cooked through and set.",
+        "Transfer to a plate and serve hot."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Pairs wonderfully with hot steamed buns and Chinese toon chili oil."
+      ]
+    },
+    "fr": {
+      "title": "Œufs brouillés aux pousses de cédrèle de Chine",
+      "steps": [
+        "Retirer les extrémités dures des pousses de cédrèle de Chine, les blanchir environ 30 secondes dans l’eau bouillante jusqu’à ce qu’elles verdissent, les rafraîchir, les égoutter et les hacher finement.",
+        "Mettre les pousses hachées dans un bol, casser plusieurs œufs, ajouter un peu de sel et bien battre le tout.",
+        "Faire chauffer l’huile dans un wok ou une poêle au-dessus de 200 °C, verser le mélange d’œufs et faire sauter jusqu’à cuisson complète.",
+        "Servir aussitôt dans une assiette."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Se marie parfaitement avec des petits pains vapeur chauds et l’huile pimentée aux pousses de cédrèle de Chine."
+      ]
+    }
+  }
+}

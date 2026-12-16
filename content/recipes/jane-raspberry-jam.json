@@ -1,0 +1,92 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-raspberry-jam",
+  "tags": [
+    "dessert"
+  ],
+  "difficulty": 1.5,
+  "videoLink": "https://www.youtube.com/watch?v=0wtx8n_EZNc",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "raspberry",
+      "ingredient": "raspberry",
+      "amount": {
+        "cn": "1000克",
+        "en": "1000 g",
+        "fr": "1000 g"
+      },
+      "name": {
+        "cn": "树莓（冷冻或新鲜）",
+        "en": "Raspberries (frozen or fresh)",
+        "fr": "Framboises (surgelées ou fraîches)"
+      }
+    },
+    {
+      "id": "rock-sugar",
+      "ingredient": "rock-sugar",
+      "amount": {
+        "cn": "333克",
+        "en": "333 g",
+        "fr": "333 g"
+      },
+      "name": {
+        "cn": "冰糖",
+        "en": "Rock sugar",
+        "fr": "Sucre candi"
+      }
+    },
+    {
+      "id": "lemon-juice",
+      "ingredient": "lemon-juice",
+      "amount": {
+        "cn": "40克",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "柠檬汁",
+        "en": "Lemon juice",
+        "fr": "Jus de citron"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "自制树莓果酱",
+      "steps": [
+        "锅中加入1000克树莓、333克冰糖和40克柠檬汁，先用大火煮开。",
+        "熬至略微浓稠时离火过筛滤去树莓籽。",
+        "将滤好的果酱搅匀倒回锅中，大火煮开后转小火继续熬煮，至滴入凉水中能成一坨不散即可关火晾凉。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "冷冻树莓性价比较高。熬好的果酱晾凉后可按100克一袋分装冷冻保存数月；若放冰箱冷藏，通常最多保存不超过两周。"
+      ]
+    },
+    "en": {
+      "title": "Homemade Raspberry Jam",
+      "steps": [
+        "Combine 1000 g raspberries, 333 g rock sugar, and 40 g lemon juice in a pot and bring to a boil over high heat.",
+        "Once slightly thickened, press through a fine sieve to remove the seeds.",
+        "Stir the strained puree, return to the pot, bring back to a boil over high heat, then simmer over low heat until a drop holds its shape in cold water. Cool before storing."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Frozen raspberries are economical for bulk batches. Cool completely and freeze in small portions (e.g., 100 g per bag) for months; refrigerated jam keeps for at most about 2 weeks."
+      ]
+    },
+    "fr": {
+      "title": "Confiture de framboises maison",
+      "steps": [
+        "Mettez 1000 g de framboises, 333 g de sucre candi et 40 g de jus de citron dans une casserole et portez à ébullition à feu vif.",
+        "Dès que la préparation épaissit légèrement, passez-la au tamis pour retirer les pépins.",
+        "Mélangez la purée filtrée, remettez dans la casserole, portez de nouveau à ébullition puis faites réduire à feu doux jusqu’à ce qu’une goutte reste figée dans l’eau froide. Laissez refroidir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Les framboises surgelées sont avantageuses pour de grandes quantités. Laissez refroidir puis congelez en petites portions (ex. 100 g par sachet) pendant plusieurs mois ; au réfrigérateur, la conservation ne dépasse guère 2 semaines."
+      ]
+    }
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-cantonese-egg-tarts",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=E7q1-5Glcq4",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "cake-flour-water-oil-dough",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "125g",
+        "en": "125 g",
+        "fr": "125 g"
+      },
+      "name": {
+        "cn": "低筋面粉（水油皮）",
+        "en": "Cake flour (water-oil dough)",
+        "fr": "Farine à gâteau (pâte à l'eau)"
+      }
+    },
+    {
+      "id": "egg-water-oil-dough",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "蛋液（水油皮）",
+        "en": "Beaten egg (water-oil dough)",
+        "fr": "Œuf battu (pâte à l'eau)"
+      }
+    },
+    {
+      "id": "sugar-water-oil-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "细砂糖（水油皮）",
+        "en": "Fine granulated sugar (water-oil dough)",
+        "fr": "Sucre fin (pâte à l'eau)"
+      }
+    },
+    {
+      "id": "lard-water-oil-dough",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "猪油（水油皮）",
+        "en": "Lard (water-oil dough)",
+        "fr": "Saindoux (pâte à l'eau)"
+      }
+    },
+    {
+      "id": "water-water-oil-dough",
+      "ingredient": "water",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "清水（水油皮）",
+        "en": "Water (water-oil dough)",
+        "fr": "Eau (pâte à l'eau)"
+      }
+    },
+    {
+      "id": "cake-flour-oil-pastry",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "120g",
+        "en": "120 g",
+        "fr": "120 g"
+      },
+      "name": {
+        "cn": "低筋面粉（油酥）",
+        "en": "Cake flour (oil pastry)",
+        "fr": "Farine à gâteau (détrempe grasse / yousu)"
+      }
+    },
+    {
+      "id": "lard-oil-pastry",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "90g",
+        "en": "90 g",
+        "fr": "90 g"
+      },
+      "name": {
+        "cn": "猪油（油酥）",
+        "en": "Lard (oil pastry)",
+        "fr": "Saindoux (détrempe grasse / yousu)"
+      }
+    },
+    {
+      "id": "butter-oil-pastry",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "90g",
+        "en": "90 g",
+        "fr": "90 g"
+      },
+      "name": {
+        "cn": "软化黄油（油酥）",
+        "en": "Softened butter (oil pastry)",
+        "fr": "Beurre ramolli (détrempe grasse / yousu)"
+      }
+    },
+    {
+      "id": "flour-dusting",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "干面粉（防粘手粉）",
+        "en": "Dry flour (for dusting)",
+        "fr": "Farine sèche (pour fleurer)"
+      }
+    },
+    {
+      "id": "water-custard",
+      "ingredient": "water",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "清水（蛋挞液）",
+        "en": "Water (custard filling)",
+        "fr": "Eau (appareil à flan)"
+      }
+    },
+    {
+      "id": "sugar-custard",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "细砂糖（蛋挞液）",
+        "en": "Fine granulated sugar (custard filling)",
+        "fr": "Sucre fin (appareil à flan)"
+      }
+    },
+    {
+      "id": "condensed-milk-custard",
+      "ingredient": "condensed-milk",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "炼乳（蛋挞液，可省略）",
+        "en": "Condensed milk (custard filling, optional)",
+        "fr": "Lait concentré sucré (appareil à flan, facultatif)"
+      }
+    },
+    {
+      "id": "egg-custard",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "鸡蛋（蛋挞液）",
+        "en": "Eggs (custard filling)",
+        "fr": "Œufs (appareil à flan)"
+      }
+    },
+    {
+      "id": "milk-custard",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "牛奶（蛋挞液）",
+        "en": "Milk (custard filling)",
+        "fr": "Lait (appareil à flan)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "广式蛋挞（中式开酥版）",
+      "steps": [
+        "制作水油皮：厨师机桶中加入低筋面粉125g、细砂糖20g、猪油20g、蛋液25g、清水50g，揉至面团非常柔软、略微粘手且能拉出较薄但不如吐司结实的膜即可。整形成大致方形，用保鲜膜包好，放入冰箱冷冻30分钟。",
+        "制作油酥：盆中加入软化黄油90g和猪油90g搅打至细腻顺滑，再加入低筋面粉120g拌成特别细腻光滑的油酥团。放到保鲜膜上整成方形，与水油皮一同放入冰箱冷冻30分钟，至两者硬度相近（按压油酥略用点力会出窝，既不太硬也不太软）。",
+        "包酥与开酥：将水油皮擀成油酥两倍大，包入油酥并捏合。两面撒干粉防粘，顺一个方向擀成长片，厚度约0.8厘米；扫去多余干粉，表面少许喷水后折一个四折。若室温较高面团发软可先冷冻10分钟或冷藏20分钟；若状态尚可则两面撒粉，换垂直方向再次擀成约0.8厘米厚，扫粉喷水后再折一个四折。包保鲜膜冷冻20分钟。",
+        "整形入模：冷冻好的酥皮两面撒粉，擀成宽约18厘米、长约36厘米、厚约0.5厘米的长方形面片，用直径9厘米的圆形模具压出8个挞皮。放入蛋挞模具中按压贴合，使面皮边缘高出模具约1厘米以防烘烤回缩（粘手时可少许蘸干粉）。做好的挞皮盖好放入冰箱冷藏至少2小时，最好冷藏一夜，也可冷冻保存。",
+        "边角料复用（可选）：剩余酥皮边角料用保鲜膜包好冷冻20分钟，取出撒干粉擀长并三折，换垂直方向再擀长三折，最后擀成厚约0.5厘米的面片即可继续压模使用。",
+        "调制蛋挞液：清水100g中加入细砂糖30g和炼乳10g搅拌至砂糖融化，再加入鸡蛋100g与牛奶100g搅匀，过筛两遍后放入冰箱冷藏静置，使用前再轻拌均匀。蛋挞液配比约可做12个。",
+        "灌馅烘烤：取出冷藏好的蛋挞皮，倒入蛋挞液至八分满，放入预热好的烤箱中下层，上火180℃、下火200℃烘烤约25分钟至挞皮酥脆、挞心凝固微颤即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "水油皮与油酥的配方可直接用于制作约12个广式蛋挞（初次压出8个9厘米挞皮，边角料冷冻后折叠两次再擀开可再得4个以上酥皮）。",
+        "炼乳实在没有可以不加；若用边角料复擀的酥皮继续制作其他点心（如视频后段演示的榴莲酥），可参考同视频另一条“酥皮榴莲酥”食谱。",
+        "不同烤箱温差较大，上火180℃、下火200℃中下层烤25分钟仅供参考，请结合上色情况调整。"
+      ]
+    },
+    "en": {
+      "title": "Cantonese Egg Tarts (Chinese Flaky Pastry)",
+      "steps": [
+        "Make the water-oil dough: Combine 125 g cake flour, 20 g fine sugar, 20 g lard, 25 g beaten egg, and 50 g water in a stand mixer and knead until very soft, slightly tacky, and able to stretch into a soft membrane (not as strong as bread dough). Shape roughly into a square, wrap in plastic wrap, and freeze for 30 minutes.",
+        "Make the oil pastry: Whip 90 g softened butter and 90 g lard until smooth and creamy, then mix in 120 g cake flour until silky and uniform. Shape into a square on plastic wrap and freeze alongside the water-oil dough for 30 minutes until both have similar firmness (the oil pastry should yield gently to a firm finger press without being rock-hard or mushy).",
+        "Laminate the pastry: Roll the water-oil dough to twice the size of the oil pastry, place the oil pastry inside, and wrap completely. Dust both sides with flour and roll into a rectangle about 0.8 cm thick. Brush off excess flour, mist lightly with water, and perform a four-fold (book fold). If the room is warm and the dough softens too much, freeze 10 minutes or chill 20 minutes; otherwise dust again, rotate 90°, roll to 0.8 cm thick, brush off flour, mist with water, and do a second four-fold. Wrap and freeze for 20 minutes.",
+        "Cut and line the tart molds: Dust the chilled dough and roll to roughly 18 cm wide by 36 cm long and 0.5 cm thick. Cut 8 rounds with a 9 cm cutter and press each into a tart mold, making sure the pastry edge extends about 1 cm above the rim to compensate for shrinkage during baking. Refrigerate the lined shells for at least 2 hours (preferably overnight), or freeze for later use.",
+        "Re-roll scraps (optional): Wrap pastry scraps and freeze for 20 minutes, then dust with flour, roll out, fold into thirds, rotate 90°, roll out and fold into thirds again, and finally roll to 0.5 cm thick to cut additional shells.",
+        "Make the custard filling: Stir 30 g fine sugar and 10 g condensed milk into 100 g water until the sugar dissolves. Whisk in 100 g eggs and 100 g milk, strain twice through a fine sieve, and refrigerate to rest; stir gently before pouring. This makes enough filling for about 12 tarts.",
+        "Fill and bake: Fill the chilled tart shells about 80% full with custard. Bake on the lower-middle rack at 180°C top heat and 200°C bottom heat for about 25 minutes until the pastry is flaky and crisp and the custard is just set with a gentle jiggle."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "The pastry batch yields 8 tart shells (9 cm cutter) on the first roll plus 4 or more additional shells by chilling and re-folding the scraps, matching the 12-tart custard yield.",
+        "Condensed milk can be omitted if unavailable; if you wish to turn the extra re-rolled pastry shells into durian puffs as shown later in the video, see the companion Durian Puffs recipe from this episode.",
+        "Oven temperatures vary; baking on the lower-middle rack at 180°C top / 200°C bottom heat for 25 minutes is a reference guideline."
+      ]
+    },
+    "fr": {
+      "title": "Tartelettes cantonaises aux œufs (pâte feuilletée chinoise)",
+      "steps": [
+        "Préparer la pâte à l'eau : dans le bol du robot, mélanger 125 g de farine à gâteau, 20 g de sucre fin, 20 g de saindoux, 25 g d'œuf battu et 50 g d'eau jusqu'à obtenir une pâte très souple, légèrement collante, formant un voile fin mais souple. Façonner en carré, filmer et placer 30 minutes au congélateur.",
+        "Préparer la détrempe grasse (yousu) : fouetter 90 g de beurre ramolli et 90 g de saindoux jusqu'à texture lisse, puis incorporer 120 g de farine à gâteau jusqu'à obtenir une pâte homogène et soyeuse. Façonner en carré sur du film alimentaire et congeler 30 minutes avec la pâte à l'eau afin que les deux pâtes aient une fermeté similaire.",
+        "Tourer la pâte feuilletée : abaisser la pâte à l'eau sur une surface deux fois plus grande que la détrempe grasse, enfermer cette dernière au centre et souder les bords. Fleurer des deux côtés et abaisser à environ 0,8 cm d'épaisseur. Balayer l'excédent de farine, vaporiser un peu d'eau et plier en portefeuille (tour double / 4 plis). Si la pâte ramollit trop, congeler 10 minutes ou réfrigérer 20 minutes ; sinon fleurer, pivoter d'un quart de tour, abaisser à 0,8 cm, vaporiser d'eau et réaliser un second pli en 4. Filmer et congeler 20 minutes.",
+        "Foncer les moules : fleurer et abaisser la pâte en un rectangle d'environ 18 × 36 cm sur 0,5 cm d'épaisseur. Découper 8 disques avec un emporte-pièce de 9 cm et les foncer dans les moules à tartelettes en laissant dépasser les bords d'environ 1 cm au-dessus du moule pour compenser la rétraction à la cuisson. Réfrigérer au moins 2 heures, idéalement toute une nuit (ou congeler pour usage ultérieur).",
+        "Réutiliser les chutes (facultatif) : filmer les chutes, les congeler 20 minutes, puis fleurer, abaisser et plier en 3 ; pivoter à 90°, abaisser et plier à nouveau en 3, puis étaler à 0,5 cm d'épaisseur pour découper d'autres disques.",
+        "Préparer l'appareil à flan : dissoudre 30 g de sucre fin et 10 g de lait concentré sucré dans 100 g d'eau. Ajouter 100 g d'œufs et 100 g de lait, mélanger, filtrer deux fois au chinois et laisser reposer au réfrigérateur (mélanger doucement avant de verser). Prévu pour environ 12 tartelettes.",
+        "Garnir et cuire : verser l'appareil dans les fonds refroidis aux quatre cinquièmes de leur hauteur. Cuire sur la grille inférieure à 180 °C (voûte) et 200 °C (sole) pendant environ 25 minutes, jusqu'à ce que la pâte soit bien feuilletée et croustillante et que le flan reste tremblotant."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La pâte permet de découper 8 fonds de tarte (emporte-pièce de 9 cm) au premier abaissement, plus 4 disques supplémentaires ou davantage en réutilisant les chutes après passage au congélateur, ce qui correspond aux 12 tartelettes de l'appareil.",
+        "Le lait concentré sucré peut être omis ; si vous souhaitez utiliser les chutes de pâte feuilletée pour confectionner des feuilletés au durian comme montré en fin de vidéo, reportez-vous à la recette associée.",
+        "La cuisson à 180 °C en voûte et 200 °C en sole sur la grille inférieure pendant 25 minutes est donnée à titre indicatif selon votre four."
+      ]
+    }
+  }
+}

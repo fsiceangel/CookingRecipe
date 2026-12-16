@@ -1,0 +1,159 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-vanilla-pastry-cream",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=iMzqCrA145U",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "milk",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "175g",
+        "en": "175 g",
+        "fr": "175 g"
+      },
+      "name": {
+        "cn": "牛奶",
+        "en": "Milk",
+        "fr": "Lait"
+      }
+    },
+    {
+      "id": "vanilla-bean",
+      "ingredient": "vanilla-bean",
+      "amount": {
+        "cn": "半根",
+        "en": "1/2 pod",
+        "fr": "1/2 gousse"
+      },
+      "name": {
+        "cn": "香草荚",
+        "en": "Vanilla bean",
+        "fr": "Gousse de vanille"
+      }
+    },
+    {
+      "id": "egg-yolk",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "2个",
+        "en": "2 yolks",
+        "fr": "2 jaunes"
+      },
+      "name": {
+        "cn": "蛋黄",
+        "en": "Egg yolks",
+        "fr": "Jaunes d'œufs"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "砂糖",
+        "en": "Granulated sugar",
+        "fr": "Sucre en poudre"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "玉米淀粉",
+        "en": "Cornstarch",
+        "fr": "Fécule de maïs"
+      }
+    },
+    {
+      "id": "butter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "17.5g",
+        "en": "17.5 g",
+        "fr": "17,5 g"
+      },
+      "name": {
+        "cn": "黄油",
+        "en": "Butter",
+        "fr": "Beurre"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "香草卡仕达酱（Pastry Cream）",
+      "steps": [
+        "剖开香草荚刮出香草籽，将香草籽与香草荚外皮一起放入牛奶中，小火煮至边缘冒小泡泡（或完全煮沸）后离火备用。",
+        "蛋黄中加入砂糖搅打至颜色略微发白（砂糖未完全融化也没关系），再加入玉米淀粉搅拌均匀。",
+        "待香草牛奶降温至约40℃温热状态时取出香草荚皮，将牛奶少量多次倒入蛋黄糊中并一边不停搅拌，防止高温将蛋黄烫出颗粒。",
+        "将混合均匀的蛋奶液倒回厚底牛奶锅中，开小火加热，并用蛋抽不停搅拌使受热均匀；开始出现凝结时加大搅打力度，重点照顾锅底中间位置防糊底。",
+        "当蛋奶糊迅速达到最粘稠的结块状态时不要停火，继续持续搅打半分钟以内，直至其粘性下降、提起蛋抽能呈丝滑流淌状即可离火。",
+        "离火后加入黄油（是否回温均可），搅拌至黄油完全融化融合。",
+        "快速降温：可将锅坐入冰水中一边搅拌一边快速降温，或倒入浅盘中紧贴卡仕达酱表面覆上保鲜膜防止结皮，随后放入冰箱冷藏1–2小时至彻底凉透。",
+        "从冰箱取出呈布丁结块状的卡仕达酱，用手动或电动打蛋器搅打至细腻、有光泽且顺滑的状态即可使用。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "原配方参考Pierre Hermé（PH大师）并做微调；视频中因所用香草荚较干瘪而整根放入，标准配方用半根即可。",
+        "加热糊化时必须用厚底锅并持续搅打，尤其是锅底中心最易糊底；糊化到约95℃最粘稠结块后，继续搅打约半分钟内会转为顺滑流淌状态，此时口感才丝滑。",
+        "冷藏后取出会呈布丁状结块，使用前用手动或电动打蛋器再次搅打至细腻有光泽即可。",
+        "经典延伸用法：外交官奶油（卡仕达酱:香缇奶油 = 1:1 或 1:0.5，适合泡芙、拿破仑、塔）、慕斯琳奶油（卡仕达酱:黄油 = 1:0.5，适合法式草莓蛋糕）、吉布斯特奶油（卡仕达酱配意式蛋白霜）。"
+      ]
+    },
+    "en": {
+      "title": "Vanilla Pastry Cream (Crème Pâtissière)",
+      "steps": [
+        "Split the vanilla pod, scrape the seeds into the milk, and add the scraped pod. Heat gently until small bubbles form around the edges (or bring to a full boil), then set aside.",
+        "Whisk the egg yolks and granulated sugar together until slightly pale (the sugar does not need to dissolve completely), then whisk in the cornstarch until smooth.",
+        "Once the infused milk cools to lukewarm (about 40°C), remove the vanilla pod and gradually pour the milk into the yolk mixture in small additions while whisking constantly so the yolks do not curdle.",
+        "Pour the tempered mixture back into the heavy-bottomed saucepan over low heat and whisk nonstop for even heating. As it begins to thicken, whisk more vigorously, especially across the center of the pan bottom to prevent scorching.",
+        "When the custard suddenly thickens into a heavy, clumpy mass, keep whisking continuously for up to 30 seconds until the viscosity drops and it falls smoothly in ribbons from the whisk, then remove from the heat.",
+        "Stir in the butter (either cold or room temperature works) until fully melted and emulsified.",
+        "Cool the pastry cream as quickly as possible—either set the pot over an ice-water bath while stirring, or pour into a shallow tray and press plastic wrap directly onto the surface to prevent a skin—then refrigerate for 1–2 hours until thoroughly chilled.",
+        "Take the chilled, pudding-like custard from the refrigerator and beat with a hand whisk or electric mixer until silky, smooth, and glossy before use."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Adapted from Pierre Hermé's formula; the written recipe calls for half a vanilla pod, though the host used a whole pod in the video because hers was quite thin.",
+        "Use a heavy-bottomed saucepan and whisk continuously, paying special attention to the center of the base where heat concentrates. After peaking around 95°C into thick clumps, keep whisking for under 30 seconds until it loosens and flows smoothly.",
+        "Once chilled, the pastry cream sets like pudding; whisk again by hand or with a hand mixer until glossy and smooth before piping or spreading.",
+        "Classic variations noted at the end: Crème Diplomate (1:1 or 1:0.5 pastry cream to Chantilly cream for choux, mille-feuille, and tarts), Crème Mousseline (1:0.5 pastry cream to butter for Fraisier), and Crème Chiboust (pastry cream folded with Italian meringue)."
+      ]
+    },
+    "fr": {
+      "title": "Crème pâtissière à la vanille",
+      "steps": [
+        "Fendez la gousse de vanille, grattez les graines dans le lait et ajoutez la gousse évidée. Faites chauffer jusqu'à l'apparition de petits frémissements (ou jusqu'à ébullition), puis réservez.",
+        "Fouettez les jaunes d'œufs avec le sucre jusqu'à ce que le mélange blanchisse légèrement (il n'est pas nécessaire que le sucre soit totalement dissous), puis incorporez la fécule de maïs de façon homogène.",
+        "Lorsque le lait vanillé a tiédi autour de 40 °C, retirez la gousse puis versez-le petit à petit sur le mélange aux jaunes tout en fouettant sans cesse afin d'éviter de cuire les œufs en grumeaux.",
+        "Reversez l'appareil homogène dans la casserole à fond épais et faites chauffer à feu doux en fouettant continuellement. Dès que la crème commence à prendre, fouettez plus vigoureusement en insistant au centre du fond pour éviter qu'elle n'attache.",
+        "Une fois que la crème atteint rapidement une consistance très épaisse et grumeleuse, poursuivez la cuisson et le fouettage pendant moins de 30 secondes jusqu'à ce qu'elle devienne souple et coule en ruban lisse du fouet, puis retirez du feu.",
+        "Incorporez immédiatement le beurre (tempéré ou froid) et mélangez jusqu'à obtenir une texture parfaitement homogène.",
+        "Refroidissez la crème le plus vite possible : soit en posant la casserole dans un bain d'eau glacée tout en remuant, soit en l'étalant dans un plat peu profond filmé au contact pour éviter la formation d'une peau, puis placez au réfrigérateur 1 à 2 heures jusqu'à refroidissement complet.",
+        "Sortez la crème prise du réfrigérateur et fouettez-la au fouet manuel ou au batteur électrique jusqu'à ce qu'elle redevienne lisse, soyeuse et brillante."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Recette adaptée de Pierre Hermé ; l'auteure précise utiliser une demi-gousse dans la recette écrite, bien qu'elle ait utilisé une gousse entière peu charnue dans la vidéo.",
+        "Utilisez une casserole à fond épais et fouettez sans arrêt, surtout au centre où la chaleur est la plus forte. Lorsque la crème épaissit en blocs vers 95 °C, continuez à fouetter moins de 30 secondes jusqu'à ce qu'elle redevienne lisse et fluide.",
+        "Après réfrigération, la crème se fige comme un flan ; fouettez-la à nouveau au fouet manuel ou électrique jusqu'à ce qu'elle soit lisse et brillante avant utilisation.",
+        "Utilisations classiques mentionnées en fin de vidéo : crème diplomate (crème pâtissière et chantilly en ratio 1:1 ou 1:0,5 pour choux, mille-feuilles et tartes), crème mousseline (1:0,5 avec du beurre pour le fraisier) et crème Chiboust (avec meringue italienne)."
+      ]
+    }
+  }
+}

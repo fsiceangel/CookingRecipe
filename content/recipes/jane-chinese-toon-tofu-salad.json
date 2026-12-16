@@ -1,0 +1,223 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-chinese-toon-tofu-salad",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 1.5,
+  "videoLink": "https://www.youtube.com/watch?v=76KKdQ921BU",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "tofu",
+      "ingredient": "tofu",
+      "amount": {
+        "cn": "200g",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "嫩豆腐",
+        "en": "Soft tofu",
+        "fr": "Tofu soyeux"
+      }
+    },
+    {
+      "id": "water-blanch",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（焯豆腐用）",
+        "en": "Water (for blanching tofu)",
+        "fr": "Eau (pour blanchir le tofu)"
+      }
+    },
+    {
+      "id": "salt-blanch",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（焯豆腐用）",
+        "en": "Salt (for blanching tofu)",
+        "fr": "Sel (pour blanchir le tofu)"
+      }
+    },
+    {
+      "id": "chinese-toon",
+      "ingredient": "chinese-toon",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "香椿（焯水切碎）",
+        "en": "Chinese toon (blanched and finely chopped)",
+        "fr": "Pousses de cédrèle de Chine (blanchies et hachées)"
+      }
+    },
+    {
+      "id": "garlic",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "蒜泥",
+        "en": "Minced garlic",
+        "fr": "Ail haché finement"
+      }
+    },
+    {
+      "id": "bell-pepper",
+      "ingredient": "bell-pepper",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "红甜椒（切碎，配色用）",
+        "en": "Red bell pepper (finely diced, for color)",
+        "fr": "Poivron rouge (coupé en petits dés, pour la couleur)"
+      }
+    },
+    {
+      "id": "peanuts",
+      "ingredient": "peanuts",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "熟花生碎",
+        "en": "Roasted crushed peanuts",
+        "fr": "Cacahuètes grillées concassées"
+      }
+    },
+    {
+      "id": "sesame-seeds",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "1g",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "白芝麻（熟）",
+        "en": "Toasted white sesame seeds",
+        "fr": "Graines de sésame blanc toastées"
+      }
+    },
+    {
+      "id": "salt-dressing",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "盐（调味用）",
+        "en": "Salt (for dressing)",
+        "fr": "Sel (pour l’assaisonnement)"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "4g",
+        "en": "4 g",
+        "fr": "4 g"
+      }
+    },
+    {
+      "id": "light-soy-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "生抽",
+        "en": "Light soy sauce",
+        "fr": "Sauce soja claire"
+      }
+    },
+    {
+      "id": "sesame-oil",
+      "ingredient": "sesame-oil",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      }
+    },
+    {
+      "id": "mustard-oil",
+      "ingredient": "mustard-oil",
+      "amount": {
+        "cn": "2滴",
+        "en": "2 drops",
+        "fr": "2 gouttes"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "香椿拌豆腐",
+      "steps": [
+        "将嫩豆腐切成小块；锅中烧开水并加少许盐，放入豆腐焯水约1分钟去除豆腥味，捞出晾凉。",
+        "香椿提前去硬根焯水半分钟、过凉沥干后切碎备用。",
+        "将晾凉的嫩豆腐放入碗中，加入香椿碎、红甜椒碎、蒜泥、熟花生碎和熟白芝麻。",
+        "再加入盐2g、糖4g、生抽10g、香油5g及2滴芥末油，轻柔拌匀即可装盘。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "红甜椒主要起配色作用，家中没有也可省略。",
+        "极简版做法（02:48–03:27）：只用焯水晾凉的嫩豆腐、香椿碎、蒜泥、盐、糖和香油拌匀即可，外观更翠绿清新，但风味较清淡朴实；完整版调味层次更丰富。"
+      ]
+    },
+    "en": {
+      "title": "Tofu Salad with Chinese Toon",
+      "steps": [
+        "Cut the soft tofu into small cubes. Bring a pot of water to a boil with a pinch of salt, blanch the tofu for about 1 minute to remove any beany taste, then drain and let cool completely.",
+        "Prepare the Chinese toon by trimming the tough stems, blanching for 30 seconds, cooling in cold water, draining, and finely chopping.",
+        "In a mixing bowl, combine the cooled tofu cubes with chopped Chinese toon, finely diced red bell pepper, minced garlic, roasted crushed peanuts, and toasted white sesame seeds.",
+        "Season with 2 g salt, 4 g sugar, 10 g light soy sauce, 5 g sesame oil, and 2 drops mustard oil. Gently toss to combine and serve."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "The diced red bell pepper is mainly for color and can be omitted if unavailable.",
+        "Simplified version (02:48–03:27): Toss the blanched, cooled soft tofu with only chopped Chinese toon, minced garlic, salt, sugar, and sesame oil for a greener, lighter salad; the full version has richer seasoning."
+      ]
+    },
+    "fr": {
+      "title": "Salade de tofu aux pousses de cédrèle de Chine",
+      "steps": [
+        "Couper le tofu soyeux en petits dés. Porter une casserole d’eau à ébullition avec un peu de sel, blanchir le tofu environ 1 minute pour ôter l’odeur de soja, puis égoutter et laisser refroidir.",
+        "Blanchir les pousses de cédrèle de Chine 30 secondes après avoir retiré les extrémités dures, les rafraîchir à l’eau froide, les égoutter et les hacher finement.",
+        "Mettre les dés de tofu refroidis dans un saladier avec les pousses hachées, les dés de poivron rouge, l’ail haché, les cacahuètes grillées concassées et le sésame blanc toasté.",
+        "Assaisonner avec 2 g de sel, 4 g de sucre, 10 g de sauce soja claire, 5 g d’huile de sésame et 2 gouttes d’huile de moutarde. Mélanger délicatement et servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Le poivron rouge sert surtout à la couleur et peut être omis.",
+        "Version simplifiée (02:48–03:27) : mélanger simplement le tofu blanchi et refroidi avec les pousses de cédrèle hachées, l’ail haché, le sel, le sucre et l’huile de sésame pour un résultat plus vert et plus sobre ; la version complète est plus relevée."
+      ]
+    }
+  }
+}

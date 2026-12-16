@@ -1,0 +1,195 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-shiroi-koibito-cookies",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=H0S1s_sLnPA",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "butter-dough",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "黄油（饼干面糊）",
+        "en": "Butter (cookie dough)",
+        "fr": "Beurre (pâte à biscuits)"
+      }
+    },
+    {
+      "id": "icing-sugar",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "40g",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "糖粉",
+        "en": "Powdered sugar",
+        "fr": "Sucre glace"
+      }
+    },
+    {
+      "id": "salt",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "1g",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "盐",
+        "en": "Salt",
+        "fr": "Sel"
+      }
+    },
+    {
+      "id": "egg-white",
+      "ingredient": "egg-white",
+      "amount": {
+        "cn": "40g",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "蛋白（常温）",
+        "en": "Egg white (room temperature)",
+        "fr": "Blanc d'œuf (température ambiante)"
+      }
+    },
+    {
+      "id": "cake-flour",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "80g",
+        "en": "80 g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "低筋面粉",
+        "en": "Cake flour",
+        "fr": "Farine à gâteau (T45)"
+      }
+    },
+    {
+      "id": "milk-powder",
+      "ingredient": "milk-powder",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "奶粉",
+        "en": "Milk powder",
+        "fr": "Lait en poudre"
+      }
+    },
+    {
+      "id": "baking-powder",
+      "ingredient": "baking-powder",
+      "amount": {
+        "cn": "1g",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "泡打粉",
+        "en": "Baking powder",
+        "fr": "Levure chimique"
+      }
+    },
+    {
+      "id": "white-chocolate-filling",
+      "ingredient": "white-chocolate",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "白巧克力（34%，夹心）",
+        "en": "White chocolate (34%, filling)",
+        "fr": "Chocolat blanc (34 %, garniture)"
+      }
+    },
+    {
+      "id": "butter-filling",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "黄油（夹心）",
+        "en": "Butter (filling)",
+        "fr": "Beurre (garniture)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "白色恋人饼干",
+      "steps": [
+        "将低筋面粉过筛，加入奶粉和泡打粉拌匀备用；蛋白需提前回温至常温（约 25℃ 左右）。",
+        "黄油室温软化后加入糖粉和盐，搅打至发白的羽毛状。",
+        "将常温蛋白分次加入黄油糊中，每次充分搅打均匀后再加下一次；随后倒入粉类，用刮刀翻拌均匀至顺滑面糊。",
+        "烤盘铺油纸并放上方形饼干模具，将面糊抹入模具并用刮刀刮平，轻轻取下模具（共约 32 片，分两盘）。",
+        "送入预热好的烤箱烘烤：风炉实际温度 180℃ 约 10 分钟，平炉约 190℃ 约 10 分钟。中途注意观察上色，及时调转烤盘或调整饼干位置使上色均匀；若想整体颜色更浅更一致，也可降到 150–160℃ 低温烤约 30 分钟。",
+        "制作夹心：将 34% 白巧克力隔水融化，加入软化黄油拌匀，既能降低甜度又能让凝固后的夹心更丝滑柔软；若流动性太强可稍冷藏至合适稠度。",
+        "组合饼干（两种方法）：方法一将夹心抹入方形模具刮平，待凝固脱模后用两片饼干夹住，可再抹少量流动白巧粘牢（送礼更像原版）；方法二直接在一片饼干上挤上夹心再盖上另一片轻轻捏合。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "原视频用料品牌参考：总统黄油、安佳奶粉、可可百利 34% 白巧克力（甜度较法芙娜更低），使用市售糖粉。",
+        "口味替换配方（其余用量与做法不变）：抹茶饼干用 70g 低筋面粉 + 10g 抹茶粉替换 80g 低筋面粉；抹茶夹心在原味白巧夹心（100g 白巧克力 + 30g 黄油）中筛入 10g 抹茶粉拌匀。巧克力饼干用 70g 低筋面粉 + 10g 可可粉替换 80g 低筋面粉；黑巧夹心为黑巧克力隔水融化加软化黄油拌匀（原视频未标黑巧与黄油克数）。",
+        "模具约可烤制 32 片饼干（两盘），正好配成 16 块夹心饼干；不含水分的夹心可常温或冷藏短期保存、冷冻长期保存，外地邮寄数日仍可保持酥脆。"
+      ]
+    },
+    "en": {
+      "title": "Shiroi Koibito White Chocolate Sandwich Cookies",
+      "steps": [
+        "Sift the cake flour and mix with the milk powder and baking powder; set aside. Ensure the egg whites are at room temperature (around 25°C).",
+        "Soften the butter at room temperature, add the powdered sugar and salt, and whip until pale and feathery.",
+        "Add the room-temperature egg whites in several additions, beating until fully emulsified after each addition. Fold in the dry ingredients with a spatula until smooth.",
+        "Place a square cookie stencil on a parchment-lined baking tray, spread the batter into the cavities, scrape level with a spatula, and gently lift off the stencil (about 32 shells across two trays).",
+        "Bake at an actual oven temperature of 180°C for about 10 minutes in a convection oven, or 190°C for about 10 minutes in a deck oven. Monitor browning midway and rotate the tray or reposition shells if needed. For paler, more uniform edges, bake at 150–160°C for about 30 minutes.",
+        "Make the filling by melting the 34% white chocolate over a water bath and mixing in the softened butter until smooth—this cuts sweetness and gives a softer, silkier bite. Chill briefly if too runny.",
+        "Assemble the cookies using either method: spread the filling into a square mold, let set, unmold, and sandwich between two cookie shells (using a dab of fluid white chocolate to glue them firmly); or simply pipe the filling directly onto one shell and press a second shell on top."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Brands used in the video: Président butter, Anchor milk powder, Cacao Barry 34% white chocolate (less sweet than Valrhona), and store-bought powdered sugar.",
+        "Flavor variations (all other quantities and steps remain the same): for matcha cookies, use 70 g cake flour + 10 g matcha powder instead of 80 g cake flour, and sift 10 g matcha powder into the white chocolate filling (100 g white chocolate + 30 g butter). For chocolate cookies, use 70 g cake flour + 10 g cocoa powder instead of 80 g cake flour; for dark chocolate filling, melt dark chocolate over a water bath and mix with softened butter (weights not specified in the video).",
+        "Yields about 32 cookie shells (2 baking trays), making roughly 16 sandwich cookies. Since the filling contains no moisture, the cookies stay crisp for days at room temperature, chilled short-term, or frozen long-term."
+      ]
+    },
+    "fr": {
+      "title": "Biscuits Langues de Chat au Chocolat Blanc (Shiroi Koibito)",
+      "steps": [
+        "Tamisez la farine à gâteau puis mélangez-la avec le lait en poudre et la levure chimique ; réservez. Les blancs d'œufs doivent être à température ambiante (environ 25 °C).",
+        "Travaillez le beurre ramolli avec le sucre glace et le sel jusqu'à obtenir une texture pâle et mousseuse.",
+        "Incorporez les blancs d'œufs progressivement en battant bien après chaque ajout. Ajoutez ensuite le mélange de poudres et incorporez à la maryse jusqu'à obtenir une pâte lisse.",
+        "Posez un chablon carré sur une plaque chemisée de papier cuisson, étalez la pâte dedans, lissez à la spatule et retirez délicatement le chablon (environ 32 biscuits sur deux plaques).",
+        "Enfournez à 180 °C (chaleur tournante) pendant environ 10 minutes, ou à 190 °C (four statique) pendant environ 10 minutes. Surveillez la coloration à mi-cuisson et tournez la plaque si nécessaire. Pour une coloration plus uniforme, cuisez à 150–160 °C pendant environ 30 minutes.",
+        "Préparez la garniture en faisant fondre le chocolat blanc 34 % au bain-marie, puis mélangez avec le beurre ramolli pour adoucir le sucre et obtenir une texture fondante. Réfrigérez brièvement si le mélange est trop fluide.",
+        "Assemblez les biscuits selon deux méthodes : étalez la garniture dans un moule carré, laissez figer, démoulez et placez entre deux biscuits (en collant éventuellement avec un peu de chocolat blanc fondu), ou pochez directement la garniture sur un biscuit avant de refermer avec un second."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Ingrédients utilisés dans la vidéo : beurre Président, lait en poudre Anchor, chocolat blanc Cacao Barry 34 % (moins sucré que Valrhona) et sucre glace du commerce.",
+        "Variantes parfumées (le reste des proportions et des étapes est identique) : pour des biscuits au matcha, remplacez 10 g de farine T45 par 10 g de poudre de matcha (70 g de farine + 10 g de matcha) et tamisez 10 g de matcha dans la garniture au chocolat blanc (100 g de chocolat blanc + 30 g de beurre). Pour des biscuits au chocolat, utilisez 70 g de farine + 10 g de cacao en poudre ; pour la garniture au chocolat noir, faites fondre du chocolat noir au bain-marie avec du beurre ramolli (poids non précisés dans la vidéo).",
+        "Permet de cuire environ 32 coques (2 plaques), soit environ 16 biscuits fourrés. La garniture étant sans eau, les biscuits se conservent courts termes au frais ou à température ambiante et longs termes au congélateur tout en restant bien croquants."
+      ]
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-mung-bean-milk-smoothie",
+  "tags": [
+    "dessert"
+  ],
+  "difficulty": 1.5,
+  "videoLink": "https://www.youtube.com/watch?v=phi0oxM8DZA",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "mung-bean-base",
+      "ingredient": "mung-bean",
+      "amount": {
+        "cn": "400g",
+        "en": "400 g",
+        "fr": "400 g"
+      },
+      "name": {
+        "cn": "绿豆（煮豆基底，可分装多份）",
+        "en": "Mung beans (cooked base, yields multiple servings)",
+        "fr": "Haricots mungo (base cuite, donne plusieurs portions)"
+      }
+    },
+    {
+      "id": "water-preboil",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（浸泡与预煮焯水用）",
+        "en": "Water (for soaking and pre-boiling)",
+        "fr": "Eau (pour le trempage et le blanchiment)"
+      }
+    },
+    {
+      "id": "water-cook",
+      "ingredient": "water",
+      "amount": {
+        "cn": "800g",
+        "en": "800 g",
+        "fr": "800 g"
+      },
+      "name": {
+        "cn": "清水（电压力锅煮绿豆）",
+        "en": "Water (for pressure-cooking mung beans)",
+        "fr": "Eau (pour cuire les haricots mungo à l'autocuiseur)"
+      }
+    },
+    {
+      "id": "sugar-cure",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "180g",
+        "en": "180 g",
+        "fr": "180 g"
+      },
+      "name": {
+        "cn": "砂糖（腌渍熟绿豆）",
+        "en": "Granulated sugar (for curing cooked mung beans)",
+        "fr": "Sucre en poudre (pour confire les haricots mungo cuits)"
+      }
+    },
+    {
+      "id": "milk-rich",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "200g",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "牛奶（浓香版，配200g腌好的绿豆）",
+        "en": "Milk (rich version, paired with 200 g cured mung beans)",
+        "fr": "Lait (version riche, avec 200 g de haricots mungo confits)"
+      }
+    },
+    {
+      "id": "condensed-milk-rich",
+      "ingredient": "condensed-milk",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "炼乳（浓香版）",
+        "en": "Condensed milk (rich version)",
+        "fr": "Lait concentré sucré (version riche)"
+      }
+    },
+    {
+      "id": "milk-refreshing",
+      "ingredient": "milk",
+      "amount": {
+        "cn": "200g",
+        "en": "200 g",
+        "fr": "200 g"
+      },
+      "name": {
+        "cn": "牛奶（清爽版，配200g腌好的绿豆）",
+        "en": "Milk (refreshing version, paired with 200 g cured mung beans)",
+        "fr": "Lait (version rafraîchissante, avec 200 g de haricots mungo confits)"
+      }
+    },
+    {
+      "id": "ice-cubes-refreshing",
+      "ingredient": "ice-cubes",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "冰块（清爽版）",
+        "en": "Ice cubes (refreshing version)",
+        "fr": "Glaçons (version rafraîchissante)"
+      }
+    },
+    {
+      "id": "condensed-milk-refreshing",
+      "ingredient": "condensed-milk",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "炼乳（清爽版）",
+        "en": "Condensed milk (refreshing version)",
+        "fr": "Lait concentré sucré (version rafraîchissante)"
+      }
+    },
+    {
+      "id": "matcha-refreshing",
+      "ingredient": "matcha",
+      "amount": {
+        "cn": "0.5g",
+        "en": "0.5 g",
+        "fr": "0.5 g"
+      },
+      "name": {
+        "cn": "抹茶粉（清爽版，调色用）",
+        "en": "Matcha powder (refreshing version, for color)",
+        "fr": "Poudre de matcha (version rafraîchissante, pour la couleur)"
+      }
+    },
+    {
+      "id": "mung-bean-topping",
+      "ingredient": "mung-bean",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "腌好的整粒绿豆（入杯添口感）",
+        "en": "Cured whole mung beans (from base batch, for topping)",
+        "fr": "Haricots mungo confits entiers (de la base cuite, pour garnir)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "绿豆沙牛乳（浓香版与清爽版）",
+      "steps": [
+        "将400g绿豆提前泡水一晚（也可用冷冻方式预处理）；第二天倒入锅中加水烧开，撇去浮沫后煮3–4分钟，洗净沥干以去除豆腥味。",
+        "将沥干的绿豆倒入电压力锅，加入800g清水，选择煮豆模式约50分钟至汤汁基本被绿豆吸收（若用普通锅煮制时间需适当延长）。",
+        "趁热向煮好的绿豆中加入180g砂糖拌匀，腌渍30分钟让绿豆充分吸收甜味；成品可按份分装冷冻保存。",
+        "制作浓香版：在破壁机中加入200g腌好的绿豆、200g牛奶和20g炼乳，搅打至细腻顺滑。",
+        "将打好的浓香版绿豆沙倒入杯中，再加入适量整粒腌好的绿豆丰富口感，放入冰箱冷藏一阵后饮用。",
+        "制作清爽版：在破壁机中加入200g腌好的绿豆、200g牛奶、100g冰块、20g炼乳，并可加入0.5g抹茶粉调出市售绿色；打匀后无需冷藏即可直接饮用（口感更清爽，但豆香与奶香会略弱于浓香版）。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "煮熟的绿豆糖量约为干豆重量的45%（400g绿豆配180g砂糖），作者提示不要随意减糖以免甜度不足。",
+        "腌好的绿豆可按每次200g分装冷冻保存，随取随用；浓香版与清爽版各取200g腌好的绿豆制作。",
+        "若家中有打冰沙条件，也可直接打成绿豆冰沙饮用。"
+      ]
+    },
+    "en": {
+      "title": "Mung Bean Milk Smoothie (Rich & Refreshing Versions)",
+      "steps": [
+        "Soak 400 g mung beans in water overnight (or pre-treat by freezing). The next day, cover with water, bring to a boil, skim off the foam, boil for 3–4 minutes, then rinse and drain thoroughly to remove any beany taste.",
+        "Transfer the drained mung beans to an electric pressure cooker, add 800 g water, and run the bean setting for about 50 minutes until the liquid is mostly absorbed (cooking in a regular pot will take longer).",
+        "Mix 180 g granulated sugar into the cooked mung beans and let them cure for 30 minutes to absorb the sweetness; you can portion and freeze the cured beans for future use.",
+        "For the rich version: combine 200 g cured mung beans, 200 g milk, and 20 g condensed milk in a high-speed blender and blend until completely smooth.",
+        "Pour the blended rich mung bean milk into a glass, stir in a spoonful of whole cured mung beans for extra texture, and chill in the refrigerator before serving.",
+        "For the refreshing version: blend 200 g cured mung beans, 200 g milk, 100 g ice cubes, 20 g condensed milk, and an optional 0.5 g matcha powder (for a café-style green hue) until smooth; serve immediately without extra chilling for a lighter, crisper taste."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "The sugar ratio for the cooked beans is about 45% of the dry mung bean weight (180 g sugar for 400 g mung beans); the author advises against cutting the sugar arbitrarily.",
+        "The cured mung beans can be portioned into 200 g servings and frozen for later use; both the rich and refreshing versions use 200 g cured mung beans per batch.",
+        "If your blender can crush ice into a slushie, you can also blend it as a mung bean slushie."
+      ]
+    },
+    "fr": {
+      "title": "Smoothie lacté aux haricots mungo (versions riche et rafraîchissante)",
+      "steps": [
+        "Faites tremper 400 g de haricots mungo dans de l'eau toute une nuit (ou prétraitez-les par congélation). Le lendemain, couvrez-les d'eau, portez à ébullition, écumez et faites bouillir 3 à 4 minutes, puis rincez et égouttez soigneusement pour éliminer le goût de légumineuse.",
+        "Placez les haricots égouttés dans un autocuiseur électrique avec 800 g d'eau et lancez le mode haricots pendant environ 50 minutes, jusqu'à ce que le liquide soit presque entièrement absorbé (la cuisson dans une casserole classique sera plus longue).",
+        "Incorporez 180 g de sucre en poudre aux haricots cuits et laissez confire 30 minutes pour qu'ils s'imprègnent de sucre ; vous pouvez ensuite les portionner et les congeler.",
+        "Pour la version riche : mettez 200 g de haricots mungo confits, 200 g de lait et 20 g de lait concentré sucré dans un blender haute performance et mixez jusqu'à obtenir une texture bien lisse.",
+        "Versez la préparation dans un verre, ajoutez quelques haricots mungo confits entiers pour la texture, puis réfrigérez un moment avant de déguster.",
+        "Pour la version rafraîchissante : mixez 200 g de haricots mungo confits, 200 g de lait, 100 g de glaçons, 20 g de lait concentré sucré et, facultativement, 0,5 g de poudre de matcha (pour une couleur façon boutique) ; servez aussitôt sans réfrigérer pour un résultat plus frais et léger."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La proportion de sucre représente environ 45 % du poids des haricots secs (180 g de sucre pour 400 g de haricots mungo) ; l'auteur déconseille de réduire le sucre.",
+        "Les haricots mungo confits peuvent être divisés en portions de 200 g et congelés pour un usage ultérieur ; chacune des deux versions utilise 200 g de haricots confits.",
+        "Si votre blender le permet, vous pouvez également le mixer en granité aux haricots mungo."
+      ]
+    }
+  }
+}

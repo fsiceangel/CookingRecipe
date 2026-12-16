@@ -1,0 +1,303 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-salted-egg-yolk-pork-zongzi",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=uP35GGEuBrc",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "pork-belly-filling",
+      "ingredient": "pork-belly",
+      "amount": {
+        "cn": "500g（三肥七瘦去皮五花肉）",
+        "en": "500 g (skinless pork belly, 30% fat / 70% lean)",
+        "fr": "500 g (poitrine de porc sans couenne, 30 % gras / 70 % maigre)"
+      },
+      "name": {
+        "cn": "五花肉（馅料）",
+        "en": "Pork belly (filling)",
+        "fr": "Poitrine de porc (garniture)"
+      }
+    },
+    {
+      "id": "salt-marinade",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "盐（腌肉）",
+        "en": "Salt (pork marinade)",
+        "fr": "Sel (marinade du porc)"
+      }
+    },
+    {
+      "id": "sugar-marinade",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "糖（腌肉）",
+        "en": "Sugar (pork marinade)",
+        "fr": "Sucre (marinade du porc)"
+      }
+    },
+    {
+      "id": "white-pepper-marinade",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "1g",
+        "en": "1 g",
+        "fr": "1 g"
+      },
+      "name": {
+        "cn": "白胡椒粉（腌肉）",
+        "en": "White pepper powder (pork marinade)",
+        "fr": "Poivre blanc moulu (marinade du porc)"
+      }
+    },
+    {
+      "id": "light-soy-sauce-marinade",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "生抽（腌肉）",
+        "en": "Light soy sauce (pork marinade)",
+        "fr": "Sauce soja claire (marinade du porc)"
+      }
+    },
+    {
+      "id": "dark-soy-sauce-marinade",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "15g（视频字幕；简介标10g）",
+        "en": "15 g (on-screen formula; 10 g in description)",
+        "fr": "15 g (formule à l’écran ; 10 g en description)"
+      },
+      "name": {
+        "cn": "老抽（腌肉）",
+        "en": "Dark soy sauce (pork marinade)",
+        "fr": "Sauce soja foncée (marinade du porc)"
+      }
+    },
+    {
+      "id": "oyster-sauce-marinade",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "蚝油（腌肉）",
+        "en": "Oyster sauce (pork marinade)",
+        "fr": "Sauce huître (marinade du porc)"
+      }
+    },
+    {
+      "id": "rice-wine-marinade",
+      "ingredient": "rice-wine",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "米酒（腌肉）",
+        "en": "Rice wine (pork marinade)",
+        "fr": "Vin de riz (marinade du porc)"
+      }
+    },
+    {
+      "id": "salted-egg-yolk-filling",
+      "ingredient": "salted-egg-yolk",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "生咸鸭蛋黄",
+        "en": "Raw salted duck egg yolks",
+        "fr": "Jaunes d’œufs de canard salés crus"
+      }
+    },
+    {
+      "id": "white-liquor-yolks",
+      "ingredient": "white-liquor",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白酒（喷蛋黄去腥）",
+        "en": "Chinese white liquor / baijiu (for misting egg yolks)",
+        "fr": "Alcool blanc chinois / baijiu (pour vaporiser les jaunes)"
+      }
+    },
+    {
+      "id": "glutinous-rice-base",
+      "ingredient": "glutinous-rice",
+      "amount": {
+        "cn": "600g",
+        "en": "600 g",
+        "fr": "600 g"
+      },
+      "name": {
+        "cn": "糯米（长糯米或圆糯米均可）",
+        "en": "Glutinous rice (long-grain or short-grain)",
+        "fr": "Riz gluant (grains longs ou ronds)"
+      }
+    },
+    {
+      "id": "salt-rice",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "盐（拌糯米）",
+        "en": "Salt (rice seasoning)",
+        "fr": "Sel (assaisonnement du riz)"
+      }
+    },
+    {
+      "id": "sugar-rice",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "糖（拌糯米）",
+        "en": "Sugar (rice seasoning)",
+        "fr": "Sucre (assaisonnement du riz)"
+      }
+    },
+    {
+      "id": "light-soy-sauce-rice",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "生抽（拌糯米）",
+        "en": "Light soy sauce (rice seasoning)",
+        "fr": "Sauce soja claire (assaisonnement du riz)"
+      }
+    },
+    {
+      "id": "dark-soy-sauce-rice",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "40g",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "老抽（拌糯米）",
+        "en": "Dark soy sauce (rice seasoning)",
+        "fr": "Sauce soja foncée (assaisonnement du riz)"
+      }
+    },
+    {
+      "id": "bamboo-leaves-wrapping",
+      "ingredient": "bamboo-leaves",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "粽叶（新鲜或提前浸泡的干粽叶）",
+        "en": "Bamboo leaves (fresh or pre-soaked dried)",
+        "fr": "Feuilles de bambou (fraîches ou séchées réhydratées)"
+      }
+    },
+    {
+      "id": "water-cooking",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水及开水（泡洗、煮粽叶与煮粽子）",
+        "en": "Water and boiling water (soaking, blanching leaves, and cooking)",
+        "fr": "Eau froide et eau bouillante (trempage, blanchiment et cuisson)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "蛋黄肉粽",
+      "steps": [
+        "处理并腌制五花肉（00:00–00:56）：选用三肥七瘦的去皮五花肉，切成大致均等的10块；碗中将5g盐、10g糖、1g白胡椒粉、20g生抽、15g老抽（简介写10g）、20g蚝油和20g米酒拌匀成腌料，倒入肉中揉匀，冷藏腌制至少4小时（大块可腌制过夜）。",
+        "处理咸蛋黄（00:57–01:32）：取生咸鸭蛋剥出蛋黄并清洗干净，表面喷少量白酒去腥，放入烤箱170°C烘烤约5分钟至呈半透明状即可，无需烤至完全冒油。",
+        "调味糯米（01:33–01:56）：糯米洗净（追求软糯可提前泡水2小时，追求筋道则无需浸泡），加入5g盐、20g糖、20g生抽和40g老抽拌匀，腌制1小时使糯米入底味，包前滤去多余汤汁。",
+        "处理粽叶（01:57–02:27）：若用干粽叶需提前一晚浸泡；新鲜粽叶剪去头部较硬部位，放入沸水中煮约2分钟消毒后捞出，全程浸泡在清水中防止变干开裂。",
+        "包制粽子（02:28–04:07）：取两片粽叶光滑面朝上略微错开，先铺一层糯米打底，放入1块腌肉和1个咸蛋黄，再盖满糯米；将长端粽叶折回并收紧两侧折角包裹严实（若边角漏米可加垫一片粽叶），用棉绳捆扎紧实。",
+        "煮制（04:08–04:51）：将粽子放入电压力锅，倒入没过粽子的开水以锁住肉鲜，高压压制1小时后继续焖1小时；若改用普通锅需小火慢煮约2小时，中途添水需加开水。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "长糯米与圆糯米煮后口感几乎无差别；不泡水洗净直接拌味口感更筋道，泡水2小时则更软糯（勿泡过久以免失去筋性）。",
+        "包制大粽子时可用两片粽叶错开并排，光滑一面朝内贴米，蒸煮后不易粘叶；多出的拌米汁液包前建议滤掉，以免漏汤。",
+        "糖仅作提鲜用，成品呈咸香风味；视频中作者另做过加脱皮绿豆的对比测试，并总结对口感提升意义不大。"
+      ]
+    },
+    "en": {
+      "title": "Salted Egg Yolk and Pork Zongzi",
+      "steps": [
+        "Marinate the pork belly (00:00–00:56): Cut 500 g skinless pork belly (about 30% fat, 70% lean) into roughly 10 even chunks. Mix 5 g salt, 10 g sugar, 1 g white pepper powder, 20 g light soy sauce, 15 g dark soy sauce (10 g in description), 20 g oyster sauce, and 20 g rice wine, rub thoroughly into the pork, and marinate for at least 4 hours (or overnight for larger chunks).",
+        "Prepare the salted egg yolks (00:57–01:32): Separate and rinse raw salted duck egg yolks, mist lightly with baijiu to remove any gaminess, and bake at 170°C for about 5 minutes until translucent (no need to bake until oil leaks out, as they will simmer in the zongzi).",
+        "Season the glutinous rice (01:33–01:56): Rinse the glutinous rice (soak for 2 hours for a softer result, or skip soaking for a firmer chew). Toss with 5 g salt, 20 g sugar, 20 g light soy sauce, and 40 g dark soy sauce, let marinate for 1 hour to absorb flavor, and strain off excess liquid before wrapping.",
+        "Prep the bamboo leaves (01:57–02:27): If using dried bamboo leaves, soak them overnight beforehand. Trim the tough stem ends off fresh leaves, boil for about 2 minutes to sanitize without losing too much aroma, then keep them submerged in clean water while wrapping so they stay pliable.",
+        "Wrap the zongzi (02:28–04:07): Overlap two leaves slightly with the smooth side facing up. Layer glutinous rice at the base, add one piece of marinated pork and one salted egg yolk, and cover evenly with more rice. Fold the long leaf end over, tuck and fold the sides tightly (reinforcing with an extra leaf if any corner splits), and tie securely with kitchen twine.",
+        "Cook under pressure (04:08–04:51): Place the zongzi in an electric pressure cooker and pour in boiling water to submerge (boiling water seals in the meat’s juices). Pressure-cook for 1 hour, then let rest/steep for 1 hour. Alternatively, simmer in a regular pot over low heat for about 2 hours, topping up with boiling water as needed."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Long-grain and short-grain glutinous rice yield nearly identical textures: rinsing without soaking gives a chewier bite, while soaking for 2 hours yields a softer, stickier texture (avoid oversoaking).",
+        "Overlap two bamboo leaves with the smoother side facing inward so cooked rice releases cleanly; strain excess liquid from the seasoned rice before wrapping to prevent leaking.",
+        "The sugar enhances umami rather than making the zongzi sweet. The creator also tested adding peeled mung beans for comparison and concluded it offered no meaningful textural improvement."
+      ]
+    },
+    "fr": {
+      "title": "Zongzi au porc et jaune d’œuf salé",
+      "steps": [
+        "Mariner la poitrine de porc (00:00–00:56) : Coupez 500 g de poitrine de porc sans couenne (environ 30 % de gras, 70 % de maigre) en une dizaine de morceaux réguliers. Mélangez 5 g de sel, 10 g de sucre, 1 g de poivre blanc moulu, 20 g de sauce soja claire, 15 g de sauce soja foncée (10 g selon la description), 20 g de sauce huître et 20 g de vin de riz, massez la viande et laissez mariner au moins 4 heures (ou toute une nuit pour de gros morceaux).",
+        "Préparer les jaunes d’œufs salés (00:57–01:32) : Rincez les jaunes d’œufs de canard salés crus, vaporisez-les d’un peu de baijiu pour ôter l’odeur, puis passez-les au four à 170 °C pendant environ 5 minutes jusqu’à ce qu’ils deviennent translucides.",
+        "Assaisonner le riz gluant (01:33–01:56) : Rincez le riz gluant (faites tremper 2 heures pour une texture plus fondante, ou utilisez-le sans trempage pour plus de fermeté). Mélangez-le avec 5 g de sel, 20 g de sucre, 20 g de sauce soja claire et 40 g de sauce soja foncée, laissez reposer 1 heure puis égouttez l’excès de liquide avant de plier.",
+        "Préparer les feuilles de bambou (01:57–02:27) : Faites tremper les feuilles sèches la veille si vous en utilisez. Coupez l’extrémité dure des feuilles fraîches, faites-les bouillir 2 minutes pour les stériliser sans perdre leur parfum, puis gardez-les immergées dans l’eau claire pendant tout le pliage afin qu’elles ne se fissurent pas.",
+        "Plier les zongzi (02:28–04:07) : Chevauchez deux feuilles face lisse vers l’intérieur. Déposez une couche de riz, ajoutez un morceau de porc et un jaune d’œuf salé, puis recouvrez de riz. Rabattez la grande extrémité, repliez fermement les côtés (ajoutez une feuille de renfort si un angle s’ouvre) et ficelez solidement.",
+        "Cuire (04:08–04:51) : Placez les zongzi dans un autocuiseur électrique et couvrez d’eau bouillante pour préserver les sucs de la viande. Faites cuire sous pression 1 heure puis laissez étuver 1 heure. À la casserole ordinaire, faites mijoter à feu doux environ 2 heures en complétant avec de l’eau bouillante si nécessaire."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Le riz gluant long et le riz gluant rond donnent une texture quasi identique : rincer sans trempage donne un grain plus ferme et élastique, tandis qu’un trempage de 2 heures le rend plus fondant (éviter de trop tremper).",
+        "Superposez deux feuilles de bambou côté lisse vers l’intérieur pour éviter que le riz ne colle après cuisson, et égouttez l’excès de marinade du riz avant le pliage pour éviter les fuites.",
+        "Le sucre sert uniquement d’exhausteur de goût : la garniture reste salée et savoureuse. La créatrice a aussi testé l’ajout de haricots mungo décortiqués et conclu que cela n’apportait rien d’intéressant à la texture."
+      ]
+    }
+  }
+}

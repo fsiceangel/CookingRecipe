@@ -1,0 +1,157 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-kiln-roasted-chicken",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=Squ-JlgZcrM",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "chicken",
+      "ingredient": "chicken",
+      "amount": {
+        "cn": "约900克（1只）",
+        "en": "Approx. 900 g (1 whole chicken)",
+        "fr": "Env. 900 g (1 poulet entier)"
+      },
+      "name": {
+        "cn": "整鸡（清远鸡或三黄鸡）",
+        "en": "Whole chicken (Qingyuan or Sanhuang chicken)",
+        "fr": "Poulet entier (poulet Qingyuan ou Sanhuang)"
+      }
+    },
+    {
+      "id": "salt-baked-chicken-powder",
+      "ingredient": "salt-baked-chicken-powder",
+      "amount": {
+        "cn": "1袋；原视频未标克数",
+        "en": "1 sachet; no gram weight specified in the video",
+        "fr": "1 sachet ; poids en grammes non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐焗鸡粉（谦记）",
+        "en": "Salt-baked chicken seasoning powder (Qianji)",
+        "fr": "Assaisonnement pour poulet cuit au sel (Qianji)"
+      }
+    },
+    {
+      "id": "gardenia-yellow-powder",
+      "ingredient": "gardenia-yellow-powder",
+      "amount": {
+        "cn": "1袋；原视频未标克数",
+        "en": "1 sachet; no gram weight specified in the video",
+        "fr": "1 sachet ; poids en grammes non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "栀子黄粉（谦记）",
+        "en": "Gardenia yellow powder (Qianji)",
+        "fr": "Poudre jaune de gardénia (Qianji)"
+      }
+    },
+    {
+      "id": "oil",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "30克",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "植物油（菜籽油）",
+        "en": "Vegetable oil (rapeseed oil)",
+        "fr": "Huile végétale (huile de colza)"
+      }
+    },
+    {
+      "id": "scallion",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "小葱",
+        "en": "Scallions",
+        "fr": "Cébette"
+      }
+    },
+    {
+      "id": "ginger",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "生姜",
+        "en": "Ginger",
+        "fr": "Gingembre"
+      }
+    },
+    {
+      "id": "water",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "开水（烫皮用）",
+        "en": "Boiling water (for scalding skin)",
+        "fr": "Eau bouillante (pour ébouillanter la peau)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "家庭版窑鸡（烤箱版）",
+      "steps": [
+        "将处理干净的整鸡（已去内脏与脖子淋巴）剪去鸡爪指甲和鸡屁股并清洗干净，用开水整体烫一遍使鸡皮紧致。",
+        "碗中加入1袋谦记盐焗鸡粉、1袋谦记栀子黄粉和30克植物油拌匀，将腌料里里外外均匀涂抹在鸡身与腹腔内，蒙上保鲜膜冷藏腌制一夜。",
+        "取出腌好的鸡，在鸡腹内塞入小葱和生姜，倒入多余腌料，并将鸡爪折塞进鸡肚子里。",
+        "将两张长锡纸呈十字交叉铺好以加厚底部，放上整鸡交叉包紧，再用另一张锡纸整体包严并保持封口朝下。",
+        "放入烤箱中下层，实际温度200℃烘烤2小时，中途无需翻面，取出后趁热连同鸡汁撕食即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "烤箱实际温度建议用烤箱温度计确认：200℃烤2小时最为稳妥，肉嫩多汁且骨肉一扯即断；230℃烤1至1.5小时肉质相对难撕。",
+        "冷藏腌制一夜的整鸡初始温度低，需2小时烤透；若使用常温鸡，烘烤时间可适当缩短。锡纸务必包严实且封口朝下，防止爆裂漏汁；吃时若喜重口可另撒烧烤料。"
+      ]
+    },
+    "en": {
+      "title": "Home-Style Kiln-Roasted Chicken (Oven Version)",
+      "steps": [
+        "Trim the claws and tail from a cleaned whole chicken (innards and neck lymph removed), rinse thoroughly, and scald all over with boiling water to tighten the skin.",
+        "Mix 1 sachet Qianji salt-baked chicken seasoning powder, 1 sachet Qianji gardenia yellow powder, and 30 g vegetable oil. Rub evenly over the entire chicken and inside the cavity, cover with plastic wrap, and refrigerate overnight.",
+        "Stuff scallions and ginger into the cavity, pour in any leftover marinade, and tuck the chicken feet inside the cavity.",
+        "Lay two long sheets of aluminum foil in a cross for a thicker base, wrap the chicken snugly, then wrap again in another sheet of foil with the seam facing down.",
+        "Bake on the lower-middle oven rack at an actual temperature of 200°C for 2 hours without flipping. Unwrap and serve warm with the juices."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Verify the actual oven temperature with an oven thermometer: 200°C for 2 hours reliably yields tender, juicy meat that pulls cleanly off the bone, whereas 230°C for 1–1.5 hours is harder to pull apart.",
+        "The 2-hour bake is for a chilled chicken straight from an overnight fridge marinade; room-temperature chicken may need less time. Wrap the foil tightly with the seam facing down to prevent bursting or leaking; sprinkle with BBQ seasoning at the table if a bolder flavor is desired."
+      ]
+    },
+    "fr": {
+      "title": "Poulet façon four en terre cuite maison (au four)",
+      "steps": [
+        "Pare un poulet entier nettoyé (abats et ganglions du cou retirés) en coupant les griffes et le croupion, rincez-le puis ébouillantez toute la peau à l’eau bouillante pour la raffermir.",
+        "Mélangez 1 sachet d’assaisonnement Qianji pour poulet cuit au sel, 1 sachet de poudre jaune de gardénia Qianji et 30 g d’huile végétale. Enduisez l’intérieur et l’extérieur du poulet, filmez et laissez mariner une nuit au réfrigérateur.",
+        "Garnissez la cavité de cébette et de gingembre, versez le reste de marinade à l’intérieur et repliez les pattes dans le ventre.",
+        "Disposez deux longues feuilles de papier aluminium en croix pour renforcer la base, enveloppez bien le poulet, puis emballez-le dans une dernière feuille, jointure tournée vers le bas.",
+        "Enfournez dans le bas du four à une température réelle de 200 °C pendant 2 heures sans retourner. Déballez et servez chaud avec le jus de cuisson."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Vérifiez la température réelle du four avec un thermomètre : 200 °C pendant 2 heures donne une viande tendre et juteuse qui se détache facilement de l’os, alors qu’à 230 °C pendant 1 h à 1 h 30 la chair reste plus ferme.",
+        "La durée de 2 heures correspond à un poulet très froid sortant d’une marinade d’une nuit au réfrigérateur ; à température ambiante, réduisez le temps. Fermez bien le papier aluminium soudure vers le bas pour éviter les fuites ; ajoutez un mélange d’épices barbecue au service si souhaité."
+      ]
+    }
+  }
+}

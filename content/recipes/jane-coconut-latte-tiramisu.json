@@ -1,0 +1,214 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-coconut-latte-tiramisu",
+  "tags": [
+    "dessert"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=c-5AXWgp5pY",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "coconut-milk",
+      "ingredient": "coconut-milk",
+      "amount": {
+        "cn": "200g",
+        "en": "200g",
+        "fr": "200 g"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "5g",
+        "en": "5g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "玉米淀粉",
+        "en": "Cornstarch",
+        "fr": "Fécule de maïs"
+      }
+    },
+    {
+      "id": "instant-coffee",
+      "ingredient": "instant-coffee",
+      "amount": {
+        "cn": "9g",
+        "en": "9g",
+        "fr": "9 g"
+      },
+      "name": {
+        "cn": "Illy中度烘焙速溶咖啡",
+        "en": "Illy medium-roast instant coffee",
+        "fr": "Café soluble torréfaction moyenne (Illy)"
+      }
+    },
+    {
+      "id": "water-coffee",
+      "ingredient": "water",
+      "amount": {
+        "cn": "90g",
+        "en": "90g",
+        "fr": "90 g"
+      },
+      "name": {
+        "cn": "开水（或36g浓缩咖啡液+54g凉开水）",
+        "en": "Boiling water (or 36g espresso + 54g cooled boiled water)",
+        "fr": "Eau bouillante (ou 36 g d'expresso + 54 g d'eau bouillie refroidie)"
+      }
+    },
+    {
+      "id": "marsala-wine",
+      "ingredient": "marsala-wine",
+      "amount": {
+        "cn": "18g",
+        "en": "18g",
+        "fr": "18 g"
+      },
+      "name": {
+        "cn": "马莎拉白葡萄酒",
+        "en": "White Marsala wine",
+        "fr": "Vin Marsala blanc"
+      }
+    },
+    {
+      "id": "ladyfingers",
+      "ingredient": "ladyfingers",
+      "amount": {
+        "cn": "约16根（2层，每层约8根；原视频未标克数）",
+        "en": "Approx. 16 pieces (2 layers of ~8; no weight specified in the video)",
+        "fr": "Env. 16 biscuits (2 couches d'env. 8 ; poids non précisé dans la vidéo)"
+      }
+    },
+    {
+      "id": "egg-yolk",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "64g",
+        "en": "64g",
+        "fr": "64 g"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "30g",
+        "en": "30g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine granulated sugar",
+        "fr": "Sucre en poudre fin"
+      }
+    },
+    {
+      "id": "water-yolk",
+      "ingredient": "water",
+      "amount": {
+        "cn": "24g",
+        "en": "24g",
+        "fr": "24 g"
+      },
+      "name": {
+        "cn": "凉开水（蛋黄糊用）",
+        "en": "Cooled boiled water (for egg yolk base)",
+        "fr": "Eau bouillie refroidie (pour la base aux jaunes d'œufs)"
+      }
+    },
+    {
+      "id": "mascarpone",
+      "ingredient": "mascarpone",
+      "amount": {
+        "cn": "150g",
+        "en": "150g",
+        "fr": "150 g"
+      }
+    },
+    {
+      "id": "heavy-cream",
+      "ingredient": "heavy-cream",
+      "amount": {
+        "cn": "150g",
+        "en": "150g",
+        "fr": "150 g"
+      },
+      "name": {
+        "cn": "淡奶油",
+        "en": "Heavy whipping cream",
+        "fr": "Crème liquide entière"
+      }
+    },
+    {
+      "id": "coconut-chips",
+      "ingredient": "coconut-chips",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "生椰拿铁提拉米苏",
+      "steps": [
+        "制作椰浆酱：将200g椰浆和5g玉米淀粉倒入厚底锅中拌匀，小火加热并不断搅拌至浓稠状，倒出晾凉备用。",
+        "制作咖啡酒：取9g意式烘焙速溶咖啡粉与90g开水冲调（也可先做36g意式浓缩液再补54g凉开水至共90g），加入18g马莎拉白葡萄酒拌匀。",
+        "刮去手指饼干表面的糖皮，用刷子两面刷上一层咖啡酒备用。",
+        "制作椰浆奶酪糊：64g蛋黄中加入24g凉开水和30g细砂糖搅匀，隔水加热搅拌至出现明显纹路后取出晾凉。",
+        "向晾凉的蛋黄糊中加入150g马斯卡彭搅打至顺滑，再加入晾凉的椰浆酱搅打顺滑。",
+        "将150g淡奶油打发至硬性发泡，再与椰浆蛋黄奶酪糊翻拌混合均匀。",
+        "在6寸加高方形慕斯模底部铺一层刷好咖啡酒的手指饼干（约8根），铺入一半椰浆奶酪糊大致抹平；接着再铺第二层手指饼干，倒入剩余椰浆奶酪糊抹平。",
+        "蒙上保鲜膜放入冰箱冷藏一夜，次日取出脱模，食用前撒上椰子脆片装饰即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "椰浆不能直接加入蛋黄糊或与淡奶油同打（否则太稀或无法打发），需先加玉米淀粉煮成浓稠椰浆酱再混合。",
+        "所用模具为6寸加高方形慕斯模，每层约摆8根手指饼干，共2层。",
+        "椰子脆片需现吃现撒，久放会受潮变软影响酥脆口感。"
+      ]
+    },
+    "en": {
+      "title": "Coconut Latte Tiramisu",
+      "steps": [
+        "Make the coconut paste: Combine 200g coconut milk and 5g cornstarch in a heavy-bottomed saucepan, heat over low while stirring constantly until thickened, then transfer out to cool.",
+        "Make the coffee liqueur: Dissolve 9g Illy medium-roast instant coffee in 90g boiling water (or brew 36g espresso concentrate and top up with 54g cooled boiled water to 90g total), then stir in 18g white Marsala wine.",
+        "Scrape the sugar crust off the ladyfingers and brush them with the coffee liqueur; set aside.",
+        "Make the mascarpone coconut cream: Whisk 64g egg yolks with 24g cooled boiled water and 30g fine granulated sugar, then cook over a double boiler while whisking until thick ribbons form; remove and let cool.",
+        "Beat 150g mascarpone into the cooled egg yolk mixture until smooth, then beat in the cooled coconut paste until smooth.",
+        "Whip 150g heavy cream to stiff peaks, then fold and mix evenly into the coconut mascarpone base.",
+        "Arrange one layer of brushed ladyfingers (~8 pieces) in a 6-inch tall square mousse ring, spread half of the coconut mascarpone cream and smooth, add a second layer of ladyfingers, and top with the remaining cream, smoothing the surface.",
+        "Cover with plastic wrap and refrigerate overnight. Unmold the next day and garnish with crispy coconut chips right before serving."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Do not add coconut milk directly to the egg yolk base or whip it with the cream (it will be too runny or fail to whip); cook it with cornstarch into a thick coconut paste first.",
+        "Assembled in a 6-inch tall square mousse ring, fitting about 8 ladyfingers per layer for 2 layers.",
+        "Sprinkle the crispy coconut chips just before serving, as they soften and lose their crunch if left on too long."
+      ]
+    },
+    "fr": {
+      "title": "Tiramisu latte à la noix de coco",
+      "steps": [
+        "Préparez la crème de coco épaisse : mélangez 200 g de lait de coco et 5 g de fécule de maïs dans une casserole à fond épais, faites chauffer à feu doux en remuant sans cesse jusqu'à épaississement, puis laissez refroidir.",
+        "Préparez le sirop café-alcool : dissolvez 9 g de café soluble torréfaction moyenne Illy dans 90 g d'eau bouillante (ou préparez 36 g d'expresso complétés par 54 g d'eau bouillie refroidie), puis incorporez 18 g de vin Marsala blanc.",
+        "Grattez la croûte de sucre des biscuits à la cuillère, badigeonnez-les au pinceau de sirop au café et réservez.",
+        "Préparez la crème au mascarpone et coco : fouettez 64 g de jaunes d'œufs avec 24 g d'eau bouillie refroidie et 30 g de sucre fin, puis faites chauffer au bain-marie en fouettant jusqu'à ce que le mélange fasse le ruban ; retirez et laissez refroidir.",
+        "Incorporez 150 g de mascarpone dans la base aux jaunes refroidie en fouettant jusqu'à obtenir une texture lisse, puis ajoutez la crème de coco refroidie et lissez à nouveau.",
+        "Montez 150 g de crème liquide entière en chantilly ferme, puis incorporez-la délicatement au mélange mascarpone-coco.",
+        "Disposez une première couche de biscuits imbibés (environ 8) dans un cadre à mousse carré haut de 6 pouces, étalez la moitié de la crème mascarpone-coco, posez une seconde couche de biscuits et recouvrez avec le reste de crème en lissant la surface.",
+        "Filmez au contact et réfrigérez toute une nuit. Démoulez le lendemain et décorez de copeaux de noix de coco croustillants juste avant de déguster."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "N'incorporez pas le lait de coco directement aux jaunes d'œufs ni à la crème à monter (le mélange serait trop liquide ou ne monterait pas) : faites-le d'abord épaissir avec de la fécule de maïs.",
+        "Monté dans un cadre à mousse carré haut de 6 pouces (env. 15 cm), avec environ 8 biscuits à la cuillère par couche sur 2 couches.",
+        "Parsemez de copeaux de noix de coco croustillants juste avant de servir pour qu'ils ne ramollissent pas."
+      ]
+    }
+  }
+}

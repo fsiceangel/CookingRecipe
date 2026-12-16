@@ -1,0 +1,290 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-victoria-sponge-cake",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=0wtx8n_EZNc",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "cake-flour-batter",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "120克",
+        "en": "120 g",
+        "fr": "120 g"
+      },
+      "name": {
+        "cn": "低筋面粉（蛋糕胚）",
+        "en": "Cake flour (cake batter)",
+        "fr": "Farine à gâteau T45 (pâte)"
+      }
+    },
+    {
+      "id": "baking-powder-batter",
+      "ingredient": "baking-powder",
+      "amount": {
+        "cn": "2克",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "泡打粉（蛋糕胚）",
+        "en": "Baking powder (cake batter)",
+        "fr": "Levure chimique (pâte)"
+      }
+    },
+    {
+      "id": "baking-soda-batter",
+      "ingredient": "baking-soda",
+      "amount": {
+        "cn": "2克",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "小苏打（蛋糕胚）",
+        "en": "Baking soda (cake batter)",
+        "fr": "Bicarbonate de soude (pâte)"
+      }
+    },
+    {
+      "id": "butter-batter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "50克",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "无盐黄油（蛋糕胚，软化）",
+        "en": "Unsalted butter (cake batter, softened)",
+        "fr": "Beurre doux (pâte, ramolli)"
+      }
+    },
+    {
+      "id": "oil-batter",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "30克",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "玉米油（蛋糕胚）",
+        "en": "Corn oil (cake batter)",
+        "fr": "Huile de maïs (pâte)"
+      }
+    },
+    {
+      "id": "sugar-batter",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "90克",
+        "en": "90 g",
+        "fr": "90 g"
+      },
+      "name": {
+        "cn": "细砂糖（蛋糕胚）",
+        "en": "Caster sugar (cake batter)",
+        "fr": "Sucre fin (pâte)"
+      }
+    },
+    {
+      "id": "egg-batter",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "50克",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "全蛋（蛋糕胚）",
+        "en": "Whole egg (cake batter)",
+        "fr": "Œuf entier (pâte)"
+      }
+    },
+    {
+      "id": "egg-yolk-batter",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "15克",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "蛋黄（蛋糕胚）",
+        "en": "Egg yolk (cake batter)",
+        "fr": "Jaune d'œuf (pâte)"
+      }
+    },
+    {
+      "id": "sour-cream-batter",
+      "ingredient": "sour-cream",
+      "amount": {
+        "cn": "120克",
+        "en": "120 g",
+        "fr": "120 g"
+      },
+      "name": {
+        "cn": "酸奶油（蛋糕胚，可换无糖希腊酸奶或浓稠酸奶）",
+        "en": "Sour cream (cake batter, or unsweetened Greek/thick yogurt)",
+        "fr": "Crème aigre (pâte, ou yaourt grec/épais sans sucre)"
+      }
+    },
+    {
+      "id": "salt-batter",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "2克",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "细盐（蛋糕胚）",
+        "en": "Fine salt (cake batter)",
+        "fr": "Sel fin (pâte)"
+      }
+    },
+    {
+      "id": "cream-cheese-frosting",
+      "ingredient": "cream-cheese",
+      "amount": {
+        "cn": "100克",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "奶油奶酪（奶酪霜，约20℃）",
+        "en": "Cream cheese (frosting, ~20°C)",
+        "fr": "Fromage frais type Kiri (glaçage, env. 20 °C)"
+      }
+    },
+    {
+      "id": "butter-frosting",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "40克",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "无盐黄油（奶酪霜，软化）",
+        "en": "Unsalted butter (frosting, softened)",
+        "fr": "Beurre doux (glaçage, ramolli)"
+      }
+    },
+    {
+      "id": "icing-sugar-frosting",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "20克",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "糖粉（奶酪霜）",
+        "en": "Powdered sugar (frosting)",
+        "fr": "Sucre glace (glaçage)"
+      }
+    },
+    {
+      "id": "lemon-juice-frosting",
+      "ingredient": "lemon-juice",
+      "amount": {
+        "cn": "6克",
+        "en": "6 g",
+        "fr": "6 g"
+      },
+      "name": {
+        "cn": "柠檬汁（奶酪霜）",
+        "en": "Lemon juice (frosting)",
+        "fr": "Jus de citron (glaçage)"
+      }
+    },
+    {
+      "id": "raspberry-jam-filling",
+      "ingredient": "raspberry-jam",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "树莓酱（夹心）",
+        "en": "Raspberry jam (filling)",
+        "fr": "Confiture de framboises (garniture)"
+      }
+    },
+    {
+      "id": "icing-sugar-dusting",
+      "ingredient": "icing-sugar",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "防潮糖粉（表面装饰）",
+        "en": "Non-melting dusting sugar (topping)",
+        "fr": "Sucre neige (décoration)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "维多利亚蛋糕",
+      "steps": [
+        "将120克低筋面粉、2克泡打粉和2克小苏打混合备用。",
+        "碗中放入50克全蛋、15克蛋黄、120克酸奶油（或无糖希腊酸奶/浓稠酸奶）和2克细盐搅匀；若温度偏低，隔热水加热至20–25℃防止黄油凝固。",
+        "将50克软化无盐黄油、30克玉米油和90克细砂糖打发至蓬松发白，分三次加入液体材料，每次充分打匀后再加下一次。",
+        "筛入粉类先用刮刀拌匀，再用打蛋器低速搅打几圈至细腻，最后用刮刀压拌面糊排出大气泡。",
+        "倒入6寸模具（无油纸可抹黄油防粘），大致抹平轻震两下，放入烤箱中下层，实际温度160℃烤约45分钟至牙签扎入不带湿面糊，脱模晾凉（可密封冷藏一夜回油）。",
+        "制作奶酪霜：40克软化黄油加20克糖粉打发至颜色变浅，加入100克约20℃的奶油奶酪打发至糖粉融化顺滑，最后加入6克柠檬汁打匀。",
+        "将蛋糕胚从中间横切成两片；奶酪霜装入裱花袋先绕边缘挤一圈再填满中间并大致抹匀；树莓酱靠里一圈挤在奶酪霜上抹匀（勿太靠外以免切时溢出），盖上另一片蛋糕胚轻压，表面筛一层防潮糖粉即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "90克细砂糖已是最低甜度，喜甜可增至110克；若用酸度较高的纯酸奶平替酸奶油，需酌情加糖。建议使用6寸模具以保证成品高度。",
+        "奶酪霜中的奶油奶酪需与黄油温度接近（约20℃），否则容易打成渣状；这款黄油版奶酪霜硬度适中，承托果酱不易滑出。蛋糕胚晾凉密封冷藏回油一夜后风味更润更香。"
+      ]
+    },
+    "en": {
+      "title": "Victoria Sponge Cake",
+      "steps": [
+        "Mix 120 g cake flour, 2 g baking powder, and 2 g baking soda; set aside.",
+        "Whisk together 50 g whole egg, 15 g egg yolk, 120 g sour cream (or unsweetened Greek/thick yogurt), and 2 g fine salt. If cool, warm gently over a hot water bath to 20–25°C so it will not solidify the butter.",
+        "Beat 50 g softened unsalted butter, 30 g corn oil, and 90 g caster sugar until pale and fluffy. Add the liquid mixture in 3 additions, beating until smooth after each.",
+        "Sift in the dry ingredients, fold briefly with a spatula, then mix on low speed with a hand mixer for a few turns until smooth. Press the batter gently with the spatula to eliminate large air pockets.",
+        "Pour into a 6-inch cake pan (grease with butter if unlined), level the surface, tap twice, and bake on the lower-middle rack at an actual temperature of 160°C for about 45 minutes until a toothpick comes out clean. Unmold and cool (optionally wrap and refrigerate overnight).",
+        "For the frosting, beat 40 g softened butter and 20 g powdered sugar until lighter in color, add 100 g cream cheese (~20°C) and beat until smooth, then beat in 6 g lemon juice.",
+        "Slice the cake horizontally into 2 layers. Pipe the frosting in a ring around the edge, fill the center, and smooth lightly. Pipe raspberry jam slightly inside the border and spread evenly, top with the second cake layer, press gently, and dust with non-melting powdered sugar."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "90 g caster sugar is the minimum for flavor and moisture (increase up to 110 g if you prefer it sweeter, or adjust if using tart plain yogurt in place of sour cream). A 6-inch pan gives the best height.",
+        "Keep the cream cheese around 20°C to match the butter so the frosting whips smoothly without curdling; this firmer butter-based frosting holds the jam better when sliced. Resting the wrapped sponge in the fridge overnight enhances moisture and aroma."
+      ]
+    },
+    "fr": {
+      "title": "Gâteau Victoria",
+      "steps": [
+        "Mélangez 120 g de farine à gâteau, 2 g de levure chimique et 2 g de bicarbonate de soude ; réservez.",
+        "Fouettez 50 g d’œuf entier, 15 g de jaune d’œuf, 120 g de crème aigre (ou yaourt grec/épais sans sucre) et 2 g de sel fin. Tiédissez au bain-marie à 20–25 °C si nécessaire pour ne pas figer le beurre.",
+        "Battez 50 g de beurre doux ramolli, 30 g d’huile de maïs et 90 g de sucre fin jusqu’à obtenir un mélange pâle et mousseux. Incorporez les liquides en 3 fois en battant bien après chaque ajout.",
+        "Tamisez les poudres par-dessus, incorporez à la maryse puis donnez quelques tours de batteur à petite vitesse pour lisser la pâte ; tassez-la légèrement à la maryse pour chasser les bulles d’air.",
+        "Versez dans un moule de 15 cm (beurré si non chemisé), lissez, tapotez deux fois et enfournez dans le bas du four à 160 °C réels pendant environ 45 minutes (un cure-dent doit ressortir sec). Démoulez et laissez refroidir (ou filmez une nuit au frais).",
+        "Pour le glaçage, battez 40 g de beurre ramolli avec 20 g de sucre glace jusqu’à éclaircissement, ajoutez 100 g de fromage frais (~20 °C) et battez jusqu’à dissolution du sucre, puis incorporez 6 g de jus de citron.",
+        "Coupez le biscuit en deux dans l’épaisseur. Pochez un anneau de glaçage sur le bord, garnissez le centre et lissez. Pochez la confiture de framboises légèrement en retrait du bord et étalez, posez le second disque, pressez doucement et saupoudrez de sucre neige."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "90 g de sucre fin constitue le minimum pour la saveur et le moelleux (montez jusqu’à 110 g selon votre goût ou l’acidité du yaourt utilisé à la place de la crème aigre). Un moule de 15 cm (6 pouces) offre la meilleure hauteur.",
+        "Veillez à ce que le fromage frais soit à environ 20 °C comme le beurre pour éviter un glaçage granuleux ; ce glaçage au beurre plus ferme maintient mieux la confiture à la découpe. Laisser reposer le biscuit emballé une nuit au frais développe son moelleux et ses arômes."
+      ]
+    }
+  }
+}

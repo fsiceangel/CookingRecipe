@@ -1,0 +1,335 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-xiaolongbao-quick-ferment",
+  "tags": [
+    "dish",
+    "bakery"
+  ],
+  "difficulty": 3,
+  "videoLink": "https://www.youtube.com/watch?v=l5FZi3yMVVQ",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "flour-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "300g",
+        "en": "300 g",
+        "fr": "300 g"
+      },
+      "name": {
+        "cn": "中筋面粉（面团用）",
+        "en": "All-purpose flour (for dough)",
+        "fr": "Farine T55 (pour la pâte)"
+      }
+    },
+    {
+      "id": "yeast-dough",
+      "ingredient": "yeast",
+      "amount": {
+        "cn": "3g",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "干酵母（面团用）",
+        "en": "Dry yeast (for dough)",
+        "fr": "Levure sèche (pour la pâte)"
+      }
+    },
+    {
+      "id": "sugar-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "3g",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "砂糖（面团用）",
+        "en": "Granulated sugar (for dough)",
+        "fr": "Sucre en poudre (pour la pâte)"
+      }
+    },
+    {
+      "id": "baking-powder-dough",
+      "ingredient": "baking-powder",
+      "amount": {
+        "cn": "3g",
+        "en": "3 g",
+        "fr": "3 g"
+      },
+      "name": {
+        "cn": "泡打粉（面团用）",
+        "en": "Baking powder (for dough)",
+        "fr": "Levure chimique (pour la pâte)"
+      }
+    },
+    {
+      "id": "warm-water-dough",
+      "ingredient": "warm-water",
+      "amount": {
+        "cn": "192g",
+        "en": "192 g",
+        "fr": "192 g"
+      },
+      "name": {
+        "cn": "温水（约35℃，面团用）",
+        "en": "Warm water (about 35°C, for dough)",
+        "fr": "Eau tiède (environ 35 °C, pour la pâte)"
+      }
+    },
+    {
+      "id": "lard-dough",
+      "ingredient": "lard",
+      "amount": {
+        "cn": "12g",
+        "en": "12 g",
+        "fr": "12 g"
+      },
+      "name": {
+        "cn": "猪油（面团用）",
+        "en": "Lard (for dough)",
+        "fr": "Saindoux (pour la pâte)"
+      }
+    },
+    {
+      "id": "flour-dusting",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "干面粉（案板防粘用）",
+        "en": "Dry flour (for dusting work surface)",
+        "fr": "Farine sèche (pour fleurer le plan de travail)"
+      }
+    },
+    {
+      "id": "pork-filling",
+      "ingredient": "pork",
+      "amount": {
+        "cn": "400g",
+        "en": "400 g",
+        "fr": "400 g"
+      },
+      "name": {
+        "cn": "猪肉馅（三肥七瘦）",
+        "en": "Ground pork (30% fat, 70% lean)",
+        "fr": "Porc haché (30 % gras, 70 % maigre)"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-water-filling",
+      "ingredient": "sichuan-peppercorn-water",
+      "amount": {
+        "cn": "100g（花椒4g、开水100g冲泡过滤）",
+        "en": "100 g (steeped from 4 g Sichuan peppercorns and 100 g boiling water)",
+        "fr": "100 g (infusion de 4 g de poivre du Sichuan dans 100 g d'eau bouillante)"
+      },
+      "name": {
+        "cn": "花椒水（或葱姜水）",
+        "en": "Sichuan peppercorn water (or scallion-ginger water)",
+        "fr": "Eau infusée au poivre du Sichuan (ou eau ciboule-gingembre)"
+      }
+    },
+    {
+      "id": "salt-filling",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "4g",
+        "en": "4 g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "盐（肉馅用）",
+        "en": "Salt (for filling)",
+        "fr": "Sel (pour la farce)"
+      }
+    },
+    {
+      "id": "sugar-filling",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "4g",
+        "en": "4 g",
+        "fr": "4 g"
+      },
+      "name": {
+        "cn": "糖（肉馅用）",
+        "en": "Sugar (for filling)",
+        "fr": "Sucre (pour la farce)"
+      }
+    },
+    {
+      "id": "white-pepper-filling",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "0.5g",
+        "en": "0.5 g",
+        "fr": "0,5 g"
+      },
+      "name": {
+        "cn": "白胡椒粉（肉馅用）",
+        "en": "Ground white pepper (for filling)",
+        "fr": "Poivre blanc moulu (pour la farce)"
+      }
+    },
+    {
+      "id": "light-soy-sauce-filling",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "生抽（肉馅用）",
+        "en": "Light soy sauce (for filling)",
+        "fr": "Sauce soja claire (pour la farce)"
+      }
+    },
+    {
+      "id": "dark-soy-sauce-filling",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "老抽（肉馅用）",
+        "en": "Dark soy sauce (for filling)",
+        "fr": "Sauce soja foncée (pour la farce)"
+      }
+    },
+    {
+      "id": "oyster-sauce-filling",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "蚝油（肉馅用）",
+        "en": "Oyster sauce (for filling)",
+        "fr": "Sauce huître (pour la farce)"
+      }
+    },
+    {
+      "id": "egg-filling",
+      "ingredient": "egg",
+      "amount": {
+        "cn": "50g（约1个）",
+        "en": "50 g (about 1 egg)",
+        "fr": "50 g (environ 1 œuf)"
+      },
+      "name": {
+        "cn": "鸡蛋（肉馅用）",
+        "en": "Egg (for filling)",
+        "fr": "Œuf (pour la farce)"
+      }
+    },
+    {
+      "id": "ginger-filling",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "姜末（肉馅用）",
+        "en": "Minced ginger (for filling)",
+        "fr": "Gingembre haché (pour la farce)"
+      }
+    },
+    {
+      "id": "spiced-oil-filling",
+      "ingredient": "spiced-oil",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "香料油（肉馅用）",
+        "en": "Spiced oil (for filling)",
+        "fr": "Huile aromatisée aux épices (pour la farce)"
+      }
+    },
+    {
+      "id": "scallion-filling",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "40g",
+        "en": "40 g",
+        "fr": "40 g"
+      },
+      "name": {
+        "cn": "葱花（肉馅用）",
+        "en": "Chopped scallions (for filling)",
+        "fr": "Ciboule ciselée (pour la farce)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "快速发酵法发面小笼包",
+      "steps": [
+        "制备花椒水与肉馅：4g花椒加100g开水浸泡5分钟过滤放凉；400g三肥七瘦猪肉馅分3次加入100g花椒水搅打吸收，再依次拌入盐、糖、白胡椒粉、生抽、老抽、蚝油和1个约50g的鸡蛋至完全吸收，最后拌入姜末和香料油，覆膜冷藏至少30分钟，临包前拌入葱花。",
+        "调制酵母水：将3g干酵母和3g砂糖加入192g约35℃温水中化开。",
+        "和面团：将300g中筋面粉与3g泡打粉拌匀，分次倒入酵母水大致揉成团，再加入12g猪油揉匀；因含水量较高，若明显粘手可撒少许干面粉揉成团。",
+        "盖好面团饧发至两倍大（约1–1.5小时，内部呈大蜂窝状）。",
+        "案板上撒干面粉防粘，取出面团分割成20g一个的小剂子，用手拍扁或略微擀开，包入约20g肉馅并收口。",
+        "包好后常温饧发约20分钟，开水上锅，上汽后大火蒸8–10分钟（包子数量少可蒸6分钟）。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "此款为快速发酵法包子皮，适合各类大包子与小笼包；因含水量较大且添加了泡打粉，比嫩面种版本更松软蓬松，发酵1–1.5小时基本不会发酸。",
+        "面团偏软，通常无需擀皮直接用手拍扁即可包；若包制手法不熟练，可撒少许干面粉略微擀一下再包。",
+        "肉馅与第一款嫩面种版本共用同一配方（400g猪肉馅约可配20个左右包子，本面团总重约513g、分成20g剂子可得约25个，可按需略增馅料或留余剂子做馒头）。",
+        "吃时可蘸醋配辣椒水，呈典型早餐店松软发面包子风味。"
+      ]
+    },
+    "en": {
+      "title": "Quick-Ferment Leavened Xiaolongbao (Steamed Pork Buns)",
+      "steps": [
+        "Prepare the Sichuan peppercorn water and pork filling: steep 4 g Sichuan peppercorns in 100 g boiling water for 5 minutes, strain, and cool. Mix 100 g infused water into 400 g ground pork in 3 additions until absorbed, then beat in salt, sugar, white pepper, light and dark soy sauces, oyster sauce, and 1 egg (about 50 g), followed by minced ginger and spiced oil. Cover and chill at least 30 minutes, folding in chopped scallions right before wrapping.",
+        "Dissolve 3 g dry yeast and 3 g granulated sugar in 192 g warm water (about 35°C).",
+        "Whisk 3 g baking powder into 300 g all-purpose flour, gradually add the yeast water to form a rough dough, then knead in 12 g lard until combined. Because hydration is high, dust lightly with dry flour if it sticks excessively while kneading into a ball.",
+        "Let the dough rise until doubled in size (about 1–1.5 hours), showing a large honeycombed crumb inside.",
+        "Dust the work surface with dry flour, divide the dough into 20 g pieces, pat flat by hand or roll lightly, and wrap about 20 g of filling into each bun.",
+        "Proof for about 20 minutes, then steam over boiling water on high heat for 8–10 minutes once steam rises (or 6 minutes for a small batch)."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "This quick-ferment dough includes baking powder and higher hydration, producing an extra-fluffy, breakfast-shop-style bun without turning sour during the 1–1.5 hour bulk rise.",
+        "The dough is softer than the tender-starter version and can simply be patted flat by hand to wrap, though rolling lightly with a bit of dusting flour helps if needed.",
+        "Shares the same 400 g pork filling formula as the tender-starter version; this dough yields around twenty-five 20 g wrappers (versus roughly 20 from the tender starter), so you can scale the filling slightly or steam any extra dough as mantou.",
+        "Serve with black vinegar and chili water for a classic breakfast-stall style pairing."
+      ]
+    },
+    "fr": {
+      "title": "Xiaolongbao à fermentation rapide (petits pains farcis vapeur)",
+      "steps": [
+        "Préparez la farce : infusez 4 g de poivre du Sichuan dans 100 g d'eau bouillante 5 minutes, filtrez et refroidissez. Incorporez 100 g d'infusion en 3 fois dans 400 g de porc haché jusqu'à absorption, puis mélangez avec sel, sucre, poivre blanc, sauces soja claire et foncée, sauce huître et 1 œuf (environ 50 g), puis gingembre haché et huile aromatisée. Réservez au frais au moins 30 minutes et ajoutez la ciboule juste avant le façonnage.",
+        "Délayez 3 g de levure sèche et 3 g de sucre dans 192 g d'eau tiède à environ 35 °C.",
+        "Mélangez 300 g de farine T55 avec 3 g de levure chimique, versez progressivement l'eau levurée pour amalgamer, puis pétrissez avec 12 g de saindoux. La pâte étant très hydratée, fleurez légèrement avec un peu de farine sèche si elle colle trop.",
+        "Couvrez et laissez pousser 1 h à 1 h 30 jusqu'à ce que la pâte double de volume et présente de grandes alvéoles.",
+        "Fleurez le plan de travail, divisez la pâte en pâtons de 20 g, aplatissez-les à la main ou légèrement au rouleau et garnissez chacun d'environ 20 g de farce avant de fermer.",
+        "Laissez pousser environ 20 minutes, puis cuisez à la vapeur sur eau bouillante à feu vif pendant 8 à 10 minutes après montée en vapeur (6 minutes pour une petite quantité)."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Cette pâte à fermentation rapide contient de la levure chimique et davantage d'hydratation, offrant des brioches encore plus aériennes sans acidité après 1 h à 1 h 30 de pousse.",
+        "La pâte étant plus souple que la version au levain tendre, il suffit généralement de l'aplatir à la main ; on peut toutefois l'étaler légèrement au rouleau avec un peu de farine si nécessaire.",
+        "Utilise la même farce au porc de 400 g que la version au levain tendre ; cette pâte donne environ 25 pâtons de 20 g (contre environ 20 pour le levain tendre), vous pouvez donc ajuster la farce ou cuire le surplus en mantou.",
+        "Servez avec du vinaigre et de l'eau pimentée comme dans les échoppes de petit-déjeuner."
+      ]
+    }
+  }
+}

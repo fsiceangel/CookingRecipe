@@ -1,0 +1,185 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-mulberry-soft-candy",
+  "tags": [
+    "dessert"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=RNFqMSRNnxc",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "mulberry",
+      "ingredient": "mulberry",
+      "amount": {
+        "cn": "500g",
+        "en": "500 g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "桑葚",
+        "en": "Mulberries",
+        "fr": "Mûres"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine granulated sugar",
+        "fr": "Sucre fin"
+      }
+    },
+    {
+      "id": "corn-syrup",
+      "ingredient": "corn-syrup",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "玉米糖浆",
+        "en": "Corn syrup",
+        "fr": "Sirop de maïs"
+      }
+    },
+    {
+      "id": "lemon-juice",
+      "ingredient": "lemon-juice",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "柠檬汁",
+        "en": "Lemon juice",
+        "fr": "Jus de citron"
+      }
+    },
+    {
+      "id": "tapioca-starch",
+      "ingredient": "tapioca-starch",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "木薯淀粉（淀粉水）",
+        "en": "Tapioca starch (for slurry)",
+        "fr": "Fécule de tapioca (liant)"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "玉米淀粉（淀粉水）",
+        "en": "Cornstarch (for slurry)",
+        "fr": "Fécule de maïs (liant)"
+      }
+    },
+    {
+      "id": "water",
+      "ingredient": "water",
+      "amount": {
+        "cn": "60g",
+        "en": "60 g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "水（淀粉水）",
+        "en": "Water (for slurry)",
+        "fr": "Eau (pour le liant)"
+      }
+    },
+    {
+      "id": "butter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "黄油",
+        "en": "Butter",
+        "fr": "Beurre"
+      }
+    },
+    {
+      "id": "desiccated-coconut",
+      "ingredient": "desiccated-coconut",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "椰蓉",
+        "en": "Desiccated coconut",
+        "fr": "Noix de coco râpée"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "桑葚软糖",
+      "steps": [
+        "桑葚去蒂清洗干净，捶烂后放入破壁机打成细腻果浆。木薯淀粉、玉米淀粉与水提前拌匀成淀粉水。",
+        "将桑葚果浆、柠檬汁、细砂糖、玉米糖浆、拌匀的淀粉水与黄油一起放入不粘锅，开大火不断搅拌至浓稠冒泡。",
+        "转小火继续翻炒，随时把边缘刮向中间，炒至糖体抱团并出现发白网格纹路后再续炒约 2 分钟关火（全程约 30 分钟左右）。",
+        "直接倒入垫有油纸的模具中，借助油纸整平定型，自然晾凉。",
+        "晾凉后揭去油纸切成小方块，表面均匀裹上一层椰蓉防粘，放入冰箱冷藏数小时或过夜后食用。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "桑葚自身果香极其浓郁，作者不建议加坚果以免抢味；切块后裹上一层椰蓉，椰香与桑葚果味相得益彰且防粘。",
+        "桑葚果蓉含量较多，炒制时间比前两款更短（约 30 分钟左右），全程观察抱团及发白网格纹路状态即可。冰箱冷藏数小时或过夜后风味和嚼劲最佳。"
+      ]
+    },
+    "en": {
+      "title": "Mulberry Soft Candy",
+      "steps": [
+        "Trim the stems, wash the mulberries thoroughly, crush them slightly, and blend into a smooth puree. Whisk the tapioca starch, cornstarch, and water into a slurry.",
+        "Combine the mulberry puree, lemon juice, fine sugar, corn syrup, starch slurry, and butter in a non-stick pan. Cook over high heat, stirring constantly until thickened and bubbling.",
+        "Lower the heat and keep stirring, scraping the edges toward the center, until the mixture gathers into a cohesive ball with whitish web-like streaks; cook about 2 minutes longer and turn off the heat (about 30 minutes total).",
+        "Transfer directly into a parchment-lined mold, press flat with a sheet of parchment paper, and let cool completely.",
+        "Peel off the parchment, cut into small cubes, and toss evenly in desiccated coconut. Refrigerate for several hours or overnight before serving."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Because mulberries have a rich, intense aroma on their own, the author omits nuts so nothing overpowers the fruit; coating the cubes in desiccated coconut adds complementary fragrance and prevents sticking.",
+        "The mulberry puree cooks down faster than the other two flavors (about 30 minutes total). Refrigerate for several hours or overnight for the best aroma and chewy bite."
+      ]
+    },
+    "fr": {
+      "title": "Pâte de Fruits Tendre aux Mûres",
+      "steps": [
+        "Équeutez et lavez soigneusement les mûres, écrasez-les grossièrement puis mixez-les en purée fine. Délayez la fécule de tapioca et la fécule de maïs dans l'eau.",
+        "Versez la purée de mûres, le jus de citron, le sucre fin, le sirop de maïs, le mélange de fécules et le beurre dans une poêle antiadhésive. Faites chauffer à feu vif en remuant sans cesse jusqu'à épaississement et ébullition.",
+        "Passez à feu doux et poursuivez la cuisson en raclant les bords vers le centre jusqu'à ce que la pâte forme une boule et présente des marbrures blanchâtres ; cuisez encore environ 2 minutes puis éteignez le feu (environ 30 minutes au total).",
+        "Transférez directement dans un moule chemisé de papier cuisson, lissez à l'aide d'une feuille de papier cuisson et laissez refroidir complètement.",
+        "Retirez le papier cuisson, découpez en petits dés et roulez-les dans la noix de coco râpée. Placez au réfrigérateur quelques heures ou une nuit avant de déguster."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Les mûres ayant un parfum naturellement très riche, l'auteure ne rajoute pas de noix ; l'enrobage à la noix de coco râpée empêche de coller et s'accorde parfaitement avec le fruit.",
+        "La purée de mûres cuit plus rapidement que les deux autres parfums (environ 30 minutes au total). Réfrigérez plusieurs heures ou toute une nuit pour obtenir la meilleure saveur et une texture bien mâchue."
+      ]
+    }
+  }
+}

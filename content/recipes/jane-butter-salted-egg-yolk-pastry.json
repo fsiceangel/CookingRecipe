@@ -1,0 +1,248 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-butter-salted-egg-yolk-pastry",
+  "tags": [
+    "bakery",
+    "dessert"
+  ],
+  "difficulty": 3.5,
+  "videoLink": "https://www.youtube.com/watch?v=UDefmb2TBnA",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "salted-egg-yolk-filling",
+      "ingredient": "salted-egg-yolk",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "生咸鸭蛋黄（去白膜，每份配方需 10 个）",
+        "en": "Raw salted duck egg yolks (membrane removed; 10 yolks per batch)",
+        "fr": "Jaunes d'œufs de cane salés crus (membrane retirée ; 10 pièces par fournée)"
+      }
+    },
+    {
+      "id": "white-liquor-filling",
+      "ingredient": "white-liquor",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "高度白酒（喷洒蛋黄去腥）",
+        "en": "High-proof baijiu (sprayed on yolks to remove odor)",
+        "fr": "Baijiu fort (vaporisé sur les jaunes)"
+      }
+    },
+    {
+      "id": "lotus-paste-filling",
+      "ingredient": "white-bean-lotus-paste",
+      "amount": {
+        "cn": "500 g",
+        "en": "500 g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "低糖白莲蓉馅（制龙井茶馅）",
+        "en": "Low-sugar white lotus seed paste (for Longjing tea filling)",
+        "fr": "Pâte de lotus blanche allégée en sucre (pour garniture au thé Longjing)"
+      }
+    },
+    {
+      "id": "longjing-tea-powder-filling",
+      "ingredient": "longjing-tea-powder",
+      "amount": {
+        "cn": "10 g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "龙井茶粉（制龙井茶馅）",
+        "en": "Longjing tea powder (for Longjing tea filling)",
+        "fr": "Poudre de thé Longjing (pour garniture)"
+      }
+    },
+    {
+      "id": "red-bean-paste-filling",
+      "ingredient": "red-bean-paste",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "低糖红豆沙（经典款替换馅料，可选）",
+        "en": "Low-sugar red bean paste (classic alternative filling, optional)",
+        "fr": "Pâte de haricots rouges allégée en sucre (garniture classique optionnelle)"
+      }
+    },
+    {
+      "id": "flour-water-oil-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "110 g",
+        "en": "110 g",
+        "fr": "110 g"
+      },
+      "name": {
+        "cn": "中筋面粉（水油皮）",
+        "en": "All-purpose flour (water-oil dough)",
+        "fr": "Farine T55 (pâte détrempée)"
+      }
+    },
+    {
+      "id": "sugar-water-oil-dough",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "20 g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "细砂糖（水油皮）",
+        "en": "Caster sugar (water-oil dough)",
+        "fr": "Sucre fin (pâte détrempée)"
+      }
+    },
+    {
+      "id": "butter-water-oil-dough",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "48 g",
+        "en": "48 g",
+        "fr": "48 g"
+      },
+      "name": {
+        "cn": "黄油（水油皮，软化）",
+        "en": "Butter (water-oil dough, softened)",
+        "fr": "Beurre (pâte détrempée, ramolli)"
+      }
+    },
+    {
+      "id": "water-water-oil-dough",
+      "ingredient": "water",
+      "amount": {
+        "cn": "45 g",
+        "en": "45 g",
+        "fr": "45 g"
+      },
+      "name": {
+        "cn": "开水（水油皮）",
+        "en": "Boiling water (water-oil dough)",
+        "fr": "Eau bouillante (pâte détrempée)"
+      }
+    },
+    {
+      "id": "cake-flour-oil-pastry",
+      "ingredient": "cake-flour",
+      "amount": {
+        "cn": "90 g",
+        "en": "90 g",
+        "fr": "90 g"
+      },
+      "name": {
+        "cn": "低筋面粉（油酥）",
+        "en": "Cake flour (oil pastry)",
+        "fr": "Farine T45 (pâte à l'huile / beurre manié)"
+      }
+    },
+    {
+      "id": "butter-oil-pastry",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "54 g",
+        "en": "54 g",
+        "fr": "54 g"
+      },
+      "name": {
+        "cn": "黄油（油酥，软化）",
+        "en": "Butter (oil pastry, softened)",
+        "fr": "Beurre (pâte à l'huile, ramolli)"
+      }
+    },
+    {
+      "id": "egg-yolk-glaze",
+      "ingredient": "egg-yolk",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蛋黄液（刷表面）",
+        "en": "Egg yolk wash (for brushing)",
+        "fr": "Jaune d'œuf (dorure)"
+      }
+    },
+    {
+      "id": "black-sesame-topping",
+      "ingredient": "black-sesame",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "黑芝麻（表面点缀）",
+        "en": "Black sesame seeds (garnish)",
+        "fr": "Graines de sésame noir (décoration)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "黄油大包酥版蛋黄酥",
+      "steps": [
+        "处理咸蛋黄与内馅（00:07–01:35）：将现磕生咸鸭蛋黄表面的白膜撕除（无需清洗），表面喷一层高度白酒去腥，放入实际温度 150°C 的烤箱烤 8 分钟去腥，不要把油烤出（实测无需另行泡玉米油）。将 500 g 低糖白莲蓉与 10 g 龙井茶粉抓捏揉匀成龙井茶馅（或准备低糖红豆沙）；取一份馅料包入一颗咸蛋黄团圆，使单颗“馅料 + 蛋黄”总重为 45 g，共准备 10 份。",
+        "制作水油皮与油酥（01:36–02:23）：水油皮盆中加入中筋面粉 110 g、细砂糖 20 g、软化黄油 48 g 和开水 45 g，先搅成面絮再揉成面团，盖好饧面 20 分钟。同时将低筋面粉 90 g 与软化黄油 54 g 拌匀揉成油酥团（若油酥放硬，操作前可用手温搓软至与水油皮软硬度一致）。",
+        "大包酥开酥与三折（02:24–04:18）：将水油皮擀成长方形长条；油酥也擀成方块放到水油皮中间，用筷子在油酥两侧压出折痕，再将水油皮两边折起包住油酥并捏紧收口。两面撒少许干粉，顺着长度方向擀长，接着折一次三折；用刀将四个折角处划开，再沿与刚才相反的方向擀成长约 40 cm、宽约 20 cm 的面片。从上往下卷起，边缘捏合后搓紧搓匀至总长 40 cm，均切成 10 个约 4 cm 宽的剂子。",
+        "包馅整形（04:19–05:07）：取一个剂子，用大拇指从中间按凹进去，将两头往中间按入后压扁，再擀成圆形面皮，包入 45 g 馅料并用虎口慢慢收拢捏紧（此手法比直接擀平更不易在烘烤时底部爆馅）。",
+        "刷蛋液与烘烤（05:08–05:36）：将蛋黄酥顶部在蛋黄液中轻蘸一下并贴碗边刮去多余蛋液（也可刷涂），表面撒少许黑芝麻点缀。放入实际温度 180°C 的烤箱烘烤约 30 分钟即可。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "此配方为 10 个蛋黄酥的饼皮用量；若需一次制作 20 个或 40 个，可将水油皮与油酥材料等比例翻倍（40 个建议用厨师机揉匀后分成两份，每份擀长至 80 cm 切 20 个剂子）。",
+        "500 g 低糖白莲蓉与 10 g 龙井茶粉混合可制作超过 10 个量的内馅，可分装冷冻或与螺旋酥共用；也可直接替换成市售低糖红豆沙。每个内馅（莲蓉茶馅或红豆沙 + 蛋黄）总重约 45 g。",
+        "作者实测建议：现磕生咸鸭蛋黄口感远胜市售成品蛋黄；烤制后无需再泡玉米油，150°C 烤 8 分钟去腥即可。",
+        "因黄油含水量约 18%（纯油量约占 0.82），由猪油配方换算黄油时按“猪油用量 ÷ 0.82”得出。"
+      ]
+    },
+    "en": {
+      "title": "Butter Salted Egg Yolk Pastry (Large-Batch Lamination)",
+      "steps": [
+        "Prepare salted yolks and filling (00:07–01:35): Peel the thin white membrane off raw salted duck egg yolks without washing. Spray lightly with high-proof baijiu and bake at an actual oven temperature of 150°C for 8 minutes just to remove odor without rendering out the oil. Knead 500 g low-sugar white lotus seed paste with 10 g Longjing tea powder until uniform (or use low-sugar red bean paste). Wrap each salted egg yolk in paste and roll smooth so each filled ball weighs 45 g total (prepare 10 portions).",
+        "Make water-oil dough and oil pastry (01:36–02:23): For the water-oil dough, combine 110 g all-purpose flour, 20 g caster sugar, 48 g softened butter, and 45 g boiling water; mix into shaggy curds, knead into a smooth dough, and rest covered for 20 minutes. For the oil pastry, combine 90 g cake flour and 54 g softened butter into a cohesive dough (if it firms up while resting, knead briefly with warm hands so its firmness matches the water-oil dough).",
+        "Large-batch lamination and three-fold (02:24–04:18): Roll the water-oil dough into a long rectangle. Roll the oil pastry into a smaller rectangle and place it in the center; press creases along both sides with a chopstick, fold the outer dough flaps over to enclose the oil pastry completely, and pinch the seams shut. Lightly dust both sides with flour and roll lengthwise into a long strip. Fold into thirds (one letter/three-fold), slit open the four folded corners, rotate 90 degrees, and roll out in the perpendicular direction into a 40 cm × 20 cm sheet. Roll tightly from top to bottom into a log, pinch the seam shut, roll evenly to 40 cm long, and cut into 10 pieces (4 cm each).",
+        "Shape and wrap (04:19–05:07): Take one dough piece, press your thumb into the center, fold both cut ends inward into the center, flatten, and roll into a round wrapper (avoid rolling too wide to prevent excess dough pooling at the bottom). Place a 45 g filling ball inside and gradually gather and seal the dough with the curve of your thumb and index finger to prevent bottom blowouts during baking.",
+        "Glaze and bake (05:08–05:36): Dip the rounded top of each pastry into beaten egg yolk, wiping off excess against the bowl rim, and sprinkle with black sesame seeds. Bake at an actual oven temperature of 180°C for about 30 minutes until golden and flaky."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "This pastry dough yield makes 10 pastries. To batch-make 20 or 40 pastries, scale the water-oil dough and oil pastry proportionally (for 40 pastries, mix in a stand mixer, divide into 2 batches, roll each log to 80 cm, and cut into 20 pieces).",
+        "500 g white lotus seed paste mixed with 10 g Longjing tea powder makes more than 10 portions and can be shared with the spiral pastry recipe or frozen; low-sugar red bean paste is a classic alternative. Target 45 g total weight for each paste-wrapped egg yolk.",
+        "Based on the author's side-by-side test, freshly cracked salted duck egg yolks taste far better than pre-packaged yolks, and soaking baked yolks in corn oil overnight is unnecessary—simply bake at 150°C for 8 minutes to deodorize.",
+        "Butter has roughly 82% pure butterfat, so the butter weights are converted from lard formulas by dividing lard weight by 0.82."
+      ]
+    },
+    "fr": {
+      "title": "Feuilletés au jaune d'œuf salé au beurre",
+      "steps": [
+        "Préparer les jaunes salés et la garniture (00:07–01:35) : Retirez la fine membrane blanche des jaunes d'œufs de cane salés crus sans les rincer. Vaporisez-les de baijiu fort et enfournez à 150 °C réels pendant 8 minutes pour les désodoriser sans faire ressortir leur huile. Malaxez 500 g de pâte de lotus blanche allégée avec 10 g de poudre de thé Longjing (ou utilisez de la pâte de haricots rouges). Enveloppez chaque jaune dans la garniture et roulez en boule pour obtenir 45 g par pièce (préparez-en 10).",
+        "Préparer la pâte détrempée et la pâte à l'huile (01:36–02:23) : Mélangez 110 g de farine T55, 20 g de sucre fin, 48 g de beurre ramolli et 45 g d'eau bouillante, pétrissez en pâte homogène et laissez reposer 20 minutes à couvert. Mélangez 90 g de farine T45 et 54 g de beurre ramolli pour obtenir la pâte à l'huile (si elle durcit, assouplissez-la à la chaleur des mains pour qu'elle ait la même fermeté que la pâte détrempée).",
+        "Feuilletage en grande plaque (pliage en 3) (02:24–04:18) : Étalez la pâte détrempée en un long rectangle. Étalez la pâte à l'huile en carré au centre, marquez les côtés avec une baguette, rabattez les bords pour enfermer la pâte à l'huile et soudez bien. Farinez légèrement les deux faces, allongez au rouleau dans la longueur, puis effectuez un pliage en trois. Incisez les quatre coins pliés, tournez d'un quart de tour et étalez en un rectangle de 40 cm × 20 cm. Roulez serré du haut vers le bas, soudez le bord, égalisez le boudin à 40 cm et coupez-le en 10 tronçons de 4 cm.",
+        "Façonner et garnir (04:19–05:07) : Creusez le centre d'un tronçon avec le pouce, rabattez les deux extrémités vers le milieu, aplatissez puis étalez en disque sans trop l'élargir. Déposez une boule de garniture de 45 g et refermez progressivement en resserrant avec le creux de la main pour éviter que la base n'éclate à la cuisson.",
+        "Dorer et cuire (05:08–05:36) : Trempez le sommet de chaque feuilleté dans du jaune d'œuf battu en raclant l'excédent sur le bord du bol, puis parsemez de sésame noir. Faites cuire à 180 °C réels pendant environ 30 minutes."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Ces proportions de pâte permettent de réaliser 10 feuilletés. Pour en préparer 20 ou 40 d'un coup, doublez ou quadruplez la pâte détrempée et le beurre manié (pour 40 pièces, pétrissez au robot, divisez en 2 pâtons, formez des rouleaux de 80 cm et découpez chacun en 20 tronçons).",
+        "Le mélange de 500 g de pâte de lotus et 10 g de thé Longjing donne plus de 10 garnitures et peut être partagé avec les feuilletés spirales ; la pâte de haricots rouges allégée constitue une variante classique. Visez 45 g au total pour chaque boule (pâte + jaune).",
+        "Selon le test comparatif de l'autrice, les jaunes d'œufs salés fraîchement cassés sont nettement meilleurs que ceux prêts à l'emploi du commerce, et il est inutile de les faire macérer dans l'huile de maïs après cuisson.",
+        "Le beurre contenant environ 82 % de matière grasse pure, ses quantités sont calculées à partir d'une recette au saindoux en divisant le poids de saindoux par 0,82."
+      ]
+    }
+  }
+}

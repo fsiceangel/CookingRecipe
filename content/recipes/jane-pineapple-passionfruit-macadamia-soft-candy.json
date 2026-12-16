@@ -1,0 +1,199 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-pineapple-passionfruit-macadamia-soft-candy",
+  "tags": [
+    "dessert"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=RNFqMSRNnxc",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "pineapple",
+      "ingredient": "pineapple",
+      "amount": {
+        "cn": "400g",
+        "en": "400 g",
+        "fr": "400 g"
+      },
+      "name": {
+        "cn": "菠萝",
+        "en": "Pineapple",
+        "fr": "Ananas"
+      }
+    },
+    {
+      "id": "passion-fruit",
+      "ingredient": "passion-fruit",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "百香果",
+        "en": "Passion fruit",
+        "fr": "Fruit de la passion"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "100g",
+        "en": "100 g",
+        "fr": "100 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Fine granulated sugar",
+        "fr": "Sucre fin"
+      }
+    },
+    {
+      "id": "corn-syrup",
+      "ingredient": "corn-syrup",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "玉米糖浆",
+        "en": "Corn syrup",
+        "fr": "Sirop de maïs"
+      }
+    },
+    {
+      "id": "lemon-juice",
+      "ingredient": "lemon-juice",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "柠檬汁",
+        "en": "Lemon juice",
+        "fr": "Jus de citron"
+      }
+    },
+    {
+      "id": "tapioca-starch",
+      "ingredient": "tapioca-starch",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "木薯淀粉（淀粉水）",
+        "en": "Tapioca starch (for slurry)",
+        "fr": "Fécule de tapioca (liant)"
+      }
+    },
+    {
+      "id": "cornstarch",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "玉米淀粉（淀粉水）",
+        "en": "Cornstarch (for slurry)",
+        "fr": "Fécule de maïs (liant)"
+      }
+    },
+    {
+      "id": "water",
+      "ingredient": "water",
+      "amount": {
+        "cn": "60g",
+        "en": "60 g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "水（淀粉水）",
+        "en": "Water (for slurry)",
+        "fr": "Eau (pour le liant)"
+      }
+    },
+    {
+      "id": "butter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "25g",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "黄油",
+        "en": "Butter",
+        "fr": "Beurre"
+      }
+    },
+    {
+      "id": "macadamia-nuts",
+      "ingredient": "macadamia-nuts",
+      "amount": {
+        "cn": "120g",
+        "en": "120 g",
+        "fr": "120 g"
+      },
+      "name": {
+        "cn": "夏威夷果",
+        "en": "Macadamia nuts",
+        "fr": "Noix de macadamia"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "菠萝百香果夏威夷软糖",
+      "steps": [
+        "菠萝去皮去硬芯切小块；百香果挖出果肉过筛取汁去籽，与菠萝块一起放入破壁机打成细腻果浆。木薯淀粉、玉米淀粉与水提前拌匀成淀粉水。",
+        "将菠萝百香果浆、柠檬汁、细砂糖、玉米糖浆、拌匀的淀粉水与黄油全部放入不粘锅中，开大火边搅拌边煮至浓稠冒泡。",
+        "转小火继续不停翻炒，随时把锅边刮向中间，直至软糖完全抱团并出现发白的网格状纹路，再续炒约 2 分钟后关火（耗时略短于草莓树莓款的 40 分钟）。",
+        "趁热拌入夏威夷果，倒入垫油纸的模具中借助油纸压平定型。",
+        "彻底晾凉后撕去油纸切块或切条，可按喜好包糯米纸或裹椰蓉防粘，冰箱冷藏数小时或过夜后食用口感最佳。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "菠萝百香果款果蓉偏浓稠、水分相对少，炒制时间会比草莓树莓款略短几分钟，具体以糖体抱团且出现发白网格纹路的状态为准。",
+        "少糖免测温配方，木薯淀粉与玉米淀粉各半混合；黄油可用清淡植物油替代。切条后可裹椰蓉或包糯米纸防粘，冰箱冷藏数小时或过夜后食用风味与嚼劲最佳。"
+      ]
+    },
+    "en": {
+      "title": "Pineapple Passion Fruit Macadamia Soft Candy",
+      "steps": [
+        "Peel and core the pineapple and cut into small chunks; scoop out the passion fruit pulp and strain out the seeds, then blend both together into a smooth puree. Whisk the tapioca starch, cornstarch, and water into a slurry.",
+        "Place the pineapple-passionfruit puree, lemon juice, fine sugar, corn syrup, starch slurry, and butter into a non-stick pan. Cook over high heat, stirring constantly until thickened and bubbling.",
+        "Reduce to low heat and keep stirring while scraping the edges toward the center until the candy forms a cohesive mass with whitish web-like streaks; cook about 2 minutes more and turn off the heat (slightly shorter than the 40-minute berry batch).",
+        "Fold in the macadamia nuts while hot, transfer to a parchment-lined mold, and press flat using parchment paper.",
+        "Cool completely, peel away the parchment, and slice into strips or squares. Wrap in edible wafer paper or coat with desiccated coconut if desired, and chill for several hours or overnight before eating."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Because the pineapple-passionfruit puree is slightly thicker, cooking takes a few minutes less than the strawberry-raspberry batch—judge doneness by texture (cohesive ball with whitish web-like streaks) rather than clock time.",
+        "Low-sugar, thermometer-free formula using equal parts tapioca starch and cornstarch; neutral oil can replace butter. Refrigerate for several hours or overnight before serving for peak flavor and chew."
+      ]
+    },
+    "fr": {
+      "title": "Pâte de Fruits Tendre Ananas-Passion aux Noix de Macadamia",
+      "steps": [
+        "Épluchez l'ananas, retirez le cœur dur et coupez-le en petits dés ; prélevez la pulpe des fruits de la passion et filtrez pour retirer les pépins, puis mixez le tout en purée lisse. Délayez les deux fécules dans l'eau.",
+        "Mettez la purée, le jus de citron, le sucre fin, le sirop de maïs, le mélange de fécules et le beurre dans une poêle antiadhésive. Faites chauffer à feu vif en remuant continuellement jusqu'à ébullition et épaississement.",
+        "Baissez à feu doux et continuez de remuer en raclant les bords vers le centre jusqu'à ce que la masse se forme en boule avec des marbrures blanchâtres, puis prolongez d'environ 2 minutes avant de couper le feu (un peu moins de 40 minutes au total).",
+        "Ajoutez aussitôt les noix de macadamia, mélangez bien, versez dans un moule chemisé et lissez à l'aide de papier cuisson.",
+        "Laissez refroidir complètement, ôtez le papier cuisson et détaillez en bâtonnets ou carrés. Enveloppez éventuellement de papier azyme ou roulez dans la noix de coco râpée, puis réfrigérez plusieurs heures ou une nuit."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La purée d'ananas et fruit de la passion étant plus épaisse, la cuisson dure quelques minutes de moins que la version fraise-framboise : fiez-vous surtout à la texture (masse compacte avec marbrures blanchâtres).",
+        "Recette peu sucrée sans thermomètre, avec moitié fécule de tapioca et moitié fécule de maïs ; le beurre peut être remplacé par une huile neutre. Réfrigérez quelques heures ou une nuit avant dégustation."
+      ]
+    }
+  }
+}

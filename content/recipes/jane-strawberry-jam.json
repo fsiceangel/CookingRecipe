@@ -1,0 +1,92 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-strawberry-jam",
+  "tags": [
+    "dessert"
+  ],
+  "difficulty": 1.5,
+  "videoLink": "https://www.youtube.com/watch?v=0wtx8n_EZNc",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "strawberry",
+      "ingredient": "strawberry",
+      "amount": {
+        "cn": "500克",
+        "en": "500 g",
+        "fr": "500 g"
+      },
+      "name": {
+        "cn": "草莓（切丁）",
+        "en": "Strawberries (diced)",
+        "fr": "Fraises (coupées en dés)"
+      }
+    },
+    {
+      "id": "sugar",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "50克",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "细砂糖",
+        "en": "Caster sugar",
+        "fr": "Sucre fin"
+      }
+    },
+    {
+      "id": "lemon-juice",
+      "ingredient": "lemon-juice",
+      "amount": {
+        "cn": "25克",
+        "en": "25 g",
+        "fr": "25 g"
+      },
+      "name": {
+        "cn": "柠檬汁",
+        "en": "Lemon juice",
+        "fr": "Jus de citron"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "自制草莓果酱与果胶",
+      "steps": [
+        "锅中加入500克草莓丁、50克细砂糖和25克柠檬汁，无需提前腌制，直接大火煮开收汁。",
+        "熬煮至将果酱滴入凉水中能成一坨不散即可关火。",
+        "将果酱倒入筛子静置片刻（或用刮刀轻刮几下），滤出的清澈果酱部分可作草莓果胶，用于刷在新鲜草莓表面增亮。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "大火直熬仅适用于厚底锅；若锅底较薄或较小需注意调小火力防止锅边熬糊。草莓品种（如红颜、章姬）和季节不同甜度有异，可灵活微调糖量。"
+      ]
+    },
+    "en": {
+      "title": "Homemade Strawberry Jam and Glaze",
+      "steps": [
+        "Combine 500 g diced strawberries, 50 g caster sugar, and 25 g lemon juice in a pot (no pre-maceration required) and boil over high heat to reduce.",
+        "Cook until a drop of jam holds its shape when dropped into cold water.",
+        "Pour the jam into a sieve and let it sit (or scrape gently once or twice with a spatula) to collect the clear strained syrup underneath as a glossy glaze for fresh strawberries."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "High-heat boiling works best in a heavy-bottomed pot; reduce heat if using a thin or small pot to avoid scorching the sides. Sweetness varies by strawberry variety and season."
+      ]
+    },
+    "fr": {
+      "title": "Confiture et nappage aux fraises maison",
+      "steps": [
+        "Réunissez 500 g de fraises en dés, 50 g de sucre fin et 25 g de jus de citron dans une casserole (sans macération préalable) et faites bouillir à feu vif pour réduire.",
+        "Poursuivez la cuisson jusqu’à ce qu’une goutte se fige dans l’eau froide.",
+        "Versez la confiture dans un tamis et laissez reposer (ou raclez doucement à la spatule) afin de recueillir le sirop limpide qui servira de nappage brillant sur des fraises fraîches."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La cuisson à feu vif convient aux casseroles à fond épais ; baissez le feu avec un récipient fin pour éviter de brûler les bords. Adaptez légèrement le sucre selon la variété et la saison des fraises."
+      ]
+    }
+  }
+}

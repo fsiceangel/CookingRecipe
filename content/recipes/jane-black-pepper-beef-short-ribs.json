@@ -1,0 +1,401 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-black-pepper-beef-short-ribs",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=DAmmmMe-79w",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "beef-short-ribs",
+      "ingredient": "beef-short-ribs",
+      "amount": {
+        "cn": "400g",
+        "en": "400 g",
+        "fr": "400 g"
+      },
+      "name": {
+        "cn": "牛仔骨",
+        "en": "Beef short ribs (cross-cut)",
+        "fr": "Travers de bœuf (coupe cantonaise)"
+      }
+    },
+    {
+      "id": "cooking-wine-marinade",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "花雕酒（腌料，可用广东米酒或料酒替代）",
+        "en": "Huadiao wine (marinade; or rice wine / cooking wine)",
+        "fr": "Vin de Huadiao (marinade ; ou vin de riz / vin de cuisine)"
+      }
+    },
+    {
+      "id": "light-soy-sauce-marinade",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "酱油 / 生抽（腌料）",
+        "en": "Light soy sauce (marinade)",
+        "fr": "Sauce soja claire (marinade)"
+      }
+    },
+    {
+      "id": "dark-soy-sauce-marinade",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "老抽（腌料）",
+        "en": "Dark soy sauce (marinade)",
+        "fr": "Sauce soja foncée (marinade)"
+      }
+    },
+    {
+      "id": "sugar-marinade",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "糖（腌料）",
+        "en": "Sugar (marinade)",
+        "fr": "Sucre (marinade)"
+      }
+    },
+    {
+      "id": "black-pepper-marinade",
+      "ingredient": "black-pepper",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "黑胡椒（研磨，腌料）",
+        "en": "Freshly ground black pepper (marinade)",
+        "fr": "Poivre noir fraîchement moulu (marinade)"
+      }
+    },
+    {
+      "id": "baking-soda-marinade",
+      "ingredient": "baking-soda",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "小苏打（腌料）",
+        "en": "Baking soda (marinade)",
+        "fr": "Bicarbonate de soude alimentaire (marinade)"
+      }
+    },
+    {
+      "id": "cornstarch-marinade",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "玉米淀粉（腌料）",
+        "en": "Cornstarch (marinade)",
+        "fr": "Fécule de maïs (marinade)"
+      }
+    },
+    {
+      "id": "black-pepper-sauce",
+      "ingredient": "black-pepper",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "黑胡椒（研磨，料汁）",
+        "en": "Freshly ground black pepper (sauce)",
+        "fr": "Poivre noir fraîchement moulu (sauce)"
+      }
+    },
+    {
+      "id": "sugar-sauce",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "糖（料汁）",
+        "en": "Sugar (sauce)",
+        "fr": "Sucre (sauce)"
+      }
+    },
+    {
+      "id": "light-soy-sauce-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "生抽（料汁）",
+        "en": "Light soy sauce (sauce)",
+        "fr": "Sauce soja claire (sauce)"
+      }
+    },
+    {
+      "id": "oyster-sauce-sauce",
+      "ingredient": "oyster-sauce",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "蚝油（料汁）",
+        "en": "Oyster sauce (sauce)",
+        "fr": "Sauce huître (sauce)"
+      }
+    },
+    {
+      "id": "dark-soy-sauce-sauce",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "老抽（料汁）",
+        "en": "Dark soy sauce (sauce)",
+        "fr": "Sauce soja foncée (sauce)"
+      }
+    },
+    {
+      "id": "cornstarch-sauce",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "玉米淀粉（料汁）",
+        "en": "Cornstarch (sauce)",
+        "fr": "Fécule de maïs (sauce)"
+      }
+    },
+    {
+      "id": "water-sauce",
+      "ingredient": "water",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "清水（料汁）",
+        "en": "Water (sauce)",
+        "fr": "Eau (sauce)"
+      }
+    },
+    {
+      "id": "oil-sear",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（煎牛仔骨）",
+        "en": "Cooking oil (for searing short ribs)",
+        "fr": "Huile de cuisson (pour saisir les travers)"
+      }
+    },
+    {
+      "id": "oil-stir-fry",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（爆香炒制）",
+        "en": "Cooking oil (for stir-frying aromatics)",
+        "fr": "Huile de cuisson (pour faire revenir les aromates)"
+      }
+    },
+    {
+      "id": "butter-stir-fry",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "黄油（炒制增香）",
+        "en": "Butter (for extra aroma during stir-fry)",
+        "fr": "Beurre (pour parfumer à la poêle)"
+      }
+    },
+    {
+      "id": "scallion-aromatics",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱（配菜）",
+        "en": "Scallion (aromatics)",
+        "fr": "Ciboule (aromates)"
+      }
+    },
+    {
+      "id": "ginger-aromatics",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "姜（配菜）",
+        "en": "Ginger (aromatics)",
+        "fr": "Gingembre (aromates)"
+      }
+    },
+    {
+      "id": "garlic-aromatics",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "大蒜（配菜）",
+        "en": "Garlic (aromatics)",
+        "fr": "Ail (aromates)"
+      }
+    },
+    {
+      "id": "onion-veggie",
+      "ingredient": "onion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "洋葱（配菜）",
+        "en": "Onion (side vegetable)",
+        "fr": "Oignon (légume)"
+      }
+    },
+    {
+      "id": "bell-pepper-veggie",
+      "ingredient": "bell-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "青椒、红椒、黄椒（彩椒配菜）",
+        "en": "Green, red, and yellow bell peppers",
+        "fr": "Poivrons vert, rouge et jaune"
+      }
+    },
+    {
+      "id": "rice-wine-stir-fry",
+      "ingredient": "rice-wine",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      },
+      "name": {
+        "cn": "广东米酒（大火烹炒，可用普通料酒或米酒替代）",
+        "en": "Guangdong rice wine (for stir-frying; or regular cooking/rice wine)",
+        "fr": "Vin de riz du Guangdong (pour déglacer ; ou vin de cuisine / vin de riz)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "家庭版黑椒牛仔骨",
+      "steps": [
+        "解冻后的400g牛仔骨稍微冲洗，用厨房纸彻底吸干表面水分。",
+        "加入10g花雕酒（可用广东米酒或料酒替代）、10g酱油（生抽）、5g老抽、5g糖、2g研磨黑胡椒、2g小苏打和5g玉米淀粉拌匀，至少腌制2小时，隔夜腌制效果最佳。",
+        "切好葱姜蒜、洋葱以及青红黄彩椒备用；另取小碗将2g研磨黑胡椒、5g糖、10g生抽、10g蚝油、5g老抽、5g玉米淀粉和30g清水搅匀成料汁。",
+        "锅中加适量食用油烧至很热后转中火，下入牛仔骨快速封住表面汁水，单面煎约1分钟至呈焦褐色后翻面，再煎不到1分钟至上色即可盛出醒肉。",
+        "将锅洗净防止糊锅，重新加入适量食用油和黄油，待黄油融化后下入葱姜蒜爆香，再放入洋葱和彩椒大火煸炒。",
+        "倒入煎好的牛仔骨，淋入30g广东米酒（可用普通料酒或米酒替代）大火翻炒去腥增香，待米酒吸收得差不多时倒入搅匀的料汁，大火翻炒至食材充分裹匀酱汁即可出锅。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "牛仔骨至少腌制2小时，最佳为隔夜腌制；若只腌30分钟则不易入味且口感偏韧、较难嚼。",
+        "成品咸鲜适口、黑椒风味浓郁且带有肉的劲道，并非入口即化的软烂口感。",
+        "家用炒制时无需像餐厅那样烹入米酒起火，避免操作危险。"
+      ]
+    },
+    "en": {
+      "title": "Cantonese Black Pepper Beef Short Ribs",
+      "steps": [
+        "Lightly rinse 400 g thawed cross-cut beef short ribs and pat completely dry with paper towels.",
+        "Toss the ribs with 10 g Huadiao wine (or Guangdong rice wine / cooking wine), 10 g light soy sauce, 5 g dark soy sauce, 5 g sugar, 2 g freshly ground black pepper, 2 g baking soda, and 5 g cornstarch; marinate for at least 2 hours, or overnight for best tenderness and flavor.",
+        "Prep the scallion, ginger, garlic, onion, and green, red, and yellow bell peppers. In a bowl, whisk together 2 g freshly ground black pepper, 5 g sugar, 10 g light soy sauce, 10 g oyster sauce, 5 g dark soy sauce, 5 g cornstarch, and 30 g water for the stir-fry sauce.",
+        "Heat cooking oil in a pan until very hot, reduce to medium heat to avoid oil splatter, and sear the short ribs for about 1 minute until nicely browned; flip and sear the other side for just under 1 minute, then transfer out to rest.",
+        "Wash the pan so residual marinade does not burn, heat fresh cooking oil with a knob of butter until melted, sauté the scallion, ginger, and garlic until fragrant, then stir-fry the onion and bell peppers over high heat.",
+        "Return the seared short ribs to the pan, splash in 30 g Guangdong rice wine (or regular cooking/rice wine) and stir-fry over high heat until mostly absorbed, then pour in the well-stirred sauce and toss over high heat until the ribs and vegetables are evenly glazed."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Marinate the short ribs for at least 2 hours, or ideally overnight; a 30-minute marinade leaves the meat under-seasoned and tough to chew.",
+        "The finished dish is savory, deeply peppery, and nicely chewy with beefy bite rather than fall-off-the-bone soft.",
+        "At home, there is no need to flambé when adding the rice wine around the wok rim as restaurants do."
+      ]
+    },
+    "fr": {
+      "title": "Travers de bœuf au poivre noir à la cantonaise",
+      "steps": [
+        "Rincez légèrement 400 g de travers de bœuf décongelés et épongez-les soigneusement avec du papier absorbant.",
+        "Mélangez la viande avec 10 g de vin de Huadiao (ou de vin de riz du Guangdong / vin de cuisine), 10 g de sauce soja claire, 5 g de sauce soja foncée, 5 g de sucre, 2 g de poivre noir fraîchement moulu, 2 g de bicarbonate de soude alimentaire et 5 g de fécule de maïs ; laissez mariner au moins 2 heures, idéalement toute une nuit.",
+        "Préparez la ciboule, le gingembre, l'ail, l'oignon et les poivrons vert, rouge et jaune. Dans un bol, mélangez 2 g de poivre noir fraîchement moulu, 5 g de sucre, 10 g de sauce soja claire, 10 g de sauce huître, 5 g de sauce soja foncée, 5 g de fécule de maïs et 30 g d'eau pour la sauce.",
+        "Faites bien chauffer un peu d'huile dans une poêle, baissez à feu moyen pour éviter les projections, puis saisissez les travers environ 1 minute sur une face jusqu'à belle coloration ; retournez et faites dorer l'autre face un peu moins d'1 minute avant de réserver.",
+        "Lavez la poêle pour éviter que la marinade ne brûle, faites chauffer un peu d'huile avec du beurre jusqu'à ce qu'il fonde, faites revenir la ciboule, le gingembre et l'ail, puis ajoutez l'oignon et les poivrons à feu vif.",
+        "Remettez les travers saisis dans la poêle, versez 30 g de vin de riz du Guangdong (ou de vin de cuisine) en faisant sauter à feu vif jusqu'à absorption presque complète, puis ajoutez la sauce bien remuée et enrobez le tout à feu vif avant de servir."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Faites mariner les travers de bœuf au moins 2 heures, et idéalement toute une nuit ; une marinade de 30 minutes donne une viande peu assaisonnée et difficile à mâcher.",
+        "Le plat final est savoureux, bien poivré et offre une mâche agréable et juteuse, plutôt qu'une texture fondante.",
+        "À la maison, il est inutile de flamber le vin de riz comme au restaurant afin d'éviter tout risque."
+      ]
+    }
+  }
+}

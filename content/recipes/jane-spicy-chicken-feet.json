@@ -1,0 +1,341 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-spicy-chicken-feet",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2,
+  "videoLink": "https://www.youtube.com/watch?v=QzZ23rP3SQ0",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "chicken-feet",
+      "ingredient": "chicken-feet",
+      "amount": {
+        "cn": "500g",
+        "en": "500 g",
+        "fr": "500 g"
+      }
+    },
+    {
+      "id": "scallion-simmer",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "大葱（煮鸡爪）",
+        "en": "Scallion (for simmering chicken feet)",
+        "fr": "Ciboule (pour mijoter les pattes de poulet)"
+      }
+    },
+    {
+      "id": "ginger-simmer",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "10g",
+        "en": "10 g",
+        "fr": "10 g"
+      },
+      "name": {
+        "cn": "生姜（煮鸡爪）",
+        "en": "Ginger (for simmering chicken feet)",
+        "fr": "Gingembre (pour mijoter les pattes de poulet)"
+      }
+    },
+    {
+      "id": "cooking-wine-simmer",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "15g",
+        "en": "15 g",
+        "fr": "15 g"
+      },
+      "name": {
+        "cn": "料酒（煮鸡爪）",
+        "en": "Cooking wine (for simmering chicken feet)",
+        "fr": "Vin de cuisine (pour mijoter les pattes de poulet)"
+      }
+    },
+    {
+      "id": "sichuan-peppercorn-simmer",
+      "ingredient": "sichuan-peppercorn",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "花椒（煮鸡爪）",
+        "en": "Sichuan peppercorns (for simmering chicken feet)",
+        "fr": "Poivre du Sichuan (pour mijoter les pattes de poulet)"
+      }
+    },
+    {
+      "id": "water-simmer",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（煮鸡爪）",
+        "en": "Water (for simmering chicken feet)",
+        "fr": "Eau (pour mijoter les pattes de poulet)"
+      }
+    },
+    {
+      "id": "fish-cake-braise",
+      "ingredient": "fish-cake",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "scallion-braise",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "大葱（配菜）",
+        "en": "Scallion (for braising)",
+        "fr": "Ciboule (garniture)"
+      }
+    },
+    {
+      "id": "onion-braise",
+      "ingredient": "onion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      }
+    },
+    {
+      "id": "chili-pepper-green",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "青线椒",
+        "en": "Green long chili pepper",
+        "fr": "Piment vert long"
+      }
+    },
+    {
+      "id": "chili-pepper-birdseye",
+      "ingredient": "chili-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "小米辣",
+        "en": "Bird's eye chili",
+        "fr": "Piment oiseau"
+      }
+    },
+    {
+      "id": "garlic-minced",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "蒜末",
+        "en": "Minced garlic",
+        "fr": "Ail haché"
+      }
+    },
+    {
+      "id": "gochujang-sauce",
+      "ingredient": "gochujang",
+      "amount": {
+        "cn": "60g",
+        "en": "60 g",
+        "fr": "60 g"
+      }
+    },
+    {
+      "id": "ketchup-sauce",
+      "ingredient": "ketchup",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "chili-powder-sauce",
+      "ingredient": "chili-powder",
+      "amount": {
+        "cn": "30g",
+        "en": "30 g",
+        "fr": "30 g"
+      }
+    },
+    {
+      "id": "light-soy-sauce-sauce",
+      "ingredient": "light-soy-sauce",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      },
+      "name": {
+        "cn": "生抽",
+        "en": "Light soy sauce",
+        "fr": "Sauce soja claire"
+      }
+    },
+    {
+      "id": "mizuame-sauce",
+      "ingredient": "mizuame",
+      "amount": {
+        "cn": "60g",
+        "en": "60 g",
+        "fr": "60 g"
+      },
+      "name": {
+        "cn": "水饴（或白糖30g替代）",
+        "en": "Mizuame syrup (or 30 g white sugar)",
+        "fr": "Sirop mizuame (ou 30 g de sucre blanc)"
+      }
+    },
+    {
+      "id": "black-pepper-sauce",
+      "ingredient": "black-pepper",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      },
+      "name": {
+        "cn": "黑胡椒粉",
+        "en": "Ground black pepper",
+        "fr": "Poivre noir moulu"
+      }
+    },
+    {
+      "id": "msg-sauce",
+      "ingredient": "msg",
+      "amount": {
+        "cn": "2g",
+        "en": "2 g",
+        "fr": "2 g"
+      }
+    },
+    {
+      "id": "beef-bouillon-sauce",
+      "ingredient": "beef-bouillon",
+      "amount": {
+        "cn": "5g",
+        "en": "5 g",
+        "fr": "5 g"
+      },
+      "name": {
+        "cn": "大喜大牛肉粉（可选）",
+        "en": "Dasida beef bouillon powder (optional)",
+        "fr": "Bouillon de bœuf coréen Dasida (facultatif)"
+      }
+    },
+    {
+      "id": "butter-finish",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "20g",
+        "en": "20 g",
+        "fr": "20 g"
+      }
+    },
+    {
+      "id": "white-sesame-garnish",
+      "ingredient": "sesame-seeds",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白芝麻",
+        "en": "White sesame seeds",
+        "fr": "Graines de sésame blanc"
+      }
+    },
+    {
+      "id": "instant-noodles-optional",
+      "ingredient": "instant-noodles",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "方便面（可选，拌剩汤底用）",
+        "en": "Instant noodles (optional, to cook in leftover sauce)",
+        "fr": "Nouilles instantanées (facultatif, pour la sauce restante)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "韩式香辣鸡爪（配鱼饼）",
+      "steps": [
+        "处理并煮制鸡爪：将500g鸡爪根部划开（如有积液可挤出）并剪去指甲洗净，凉水下锅大火煮开后撇净浮沫，加入大葱15g、生姜10g、料酒15g、花椒5g，盖上锅盖转小火煮30分钟左右。",
+        "准备配菜与调酱：煮鸡爪的同时，将鱼饼剪成三角形，大葱、洋葱、青线椒和小米辣切好备用，并备好蒜末。另取碗加入韩式辣椒酱60g、番茄酱20g、辣椒面30g、生抽20g、水饴60g（或白糖30g）、黑胡椒粉2g、味精2g、大喜大牛肉粉5g拌匀。",
+        "过滤原汤：鸡爪煮至软烂后捞出，锅中炖煮鸡爪的原汤过滤一遍备用。",
+        "炖煮入味：锅中倒入适量过滤后的鸡爪原汤和调好的酱料搅匀，放入煮好的鸡爪、鱼饼、大葱、洋葱、青线椒、小米辣以及一半蒜末，全部拌匀后大火煮开，盖盖转小火炖煮约10分钟，中途注意翻动防糊锅。",
+        "收汁出锅：待汤汁变得粘稠时加入黄油20g拌匀，出锅前撒入剩下的一半蒜末与适量白芝麻即可；吃剩的浓郁汤底还可以用来煮方便面拌食。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "水饴60g可用白糖30g替代；大喜大牛肉粉没有也可以不放。",
+        "调好的辣酱可先少放一些，再按咸甜口味灵活增减；如果打算最后用剩汤底煮方便面，可像视频中一样将酱料全部倒入。"
+      ]
+    },
+    "en": {
+      "title": "Spicy Braised Chicken Feet with Fish Cakes",
+      "steps": [
+        "Prep and simmer the chicken feet: Score the base of 500 g chicken feet (squeeze out any trapped fluid if present), trim off the nails, and wash clean. Place in a pot of cold water, bring to a boil over high heat, and skim off the foam. Add 15 g scallion, 10 g ginger, 15 g cooking wine, and 5 g Sichuan peppercorns, cover, and simmer over low heat for about 30 minutes.",
+        "Prepare the add-ins and sauce: While the chicken feet simmer, cut the fish cakes into triangles, chop the scallion, onion, green long chilies, and bird's eye chilies, and mince the garlic. In a bowl, mix 60 g gochujang, 20 g ketchup, 30 g chili powder, 20 g light soy sauce, 60 g mizuame syrup (or 30 g white sugar), 2 g ground black pepper, 2 g MSG, and 5 g Dasida beef bouillon powder.",
+        "Strain the broth: Remove the tender chicken feet and strain the simmering broth for the braise.",
+        "Braise everything together: Add an appropriate amount of strained chicken-feet broth and the mixed sauce to a pan and stir smooth. Add the chicken feet, fish cakes, scallion, onion, green chilies, bird's eye chilies, and half of the minced garlic. Toss to combine, bring to a boil, cover, and simmer over low heat for about 10 minutes, stirring occasionally to prevent sticking.",
+        "Finish and serve: Once the sauce thickens, stir in 20 g butter until glossy. Right before serving, toss in the remaining minced garlic and white sesame seeds. Any leftover sauce can be used to cook and coat instant noodles."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Substitute 30 g white sugar for 60 g mizuame syrup if needed; Dasida beef bouillon powder is optional.",
+        "Add the sauce gradually if you prefer to adjust sweetness and saltiness to taste, or use all of it if you plan to cook instant noodles in the remaining sauce."
+      ]
+    },
+    "fr": {
+      "title": "Pattes de poulet épicées aux galettes de poisson",
+      "steps": [
+        "Préparer et mijoter les pattes de poulet : inciser la base de 500 g de pattes de poulet, couper les griffes et bien rincer. Mettre dans une casserole d'eau froide, porter à ébullition à feu vif et écumer. Ajouter 15 g de ciboule, 10 g de gingembre, 15 g de vin de cuisine et 5 g de poivre du Sichuan, couvrir et laisser mijoter à feu doux environ 30 minutes.",
+        "Préparer la garniture et la sauce : pendant la cuisson, couper les galettes de poisson en triangles, tailler la ciboule, l'oignon, les piments verts longs et les piments oiseaux, et hacher l'ail. Dans un bol, mélanger 60 g de gochujang, 20 g de ketchup, 30 g de piment en poudre, 20 g de sauce soja claire, 60 g de sirop mizuame (ou 30 g de sucre blanc), 2 g de poivre noir moulu, 2 g de glutamate et 5 g de bouillon de bœuf Dasida.",
+        "Filtrer le bouillon : retirer les pattes de poulet tendres et filtrer le bouillon de cuisson.",
+        "Braiser les pattes de poulet : verser un peu de bouillon filtré et la sauce préparée dans une casserole, bien mélanger, puis ajouter les pattes de poulet, les galettes de poisson, la ciboule, l'oignon, les piments et la moitié de l'ail haché. Porter à ébullition, couvrir et laisser mijoter à feu doux environ 10 minutes en surveillant pour éviter que cela n'accroche.",
+        "Finition et service : lorsque la sauce devient nappante, incorporer 20 g de beurre. Hors du feu, ajouter le reste d'ail haché et parsemer de graines de sésame blanc. Le reste de sauce peut servir à cuire et enrober des nouilles instantanées."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Les 60 g de sirop mizuame peuvent être remplacés par 30 g de sucre blanc ; le bouillon de bœuf coréen Dasida est facultatif.",
+        "Vous pouvez incorporer la sauce progressivement selon votre goût, ou l'utiliser entièrement si vous souhaitez ensuite cuire des nouilles instantanées dans le reste de sauce."
+      ]
+    }
+  }
+}

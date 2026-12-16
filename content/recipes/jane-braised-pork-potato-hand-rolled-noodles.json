@@ -1,0 +1,311 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-braised-pork-potato-hand-rolled-noodles",
+  "tags": [
+    "dish"
+  ],
+  "difficulty": 2.5,
+  "videoLink": "https://www.youtube.com/watch?v=xH6Gvl_3y_4",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "flour-noodle-dough",
+      "ingredient": "flour",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "中筋面粉（手擀面）",
+        "en": "All-purpose flour (noodle dough)",
+        "fr": "Farine tout usage (pâte à nouilles)"
+      }
+    },
+    {
+      "id": "salt-noodle-dough",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（揉面）",
+        "en": "Salt (noodle dough)",
+        "fr": "Sel (pâte à nouilles)"
+      }
+    },
+    {
+      "id": "water-noodle-dough",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "清水（揉面，约面粉重量的45%）",
+        "en": "Water (noodle dough, ~45% of flour weight)",
+        "fr": "Eau (pâte à nouilles, env. 45 % du poids de la farine)"
+      }
+    },
+    {
+      "id": "cornstarch-dusting",
+      "ingredient": "cornstarch",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "玉米淀粉（擀面防粘撒粉）",
+        "en": "Cornstarch (for dusting noodles)",
+        "fr": "Fécule de maïs (pour fleurer les nouilles)"
+      }
+    },
+    {
+      "id": "pork-belly-braise",
+      "ingredient": "pork-belly",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "去皮五花肉（切小丁）",
+        "en": "Skinless pork belly (small dice)",
+        "fr": "Poitrine de porc sans couenne (en petits dés)"
+      }
+    },
+    {
+      "id": "potato-braise",
+      "ingredient": "potato",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "土豆（切丁）",
+        "en": "Potato (diced)",
+        "fr": "Pomme de terre (en dés)"
+      }
+    },
+    {
+      "id": "oil-braise",
+      "ingredient": "oil",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "食用油（炒卤）",
+        "en": "Cooking oil (for braise)",
+        "fr": "Huile de cuisson (pour la garniture braisée)"
+      }
+    },
+    {
+      "id": "scallion-aromatics",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱（炝锅）",
+        "en": "Scallion (for sautéing)",
+        "fr": "Ciboule (pour faire revenir)"
+      }
+    },
+    {
+      "id": "ginger-braise",
+      "ingredient": "ginger",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "姜（炝锅）",
+        "en": "Ginger (for sautéing)",
+        "fr": "Gingembre (pour faire revenir)"
+      }
+    },
+    {
+      "id": "garlic-braise",
+      "ingredient": "garlic",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "大蒜（炝锅）",
+        "en": "Garlic (for sautéing)",
+        "fr": "Ail (pour faire revenir)"
+      }
+    },
+    {
+      "id": "cooking-wine-braise",
+      "ingredient": "cooking-wine",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "料酒（炒肉）",
+        "en": "Cooking wine (for pork)",
+        "fr": "Vin de cuisine (pour le porc)"
+      }
+    },
+    {
+      "id": "soy-sauce-braise",
+      "ingredient": "soy-sauce",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "酱油（调味）",
+        "en": "Soy sauce (seasoning)",
+        "fr": "Sauce soja (assaisonnement)"
+      }
+    },
+    {
+      "id": "water-braise",
+      "ingredient": "water",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "热水（炖卤，没过肉）",
+        "en": "Hot water (for braising, enough to cover)",
+        "fr": "Eau chaude (pour braiser, à hauteur)"
+      }
+    },
+    {
+      "id": "white-pepper-braise",
+      "ingredient": "white-pepper",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "白胡椒粉（调味）",
+        "en": "White pepper (seasoning)",
+        "fr": "Poivre blanc (assaisonnement)"
+      }
+    },
+    {
+      "id": "sugar-braise",
+      "ingredient": "sugar",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "糖（平衡味道、提鲜）",
+        "en": "Sugar (to balance flavor)",
+        "fr": "Sucre (pour équilibrer les saveurs)"
+      }
+    },
+    {
+      "id": "dark-soy-sauce-braise",
+      "ingredient": "dark-soy-sauce",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "老抽（上色）",
+        "en": "Dark soy sauce (for color)",
+        "fr": "Sauce soja noire (pour la couleur)"
+      }
+    },
+    {
+      "id": "salt-braise",
+      "ingredient": "salt",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "盐（卤汁补味）",
+        "en": "Salt (to taste for braise)",
+        "fr": "Sel (ajustement de la sauce)"
+      }
+    },
+    {
+      "id": "scallion-garnish",
+      "ingredient": "scallion",
+      "amount": {
+        "cn": "适量；原视频未标克数",
+        "en": "As needed; no weight specified in the video",
+        "fr": "Selon les besoins ; poids non précisé dans la vidéo"
+      },
+      "name": {
+        "cn": "葱花（出锅前撒）",
+        "en": "Chopped scallion (garnish)",
+        "fr": "Ciboule ciselée (finition)"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "懒人土豆肉丁手擀面",
+      "steps": [
+        "和面与三揉三醒（00:15–00:50）：中筋面粉中加入少许盐，按面粉重量的45%（0.45倍）加入清水打成面絮（可根据面粉含水量微调），揉成略偏硬的面团。醒面10分钟后揉1分钟左右，如此重复“三揉三醒”（每次间隔醒10分钟、揉面不超过1分钟），最后一次揉好后饧面1小时及以上，让面筋自然形成稳固网络。",
+        "准备臊子食材（00:51–00:55）：利用饧面时间，将去皮五花肉切成小丁，土豆也切成丁备用。",
+        "炒制与炖煮土豆肉丁卤（01:32–02:29）：起锅烧油，大火煸炒葱、姜、蒜至出香，下入五花肉丁大火煸炒至边缘微焦；淋入料酒大火炒匀，再加酱油翻炒上味，随后下入土豆丁同炒。倒入没过肉丁的热水大火煮开，加入白胡椒粉、少许糖提鲜平衡味道，并加少许老抽加深色泽，尝味后按需补入少许盐，加盖转小火炖20分钟至部分土豆炖化、汤汁自然微稠且留有拌面汤汁，出锅前撒上葱花。",
+        "擀面与切面（02:30–03:20）：将饧好的面团擀成长条形薄片（面团较小不必擀圆，可保证面条长度），标准为能隐约透出案板或揉面垫花纹，边角偏厚处再稍微擀薄。表面撒上玉米淀粉防粘，折叠后切成手擀面。",
+        "煮面拌食（03:20–03:47）：将手擀面下锅煮熟捞出沥水，装碗后浇上土豆肉丁卤拌匀即可享用。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "面团采用“三揉三醒”法（每次醒10分钟、揉不超过1分钟）并最终饧面1小时以上，无需费力揉面即可让面筋自然形成稳固网络，煮面不易断。",
+        "视频00:56–01:30还顺带演示了一道清理剩余食材的线椒炒鸡蛋，未计入本款土豆肉丁手擀面主食谱。"
+      ]
+    },
+    "en": {
+      "title": "Lazy-Method Hand-Rolled Noodles with Braised Pork & Potato",
+      "steps": [
+        "Make and rest the noodle dough (00:15–00:50): Mix salt into all-purpose flour, add water at about 45% of the flour weight (adjusting as needed for flour absorption) until shaggy, and knead into a slightly firm dough. Follow a three-knead, three-rest cycle—rest 10 minutes, then knead for at most 1 minute, repeating three times. After the final knead, rest the dough for at least 1 hour so the gluten network forms naturally.",
+        "Prep the topping (00:51–00:55): While the dough rests, dice the skinless pork belly and potato into small cubes.",
+        "Cook the pork and potato braise (01:32–02:29): Heat oil in a wok over high heat and stir-fry scallion, ginger, and garlic until fragrant. Add the diced pork belly and stir-fry until the edges lightly brown. Deglaze with cooking wine over high heat, add soy sauce, then toss in the diced potato. Pour in enough hot water to cover the meat and bring to a boil over high heat. Season with white pepper, a pinch of sugar to balance flavor, a splash of dark soy sauce for deeper color, and salt to taste. Cover and simmer over low heat for 20 minutes until part of the potato breaks down to naturally thicken the sauce, leaving enough broth for tossing noodles. Finish with chopped scallion.",
+        "Roll and cut the noodles (02:30–03:20): Roll the rested dough into a long, thin rectangle (which keeps noodle length when working with a smaller batch) until the board or mat pattern shows faintly through, thinning any thick edges. Dust generously with cornstarch, fold, and slice into noodles.",
+        "Boil and serve (03:20–03:47): Boil the noodles until cooked, drain well, transfer to a bowl, and toss with the braised pork and potato topping."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "Using the \"three-knead, three-rest\" method (resting 10 minutes between kneading for no more than 1 minute each time, followed by a final rest of at least 1 hour) lets gluten develop naturally without tiring kneading, keeping the noodles from breaking when boiled.",
+        "Timestamps 00:56–01:30 also show an incidental leftover-clearing stir-fry of green chili and egg, which is excluded from this main noodle dish."
+      ]
+    },
+    "fr": {
+      "title": "Nouilles faites main faciles au porc braisé et pommes de terre",
+      "steps": [
+        "Préparer et laisser reposer la pâte (00:15–00:50) : Mélanger le sel à la farine tout usage, incorporer l’eau à hauteur d’environ 45 % du poids de la farine (à ajuster selon l’absorption) pour obtenir des grumeaux, puis former une pâte légèrement ferme. Enchaîner trois cycles repos-pétrissage : laisser reposer 10 minutes puis pétrir 1 minute maximum, trois fois de suite. Laisser ensuite reposer au moins 1 heure pour développer le gluten.",
+        "Préparer la garniture (00:51–00:55) : Pendant le repos de la pâte, couper la poitrine de porc sans couenne et la pomme de terre en petits dés.",
+        "Mijoter la sauce au porc et pommes de terre (01:32–02:29) : Chauffer l’huile dans un wok à feu vif et faire revenir la ciboule, le gingembre et l’ail. Ajouter les dés de porc et saisir jusqu’à légère coloration des bords. Déglacer au vin de cuisine à feu vif, ajouter la sauce soja, puis incorporer les dés de pomme de terre. Mouiller à hauteur avec de l’eau chaude et porter à ébullition. Assaisonner de poivre blanc, d’une pointe de sucre pour équilibrer, d’un filet de sauce soja noire pour la couleur et de sel selon le goût. Couvrir et laisser mijoter 20 minutes à feu doux afin qu’une partie des pommes de terre fonde et lie naturellement la sauce, tout en gardant assez de jus pour enrober les nouilles. Parsemer de ciboule ciselée avant de servir.",
+        "Étaler et découper les nouilles (02:30–03:20) : Étaler la pâte en une longue bande fine (pour préserver la longueur des nouilles) jusqu’à voir légèrement le motif du plan de travail par transparence, en affinant les bords trop épais. Fleurer à la fécule de maïs, plier la pâte et détailler en nouilles.",
+        "Cuire et servir (03:20–03:47) : Faire bouillir les nouilles jusqu’à cuisson, bien égoutter, déposer dans un bol et mélanger avec la garniture braisée au porc et aux pommes de terre."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "La méthode des trois pétrissages et trois repos (10 minutes de repos entre chaque pétrissage d’environ 1 minute, puis un repos final d’au moins 1 heure) permet au réseau de gluten de se former naturellement sans effort et évite aux nouilles de casser à la cuisson.",
+        "Les passages 00:56–01:30 montrent également une poêlée rapide d’œufs et de piments verts pour utiliser des restes, non incluse dans cette recette principale."
+      ]
+    }
+  }
+}

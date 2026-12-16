@@ -71,6 +71,14 @@
       "fr": "Pomme"
     }
   },
+  "aromatic-vinegar": {
+    "category": "seasoning",
+    "names": {
+      "cn": "香醋",
+      "en": "Chinese aromatic vinegar",
+      "fr": "Vinaigre noir parfumé chinois"
+    }
+  },
   "baking-powder": {
     "category": "pantry",
     "names": {
@@ -245,6 +253,14 @@
       "cn": "毛肚",
       "en": "Beef Tripe",
       "fr": "Tripes de Boeuf"
+    }
+  },
+  "beer": {
+    "category": "pantry",
+    "names": {
+      "cn": "啤酒",
+      "en": "Beer",
+      "fr": "Bière"
     }
   },
   "bell-pepper": {
@@ -567,6 +583,14 @@
       "fr": "Olives chinoises"
     }
   },
+  "chinese-toon": {
+    "category": "veggie",
+    "names": {
+      "cn": "香椿",
+      "en": "Chinese toon",
+      "fr": "Pousses de cédrèle de Chine"
+    }
+  },
   "chocolate-crispearls": {
     "category": "pantry",
     "names": {
@@ -645,6 +669,14 @@
       "cn": "可可粉",
       "en": "Cocoa powder",
       "fr": "Cacao en poudre"
+    }
+  },
+  "coconut-chips": {
+    "category": "pantry",
+    "names": {
+      "cn": "椰子脆片",
+      "en": "Coconut chips",
+      "fr": "Copeaux de noix de coco croustillants"
     }
   },
   "coconut-milk": {
@@ -743,6 +775,14 @@
       "fr": "Lait au maïs"
     }
   },
+  "corn-syrup": {
+    "category": "pantry",
+    "names": {
+      "cn": "玉米糖浆",
+      "en": "Corn syrup",
+      "fr": "Sirop de maïs"
+    }
+  },
   "cornstarch": {
     "category": "pantry",
     "names": {
@@ -781,6 +821,14 @@
       "cn": "奶油奶酪",
       "en": "Cream Cheese",
       "fr": "Fromage à la Crème"
+    }
+  },
+  "crispy-batter-mix": {
+    "category": "pantry",
+    "names": {
+      "cn": "小酥肉粉",
+      "en": "Crispy frying batter mix",
+      "fr": "Préparation pour pâte à frire croustillante"
     }
   },
   "crown-daisy": {
@@ -895,6 +943,14 @@
       "fr": "Fruit du Dragon"
     }
   },
+  "dried-cranberry": {
+    "category": "veggie",
+    "names": {
+      "cn": "蔓越莓干",
+      "en": "Dried cranberries",
+      "fr": "Canneberges séchées"
+    }
+  },
   "dried-daylily": {
     "category": "veggie",
     "names": {
@@ -917,6 +973,14 @@
       "cn": "干桂花",
       "en": "Dried osmanthus flowers",
       "fr": "Fleurs d'osmanthus séchées"
+    }
+  },
+  "dried-persimmon": {
+    "category": "veggie",
+    "names": {
+      "cn": "柿饼",
+      "en": "Dried persimmon",
+      "fr": "Kaki séché"
     }
   },
   "dried-plum": {
@@ -1151,6 +1215,14 @@
       "fr": "Pâte de Piment Fermentée"
     }
   },
+  "fish-cake": {
+    "category": "meat",
+    "names": {
+      "cn": "鱼饼",
+      "en": "Fish cake",
+      "fr": "Galette de poisson"
+    }
+  },
   "fish-sauce": {
     "category": "seasoning",
     "names": {
@@ -1221,6 +1293,14 @@
       "cn": "南姜",
       "en": "Galangal",
       "fr": "Galanga"
+    }
+  },
+  "gardenia-yellow-powder": {
+    "category": "seasoning",
+    "names": {
+      "cn": "栀子黄粉",
+      "en": "Gardenia yellow powder",
+      "fr": "Poudre jaune de gardénia"
     }
   },
   "garlic": {
@@ -1295,12 +1375,28 @@
       "fr": "Farine de Riz Gluant"
     }
   },
+  "gochujang": {
+    "category": "seasoning",
+    "names": {
+      "cn": "韩式辣椒酱",
+      "en": "Korean chili paste (gochujang)",
+      "fr": "Pâte de piment coréenne (gochujang)"
+    }
+  },
   "goji-berry": {
     "category": "veggie",
     "names": {
       "cn": "枸杞",
       "en": "Goji Berries",
       "fr": "Baies de Goji"
+    }
+  },
+  "gongcai": {
+    "category": "veggie",
+    "names": {
+      "cn": "贡菜",
+      "en": "Dried mountain jelly vegetable (gongcai)",
+      "fr": "Légume séché croquant (gongcai)"
     }
   },
   "grass-carp": {
@@ -1495,6 +1591,14 @@
       "fr": "Café soluble"
     }
   },
+  "instant-noodles": {
+    "category": "pantry",
+    "names": {
+      "cn": "方便面",
+      "en": "Instant noodles",
+      "fr": "Nouilles instantanées"
+    }
+  },
   "italian-herbs": {
     "category": "seasoning",
     "names": {
@@ -1549,6 +1653,22 @@
       "cn": "猕猴桃",
       "en": "Kiwi",
       "fr": "Kiwi"
+    }
+  },
+  "konjac-noodles": {
+    "category": "pantry",
+    "names": {
+      "cn": "魔芋丝",
+      "en": "Konjac noodles (shirataki)",
+      "fr": "Vermicelles de konjac (shirataki)"
+    }
+  },
+  "kumquat": {
+    "category": "veggie",
+    "names": {
+      "cn": "金桔",
+      "en": "Kumquat",
+      "fr": "Kumquat"
     }
   },
   "la-xian-lu": {
@@ -1719,6 +1839,14 @@
       "fr": "Longane"
     }
   },
+  "longjing-tea-powder": {
+    "category": "pantry",
+    "names": {
+      "cn": "龙井茶粉",
+      "en": "Longjing tea powder",
+      "fr": "Poudre de thé Longjing"
+    }
+  },
   "lotus-root": {
     "category": "veggie",
     "names": {
@@ -1733,6 +1861,14 @@
       "cn": "午餐肉",
       "en": "Luncheon Meat",
       "fr": "Pâté de Jambon"
+    }
+  },
+  "macadamia-nuts": {
+    "category": "veggie",
+    "names": {
+      "cn": "夏威夷果",
+      "en": "Macadamia nuts",
+      "fr": "Noix de macadamia"
     }
   },
   "makrut-lime-leaf": {
@@ -1919,6 +2055,14 @@
       "fr": "Huile de Litsée"
     }
   },
+  "mulberry": {
+    "category": "veggie",
+    "names": {
+      "cn": "桑葚",
+      "en": "Mulberries",
+      "fr": "Mûres"
+    }
+  },
   "mung-bean": {
     "category": "veggie",
     "names": {
@@ -1933,6 +2077,14 @@
       "cn": "蘑菇",
       "en": "Mushrooms",
       "fr": "Champignons"
+    }
+  },
+  "mustard-oil": {
+    "category": "seasoning",
+    "names": {
+      "cn": "芥末油",
+      "en": "Mustard oil",
+      "fr": "Huile de moutarde"
     }
   },
   "napa-cabbage": {
@@ -2087,6 +2239,14 @@
       "fr": "Kaki"
     }
   },
+  "pickled-chili": {
+    "category": "seasoning",
+    "names": {
+      "cn": "泡椒",
+      "en": "Pickled chilies",
+      "fr": "Piments marinés"
+    }
+  },
   "pickled-chili-paste": {
     "category": "seasoning",
     "names": {
@@ -2197,6 +2357,14 @@
       "cn": "五花肉",
       "en": "Pork Belly",
       "fr": "Poitrine de Porc"
+    }
+  },
+  "pork-chop": {
+    "category": "meat",
+    "names": {
+      "cn": "猪大排",
+      "en": "Pork chop",
+      "fr": "Côte de porc"
     }
   },
   "pork-elbow": {
@@ -2343,6 +2511,14 @@
       "fr": "Crème de potimarron"
     }
   },
+  "pumpkin-seeds": {
+    "category": "veggie",
+    "names": {
+      "cn": "南瓜籽",
+      "en": "Pumpkin seeds",
+      "fr": "Graines de courge"
+    }
+  },
   "quail-egg": {
     "category": "meat",
     "names": {
@@ -2373,6 +2549,14 @@
       "cn": "油菜",
       "en": "Rape Greens (Yu Choy)",
       "fr": "Yu Choy"
+    }
+  },
+  "raspberry": {
+    "category": "veggie",
+    "names": {
+      "cn": "树莓",
+      "en": "Raspberries",
+      "fr": "Framboises"
     }
   },
   "raspberry-jam": {
@@ -2429,6 +2613,14 @@
       "cn": "米线",
       "en": "Rice noodles",
       "fr": "Vermicelles de riz"
+    }
+  },
+  "rice-vinegar": {
+    "category": "seasoning",
+    "names": {
+      "cn": "白米醋",
+      "en": "White rice vinegar",
+      "fr": "Vinaigre de riz blanc"
     }
   },
   "rice-wine": {
@@ -2509,6 +2701,14 @@
       "cn": "盐",
       "en": "Salt",
       "fr": "Sel"
+    }
+  },
+  "salt-baked-chicken-powder": {
+    "category": "seasoning",
+    "names": {
+      "cn": "盐焗鸡粉",
+      "en": "Salt-baked chicken seasoning powder",
+      "fr": "Assaisonnement en poudre pour poulet cuit au sel"
     }
   },
   "salted-egg-yolk": {
@@ -2685,6 +2885,22 @@
       "cn": "鲢鱼头",
       "en": "Silver Carp Head",
       "fr": "Tête de Carpe Argentée"
+    }
+  },
+  "sliced-almonds": {
+    "category": "veggie",
+    "names": {
+      "cn": "杏仁片",
+      "en": "Sliced almonds",
+      "fr": "Amandes effilées"
+    }
+  },
+  "snakehead-fish": {
+    "category": "meat",
+    "names": {
+      "cn": "黑鱼",
+      "en": "Snakehead fish",
+      "fr": "Poisson tête-de-serpent"
     }
   },
   "sour-cream": {
@@ -2901,6 +3117,14 @@
       "cn": "醋",
       "en": "Vinegar",
       "fr": "Vinaigre"
+    }
+  },
+  "walnuts": {
+    "category": "veggie",
+    "names": {
+      "cn": "核桃",
+      "en": "Walnuts",
+      "fr": "Noix"
     }
   },
   "warm-water": {

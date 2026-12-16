@@ -1,0 +1,135 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jane-butter-cream-cheese-persimmon-roll",
+  "tags": [
+    "dessert"
+  ],
+  "difficulty": 1,
+  "videoLink": "https://www.youtube.com/watch?v=bGWicMnBtpI",
+  "defaultLanguage": "cn",
+  "ingredients": [
+    {
+      "id": "dried-persimmon",
+      "ingredient": "dried-persimmon",
+      "amount": {
+        "cn": "10-12个",
+        "en": "10–12 pieces",
+        "fr": "10 à 12 pièces"
+      },
+      "name": {
+        "cn": "富平流心吊柿饼",
+        "en": "Fuping soft-center dried persimmons",
+        "fr": "Kakis séchés moelleux de Fuping"
+      }
+    },
+    {
+      "id": "cream-cheese",
+      "ingredient": "cream-cheese",
+      "amount": {
+        "cn": "220g",
+        "en": "220 g",
+        "fr": "220 g"
+      },
+      "name": {
+        "cn": "Kiri 奶油奶酪",
+        "en": "Kiri cream cheese",
+        "fr": "Fromage frais Kiri (cream cheese)"
+      }
+    },
+    {
+      "id": "butter",
+      "ingredient": "butter",
+      "amount": {
+        "cn": "80g",
+        "en": "80 g",
+        "fr": "80 g"
+      },
+      "name": {
+        "cn": "总统发酵咸味黄油",
+        "en": "Président salted cultured butter",
+        "fr": "Beurre de baratte demi-sel Président"
+      }
+    },
+    {
+      "id": "macadamia-nuts",
+      "ingredient": "macadamia-nuts",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "熟夏威夷果",
+        "en": "Roasted macadamia nuts",
+        "fr": "Noix de macadamia torréfiées"
+      }
+    },
+    {
+      "id": "walnuts",
+      "ingredient": "walnuts",
+      "amount": {
+        "cn": "50g",
+        "en": "50 g",
+        "fr": "50 g"
+      },
+      "name": {
+        "cn": "熟核桃碎",
+        "en": "Roasted chopped walnuts",
+        "fr": "Cerneaux de noix torréfiés concassés"
+      }
+    }
+  ],
+  "translations": {
+    "cn": {
+      "title": "黄油奶酪柿饼",
+      "steps": [
+        "将富平流心吊柿饼去头去尾，从中间剪开摊平备用。",
+        "将冷藏的 Kiri 奶油奶酪稍微隔水加热软化至易于涂抹的状态；将发酵咸味黄油切成小粒（或切成长条备用）。",
+        "把剪开的柿饼一个挨着一个铺开，若宽度不够可横向再补铺几条，表面盖上保鲜膜，用擀面杖稍微擀大、整理成大致规整的片状。",
+        "揭去保鲜膜，在柿饼表面均匀抹上一层软化好的奶油奶酪，再间隔撒上黄油小粒、熟夏威夷果和熟核桃碎（注意不要铺太满，以免难卷）。",
+        "将柿饼紧密卷起成卷，放入冰箱冷冻约 1 小时至定型，取出切块即可享用。"
+      ],
+      "notes": [
+        "来源：简简厨房（Jane’s Kitchen）。",
+        "如果使用的是生夏威夷果或生核桃，需提前放入烤箱 150°C 烘烤 7–8 分钟。",
+        "建议使用带咸味的发酵黄油（如总统发酵咸味黄油）；若用原味发酵黄油，抹好馅后可稍微撒一点盐来中和柿饼的甜度。",
+        "馅料不要铺得太满太厚，否则不容易卷紧；也可以将黄油切条放在中间、周围撒坚果再卷起。",
+        "流心柿饼口感软糯，卷好冻硬后切面不如普通柿饼那样圆润，属正常现象。"
+      ]
+    },
+    "en": {
+      "title": "Butter & Cream Cheese Dried Persimmon Roll",
+      "steps": [
+        "Trim both ends off the Fuping soft-center dried persimmons and snip each open lengthwise to lay flat.",
+        "Gently warm the chilled Kiri cream cheese over a water bath just until soft enough to spread easily. Cut the salted cultured butter into small cubes (or strips for an alternative centered filling).",
+        "Arrange the opened persimmons side by side in a sheet, adding a few crosswise strips if needed for width. Cover with plastic wrap, roll lightly with a rolling pin to flatten and widen slightly, and tidy the edges.",
+        "Remove the plastic wrap, spread the softened cream cheese evenly over the persimmon sheet, and scatter the butter cubes, roasted macadamia nuts, and roasted chopped walnuts evenly across the surface without overfilling.",
+        "Roll up tightly into a log, freeze for about 1 hour until firm, then slice into bite-sized pieces to serve."
+      ],
+      "notes": [
+        "Source: Jane’s Kitchen.",
+        "If using raw macadamia nuts or walnuts, roast them in the oven at 150°C for 7–8 minutes first.",
+        "Salted cultured butter is recommended; if using unsalted cultured butter, lightly sprinkle a pinch of salt over the filling to balance the sweetness of the dried persimmons.",
+        "Do not overload the filling or it will be difficult to roll tightly. Alternatively, place butter strips down the center and scatter the nuts around before rolling.",
+        "Soft-center dried persimmons are very tender and chewy, so the rolled cross-section will not look as perfectly round as firmer varieties, which is normal."
+      ]
+    },
+    "fr": {
+      "title": "Roulé de kakis séchés au beurre et cream cheese",
+      "steps": [
+        "Retirez les deux extrémités des kakis séchés moelleux de Fuping, puis ouvrez-les aux ciseaux dans la longueur pour les mettre à plat.",
+        "Faites tiédir très légèrement le cream cheese Kiri au bain-marie juste assez pour pouvoir l'étaler facilement. Coupez le beurre de baratte demi-sel en petits dés (ou en bâtonnets pour un montage centré).",
+        "Disposez les kakis ouverts côte à côte en une couche régulière, en ajoutant quelques lanières en travers si la largeur est insuffisante. Couvrez de film alimentaire, étalez légèrement au rouleau et égalisez les bords.",
+        "Retirez le film alimentaire, tartinez uniformément de cream cheese ramolli, puis répartissez les dés de beurre, les noix de macadamia torréfiées et les noix concassées torréfiées sans trop charger.",
+        "Roulez fermement en boudin, placez au congélateur environ 1 heure pour raffermir, puis découpez en tranches avant de déguster."
+      ],
+      "notes": [
+        "Source : Jane’s Kitchen.",
+        "Si vous utilisez des noix de macadamia ou des cerneaux de noix crus, faites-les d'abord torréfier au four à 150 °C pendant 7 à 8 minutes.",
+        "Le beurre de baratte demi-sel est recommandé ; si vous utilisez du beurre doux, parsemez une légère pincée de sel sur la garniture pour équilibrer la douceur des kakis séchés.",
+        "Ne surchargez pas la garniture sous peine d'avoir du mal à serrer le roulé. Vous pouvez aussi disposer le beurre en bâtonnets au centre et répartir les noix autour avant de rouler.",
+        "Les kakis séchés à cœur coulant étant très moelleux, le roulé sera un peu moins parfaitement rond à la découpe qu'avec des kakis plus fermes, ce qui est tout à fait normal."
+      ]
+    }
+  }
+}
